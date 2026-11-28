@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A World of Warcraft Forever character journal of equipment, talents, and quest progression.">
+  <title>Serenity • Character Journal</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to journal</a>
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true">S</span><div><strong>SERENITY</strong><span>CHARACTER JOURNAL</span></div></div>
+    <div class="sidebar-label">YOUR CHARACTERS</div>
+    <div id="roster" class="roster" aria-label="Select character"><p class="muted">Loading roster…</p></div>
+    <nav id="journal-nav" class="journal-nav" aria-label="Journal sections" hidden>
+      <a href="#equipment">Equipment <span aria-hidden="true">01</span></a>
+      <a href="#talents">Talents <span aria-hidden="true">02</span></a>
+      <a href="#active">Active quests <span aria-hidden="true">03</span></a>
+      <a href="#completed">Completed quests <span aria-hidden="true">04</span></a>
+    </nav>
+    <footer class="sidebar-footer"><span class="dot"></span> WoW Forever<br><small>Read-only exported snapshot</small></footer>
+  </aside>
+  <main id="main">
+    <header class="topline"><span>ADVENTURER'S RECORD</span><button id="refresh" class="control" type="button">Refresh data</button></header>
+    <div id="status" class="status" role="status" aria-live="polite">Opening character journal…</div>
+    <section id="empty" class="empty" hidden>
+      <div class="empty-symbol" aria-hidden="true">S</div>
+      <p class="eyebrow">THE JOURNAL IS READY</p>
+      <h1>No characters recorded yet.</h1>
+      <p>Log in with the Serenity Character Journal addon enabled. Exit the game normally or type <code>/reload</code> to save your character snapshot, then run the sync utility to publish your gear, talents, and quests here.</p>
+      <p class="muted">No synthetic characters or progress are shown.</p>
+      <button id="retry" class="control primary" type="button">Check for snapshots</button>
+    </section>
+    <div id="record" hidden>
+      <section class="hero" aria-labelledby="character-name">
+        <div class="hero-main">
+          <div id="character-emblem" class="emblem" aria-hidden="true"></div>
+          <div><p id="character-realm" class="eyebrow"></p><h1 id="character-name"></h1><div id="character-details" class="details"></div></div>
+        </div>
+        <div class="hero-metrics" id="stats"></div>
+      </section>
+      <div class="snapshot"><span class="dot"></span><span id="snapshot-time"></span><span class="divider"></span><span>Last saved snapshot, not live game state</span></div>
+      <section class="section" id="equipment" aria-labelledby="gear-heading">
+        <div class="section-heading"><div><p class="eyebrow">01 / ARMORY</p><h2 id="gear-heading">Equipment</h2></div><span id="gear-summary" class="section-meta"></span></div>
+        <div class="gear-grid" id="gear"></div>
+      </section>
+      <section class="section" id="talents" aria-labelledby="talent-heading">
+        <div class="section-heading"><div><p class="eyebrow">02 / SPECIALIZATION</p><h2 id="talent-heading">Talents</h2></div><span id="talent-summary" class="section-meta"></span></div>
+        <div id="talent-trees" class="talent-trees"></div>
+      </section>
+      <section class="section" id="active" aria-labelledby="active-heading">
+        <div class="section-heading"><div><p class="eyebrow">03 / FIELD NOTES</p><h2 id="active-heading">Active quest log</h2></div><span id="active-summary" class="section-meta"></span></div>
+        <div id="active-quests" class="active-quests"></div>
+      </section>
+      <section class="section" id="completed" aria-labelledby="completed-heading">
+        <div class="section-heading"><div><p class="eyebrow">04 / CHRONICLE</p><h2 id="completed-heading">Completed quests</h2></div><span id="completed-summary" class="section-meta"></span></div>
+        <p id="coverage" class="coverage"></p>
+        <div class="quest-controls"><label class="search"><span class="sr-only">Search completed quests</span><input id="quest-search" type="search" placeholder="Search by quest name or ID" autocomplete="off"></label><select id="quest-sort" aria-label="Sort completed quests"><option value="id">Quest ID</option><option value="title">Quest name</option></select><span id="matches" aria-live="polite"></span></div>
+        <div class="table-wrap"><table><thead><tr><th scope="col">QUEST ID</th><th scope="col">QUEST NAME</th><th scope="col">STATUS</th></tr></thead><tbody id="completed-quests"></tbody></table></div>
+        <div class="pagination"><button class="control" id="prev" type="button">Previous</button><span id="page-label" aria-live="polite"></span><button class="control" id="next" type="button">Next</button></div>
+      </section>
+      <footer class="record-footer">Serenity Character Journal <span> / </span> WoW Forever <span> / </span> unofficial companion</footer>
+    </div>
+  </main>
+</body>
+</html>
