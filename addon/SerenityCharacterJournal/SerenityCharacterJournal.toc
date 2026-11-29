@@ -2,7 +2,8 @@
 ## Title: Serenity Character Journal
 ## Notes: Saves gear, talents and quest progression locally for an external dashboard.
 ## Author: Serenity
-## Version: 1.0.0
+## Version: 1.0.1
 ## OptionalDeps: QuestieDB
 ## SavedVariablesPerCharacter: SerenityCharacterJournalDB
 SerenityCharacterJournal.lua
+

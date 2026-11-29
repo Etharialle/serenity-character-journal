@@ -1,6 +1,7 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
+local lastDiagnostic = "No capture attempted"
 local titleCache = {}
 local requestedItems = {}
 local slots = {
@@ -11,7 +12,9 @@ local slots = {
 }
 
 local function secret(v)
-    return type(issecretvalue) == "function" and issecretvalue(v)
+    if type(issecretvalue) ~= "function" then return false end
+    local ok, result = pcall(issecretvalue, v)
+    return not ok or result == true
 end
 local function kind(v,k) return not secret(v) and type(v)==k end
 local function str(v) if kind(v,"string") and v~="" then return v end end
@@ -27,8 +30,9 @@ end
 local function now() return num(safe(GetServerTime)) or num(safe(time)) or 0 end
 
 local function character()
-    local name,realm,level=str(safe(UnitName,"player")),str(safe(GetRealmName)),num(safe(UnitLevel,"player"))
-    if not (name and realm and level and level>0) then return nil end
+    local fullName,fullRealm=safe(UnitFullName,"player")
+    local name,realm,level=str(safe(UnitName,"player")) or str(fullName),str(safe(GetRealmName)) or str(fullRealm) or str(safe(GetNormalizedRealmName)),num(safe(UnitLevel,"player"))
+    if not (name and realm and level and level>0) then error("Identity unavailable: name="..tostring(name~=nil)..", realm="..tostring(realm~=nil)..", level="..tostring(level~=nil)) end
     local race,raceToken=safe(UnitRace,"player")
     local class,classToken=safe(UnitClass,"player")
     return {name=name,realm=realm,level=level,race=str(race),raceToken=str(raceToken),
@@ -331,10 +335,18 @@ local function snapshot(reason)
     local char=character()
     if not char then return nil end
     local version,build,_,interface=safe(GetBuildInfo)
-    local items,gearCoverage,equippedCount=gear()
-    local trees,talentCoverage,talentSource=talents()
-    local active,activeCoverage,expected=activeQuests()
-    local completedIds,completed,completedCoverage,named,completedSource=completedQuests()
+    local diagnostics={}
+    local function section(label,fn,...)
+        local ok,a,b,c,d,e=pcall(fn)
+        if ok then return a,b,c,d,e end
+        diagnostics[#diagnostics+1]=label..": "..tostring(a)
+        return ...
+    end
+    local items,gearCoverage,equippedCount=section("gear",gear,{},"unavailable",0)
+    local trees,talentCoverage,talentSource=section("talents",talents,{},"unavailable","none")
+    local active,activeCoverage,expected=section("active quests",activeQuests,{},"unavailable")
+    local completedIds,completed,completedCoverage,named,completedSource=section("completed quests",completedQuests,{},{},"unavailable",0,"none")
+    lastDiagnostic=#diagnostics>0 and table.concat(diagnostics,"; ") or "Capture successful"
     local stamp=now()
     local gearAt=gearCoverage~="unavailable" and stamp or nil
     local talentAt=talentCoverage~="unavailable" and stamp or nil
@@ -366,7 +378,7 @@ local function snapshot(reason)
             activeAt=prevCov.activeCapturedAt or prev.exportedAt
         end
     end
-    return {schemaVersion=1,exportedAt=stamp,reason=reason,
+    return {schemaVersion=1,exportedAt=stamp,reason=reason,localDiagnostic=lastDiagnostic,
         clientVersion=str(version),clientBuild=str(build) or num(build),interfaceVersion=num(interface),
         locale=str(safe(GetLocale)),character=char,gear=items,talents=trees,
         quests={completedIds=completedIds,completed=completed,active=active},
@@ -380,6 +392,8 @@ local function update(reason)
     if reason~="logout" and bool(safe(InCombatLockdown))==true then return false end
     local ok,snap=pcall(snapshot,reason)
     if ok and snap then SerenityCharacterJournalDB=snap; return true end
+    lastDiagnostic=ok and "Character data not ready" or tostring(snap)
+    if not tbl(SerenityCharacterJournalDB) then SerenityCharacterJournalDB={schemaVersion=1,localDiagnostic=lastDiagnostic} else SerenityCharacterJournalDB.localDiagnostic=lastDiagnostic end
     return false
 end
 local function schedule(reason,delay)
@@ -437,7 +451,9 @@ SlashCmdList.SERENITYCHARACTERJOURNAL=function(msg)
             print("Coverage: gear "..s.coverage.gear.."; talents "..s.coverage.talents..
                 "; completed quests "..s.coverage.completedQuests.."; active quests "..s.coverage.activeQuests)
         else print("Serenity Character Journal: waiting for character data.") end
+        print("SCJ diagnostic: "..lastDiagnostic)
     elseif update("manual") then
         print("Serenity Character Journal: captured. /reload or log out to flush to disk.")
-    else print("Serenity Character Journal: snapshot not ready; try again after entering the world and leaving combat.") end
+    else print("Serenity Character Journal: snapshot not ready; "..lastDiagnostic) end
 end
+

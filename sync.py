@@ -56,7 +56,7 @@ class Parser:
         self.take("SerenityCharacterJournalDB"); self.take("="); result=self.value()
         if self.peek()==";": self.take()
         if self.peek() is not None: raise ValueError("Unexpected trailing Lua code")
-        if not isinstance(result,dict): raise ValueError("Snapshot is not a table")
+        if result is not None and not isinstance(result,dict): raise ValueError("Snapshot is not a table")
         return result
 
 def rows(x):
@@ -113,7 +113,11 @@ def collect(wtf):
             data=path.read_text(encoding="utf-8-sig")
             second=path.stat()
             if (first.st_size,first.st_mtime_ns)!=(second.st_size,second.st_mtime_ns): raise ValueError("File still being written")
-            c=sanitize(Parser(data).parse()); key=(c["name"],c["realm"])
+            raw=Parser(data).parse()
+            if raw is None: continue # WoW writes nil when addon has not captured yet
+            if not raw.get("character") and raw.get("localDiagnostic"):
+                errors.append("Addon diagnostic: "+str(raw["localDiagnostic"])); continue
+            c=sanitize(raw); key=(c["name"],c["realm"])
             if key not in snapshots or c["updatedAt"]>snapshots[key]["updatedAt"]: snapshots[key]=c
         except (OSError,ValueError,OverflowError,UnicodeError) as e: errors.append(str(e))
     if errors: raise ValueError("One or more exports were unreadable; previous JSON preserved. "+ "; ".join(errors))
@@ -159,10 +163,10 @@ def main():
         sys.stdout=open(a.log_dir/"sync.log","a",encoding="utf-8",buffering=1)
         sys.stderr=open(a.log_dir/"sync-error.log","a",encoding="utf-8",buffering=1)
     if a.interval<2: p.error("--interval must be at least 2 seconds")
-    last_published=None; next_publish=0.0
+    last_published=None; next_publish=0.0; last_error=None
     while True:
         try:
-            data=collect(a.wtf)
+            data=collect(a.wtf); last_error=None
             if data["characters"]:
                 changed=write_json(data,a.output)
                 if changed: print(f"Exported {len(data['characters'])} character(s).",flush=True)
@@ -173,12 +177,15 @@ def main():
                     last_published=signature
             elif not a.watch: print("No exported characters yet. Log in with the addon and /reload or log out.")
         except (ValueError,OSError,subprocess.SubprocessError) as e:
-            print(f"Sync skipped: {e}",file=sys.stderr,flush=True)
+            if str(e)!=last_error:
+                print(f"Sync skipped: {e}",file=sys.stderr,flush=True)
+                last_error=str(e)
             if not a.watch: return 1
         if not a.watch: return 0
         time.sleep(a.interval)
 
 if __name__=="__main__": raise SystemExit(main())
+
 
 
 
