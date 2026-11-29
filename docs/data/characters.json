@@ -7,11 +7,11 @@
       "name": "Ethariana",
       "faction": "Horde",
       "sex": 3,
-      "level": 49,
+      "level": 50,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T19:46:06+00:00",
+      "updatedAt": "2026-11-29T21:14:03+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -550,7 +550,7 @@
           "column": 2,
           "posX": 5620,
           "icon": 132152,
-          "rank": 3,
+          "rank": 4,
           "tab": "Enhancement"
         },
         {
@@ -1073,7 +1073,7 @@
         {
           "treeId": 1082,
           "groupId": 11363,
-          "points": 32,
+          "points": 33,
           "name": "Enhancement",
           "nodes": [
             {
@@ -1216,7 +1216,7 @@
               "column": 2,
               "posX": 5620,
               "icon": 132152,
-              "rank": 3,
+              "rank": 4,
               "tab": "Enhancement"
             },
             {
@@ -2860,6 +2860,11 @@
             "id": 2986,
             "title": "Call of Water",
             "titleSource": "client"
+          },
+          {
+            "id": 2995,
+            "title": "Lines of Communication",
+            "titleSource": "previous"
           },
           {
             "id": 3042,
@@ -5264,27 +5269,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Dustwallow Marsh",
-            "id": 1201,
-            "objectivesStale": true,
-            "title": "Theramore Spies",
-            "level": 35,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 9,
-                "text": "0/9 Theramore Infiltrator slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Dustwallow Marsh",
             "id": 95284,
             "title": "The Elite of the Elite",
             "level": 53,
@@ -5724,9 +5708,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "2/15 Silvermane Stalker slain",
+                "text": "8/15 Silvermane Stalker slain",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 8
               },
               {
                 "type": "monster",
@@ -5955,41 +5939,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Undercity",
-            "id": 2995,
-            "objectivesStale": true,
-            "title": "Lines of Communication",
-            "level": 47,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Burn the Highvale Records",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Burn the Highvale Notes",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Burn the Highvale Report",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Western Plaguelands",
             "id": 5093,
             "title": "A Call to Arms: The Plaguelands!",
@@ -6066,19 +6015,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 38,
+        "activeExpected": 36,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 723,
+        "completedNamed": 724,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795979732,
-        "completedCapturedAt": 1795979732,
+        "activeCapturedAt": 1795986622,
+        "completedCapturedAt": 1795986622,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795979732,
+        "gearCapturedAt": 1795986622,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795979732
+        "talentsCapturedAt": 1795986622
       },
       "client": {
         "clientBuild": "71139",
