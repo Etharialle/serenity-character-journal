@@ -94,7 +94,7 @@ def sanitize(raw):
         if isinstance(entry.get("id"),int) and entry["id"]>0: completed[entry["id"]]=entry
     active=[]
     for entry in rows(q.get("active")):
-        a=pick(entry,"id title zone level isComplete isFailed isDaily isWeekly isHidden".split())
+        a=pick(entry,"id title zone level isComplete isFailed isDaily isWeekly isHidden objectivesStale".split())
         a["complete"]=a.pop("isComplete",None)
         a["objectives"]=[pick(o,"text finished type numFulfilled numRequired".split()) for o in rows(obj(entry).get("objectives"))]
         active.append(a)
@@ -123,6 +123,42 @@ def collect(wtf):
     if errors: raise ValueError("One or more exports were unreadable; previous JSON preserved. "+ "; ".join(errors))
     return {"schemaVersion":1,"characters":sorted(snapshots.values(),key=lambda c:(c["realm"],c["name"]))}
 
+def merge_previous(data, previous):
+    """Protect against client teardown returning empty successful API results."""
+    older={(c.get("name"),c.get("realm")):c for c in previous.get("characters",[])}
+    for char in data.get("characters",[]):
+        old=older.get((char.get("name"),char.get("realm")))
+        if not old: continue
+        cov=char.setdefault("coverage",{}); old_cov=old.get("coverage",{})
+        q=char["quests"]; oq=old["quests"]
+        if not char["gear"] and old.get("gear"):
+            char["gear"]=old["gear"]
+            cov["gear"]="stale"; cov["gearCapturedAt"]=old_cov.get("gearCapturedAt")
+            cov["equippedCount"]=len(char["gear"])
+        if not char["talents"] and old.get("talents"):
+            char["talents"]=old["talents"]; char["talentTrees"]=old.get("talentTrees",[])
+            cov["talents"]="stale"; cov["talentsCapturedAt"]=old_cov.get("talentsCapturedAt")
+            cov["talentSource"]=old_cov.get("talentSource")
+        if not q["completed"] and oq.get("completed"):
+            q["completed"]=oq["completed"]; q["completedAvailable"]=True
+            cov["completedQuests"]="stale"; cov["completedCapturedAt"]=old_cov.get("completedCapturedAt")
+            cov["completedNamed"]=sum(bool(x.get("title")) for x in q["completed"])
+            cov["completedSource"]=old_cov.get("completedSource")
+        if not q["active"] and oq.get("active") and cov.get("activeQuests") in ("stale","unavailable","partial"):
+            q["active"]=oq["active"]; cov["activeQuests"]="stale"; cov["activeCapturedAt"]=old_cov.get("activeCapturedAt")
+        elif q["active"] and not any(a.get("objectives") for a in q["active"]) and any(a.get("objectives") for a in oq.get("active", [])):
+            index={a["id"]:a for a in oq["active"]}
+            restored=False
+            for a in q["active"]:
+                prior=index.get(a.get("id"))
+                if not prior: continue
+                for field in ("level","title","zone"):
+                    if not a.get(field) and prior.get(field): a[field]=prior[field]
+                if prior.get("objectives"):
+                    a["objectives"]=prior["objectives"]; a["objectivesStale"]=True; restored=True
+            if restored:
+                cov["activeQuests"]="stale";cov["activeCapturedAt"]=old_cov.get("activeCapturedAt")
+    return data
 def write_json(data, dest):
     dest.parent.mkdir(parents=True,exist_ok=True)
     body=json.dumps(data,ensure_ascii=False,indent=2,allow_nan=False)+"\n"
@@ -168,6 +204,9 @@ def main():
         try:
             data=collect(a.wtf); last_error=None
             if data["characters"]:
+                if a.output.exists():
+                    previous=json.loads(a.output.read_text(encoding="utf-8-sig"))
+                    data=merge_previous(data,previous)
                 changed=write_json(data,a.output)
                 if changed: print(f"Exported {len(data['characters'])} character(s).",flush=True)
                 signature=json.dumps(data,sort_keys=True)
@@ -185,6 +224,7 @@ def main():
         time.sleep(a.interval)
 
 if __name__=="__main__": raise SystemExit(main())
+
 
 
 

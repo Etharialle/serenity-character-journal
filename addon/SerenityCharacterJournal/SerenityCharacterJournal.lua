@@ -360,6 +360,37 @@ local function snapshot(reason)
     local prevQ=prev and tbl(prev.quests)
     if prevChar and prevCov and prevChar.name==char.name and prevChar.realm==char.realm then
         local function known(status) return status=="ok" or status=="partial" or status=="stale" end
+        -- During PLAYER_LOGOUT and early world entry, some APIs return a
+        -- successful but empty result rather than reporting unavailable.
+        -- Preserve real prior snapshots instead of interpreting teardown as
+        -- unequipping all gear or resetting lifetime quest progression.
+        if #items==0 and tbl(prev.gear) and #prev.gear>0 then gearCoverage="unavailable" end
+        if #completedIds==0 and prevQ and tbl(prevQ.completedIds) and #prevQ.completedIds>0 then completedCoverage="unavailable" end
+        local function objectiveCount(quests)
+            local n=0
+            for _,q in ipairs(quests or {}) do n=n+#(tbl(q.objectives) or {}) end
+            return n
+        end
+        if prevQ and tbl(prevQ.active) and #prevQ.active>0 then
+            if #active==0 and reason=="logout" then activeCoverage="unavailable"
+            elseif #active>0 and objectiveCount(active)==0 and objectiveCount(prevQ.active)>0 then
+                local priorByID={}
+                for _,q in ipairs(prevQ.active) do priorByID[q.id]=q end
+                local restored=false
+                for _,q in ipairs(active) do
+                    local old=priorByID[q.id]
+                    if old then
+                        if not q.level or q.level<=0 then q.level=old.level end
+                        if not q.zone then q.zone=old.zone end
+                        if not q.title then q.title=old.title end
+                        if tbl(old.objectives) and #old.objectives>0 then
+                            q.objectives=old.objectives; q.objectivesStale=true; restored=true
+                        end
+                    end
+                end
+                if restored then activeCoverage="stale"; activeAt=prevCov.activeCapturedAt or prev.exportedAt end
+            end
+        end
         if gearCoverage=="unavailable" and known(prevCov.gear) and tbl(prev.gear) then
             items=prev.gear; gearCoverage="stale"; equippedCount=prevCov.equippedCount
             gearAt=prevCov.gearCapturedAt or prev.exportedAt
@@ -456,4 +487,5 @@ SlashCmdList.SERENITYCHARACTERJOURNAL=function(msg)
         print("Serenity Character Journal: captured. /reload or log out to flush to disk.")
     else print("Serenity Character Journal: snapshot not ready; "..lastDiagnostic) end
 end
+
 
