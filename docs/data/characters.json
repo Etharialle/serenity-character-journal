@@ -11,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T17:01:13+00:00",
+      "updatedAt": "2026-11-29T19:46:06+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -20,7 +20,7 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::49:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::50:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644
         },
@@ -31,7 +31,7 @@
           "name": "Choker of the High Shaman",
           "icon": 133291,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:4112::::::::49:1489::11:::::::|h[Choker of the High Shaman]|h|r",
+          "link": "|cnIQ2:|Hitem:4112::::::::50:1489::11:::::::|h[Choker of the High Shaman]|h|r",
           "slotId": 2,
           "itemId": 4112
         },
@@ -42,7 +42,7 @@
           "name": "Rockshard Pauldrons",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::49:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
+          "link": "|cnIQ3:|Hitem:9411::::::::50:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
           "itemId": 9411
         },
@@ -53,7 +53,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::49:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::50:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815
         },
@@ -64,7 +64,7 @@
           "name": "Sacrificial Chain Vest",
           "icon": 132747,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274639::::::::49:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
+          "link": "|cnIQ3:|Hitem:274639::::::::50:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
           "itemId": 274639
         },
@@ -75,7 +75,7 @@
           "name": "Briny Sash",
           "icon": 132496,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274605::::::::49:1489::1::1:28:4522:::::|h[Briny Sash]|h|r",
+          "link": "|cnIQ3:|Hitem:274605::::::::50:1489::1::1:28:4522:::::|h[Briny Sash]|h|r",
           "slotId": 6,
           "itemId": 274605
         },
@@ -86,7 +86,7 @@
           "name": "Ferine Leggings",
           "icon": 134594,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::49:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:6690:8484:::::::50:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
           "itemId": 6690
         },
@@ -97,7 +97,7 @@
           "name": "Manascale Treads",
           "icon": 132551,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:273042::::::::49:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
+          "link": "|cnIQ3:|Hitem:273042::::::::50:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
           "slotId": 8,
           "itemId": 273042
         },
@@ -108,7 +108,7 @@
           "name": "Gripsteel Wristguards",
           "icon": 132606,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::49:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
+          "link": "|cnIQ2:|Hitem:16794::::::::50:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
           "itemId": 16794
         },
@@ -119,7 +119,7 @@
           "name": "Bonefingers",
           "icon": 132943,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:10765:8487:::::::49:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
+          "link": "|cnIQ3:|Hitem:10765:8487:::::::50:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
           "slotId": 10,
           "itemId": 10765
         },
@@ -130,7 +130,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::49:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::50:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043
         },
@@ -141,7 +141,7 @@
           "name": "Purified Ring",
           "icon": 133343,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270081::::::::49:1489::11:::::::|h[Purified Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:270081::::::::50:1489::11:::::::|h[Purified Ring]|h|r",
           "slotId": 12,
           "itemId": 270081
         },
@@ -152,7 +152,7 @@
           "name": "Satchel of Potions",
           "icon": 133633,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:280766::::::::49:1489::11:::::::|h[Satchel of Potions]|h|r",
+          "link": "|cnIQ2:|Hitem:280766::::::::50:1489::11:::::::|h[Satchel of Potions]|h|r",
           "slotId": 13,
           "itemId": 280766
         },
@@ -163,7 +163,7 @@
           "name": "Mark of the Chosen",
           "icon": 133441,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:17774::::::::49:1489::11:::::::|h[Mark of the Chosen]|h|r",
+          "link": "|cnIQ2:|Hitem:17774::::::::50:1489::11:::::::|h[Mark of the Chosen]|h|r",
           "slotId": 14,
           "itemId": 17774
         },
@@ -174,7 +174,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::49:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::50:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613
         },
@@ -185,7 +185,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::49:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::50:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413
         },
@@ -196,7 +196,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::49:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::50:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412
         }
@@ -2847,6 +2847,11 @@
             "titleSource": "client"
           },
           {
+            "id": 2936,
+            "title": "The Spider God",
+            "titleSource": "client"
+          },
+          {
             "id": 2985,
             "title": "Call of Water",
             "titleSource": "client"
@@ -4747,6 +4752,11 @@
             "titleSource": "client"
           },
           {
+            "id": 96775,
+            "title": "Zum'rah's Head",
+            "titleSource": "client"
+          },
+          {
             "id": 96776,
             "title": "An'she's Radiance",
             "titleSource": "client"
@@ -5162,146 +5172,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 1691,
-            "objectivesStale": true,
-            "title": "More Wastewander Justice",
-            "level": 44,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Wastewander Rogue slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Wastewander Assassin slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Wastewander Shadow Mage slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2875,
-            "objectivesStale": true,
-            "title": "WANTED: Andre Firebeard",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Firebeard's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 351,
-            "objectivesStale": true,
-            "title": "Find OOX-17/TN!",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 2936,
-            "objectivesStale": true,
-            "title": "The Spider God",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Find the Spider God's Name",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 96775,
-            "objectivesStale": true,
-            "title": "Zum'rah's Head",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Zum'rah's Head",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 2770,
-            "objectivesStale": true,
-            "title": "Gahz'rilla",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Gahz'rilla's Electrified Scale",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
             "objectivesStale": true,
@@ -5364,6 +5234,27 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "0/1 Chains of Hematus",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 97197,
+            "objectivesStale": true,
+            "title": "Fragment of the Firelands",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Fragment of the Firelands",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -5450,6 +5341,39 @@
                 "numFulfilled": 1
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mulgore",
+            "id": 98477,
+            "objectivesStale": true,
+            "title": "Unstable Magic",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Mote of Unstable Magic",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 936,
+            "title": "Assisting Arch Druid Runetotem",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5549,6 +5473,83 @@
                 "type": "log",
                 "numRequired": 1,
                 "text": "Bring the Bundle of Atal'ai Artifacts to the Atal'ai Exile in the Hinterlands.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 1691,
+            "objectivesStale": true,
+            "title": "More Wastewander Justice",
+            "level": 44,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Wastewander Rogue slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Wastewander Assassin slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Wastewander Shadow Mage slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 2875,
+            "objectivesStale": true,
+            "title": "WANTED: Andre Firebeard",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Firebeard's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 351,
+            "objectivesStale": true,
+            "title": "Find OOX-17/TN!",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -5933,6 +5934,27 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "The Hinterlands",
+            "id": 2937,
+            "objectivesStale": true,
+            "title": "Summoning Shadra",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Shadra's Venom",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Undercity",
             "id": 2995,
             "objectivesStale": true,
@@ -5964,24 +5986,99 @@
                 "numFulfilled": 1
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5093,
+            "title": "A Call to Arms: The Plaguelands!",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zul'Farrak",
+            "id": 2770,
+            "objectivesStale": true,
+            "title": "Gahz'rilla",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Gahz'rilla's Electrified Scale",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Shaman",
+            "id": 8410,
+            "objectivesStale": true,
+            "title": "Elemental Mastery",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Elemental Air",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Elemental Fire",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Elemental Earth",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Elemental Water",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 34,
+        "activeExpected": 38,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 721,
+        "completedNamed": 723,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795969835,
-        "completedCapturedAt": 1795969835,
+        "activeCapturedAt": 1795979732,
+        "completedCapturedAt": 1795979732,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795969835,
+        "gearCapturedAt": 1795979732,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795969835
+        "talentsCapturedAt": 1795979732
       },
       "client": {
         "clientBuild": "71139",
