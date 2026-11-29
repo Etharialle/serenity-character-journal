@@ -11,196 +11,8 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T00:11:46+00:00",
-      "gear": [
-        {
-          "equipLoc": "INVTYPE_HEAD",
-          "itemLevel": 49,
-          "slot": "Head",
-          "name": "Magister Cowl",
-          "icon": 133111,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:270099::::::::49:1489::11:::::::|h[Magister Cowl]|h|r",
-          "slotId": 1,
-          "itemId": 270099
-        },
-        {
-          "equipLoc": "INVTYPE_NECK",
-          "itemLevel": 44,
-          "slot": "Neck",
-          "name": "Choker of the High Shaman",
-          "icon": 133291,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:4112::::::::49:1489::11:::::::|h[Choker of the High Shaman]|h|r",
-          "slotId": 2,
-          "itemId": 4112
-        },
-        {
-          "equipLoc": "INVTYPE_SHOULDER",
-          "itemLevel": 46,
-          "slot": "Shoulders",
-          "name": "Rockshard Pauldrons",
-          "icon": 135033,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::49:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
-          "slotId": 3,
-          "itemId": 9411
-        },
-        {
-          "equipLoc": "INVTYPE_BODY",
-          "itemLevel": 1,
-          "slot": "Shirt",
-          "name": "Airy Windseeker's Shirt",
-          "icon": 7813757,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::49:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
-          "slotId": 4,
-          "itemId": 273815
-        },
-        {
-          "equipLoc": "INVTYPE_ROBE",
-          "itemLevel": 31,
-          "slot": "Chest",
-          "name": "Death Speaker Robes",
-          "icon": 132661,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:6682::::::::49:1489::1::1:28:5246:::::|h[Death Speaker Robes]|h|r",
-          "slotId": 5,
-          "itemId": 6682
-        },
-        {
-          "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 40,
-          "slot": "Waist",
-          "name": "Briny Sash",
-          "icon": 132496,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:274605::::::::49:1489::1::1:28:4522:::::|h[Briny Sash]|h|r",
-          "slotId": 6,
-          "itemId": 274605
-        },
-        {
-          "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 29,
-          "slot": "Legs",
-          "name": "Dark Ritual Leggings",
-          "icon": 134582,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:270031::::::::49:1489::11:::::::|h[Dark Ritual Leggings]|h|r",
-          "slotId": 7,
-          "itemId": 270031
-        },
-        {
-          "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 39,
-          "slot": "Feet",
-          "name": "Library Walkers",
-          "icon": 132539,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:274294::::::::49:1489::1::1:28:5247:::::|h[Library Walkers]|h|r",
-          "slotId": 8,
-          "itemId": 274294
-        },
-        {
-          "equipLoc": "INVTYPE_WRIST",
-          "itemLevel": 38,
-          "slot": "Wrists",
-          "name": "Gripsteel Wristguards",
-          "icon": 132606,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::49:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
-          "slotId": 9,
-          "itemId": 16794
-        },
-        {
-          "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 48,
-          "slot": "Hands",
-          "name": "Jumanza Grips",
-          "icon": 132943,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:18083::::::::49:1489::1::1:28:5255:::::|h[Jumanza Grips]|h|r",
-          "slotId": 10,
-          "itemId": 18083
-        },
-        {
-          "equipLoc": "INVTYPE_FINGER",
-          "itemLevel": 45,
-          "slot": "Finger 1",
-          "name": "Bloodmaster's Ring",
-          "icon": 133367,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::49:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
-          "slotId": 11,
-          "itemId": 275043
-        },
-        {
-          "equipLoc": "INVTYPE_FINGER",
-          "itemLevel": 44,
-          "slot": "Finger 2",
-          "name": "Purified Ring",
-          "icon": 133343,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:270081::::::::49:1489::11:::::::|h[Purified Ring]|h|r",
-          "slotId": 12,
-          "itemId": 270081
-        },
-        {
-          "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 33,
-          "slot": "Trinket 1",
-          "name": "Satchel of Potions",
-          "icon": 133633,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:280766::::::::49:1489::11:::::::|h[Satchel of Potions]|h|r",
-          "slotId": 13,
-          "itemId": 280766
-        },
-        {
-          "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 48,
-          "slot": "Trinket 2",
-          "name": "Mark of the Chosen",
-          "icon": 133441,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:17774::::::::49:1489::11:::::::|h[Mark of the Chosen]|h|r",
-          "slotId": 14,
-          "itemId": 17774
-        },
-        {
-          "equipLoc": "INVTYPE_CLOAK",
-          "itemLevel": 40,
-          "slot": "Back",
-          "name": "Priestess Cloak",
-          "icon": 133767,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::49:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
-          "slotId": 15,
-          "itemId": 274613
-        },
-        {
-          "equipLoc": "INVTYPE_2HWEAPON",
-          "itemLevel": 53,
-          "slot": "Main Hand",
-          "name": "Resurgence Rod",
-          "icon": 135225,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:17743::::::::49:1489::11:::::::|h[Resurgence Rod]|h|r",
-          "slotId": 16,
-          "itemId": 17743
-        },
-        {
-          "equipLoc": "INVTYPE_RELIC",
-          "itemLevel": 10,
-          "slot": "Ranged",
-          "name": "Totem of Charged Flames",
-          "icon": 134919,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::49:1489::11:::::::|h[Totem of Charged Flames]|h|r",
-          "slotId": 18,
-          "itemId": 263412
-        }
-      ],
+      "updatedAt": "2026-11-29T00:22:03+00:00",
+      "gear": [],
       "talents": [
         {
           "spellId": 16039,
@@ -1530,3539 +1342,7 @@
         }
       ],
       "quests": {
-        "completed": [
-          {
-            "id": 23,
-            "title": "Ursangous's Paw",
-            "titleSource": "client"
-          },
-          {
-            "id": 63,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 96,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 100,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 185,
-            "title": "Tiger Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 186,
-            "title": "Tiger Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 187,
-            "title": "Tiger Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 188,
-            "title": "Tiger Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 189,
-            "title": "Bloodscalp Ears",
-            "titleSource": "client"
-          },
-          {
-            "id": 190,
-            "title": "Panther Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 191,
-            "title": "Panther Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 192,
-            "title": "Panther Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 193,
-            "title": "Panther Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 194,
-            "title": "Raptor Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 195,
-            "title": "Raptor Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 196,
-            "title": "Raptor Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 197,
-            "title": "Raptor Mastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 201,
-            "title": "Investigate the Camp",
-            "titleSource": "client"
-          },
-          {
-            "id": 208,
-            "title": "Big Game Hunter",
-            "titleSource": "client"
-          },
-          {
-            "id": 209,
-            "title": "Skullsplitter Tusks",
-            "titleSource": "client"
-          },
-          {
-            "id": 213,
-            "title": "Hostile Takeover",
-            "titleSource": "client"
-          },
-          {
-            "id": 220,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 232,
-            "title": "Errand for Apothecary Zinge",
-            "titleSource": "client"
-          },
-          {
-            "id": 235,
-            "title": "The Ashenvale Hunt",
-            "titleSource": "client"
-          },
-          {
-            "id": 238,
-            "title": "Errand for Apothecary Zinge",
-            "titleSource": "client"
-          },
-          {
-            "id": 243,
-            "title": "Into the Field",
-            "titleSource": "client"
-          },
-          {
-            "id": 264,
-            "title": "Until Death Do Us Part",
-            "titleSource": "client"
-          },
-          {
-            "id": 338,
-            "title": "The Green Hills of Stranglethorn",
-            "titleSource": "client"
-          },
-          {
-            "id": 339,
-            "title": "Chapter I",
-            "titleSource": "client"
-          },
-          {
-            "id": 340,
-            "title": "Chapter II",
-            "titleSource": "client"
-          },
-          {
-            "id": 341,
-            "title": "Chapter III",
-            "titleSource": "client"
-          },
-          {
-            "id": 342,
-            "title": "Chapter IV",
-            "titleSource": "client"
-          },
-          {
-            "id": 348,
-            "title": "Stranglethorn Fever",
-            "titleSource": "client"
-          },
-          {
-            "id": 356,
-            "title": "Rear Guard Patrol",
-            "titleSource": "client"
-          },
-          {
-            "id": 421,
-            "title": "Prove Your Worth",
-            "titleSource": "client"
-          },
-          {
-            "id": 422,
-            "title": "Arugal's Folly",
-            "titleSource": "client"
-          },
-          {
-            "id": 423,
-            "title": "Arugal's Folly",
-            "titleSource": "client"
-          },
-          {
-            "id": 424,
-            "title": "Arugal's Folly",
-            "titleSource": "client"
-          },
-          {
-            "id": 429,
-            "title": "Wild Hearts",
-            "titleSource": "client"
-          },
-          {
-            "id": 430,
-            "title": "Return to Quinn",
-            "titleSource": "client"
-          },
-          {
-            "id": 435,
-            "title": "Escorting Erland",
-            "titleSource": "client"
-          },
-          {
-            "id": 437,
-            "title": "The Dead Fields",
-            "titleSource": "client"
-          },
-          {
-            "id": 438,
-            "title": "The Decrepit Ferry",
-            "titleSource": "client"
-          },
-          {
-            "id": 439,
-            "title": "Rot Hide Clues",
-            "titleSource": "client"
-          },
-          {
-            "id": 440,
-            "title": "The Engraved Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 441,
-            "title": "Raleigh and the Undercity",
-            "titleSource": "client"
-          },
-          {
-            "id": 447,
-            "title": "A Recipe For Death",
-            "titleSource": "client"
-          },
-          {
-            "id": 449,
-            "title": "The Deathstalkers' Report",
-            "titleSource": "client"
-          },
-          {
-            "id": 450,
-            "title": "A Recipe For Death",
-            "titleSource": "client"
-          },
-          {
-            "id": 451,
-            "title": "A Recipe For Death",
-            "titleSource": "client"
-          },
-          {
-            "id": 477,
-            "title": "Border Crossings",
-            "titleSource": "client"
-          },
-          {
-            "id": 478,
-            "title": "Maps and Runes",
-            "titleSource": "client"
-          },
-          {
-            "id": 479,
-            "title": "Ambermill Investigations",
-            "titleSource": "client"
-          },
-          {
-            "id": 480,
-            "title": "The Weaver",
-            "titleSource": "client"
-          },
-          {
-            "id": 481,
-            "title": "Dalar's Analysis",
-            "titleSource": "client"
-          },
-          {
-            "id": 482,
-            "title": "Dalaran's Intentions",
-            "titleSource": "client"
-          },
-          {
-            "id": 493,
-            "title": "Journey to Hillsbrad Foothills",
-            "titleSource": "client"
-          },
-          {
-            "id": 494,
-            "title": "Time To Strike",
-            "titleSource": "client"
-          },
-          {
-            "id": 496,
-            "title": "Elixir of Suffering",
-            "titleSource": "client"
-          },
-          {
-            "id": 498,
-            "title": "The Rescue",
-            "titleSource": "client"
-          },
-          {
-            "id": 499,
-            "title": "Elixir of Suffering",
-            "titleSource": "client"
-          },
-          {
-            "id": 501,
-            "title": "Elixir of Pain",
-            "titleSource": "client"
-          },
-          {
-            "id": 502,
-            "title": "Elixir of Pain",
-            "titleSource": "client"
-          },
-          {
-            "id": 503,
-            "title": "Gol'dir",
-            "titleSource": "client"
-          },
-          {
-            "id": 506,
-            "title": "Blackmoore's Legacy",
-            "titleSource": "client"
-          },
-          {
-            "id": 509,
-            "title": "Elixir of Agony",
-            "titleSource": "client"
-          },
-          {
-            "id": 513,
-            "title": "Elixir of Agony",
-            "titleSource": "client"
-          },
-          {
-            "id": 515,
-            "title": "Elixir of Agony",
-            "titleSource": "client"
-          },
-          {
-            "id": 516,
-            "title": "Beren's Peril",
-            "titleSource": "client"
-          },
-          {
-            "id": 517,
-            "title": "Elixir of Agony",
-            "titleSource": "client"
-          },
-          {
-            "id": 524,
-            "title": "Elixir of Agony",
-            "titleSource": "client"
-          },
-          {
-            "id": 527,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 528,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 529,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 530,
-            "title": "A Husband's Revenge",
-            "titleSource": "client"
-          },
-          {
-            "id": 532,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 533,
-            "title": "Infiltration",
-            "titleSource": "client"
-          },
-          {
-            "id": 539,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 541,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 544,
-            "title": "Prison Break In",
-            "titleSource": "client"
-          },
-          {
-            "id": 545,
-            "title": "Dalaran Patrols",
-            "titleSource": "client"
-          },
-          {
-            "id": 546,
-            "title": "Souvenirs of Death",
-            "titleSource": "client"
-          },
-          {
-            "id": 547,
-            "title": "Humbert's Sword",
-            "titleSource": "client"
-          },
-          {
-            "id": 549,
-            "title": "WANTED: Syndicate Personnel",
-            "titleSource": "client"
-          },
-          {
-            "id": 550,
-            "title": "Battle of Hillsbrad",
-            "titleSource": "client"
-          },
-          {
-            "id": 552,
-            "title": "Helcular's Revenge",
-            "titleSource": "client"
-          },
-          {
-            "id": 553,
-            "title": "Helcular's Revenge",
-            "titleSource": "client"
-          },
-          {
-            "id": 555,
-            "title": "Soothing Turtle Bisque",
-            "titleSource": "client"
-          },
-          {
-            "id": 556,
-            "title": "Stone Tokens",
-            "titleSource": "client"
-          },
-          {
-            "id": 557,
-            "title": "Bracers of Binding",
-            "titleSource": "client"
-          },
-          {
-            "id": 567,
-            "title": "Dangerous!",
-            "titleSource": "client"
-          },
-          {
-            "id": 568,
-            "title": "The Defense of Grom'gol",
-            "titleSource": "client"
-          },
-          {
-            "id": 569,
-            "title": "The Defense of Grom'gol",
-            "titleSource": "client"
-          },
-          {
-            "id": 570,
-            "title": "Mok'thardin's Enchantment",
-            "titleSource": "client"
-          },
-          {
-            "id": 571,
-            "title": "Mok'thardin's Enchantment",
-            "titleSource": "client"
-          },
-          {
-            "id": 572,
-            "title": "Mok'thardin's Enchantment",
-            "titleSource": "client"
-          },
-          {
-            "id": 573,
-            "title": "Mok'thardin's Enchantment",
-            "titleSource": "client"
-          },
-          {
-            "id": 575,
-            "title": "Supply and Demand",
-            "titleSource": "client"
-          },
-          {
-            "id": 576,
-            "title": "Keep An Eye Out",
-            "titleSource": "client"
-          },
-          {
-            "id": 577,
-            "title": "Some Assembly Required",
-            "titleSource": "client"
-          },
-          {
-            "id": 581,
-            "title": "Hunt for Yenniku",
-            "titleSource": "client"
-          },
-          {
-            "id": 582,
-            "title": "Headhunting",
-            "titleSource": "client"
-          },
-          {
-            "id": 583,
-            "title": "Welcome to the Jungle",
-            "titleSource": "client"
-          },
-          {
-            "id": 584,
-            "title": "Bloodscalp Clan Heads",
-            "titleSource": "client"
-          },
-          {
-            "id": 585,
-            "title": "Speaking with Nezzliok",
-            "titleSource": "client"
-          },
-          {
-            "id": 586,
-            "title": "Speaking with Gan'zulah",
-            "titleSource": "client"
-          },
-          {
-            "id": 587,
-            "title": "Up to Snuff",
-            "titleSource": "client"
-          },
-          {
-            "id": 588,
-            "title": "The Fate of Yenniku",
-            "titleSource": "client"
-          },
-          {
-            "id": 595,
-            "title": "The Bloodsail Buccaneers",
-            "titleSource": "client"
-          },
-          {
-            "id": 596,
-            "title": "Bloody Bone Necklaces",
-            "titleSource": "client"
-          },
-          {
-            "id": 597,
-            "title": "The Bloodsail Buccaneers",
-            "titleSource": "client"
-          },
-          {
-            "id": 598,
-            "title": "Split Bone Necklace",
-            "titleSource": "client"
-          },
-          {
-            "id": 599,
-            "title": "The Bloodsail Buccaneers",
-            "titleSource": "client"
-          },
-          {
-            "id": 600,
-            "title": "Venture Company Mining",
-            "titleSource": "client"
-          },
-          {
-            "id": 604,
-            "title": "The Bloodsail Buccaneers",
-            "titleSource": "client"
-          },
-          {
-            "id": 605,
-            "title": "Singing Blue Shards",
-            "titleSource": "client"
-          },
-          {
-            "id": 606,
-            "title": "Scaring Shaky",
-            "titleSource": "client"
-          },
-          {
-            "id": 607,
-            "title": "Return to MacKinley",
-            "titleSource": "client"
-          },
-          {
-            "id": 608,
-            "title": "The Bloodsail Buccaneers",
-            "titleSource": "client"
-          },
-          {
-            "id": 609,
-            "title": "Voodoo Dues",
-            "titleSource": "client"
-          },
-          {
-            "id": 614,
-            "title": "The Captain's Chest",
-            "titleSource": "client"
-          },
-          {
-            "id": 617,
-            "title": "Akiris by the Bundle",
-            "titleSource": "client"
-          },
-          {
-            "id": 628,
-            "title": "Excelsior",
-            "titleSource": "client"
-          },
-          {
-            "id": 629,
-            "title": "The Vile Reef",
-            "titleSource": "client"
-          },
-          {
-            "id": 638,
-            "title": "Trollbane",
-            "titleSource": "client"
-          },
-          {
-            "id": 639,
-            "title": "Sigil of Strom",
-            "titleSource": "client"
-          },
-          {
-            "id": 640,
-            "title": "The Broken Sigil",
-            "titleSource": "client"
-          },
-          {
-            "id": 641,
-            "title": "Sigil of Thoradin",
-            "titleSource": "client"
-          },
-          {
-            "id": 642,
-            "title": "The Princess Trapped",
-            "titleSource": "client"
-          },
-          {
-            "id": 643,
-            "title": "Sigil of Arathor",
-            "titleSource": "client"
-          },
-          {
-            "id": 644,
-            "title": "Sigil of Trollbane",
-            "titleSource": "client"
-          },
-          {
-            "id": 645,
-            "title": "Trol'kalar",
-            "titleSource": "client"
-          },
-          {
-            "id": 646,
-            "title": "Trol'kalar",
-            "titleSource": "client"
-          },
-          {
-            "id": 649,
-            "title": "Ripple Recovery",
-            "titleSource": "client"
-          },
-          {
-            "id": 650,
-            "title": "Ripple Recovery",
-            "titleSource": "client"
-          },
-          {
-            "id": 651,
-            "title": "Stones of Binding",
-            "titleSource": "client"
-          },
-          {
-            "id": 652,
-            "title": "Breaking the Keystone",
-            "titleSource": "client"
-          },
-          {
-            "id": 655,
-            "title": "Hammerfall",
-            "titleSource": "client"
-          },
-          {
-            "id": 671,
-            "title": "Foul Magics",
-            "titleSource": "client"
-          },
-          {
-            "id": 672,
-            "title": "Raising Spirits",
-            "titleSource": "client"
-          },
-          {
-            "id": 673,
-            "title": "Foul Magics",
-            "titleSource": "client"
-          },
-          {
-            "id": 674,
-            "title": "Raising Spirits",
-            "titleSource": "client"
-          },
-          {
-            "id": 675,
-            "title": "Raising Spirits",
-            "titleSource": "client"
-          },
-          {
-            "id": 676,
-            "title": "The Hammer May Fall",
-            "titleSource": "client"
-          },
-          {
-            "id": 677,
-            "title": "Call to Arms",
-            "titleSource": "client"
-          },
-          {
-            "id": 678,
-            "title": "Call to Arms",
-            "titleSource": "client"
-          },
-          {
-            "id": 679,
-            "title": "Call to Arms",
-            "titleSource": "client"
-          },
-          {
-            "id": 680,
-            "title": "The Real Threat",
-            "titleSource": "client"
-          },
-          {
-            "id": 687,
-            "title": "Theldurin the Lost",
-            "titleSource": "client"
-          },
-          {
-            "id": 688,
-            "title": "Myzrael's Allies",
-            "titleSource": "client"
-          },
-          {
-            "id": 692,
-            "title": "The Lost Fragments",
-            "titleSource": "client"
-          },
-          {
-            "id": 701,
-            "title": "Guile of the Raptor",
-            "titleSource": "client"
-          },
-          {
-            "id": 702,
-            "title": "Guile of the Raptor",
-            "titleSource": "client"
-          },
-          {
-            "id": 703,
-            "title": "Barbecued Buzzard Wings",
-            "titleSource": "client"
-          },
-          {
-            "id": 742,
-            "title": "The Ashenvale Hunt",
-            "titleSource": "client"
-          },
-          {
-            "id": 782,
-            "title": "Broken Alliances",
-            "titleSource": "client"
-          },
-          {
-            "id": 819,
-            "title": "Chen's Empty Keg",
-            "titleSource": "client"
-          },
-          {
-            "id": 821,
-            "title": "Chen's Empty Keg",
-            "titleSource": "client"
-          },
-          {
-            "id": 847,
-            "title": "Guile of the Raptor",
-            "titleSource": "client"
-          },
-          {
-            "id": 848,
-            "title": "Fungal Spores",
-            "titleSource": "client"
-          },
-          {
-            "id": 853,
-            "title": "Apothecary Zamah",
-            "titleSource": "client"
-          },
-          {
-            "id": 865,
-            "title": "Raptor Horns",
-            "titleSource": "client"
-          },
-          {
-            "id": 870,
-            "title": "The Forgotten Pools",
-            "titleSource": "client"
-          },
-          {
-            "id": 877,
-            "title": "The Stagnant Oasis",
-            "titleSource": "client"
-          },
-          {
-            "id": 878,
-            "title": "Tribes at War",
-            "titleSource": "client"
-          },
-          {
-            "id": 879,
-            "title": "Betrayal from Within",
-            "titleSource": "client"
-          },
-          {
-            "id": 880,
-            "title": "Altered Beings",
-            "titleSource": "client"
-          },
-          {
-            "id": 883,
-            "title": "Lakota'mani",
-            "titleSource": "client"
-          },
-          {
-            "id": 886,
-            "title": "The Barrens Oases",
-            "titleSource": "client"
-          },
-          {
-            "id": 887,
-            "title": "Southsea Freebooters",
-            "titleSource": "client"
-          },
-          {
-            "id": 890,
-            "title": "The Missing Shipment",
-            "titleSource": "client"
-          },
-          {
-            "id": 891,
-            "title": "The Guns of Northwatch",
-            "titleSource": "client"
-          },
-          {
-            "id": 892,
-            "title": "The Missing Shipment",
-            "titleSource": "client"
-          },
-          {
-            "id": 895,
-            "title": "WANTED: Baron Longshore",
-            "titleSource": "client"
-          },
-          {
-            "id": 899,
-            "title": "Consumed by Hatred",
-            "titleSource": "client"
-          },
-          {
-            "id": 906,
-            "title": "Betrayal from Within",
-            "titleSource": "client"
-          },
-          {
-            "id": 908,
-            "title": "Amongst the Ruins",
-            "titleSource": "client"
-          },
-          {
-            "id": 909,
-            "title": "Baron Aquanis",
-            "titleSource": "client"
-          },
-          {
-            "id": 914,
-            "title": "Leaders of the Fang",
-            "titleSource": "client"
-          },
-          {
-            "id": 959,
-            "title": "Trouble at the Docks",
-            "titleSource": "client"
-          },
-          {
-            "id": 962,
-            "title": "Serpentbloom",
-            "titleSource": "client"
-          },
-          {
-            "id": 1013,
-            "title": "The Book of Ur",
-            "titleSource": "client"
-          },
-          {
-            "id": 1014,
-            "title": "Arugal Must Die",
-            "titleSource": "client"
-          },
-          {
-            "id": 1048,
-            "title": "Into The Scarlet Monastery",
-            "titleSource": "client"
-          },
-          {
-            "id": 1049,
-            "title": "Compendium of the Fallen",
-            "titleSource": "client"
-          },
-          {
-            "id": 1051,
-            "title": "Vorrel's Revenge",
-            "titleSource": "client"
-          },
-          {
-            "id": 1098,
-            "title": "Deathstalkers in Shadowfang",
-            "titleSource": "client"
-          },
-          {
-            "id": 1102,
-            "title": "A Vengeful Fate",
-            "titleSource": "client"
-          },
-          {
-            "id": 1109,
-            "title": "Going, Going, Guano!",
-            "titleSource": "client"
-          },
-          {
-            "id": 1113,
-            "title": "Hearts of Zeal",
-            "titleSource": "client"
-          },
-          {
-            "id": 1130,
-            "title": "Melor Sends Word",
-            "titleSource": "client"
-          },
-          {
-            "id": 1131,
-            "title": "Steelsnap",
-            "titleSource": "client"
-          },
-          {
-            "id": 1136,
-            "title": "Frostmaw",
-            "titleSource": "client"
-          },
-          {
-            "id": 1144,
-            "title": "Willix the Importer",
-            "titleSource": "client"
-          },
-          {
-            "id": 1145,
-            "title": "The Swarm Grows",
-            "titleSource": "client"
-          },
-          {
-            "id": 1146,
-            "title": "The Swarm Grows",
-            "titleSource": "client"
-          },
-          {
-            "id": 1149,
-            "title": "Test of Faith",
-            "titleSource": "client"
-          },
-          {
-            "id": 1150,
-            "title": "Test of Endurance",
-            "titleSource": "client"
-          },
-          {
-            "id": 1151,
-            "title": "Test of Strength",
-            "titleSource": "client"
-          },
-          {
-            "id": 1152,
-            "title": "Test of Lore",
-            "titleSource": "client"
-          },
-          {
-            "id": 1154,
-            "title": "Test of Lore",
-            "titleSource": "client"
-          },
-          {
-            "id": 1159,
-            "title": "Test of Lore",
-            "titleSource": "client"
-          },
-          {
-            "id": 1160,
-            "title": "Test of Lore",
-            "titleSource": "client"
-          },
-          {
-            "id": 1164,
-            "title": "To Steal From Thieves",
-            "titleSource": "client"
-          },
-          {
-            "id": 1358,
-            "title": "Sample for Helbrim",
-            "titleSource": "client"
-          },
-          {
-            "id": 1359,
-            "title": "Zinge's Delivery",
-            "titleSource": "client"
-          },
-          {
-            "id": 1361,
-            "title": "Regthar Deathgate",
-            "titleSource": "client"
-          },
-          {
-            "id": 1365,
-            "title": "Khan Dez'hepah",
-            "titleSource": "client"
-          },
-          {
-            "id": 1367,
-            "title": "Magram Alliance",
-            "titleSource": "client"
-          },
-          {
-            "id": 1394,
-            "title": "Final Passage",
-            "titleSource": "client"
-          },
-          {
-            "id": 1420,
-            "title": "Report to Helgrum",
-            "titleSource": "client"
-          },
-          {
-            "id": 1431,
-            "title": "Alliance Relations",
-            "titleSource": "client"
-          },
-          {
-            "id": 1432,
-            "title": "Alliance Relations",
-            "titleSource": "client"
-          },
-          {
-            "id": 1433,
-            "title": "Alliance Relations",
-            "titleSource": "client"
-          },
-          {
-            "id": 1480,
-            "title": "The Corrupter",
-            "titleSource": "client"
-          },
-          {
-            "id": 1481,
-            "title": "The Corrupter",
-            "titleSource": "client"
-          },
-          {
-            "id": 1487,
-            "title": "Deviate Eradication",
-            "titleSource": "client"
-          },
-          {
-            "id": 1489,
-            "title": "Hamuul Runetotem",
-            "titleSource": "client"
-          },
-          {
-            "id": 1490,
-            "title": "Nara Wildmane",
-            "titleSource": "client"
-          },
-          {
-            "id": 1492,
-            "title": "Wharfmaster Dizzywig",
-            "titleSource": "client"
-          },
-          {
-            "id": 1516,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 1517,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 1518,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 1519,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 1520,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 1521,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 1524,
-            "title": "Call of Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 1528,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 1529,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 1530,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 1531,
-            "title": "Call of Air",
-            "titleSource": "client"
-          },
-          {
-            "id": 1532,
-            "title": "Call of Air",
-            "titleSource": "client"
-          },
-          {
-            "id": 1534,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 1535,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 1536,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 2258,
-            "title": "Badlands Reagent Run",
-            "titleSource": "client"
-          },
-          {
-            "id": 2278,
-            "title": "The Platinum Discs",
-            "titleSource": "client"
-          },
-          {
-            "id": 2280,
-            "title": "The Platinum Discs",
-            "titleSource": "client"
-          },
-          {
-            "id": 2283,
-            "title": "Necklace Recovery",
-            "titleSource": "client"
-          },
-          {
-            "id": 2342,
-            "title": "Reclaimed Treasures",
-            "titleSource": "client"
-          },
-          {
-            "id": 2440,
-            "title": "The Platinum Discs",
-            "titleSource": "client"
-          },
-          {
-            "id": 2768,
-            "title": "Divino-matic Rod",
-            "titleSource": "client"
-          },
-          {
-            "id": 2864,
-            "title": "Tran'rek",
-            "titleSource": "client"
-          },
-          {
-            "id": 2865,
-            "title": "Scarab Shells",
-            "titleSource": "client"
-          },
-          {
-            "id": 2872,
-            "title": "Stoley's Debt",
-            "titleSource": "client"
-          },
-          {
-            "id": 2933,
-            "title": "Venom Bottles",
-            "titleSource": "client"
-          },
-          {
-            "id": 2934,
-            "title": "Undamaged Venom Sac",
-            "titleSource": "client"
-          },
-          {
-            "id": 2935,
-            "title": "Consult Master Gadrin",
-            "titleSource": "client"
-          },
-          {
-            "id": 2985,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 2986,
-            "title": "Call of Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 3221,
-            "title": "Speak with Renferrel",
-            "titleSource": "client"
-          },
-          {
-            "id": 3301,
-            "title": "Mura Runetotem",
-            "titleSource": "client"
-          },
-          {
-            "id": 3341,
-            "title": "Bring the End",
-            "titleSource": "client"
-          },
-          {
-            "id": 3366,
-            "title": "The Glowing Shard",
-            "titleSource": "client"
-          },
-          {
-            "id": 3369,
-            "title": "In Nightmares",
-            "titleSource": "client"
-          },
-          {
-            "id": 3520,
-            "title": "Screecher Spirits",
-            "titleSource": "client"
-          },
-          {
-            "id": 3523,
-            "title": "Scourge of the Downs",
-            "titleSource": "client"
-          },
-          {
-            "id": 3525,
-            "title": "Extinguishing the Idol",
-            "titleSource": "client"
-          },
-          {
-            "id": 4542,
-            "title": "Message to Freewind Post",
-            "titleSource": "client"
-          },
-          {
-            "id": 4767,
-            "title": "Wind Rider",
-            "titleSource": "client"
-          },
-          {
-            "id": 4770,
-            "title": "Homeward Bound",
-            "titleSource": "client"
-          },
-          {
-            "id": 4821,
-            "title": "Alien Egg",
-            "titleSource": "client"
-          },
-          {
-            "id": 4841,
-            "title": "Pacify the Centaur",
-            "titleSource": "client"
-          },
-          {
-            "id": 4865,
-            "title": "Serpent Wild",
-            "titleSource": "client"
-          },
-          {
-            "id": 4881,
-            "title": "Assassination Plot",
-            "titleSource": "client"
-          },
-          {
-            "id": 4904,
-            "title": "Free at Last",
-            "titleSource": "client"
-          },
-          {
-            "id": 4921,
-            "title": "Lost in Battle",
-            "titleSource": "client"
-          },
-          {
-            "id": 4966,
-            "title": "Protect Kanati Greycloud",
-            "titleSource": "client"
-          },
-          {
-            "id": 5041,
-            "title": "Supplies for the Crossroads",
-            "titleSource": "client"
-          },
-          {
-            "id": 5052,
-            "title": "Blood Shards of Agamaggan",
-            "titleSource": "client"
-          },
-          {
-            "id": 5062,
-            "title": "Sacred Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 5064,
-            "title": "Grimtotem Spying",
-            "titleSource": "client"
-          },
-          {
-            "id": 5088,
-            "title": "Arikara",
-            "titleSource": "client"
-          },
-          {
-            "id": 5147,
-            "title": "WANTED: Arnak Grimtotem",
-            "titleSource": "client"
-          },
-          {
-            "id": 5151,
-            "title": "Hypercapacitor Gizmo",
-            "titleSource": "client"
-          },
-          {
-            "id": 5361,
-            "title": "Family Tree",
-            "titleSource": "client"
-          },
-          {
-            "id": 5381,
-            "title": "Hand of Iruxos",
-            "titleSource": "client"
-          },
-          {
-            "id": 5501,
-            "title": "Bone Collector",
-            "titleSource": "client"
-          },
-          {
-            "id": 5561,
-            "title": "Kodo Roundup",
-            "titleSource": "client"
-          },
-          {
-            "id": 5581,
-            "title": "Portals of the Legion",
-            "titleSource": "client"
-          },
-          {
-            "id": 5722,
-            "title": "Searching for the Lost Satchel",
-            "titleSource": "client"
-          },
-          {
-            "id": 5723,
-            "title": "Testing an Enemy's Strength",
-            "titleSource": "client"
-          },
-          {
-            "id": 5724,
-            "title": "Returning the Lost Satchel",
-            "titleSource": "client"
-          },
-          {
-            "id": 5725,
-            "title": "The Power to Destroy...",
-            "titleSource": "client"
-          },
-          {
-            "id": 5726,
-            "title": "Hidden Enemies",
-            "titleSource": "client"
-          },
-          {
-            "id": 5727,
-            "title": "Hidden Enemies",
-            "titleSource": "client"
-          },
-          {
-            "id": 5728,
-            "title": "Hidden Enemies",
-            "titleSource": "client"
-          },
-          {
-            "id": 5729,
-            "title": "Hidden Enemies",
-            "titleSource": "client"
-          },
-          {
-            "id": 5730,
-            "title": "Hidden Enemies",
-            "titleSource": "client"
-          },
-          {
-            "id": 5741,
-            "title": "Sceptre of Light",
-            "titleSource": "client"
-          },
-          {
-            "id": 5761,
-            "title": "Slaying the Beast",
-            "titleSource": "client"
-          },
-          {
-            "id": 5763,
-            "title": "Hunting in Stranglethorn",
-            "titleSource": "client"
-          },
-          {
-            "id": 6027,
-            "title": "Book of the Ancients",
-            "titleSource": "client"
-          },
-          {
-            "id": 6134,
-            "title": "Ghost-o-plasm Round Up",
-            "titleSource": "client"
-          },
-          {
-            "id": 6142,
-            "title": "Clam Bait",
-            "titleSource": "client"
-          },
-          {
-            "id": 6143,
-            "title": "Other Fish to Fry",
-            "titleSource": "client"
-          },
-          {
-            "id": 6161,
-            "title": "Claim Rackmore's Treasure!",
-            "titleSource": "client"
-          },
-          {
-            "id": 6382,
-            "title": "The Ashenvale Hunt",
-            "titleSource": "client"
-          },
-          {
-            "id": 6383,
-            "title": "The Ashenvale Hunt",
-            "titleSource": "client"
-          },
-          {
-            "id": 6442,
-            "title": "Naga at the Zoram Strand",
-            "titleSource": "client"
-          },
-          {
-            "id": 6521,
-            "title": "An Unholy Alliance",
-            "titleSource": "client"
-          },
-          {
-            "id": 6522,
-            "title": "An Unholy Alliance",
-            "titleSource": "client"
-          },
-          {
-            "id": 6541,
-            "title": "Report to Kadrak",
-            "titleSource": "client"
-          },
-          {
-            "id": 6543,
-            "title": "The Warsong Reports",
-            "titleSource": "client"
-          },
-          {
-            "id": 6561,
-            "title": "Blackfathom Villainy",
-            "titleSource": "client"
-          },
-          {
-            "id": 6563,
-            "title": "The Essence of Aku'Mai",
-            "titleSource": "client"
-          },
-          {
-            "id": 6564,
-            "title": "Allegiance to the Old Gods",
-            "titleSource": "client"
-          },
-          {
-            "id": 6565,
-            "title": "Allegiance to the Old Gods",
-            "titleSource": "client"
-          },
-          {
-            "id": 6571,
-            "title": "Warsong Supplies",
-            "titleSource": "client"
-          },
-          {
-            "id": 6626,
-            "title": "A Host of Evil",
-            "titleSource": "client"
-          },
-          {
-            "id": 6627,
-            "title": "Test of Lore",
-            "titleSource": "client"
-          },
-          {
-            "id": 6628,
-            "title": "Test of Lore",
-            "titleSource": "client"
-          },
-          {
-            "id": 6641,
-            "title": "Vorsha the Lasher",
-            "titleSource": "client"
-          },
-          {
-            "id": 6921,
-            "title": "Amongst the Ruins",
-            "titleSource": "client"
-          },
-          {
-            "id": 6922,
-            "title": "Baron Aquanis",
-            "titleSource": "client"
-          },
-          {
-            "id": 6981,
-            "title": "The Glowing Shard",
-            "titleSource": "client"
-          },
-          {
-            "id": 7028,
-            "title": "Twisted Evils",
-            "titleSource": "client"
-          },
-          {
-            "id": 7044,
-            "title": "Legends of Maraudon",
-            "titleSource": "client"
-          },
-          {
-            "id": 7046,
-            "title": "The Scepter of Celebras",
-            "titleSource": "client"
-          },
-          {
-            "id": 7064,
-            "title": "Corruption of Earth and Seed",
-            "titleSource": "client"
-          },
-          {
-            "id": 7065,
-            "title": "Corruption of Earth and Seed",
-            "titleSource": "client"
-          },
-          {
-            "id": 7067,
-            "title": "The Pariah's Instructions",
-            "titleSource": "client"
-          },
-          {
-            "id": 7068,
-            "title": "Shadowshard Fragments",
-            "titleSource": "client"
-          },
-          {
-            "id": 7069,
-            "title": "<UNUSED>",
-            "titleSource": "client"
-          },
-          {
-            "id": 7070,
-            "title": "Shadowshard Fragments",
-            "titleSource": "client"
-          },
-          {
-            "id": 7321,
-            "title": "Soothing Turtle Bisque",
-            "titleSource": "client"
-          },
-          {
-            "id": 7815,
-            "title": "Snapjaws, Mon!",
-            "titleSource": "client"
-          },
-          {
-            "id": 7816,
-            "title": "Gammerita, Mon!",
-            "titleSource": "client"
-          },
-          {
-            "id": 7840,
-            "title": "Lard Lost His Lunch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8368,
-            "title": "Battle of Warsong Gulch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8426,
-            "title": "Battle of Warsong Gulch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8427,
-            "title": "Battle of Warsong Gulch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8428,
-            "title": "Battle of Warsong Gulch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8429,
-            "title": "Battle of Warsong Gulch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8430,
-            "title": "Battle of Warsong Gulch",
-            "titleSource": "client"
-          },
-          {
-            "id": 8458,
-            "title": "<UNUSED>",
-            "titleSource": "client"
-          },
-          {
-            "id": 8551,
-            "title": "The Captain's Chest",
-            "titleSource": "client"
-          },
-          {
-            "id": 55296
-          },
-          {
-            "id": 78127,
-            "title": "The Dalaran Digest",
-            "titleSource": "client"
-          },
-          {
-            "id": 78823,
-            "title": "Terror of the Desert Skies",
-            "titleSource": "client"
-          },
-          {
-            "id": 79007,
-            "title": "... and that note you found",
-            "titleSource": "client"
-          },
-          {
-            "id": 79094,
-            "title": "The Lessons of Ta'zo",
-            "titleSource": "client"
-          },
-          {
-            "id": 79096,
-            "title": "Ataeric: On Arcane Curiosities",
-            "titleSource": "client"
-          },
-          {
-            "id": 79192,
-            "title": "Stepping Stones",
-            "titleSource": "client"
-          },
-          {
-            "id": 79229,
-            "title": "Highway Robbery",
-            "titleSource": "client"
-          },
-          {
-            "id": 79235,
-            "title": "On the Lam",
-            "titleSource": "client"
-          },
-          {
-            "id": 79360,
-            "title": "Elemental Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 79361,
-            "title": "Storm, Earth, and Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 79364,
-            "title": "Eyes on the Sky",
-            "titleSource": "client"
-          },
-          {
-            "id": 79366,
-            "title": "Heed My Call",
-            "titleSource": "client"
-          },
-          {
-            "id": 79442,
-            "title": "The Tempest's Weapons",
-            "titleSource": "client"
-          },
-          {
-            "id": 79624,
-            "title": "Anyone Can Cook",
-            "titleSource": "client"
-          },
-          {
-            "id": 79948,
-            "title": "Defensive Magics 101",
-            "titleSource": "client"
-          },
-          {
-            "id": 79950,
-            "title": "Demons and You",
-            "titleSource": "client"
-          },
-          {
-            "id": 79974,
-            "title": "Wet Job",
-            "titleSource": "client"
-          },
-          {
-            "id": 79975,
-            "title": "Eagle's Fist",
-            "titleSource": "client"
-          },
-          {
-            "id": 79976,
-            "title": "This Must Be The Place",
-            "titleSource": "client"
-          },
-          {
-            "id": 79980,
-            "title": "Scramble",
-            "titleSource": "client"
-          },
-          {
-            "id": 91920,
-            "title": "Wild Eyes",
-            "titleSource": "client"
-          },
-          {
-            "id": 91921,
-            "title": "Return to Quinn (Again)",
-            "titleSource": "client"
-          },
-          {
-            "id": 92401,
-            "title": "A Frightened Request",
-            "titleSource": "client"
-          },
-          {
-            "id": 92421,
-            "title": "Light's Justice",
-            "titleSource": "client"
-          },
-          {
-            "id": 92422,
-            "title": "The Wrath of Rath'mael",
-            "titleSource": "client"
-          },
-          {
-            "id": 92434,
-            "title": "Blood in the Streets",
-            "titleSource": "client"
-          },
-          {
-            "id": 92458,
-            "title": "Heart of Disruption",
-            "titleSource": "client"
-          },
-          {
-            "id": 92460,
-            "title": "Coming of Age",
-            "titleSource": "client"
-          },
-          {
-            "id": 92461,
-            "title": "Harmony in Balance",
-            "titleSource": "client"
-          },
-          {
-            "id": 92462,
-            "title": "Infestation Investigation",
-            "titleSource": "client"
-          },
-          {
-            "id": 92463,
-            "title": "The Cirrusfly Queen",
-            "titleSource": "client"
-          },
-          {
-            "id": 92464,
-            "title": "Elemental Unrest",
-            "titleSource": "client"
-          },
-          {
-            "id": 92465,
-            "title": "Agitators",
-            "titleSource": "client"
-          },
-          {
-            "id": 92466,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 92467,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 92468,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 92469,
-            "title": "Return to Rorian",
-            "titleSource": "client"
-          },
-          {
-            "id": 92470,
-            "title": "Foul Matriarch",
-            "titleSource": "client"
-          },
-          {
-            "id": 92471,
-            "title": "Aetheen of the Gales",
-            "titleSource": "client"
-          },
-          {
-            "id": 92472,
-            "title": "The Next Step",
-            "titleSource": "client"
-          },
-          {
-            "id": 92473,
-            "title": "Aggressive Encroachment",
-            "titleSource": "client"
-          },
-          {
-            "id": 92474,
-            "title": "Falling With Style",
-            "titleSource": "client"
-          },
-          {
-            "id": 92484,
-            "title": "Embracing the Elements",
-            "titleSource": "client"
-          },
-          {
-            "id": 92514,
-            "title": "Welcome to Shen'dar Village",
-            "titleSource": "client"
-          },
-          {
-            "id": 92515,
-            "title": "The Problem With Prideclaws",
-            "titleSource": "client"
-          },
-          {
-            "id": 92516,
-            "title": "Hippogryph Harassment",
-            "titleSource": "client"
-          },
-          {
-            "id": 92517,
-            "title": "The Criminal Element",
-            "titleSource": "client"
-          },
-          {
-            "id": 92519,
-            "title": "Ward Restocking",
-            "titleSource": "client"
-          },
-          {
-            "id": 92528,
-            "title": "Among the Faithful",
-            "titleSource": "client"
-          },
-          {
-            "id": 92529,
-            "title": "Falaath Village",
-            "titleSource": "client"
-          },
-          {
-            "id": 92542
-          },
-          {
-            "id": 92544,
-            "title": "Al'Aketh Thugs",
-            "titleSource": "client"
-          },
-          {
-            "id": 92550,
-            "title": "Havoc in the Highlands",
-            "titleSource": "client"
-          },
-          {
-            "id": 92551,
-            "title": "Stolen Supplies",
-            "titleSource": "client"
-          },
-          {
-            "id": 92553,
-            "title": "Restocking the Larders",
-            "titleSource": "client"
-          },
-          {
-            "id": 92579,
-            "title": "To Valanaar",
-            "titleSource": "client"
-          },
-          {
-            "id": 92595,
-            "title": "The Windshapers",
-            "titleSource": "client"
-          },
-          {
-            "id": 92598,
-            "title": "The Gift of Skysight",
-            "titleSource": "client"
-          },
-          {
-            "id": 92640,
-            "title": "Desperate Times",
-            "titleSource": "client"
-          },
-          {
-            "id": 92642,
-            "title": "Disrupting Logistics",
-            "titleSource": "client"
-          },
-          {
-            "id": 92643,
-            "title": "The Turncoat",
-            "titleSource": "client"
-          },
-          {
-            "id": 92644,
-            "title": "Unfortunate News",
-            "titleSource": "client"
-          },
-          {
-            "id": 92645,
-            "title": "Breaking the Breaker",
-            "titleSource": "client"
-          },
-          {
-            "id": 92646,
-            "title": "Confront Lorthuna",
-            "titleSource": "client"
-          },
-          {
-            "id": 92679,
-            "title": "Blood Tithe",
-            "titleSource": "client"
-          },
-          {
-            "id": 92682,
-            "title": "Make Yourself Useful",
-            "titleSource": "client"
-          },
-          {
-            "id": 92683,
-            "title": "Flutterfly Dust",
-            "titleSource": "client"
-          },
-          {
-            "id": 92684,
-            "title": "Ornery Ornery Galestriders",
-            "titleSource": "client"
-          },
-          {
-            "id": 92685,
-            "title": "The Hills Have Eyes",
-            "titleSource": "client"
-          },
-          {
-            "id": 92693,
-            "title": "Standing Our Ground",
-            "titleSource": "client"
-          },
-          {
-            "id": 92698,
-            "title": "What Is My Purpose?",
-            "titleSource": "client"
-          },
-          {
-            "id": 92700,
-            "title": "The Grand Skyseer",
-            "titleSource": "client"
-          },
-          {
-            "id": 92703,
-            "title": "Deliver the News",
-            "titleSource": "client"
-          },
-          {
-            "id": 92708,
-            "title": "A Grand Adventure",
-            "titleSource": "client"
-          },
-          {
-            "id": 92871,
-            "title": "In Service of Zephras",
-            "titleSource": "client"
-          },
-          {
-            "id": 92880,
-            "title": "Return to Valanaar",
-            "titleSource": "client"
-          },
-          {
-            "id": 92881,
-            "title": "The High Elder's Request",
-            "titleSource": "client"
-          },
-          {
-            "id": 92914,
-            "title": "Strange Pylons",
-            "titleSource": "client"
-          },
-          {
-            "id": 92947,
-            "title": "Making Our Move",
-            "titleSource": "client"
-          },
-          {
-            "id": 93036,
-            "title": "Infiltrating the Cult",
-            "titleSource": "client"
-          },
-          {
-            "id": 93065,
-            "title": "Prepare for Battle",
-            "titleSource": "client"
-          },
-          {
-            "id": 93090,
-            "title": "What Comes Next",
-            "titleSource": "client"
-          },
-          {
-            "id": 93159,
-            "title": "The Strange Hermit",
-            "titleSource": "client"
-          },
-          {
-            "id": 93160,
-            "title": "The Forest's Bounty",
-            "titleSource": "client"
-          },
-          {
-            "id": 93165,
-            "title": "Mercy Falls on Deaf Ears",
-            "titleSource": "client"
-          },
-          {
-            "id": 93172,
-            "title": "Free the Hollows",
-            "titleSource": "client"
-          },
-          {
-            "id": 93175
-          },
-          {
-            "id": 93224,
-            "title": "Carved Centaur Totems",
-            "titleSource": "client"
-          },
-          {
-            "id": 93225,
-            "title": "Carved Centaur Totems",
-            "titleSource": "client"
-          },
-          {
-            "id": 93226,
-            "title": "Buying Friendship: Magram",
-            "titleSource": "client"
-          },
-          {
-            "id": 93227,
-            "title": "Buying Friendship: Gelkis",
-            "titleSource": "client"
-          },
-          {
-            "id": 93317,
-            "title": "Crab Season",
-            "titleSource": "client"
-          },
-          {
-            "id": 93318,
-            "title": "WANTED: Vulgara the Insatiable",
-            "titleSource": "client"
-          },
-          {
-            "id": 93319,
-            "title": "Pilfered Windstones",
-            "titleSource": "client"
-          },
-          {
-            "id": 93320,
-            "title": "Tower Defense",
-            "titleSource": "client"
-          },
-          {
-            "id": 93443,
-            "title": "Lost Shipping Crate",
-            "titleSource": "client"
-          },
-          {
-            "id": 93458
-          },
-          {
-            "id": 93462
-          },
-          {
-            "id": 93552,
-            "title": "Harvesting Windstones",
-            "titleSource": "client"
-          },
-          {
-            "id": 93680,
-            "title": "Key to the City",
-            "titleSource": "client"
-          },
-          {
-            "id": 93735,
-            "title": "The Broken Construct",
-            "titleSource": "client"
-          },
-          {
-            "id": 93736,
-            "title": "Unwelcome Spirits",
-            "titleSource": "client"
-          },
-          {
-            "id": 93737,
-            "title": "The Broken Construct",
-            "titleSource": "client"
-          },
-          {
-            "id": 93738,
-            "title": "The Broken Construct",
-            "titleSource": "client"
-          },
-          {
-            "id": 93739,
-            "title": "Exploring the Horde",
-            "titleSource": "client"
-          },
-          {
-            "id": 93740,
-            "title": "Blood for Blood",
-            "titleSource": "client"
-          },
-          {
-            "id": 93746,
-            "title": "A Firm Response",
-            "titleSource": "client"
-          },
-          {
-            "id": 93786,
-            "title": "A Message in Blood",
-            "titleSource": "client"
-          },
-          {
-            "id": 93787,
-            "title": "Food for the Taking",
-            "titleSource": "client"
-          },
-          {
-            "id": 93788,
-            "title": "Borrowed Blades",
-            "titleSource": "client"
-          },
-          {
-            "id": 93835,
-            "title": "Confront Lorthuna",
-            "titleSource": "client"
-          },
-          {
-            "id": 93836,
-            "title": "The Fate of Zephras",
-            "titleSource": "client"
-          },
-          {
-            "id": 93926,
-            "title": "The Western Watch",
-            "titleSource": "client"
-          },
-          {
-            "id": 93927,
-            "title": "A Last Request",
-            "titleSource": "client"
-          },
-          {
-            "id": 93948,
-            "title": "Deliver the Signet",
-            "titleSource": "client"
-          },
-          {
-            "id": 93949,
-            "title": "Bugged",
-            "titleSource": "client"
-          },
-          {
-            "id": 93951,
-            "title": "A Little Beauty",
-            "titleSource": "client"
-          },
-          {
-            "id": 93958,
-            "title": "The Inner Sanctum",
-            "titleSource": "client"
-          },
-          {
-            "id": 93976,
-            "title": "The Goblin Trader",
-            "titleSource": "client"
-          },
-          {
-            "id": 94373,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 94374,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 94375,
-            "title": "Call of Earth",
-            "titleSource": "client"
-          },
-          {
-            "id": 94411,
-            "title": "Meddlesome Mages",
-            "titleSource": "client"
-          },
-          {
-            "id": 94414,
-            "title": "The Anchors of Zephras",
-            "titleSource": "client"
-          },
-          {
-            "id": 94480,
-            "title": "A Gift From Our Enemies",
-            "titleSource": "client"
-          },
-          {
-            "id": 94481,
-            "title": "A Serving of Strength",
-            "titleSource": "client"
-          },
-          {
-            "id": 94483,
-            "title": "Show Them How It's Done",
-            "titleSource": "client"
-          },
-          {
-            "id": 94484,
-            "title": "Unnerving Silence",
-            "titleSource": "client"
-          },
-          {
-            "id": 94485,
-            "title": "Tears of the Lady",
-            "titleSource": "client"
-          },
-          {
-            "id": 94486,
-            "title": "Feathers for Binding",
-            "titleSource": "client"
-          },
-          {
-            "id": 94487,
-            "title": "Unwanted and Unworthy",
-            "titleSource": "client"
-          },
-          {
-            "id": 94488,
-            "title": "The Ties That Bind",
-            "titleSource": "client"
-          },
-          {
-            "id": 94489,
-            "title": "The Wounds of Betrayal",
-            "titleSource": "client"
-          },
-          {
-            "id": 94490,
-            "title": "Ripped Missive",
-            "titleSource": "client"
-          },
-          {
-            "id": 94491,
-            "title": "The Fate of the Den",
-            "titleSource": "client"
-          },
-          {
-            "id": 94532,
-            "title": "Gnoll Infestation",
-            "titleSource": "client"
-          },
-          {
-            "id": 94533,
-            "title": "Snargl's Snout",
-            "titleSource": "client"
-          },
-          {
-            "id": 94535,
-            "title": "Bristle Hills Bandits",
-            "titleSource": "client"
-          },
-          {
-            "id": 94568,
-            "title": "The Cult's True Plans",
-            "titleSource": "client"
-          },
-          {
-            "id": 94668,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 94669,
-            "title": "Pay to Play",
-            "titleSource": "client"
-          },
-          {
-            "id": 94670,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 94672,
-            "title": "Encroaching Twilight",
-            "titleSource": "client"
-          },
-          {
-            "id": 94678,
-            "title": "Gnoll Infestation",
-            "titleSource": "client"
-          },
-          {
-            "id": 94679,
-            "title": "Snargl's Snout",
-            "titleSource": "client"
-          },
-          {
-            "id": 94680,
-            "title": "Twilight Missives",
-            "titleSource": "client"
-          },
-          {
-            "id": 94727,
-            "title": "Digging for Answers",
-            "titleSource": "client"
-          },
-          {
-            "id": 94733,
-            "title": "Our Ogre Friend",
-            "titleSource": "client"
-          },
-          {
-            "id": 94734,
-            "title": "A Boar's Delight",
-            "titleSource": "client"
-          },
-          {
-            "id": 94737,
-            "title": "A Treat for a Friend",
-            "titleSource": "client"
-          },
-          {
-            "id": 94739,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 94744,
-            "title": "The Wayward Warrior",
-            "titleSource": "client"
-          },
-          {
-            "id": 94745,
-            "title": "Carving a Path",
-            "titleSource": "client"
-          },
-          {
-            "id": 94748,
-            "title": "Break Their Chains",
-            "titleSource": "client"
-          },
-          {
-            "id": 94768,
-            "title": "Bring Me His Head",
-            "titleSource": "client"
-          },
-          {
-            "id": 94841,
-            "title": "Lost Shipping Crate",
-            "titleSource": "client"
-          },
-          {
-            "id": 94872,
-            "title": "Buying Friendship: Magram",
-            "titleSource": "client"
-          },
-          {
-            "id": 94873,
-            "title": "Buying Friendship: Gelkis",
-            "titleSource": "client"
-          },
-          {
-            "id": 94895,
-            "title": "Lost Shipping Crate",
-            "titleSource": "client"
-          },
-          {
-            "id": 94896,
-            "title": "Aid For The Refugees",
-            "titleSource": "client"
-          },
-          {
-            "id": 94897,
-            "title": "The Fate of a Loved One",
-            "titleSource": "client"
-          },
-          {
-            "id": 94930,
-            "title": "Lost Shipping Crate",
-            "titleSource": "client"
-          },
-          {
-            "id": 94961,
-            "title": "Biting the Hand",
-            "titleSource": "client"
-          },
-          {
-            "id": 94962,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 94963,
-            "title": "Biting the Hand",
-            "titleSource": "client"
-          },
-          {
-            "id": 94964,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 94965,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 94968,
-            "title": "Eye of Mugg",
-            "titleSource": "client"
-          },
-          {
-            "id": 94972,
-            "title": "Tome of Twilight",
-            "titleSource": "client"
-          },
-          {
-            "id": 94973,
-            "title": "Krol'dok Moulding",
-            "titleSource": "client"
-          },
-          {
-            "id": 94974,
-            "title": "Key Ingredients",
-            "titleSource": "client"
-          },
-          {
-            "id": 94975,
-            "title": "A Token of Vengeance",
-            "titleSource": "client"
-          },
-          {
-            "id": 95033,
-            "title": "On the Other Side",
-            "titleSource": "client"
-          },
-          {
-            "id": 95062,
-            "title": "Frazzlespark's Crate",
-            "titleSource": "client"
-          },
-          {
-            "id": 95063,
-            "title": "Bloodmaster's Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 95118,
-            "title": "Saltwater Savages",
-            "titleSource": "client"
-          },
-          {
-            "id": 95119,
-            "title": "Unfriendly Competition",
-            "titleSource": "client"
-          },
-          {
-            "id": 95120,
-            "title": "WANTED: Old Rot-Chum",
-            "titleSource": "client"
-          },
-          {
-            "id": 95121,
-            "title": "A Taste of the Sea",
-            "titleSource": "client"
-          },
-          {
-            "id": 95122,
-            "title": "Unchecked Expansion",
-            "titleSource": "client"
-          },
-          {
-            "id": 95123,
-            "title": "A Blast Ye Scurvy Dogs!",
-            "titleSource": "client"
-          },
-          {
-            "id": 95124,
-            "title": "Admiral Lamora",
-            "titleSource": "client"
-          },
-          {
-            "id": 95141,
-            "title": "Report to Rog'mar",
-            "titleSource": "client"
-          },
-          {
-            "id": 95143,
-            "title": "Finding Tan'jani",
-            "titleSource": "client"
-          },
-          {
-            "id": 95162,
-            "title": "Paletusk Harvesting",
-            "titleSource": "client"
-          },
-          {
-            "id": 95163,
-            "title": "Drive Them Back",
-            "titleSource": "client"
-          },
-          {
-            "id": 95165,
-            "title": "See Ya, Scallywags!",
-            "titleSource": "client"
-          },
-          {
-            "id": 95183,
-            "title": "Step One: Rock",
-            "titleSource": "client"
-          },
-          {
-            "id": 95189,
-            "title": "Crest of Lordaeron",
-            "titleSource": "client"
-          },
-          {
-            "id": 95204,
-            "title": "Crest of Lordaeron",
-            "titleSource": "client"
-          },
-          {
-            "id": 95216,
-            "title": "The New Plague",
-            "titleSource": "client"
-          },
-          {
-            "id": 95254,
-            "title": "WANTED: Trapclaw",
-            "titleSource": "client"
-          },
-          {
-            "id": 95260,
-            "title": "Terrors From the Deep",
-            "titleSource": "client"
-          },
-          {
-            "id": 95261,
-            "title": "It Takes Guts",
-            "titleSource": "client"
-          },
-          {
-            "id": 95278,
-            "title": "It Is Time, Brother...",
-            "titleSource": "client"
-          },
-          {
-            "id": 95288,
-            "title": "Smuggler's Paradise",
-            "titleSource": "client"
-          },
-          {
-            "id": 95293,
-            "title": "Smuggler's Special",
-            "titleSource": "client"
-          },
-          {
-            "id": 95294,
-            "title": "Smuggler's Bargain",
-            "titleSource": "client"
-          },
-          {
-            "id": 95295,
-            "title": "I Know a Guy",
-            "titleSource": "client"
-          },
-          {
-            "id": 95296,
-            "title": "Shipping and Handling",
-            "titleSource": "client"
-          },
-          {
-            "id": 95312,
-            "title": "Coming to Collect",
-            "titleSource": "client"
-          },
-          {
-            "id": 95321,
-            "title": "Tazzik's Dues",
-            "titleSource": "client"
-          },
-          {
-            "id": 95322,
-            "title": "Get the Goods",
-            "titleSource": "client"
-          },
-          {
-            "id": 95325,
-            "title": "We've Been Robbed!",
-            "titleSource": "client"
-          },
-          {
-            "id": 95326,
-            "title": "The Big Payback",
-            "titleSource": "client"
-          },
-          {
-            "id": 95327,
-            "title": "All's Well That Ends Well",
-            "titleSource": "client"
-          },
-          {
-            "id": 95349,
-            "title": "The Earthen Ring",
-            "titleSource": "client"
-          },
-          {
-            "id": 95350,
-            "title": "Welcome to Azeroth",
-            "titleSource": "client"
-          },
-          {
-            "id": 95383,
-            "title": "Shipping and Handling",
-            "titleSource": "client"
-          },
-          {
-            "id": 95384,
-            "title": "Partial Mystical Notes",
-            "titleSource": "client"
-          },
-          {
-            "id": 95385,
-            "title": "Torn Mystical Scroll",
-            "titleSource": "client"
-          },
-          {
-            "id": 95417,
-            "title": "The Purple Ones",
-            "titleSource": "client"
-          },
-          {
-            "id": 95418,
-            "title": "Spread the Word",
-            "titleSource": "client"
-          },
-          {
-            "id": 95420,
-            "title": "Land of Giants",
-            "titleSource": "client"
-          },
-          {
-            "id": 95424,
-            "title": "Might Makes Right",
-            "titleSource": "client"
-          },
-          {
-            "id": 95425,
-            "title": "Unworthy Champion",
-            "titleSource": "client"
-          },
-          {
-            "id": 95427,
-            "title": "Twilight No More!",
-            "titleSource": "client"
-          },
-          {
-            "id": 95428,
-            "title": "Clugfist's Decree",
-            "titleSource": "client"
-          },
-          {
-            "id": 95431,
-            "title": "Rumblings of Discontent",
-            "titleSource": "client"
-          },
-          {
-            "id": 95432,
-            "title": "Rise Up!",
-            "titleSource": "client"
-          },
-          {
-            "id": 95433,
-            "title": "Death to the Executioner",
-            "titleSource": "client"
-          },
-          {
-            "id": 95511,
-            "title": "Your First Feline Friend",
-            "titleSource": "client"
-          },
-          {
-            "id": 95534,
-            "title": "Strahnbrad Mystery",
-            "titleSource": "client"
-          },
-          {
-            "id": 95601,
-            "title": "The Purple Ones",
-            "titleSource": "client"
-          },
-          {
-            "id": 95602,
-            "title": "Sickening Lights",
-            "titleSource": "client"
-          },
-          {
-            "id": 95663,
-            "title": "Dragonmaw Rumors",
-            "titleSource": "client"
-          },
-          {
-            "id": 95664,
-            "title": "Elder Knowledge",
-            "titleSource": "client"
-          },
-          {
-            "id": 95682,
-            "title": "Open the Maw",
-            "titleSource": "client"
-          },
-          {
-            "id": 95697,
-            "title": "Changing Tastes",
-            "titleSource": "client"
-          },
-          {
-            "id": 95748,
-            "title": "The Gurubashi Legends of Old",
-            "titleSource": "client"
-          },
-          {
-            "id": 95770,
-            "title": "Locating the Lost City",
-            "titleSource": "client"
-          },
-          {
-            "id": 95773,
-            "title": "Enemies in the Water",
-            "titleSource": "client"
-          },
-          {
-            "id": 95774,
-            "title": "Her Name Is Olgra",
-            "titleSource": "client"
-          },
-          {
-            "id": 95775,
-            "title": "The Drowned City",
-            "titleSource": "client"
-          },
-          {
-            "id": 95776,
-            "title": "The Only Good Brinescale...",
-            "titleSource": "client"
-          },
-          {
-            "id": 95791,
-            "title": "The Saltseer Captain",
-            "titleSource": "client"
-          },
-          {
-            "id": 95882,
-            "title": "WANTED: Scoutmaster Vargas",
-            "titleSource": "client"
-          },
-          {
-            "id": 95883,
-            "title": "The Tortured Soul",
-            "titleSource": "client"
-          },
-          {
-            "id": 95884,
-            "title": "The Offering Stone",
-            "titleSource": "client"
-          },
-          {
-            "id": 95885,
-            "title": "The Offering of Blood",
-            "titleSource": "client"
-          },
-          {
-            "id": 95951,
-            "title": "Fetch 'n' Fletch",
-            "titleSource": "client"
-          },
-          {
-            "id": 95955,
-            "title": "Stick 'Em",
-            "titleSource": "client"
-          },
-          {
-            "id": 95981,
-            "title": "Watching the Roads",
-            "titleSource": "client"
-          },
-          {
-            "id": 95982,
-            "title": "Not My Circus",
-            "titleSource": "client"
-          },
-          {
-            "id": 95992,
-            "title": "WANTED: Ghostmaw",
-            "titleSource": "client"
-          },
-          {
-            "id": 95998,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96016,
-            "title": "The Tempest's Weapons",
-            "titleSource": "client"
-          },
-          {
-            "id": 96026,
-            "title": "Step Two: More Rock",
-            "titleSource": "client"
-          },
-          {
-            "id": 96047,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 96050,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 96055,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 96056,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 96063,
-            "title": "Gaseous Gold",
-            "titleSource": "client"
-          },
-          {
-            "id": 96067,
-            "title": "Rock 'em and Sock 'em",
-            "titleSource": "client"
-          },
-          {
-            "id": 96078,
-            "title": "A Tale Spun Around the Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 96101,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96103,
-            "title": "A Feast for Buzzards",
-            "titleSource": "client"
-          },
-          {
-            "id": 96104,
-            "title": "Song of the Strider",
-            "titleSource": "client"
-          },
-          {
-            "id": 96105,
-            "title": "King of the Wild Plains",
-            "titleSource": "client"
-          },
-          {
-            "id": 96107,
-            "title": "Feathers for Fletching",
-            "titleSource": "client"
-          },
-          {
-            "id": 96108,
-            "title": "Poison Tips",
-            "titleSource": "client"
-          },
-          {
-            "id": 96109,
-            "title": "A Hunter's Quiver",
-            "titleSource": "client"
-          },
-          {
-            "id": 96135,
-            "title": "Heed My Call",
-            "titleSource": "client"
-          },
-          {
-            "id": 96136,
-            "title": "Call of Air",
-            "titleSource": "client"
-          },
-          {
-            "id": 96241,
-            "title": "Talkin' bout Toxins, Mon",
-            "titleSource": "client"
-          },
-          {
-            "id": 96259,
-            "title": "Defending the Dead",
-            "titleSource": "client"
-          },
-          {
-            "id": 96260,
-            "title": "Stronger than Steel",
-            "titleSource": "client"
-          },
-          {
-            "id": 96261,
-            "title": "The Broodmother",
-            "titleSource": "client"
-          },
-          {
-            "id": 96604,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96605,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96606,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96607,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96608,
-            "title": "The Great Outdoors",
-            "titleSource": "client"
-          },
-          {
-            "id": 96626,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96627,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96628,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96629,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96630,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96634,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96638,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96646,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96652,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96655,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96656,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96658,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96659,
-            "title": "The Adventurer",
-            "titleSource": "client"
-          },
-          {
-            "id": 96661,
-            "title": "Camping 101: Cooking",
-            "titleSource": "client"
-          },
-          {
-            "id": 96774,
-            "title": "Ancient Gurubashi Idol",
-            "titleSource": "client"
-          },
-          {
-            "id": 96776,
-            "title": "An'she's Radiance",
-            "titleSource": "client"
-          },
-          {
-            "id": 96895,
-            "title": "The Argent Emissary",
-            "titleSource": "client"
-          },
-          {
-            "id": 96982,
-            "title": "Your First Riding Kodo",
-            "titleSource": "client"
-          },
-          {
-            "id": 96984,
-            "title": "Heart of Disruption",
-            "titleSource": "client"
-          },
-          {
-            "id": 96986,
-            "title": "The Grave Knight",
-            "titleSource": "client"
-          },
-          {
-            "id": 96987,
-            "title": "Opportunistic Education",
-            "titleSource": "client"
-          },
-          {
-            "id": 96988,
-            "title": "Source of Power",
-            "titleSource": "client"
-          },
-          {
-            "id": 96989,
-            "title": "Your First Riding Raptor",
-            "titleSource": "client"
-          },
-          {
-            "id": 96994,
-            "title": "Your First Riding Wolf",
-            "titleSource": "client"
-          },
-          {
-            "id": 96996,
-            "title": "Your First Riding Galestrider",
-            "titleSource": "client"
-          },
-          {
-            "id": 96997,
-            "title": "A Steed in Death as They Were in Life",
-            "titleSource": "client"
-          },
-          {
-            "id": 97017,
-            "title": "Your First Riding Ram",
-            "titleSource": "client"
-          },
-          {
-            "id": 97018,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97045,
-            "title": "Your First Horse",
-            "titleSource": "client"
-          },
-          {
-            "id": 97046,
-            "title": "Your First Mechanostrider",
-            "titleSource": "client"
-          },
-          {
-            "id": 97074,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97170,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97171,
-            "title": "Your First Horse",
-            "titleSource": "client"
-          },
-          {
-            "id": 97188,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97194,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97196,
-            "title": "The Coldbringer's Eye",
-            "titleSource": "client"
-          },
-          {
-            "id": 97200,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97203,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97204,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97205,
-            "title": "Learning to Ride",
-            "titleSource": "client"
-          },
-          {
-            "id": 97242,
-            "title": "Yelmak's Medley",
-            "titleSource": "client"
-          },
-          {
-            "id": 97243,
-            "title": "Call of Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 97244,
-            "title": "Call of Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 97245,
-            "title": "Call of Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 97257,
-            "title": "Call of Fire",
-            "titleSource": "client"
-          },
-          {
-            "id": 97265,
-            "title": "Hate the Hatefury",
-            "titleSource": "client"
-          },
-          {
-            "id": 97287,
-            "title": "Shrewd Negotiations",
-            "titleSource": "client"
-          },
-          {
-            "id": 97288,
-            "title": "Unending Torment",
-            "titleSource": "client"
-          },
-          {
-            "id": 97289,
-            "title": "Unending Torment",
-            "titleSource": "client"
-          },
-          {
-            "id": 97290,
-            "title": "Unending Torment",
-            "titleSource": "client"
-          },
-          {
-            "id": 97291,
-            "title": "Unending Torment",
-            "titleSource": "client"
-          },
-          {
-            "id": 97292,
-            "title": "Unending Torment",
-            "titleSource": "client"
-          },
-          {
-            "id": 97328,
-            "title": "Anything of Value",
-            "titleSource": "client"
-          },
-          {
-            "id": 97446,
-            "title": "Your First Riding Kodo",
-            "titleSource": "client"
-          },
-          {
-            "id": 97453,
-            "title": "Weed Whacked",
-            "titleSource": "client"
-          },
-          {
-            "id": 97539,
-            "title": "Silky Sutures",
-            "titleSource": "client"
-          },
-          {
-            "id": 97558,
-            "title": "Hides for the Forsaken",
-            "titleSource": "client"
-          },
-          {
-            "id": 97884,
-            "title": "Armory of Sunnyglade",
-            "titleSource": "client"
-          },
-          {
-            "id": 97903,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 97904,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 97905,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 97908,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 97919,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 97920,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 97921,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 97924,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 97931,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 97932,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 97933,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 97936,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 97942,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 97943,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 97944,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 97949,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 97955,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 97956,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 97957,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 97960,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 97965,
-            "title": "Camping 101: First Aid",
-            "titleSource": "client"
-          },
-          {
-            "id": 97967,
-            "title": "Camping 101: Fishing",
-            "titleSource": "client"
-          },
-          {
-            "id": 97968,
-            "title": "Camping 101: Herbalism",
-            "titleSource": "client"
-          },
-          {
-            "id": 97971,
-            "title": "Camping 101: Skinning",
-            "titleSource": "client"
-          },
-          {
-            "id": 97985,
-            "title": "Thundering Hearts",
-            "titleSource": "client"
-          },
-          {
-            "id": 98024,
-            "title": "Journey to the Crossroads",
-            "titleSource": "client"
-          },
-          {
-            "id": 98069,
-            "title": "Stolen Freewind Supplies",
-            "titleSource": "client"
-          },
-          {
-            "id": 98070,
-            "title": "Stop the Screeching",
-            "titleSource": "client"
-          },
-          {
-            "id": 98094,
-            "title": "Scout Support",
-            "titleSource": "client"
-          },
-          {
-            "id": 98095,
-            "title": "Valuable Vantages",
-            "titleSource": "client"
-          },
-          {
-            "id": 98166,
-            "title": "Your First Horse",
-            "titleSource": "client"
-          },
-          {
-            "id": 98247,
-            "title": "Shipping Label",
-            "titleSource": "client"
-          },
-          {
-            "id": 98248,
-            "title": "Shipping Label",
-            "titleSource": "client"
-          },
-          {
-            "id": 98289
-          },
-          {
-            "id": 98338,
-            "title": "REUSE ME",
-            "titleSource": "client"
-          },
-          {
-            "id": 98512,
-            "title": "Al'Aketh Assassins",
-            "titleSource": "client"
-          },
-          {
-            "id": 98823,
-            "title": "Earthen Echo",
-            "titleSource": "client"
-          },
-          {
-            "id": 99156,
-            "title": "Rear Guard Patrol",
-            "titleSource": "client"
-          },
-          {
-            "id": 99326,
-            "title": "Your First Horse",
-            "titleSource": "client"
-          },
-          {
-            "id": 99582
-          }
-        ],
+        "completed": [],
         "active": [
           {
             "isHidden": false,
@@ -5070,26 +1350,11 @@
             "zone": "Tanaris",
             "id": 1690,
             "title": "Wastewander Justice",
-            "level": 43,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "3/10 Wastewander Bandit slain",
-                "finished": false,
-                "numFulfilled": 3
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "3/10 Wastewander Thief slain",
-                "finished": false,
-                "numFulfilled": 3
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5097,19 +1362,11 @@
             "zone": "Tanaris",
             "id": 2875,
             "title": "WANTED: Andre Firebeard",
-            "level": 45,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Firebeard's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5117,19 +1374,11 @@
             "zone": "Tanaris",
             "id": 379,
             "title": "Slake That Thirst",
-            "level": 46,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Wastewander Water Pouch",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5137,19 +1386,11 @@
             "zone": "Tanaris",
             "id": 2781,
             "title": "WANTED: Caliph Scorpidsting",
-            "level": 46,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Caliph Scorpidsting's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5157,19 +1398,11 @@
             "zone": "Tanaris",
             "id": 351,
             "title": "Find OOX-17/TN!",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5177,19 +1410,11 @@
             "zone": "Arathi Highlands",
             "id": 656,
             "title": "Summoning the Princess",
-            "level": 50,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Eldritch Shackles",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5197,26 +1422,11 @@
             "zone": "Badlands",
             "id": 793,
             "title": "Broken Alliances",
-            "level": 50,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blacklash's Bindings",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Chains of Hematus",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5224,10 +1434,10 @@
             "zone": "Dustwallow Marsh",
             "id": 95283,
             "title": "The Missing Kor'kron",
-            "level": 53,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -5236,26 +1446,11 @@
             "zone": "Maraudon",
             "id": 7029,
             "title": "Vyletongue Corruption",
-            "level": 47,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Vylestem Vines healed",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Cerulean Vial",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5263,19 +1458,11 @@
             "zone": "Maraudon",
             "id": 7066,
             "title": "Seed of Life",
-            "level": 51,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Seek out Remulos in Moonglade and give him the Seed of Life.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5283,19 +1470,11 @@
             "zone": "Riverglades",
             "id": 95472,
             "title": "Consolation Prize",
-            "level": 40,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring Tazzik's Sweaty Shirt to Friz Frazzlespark in Powderfuse Port.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5303,26 +1482,11 @@
             "zone": "Shen'dralas",
             "id": 96010,
             "title": "Fragments of the Pylons",
-            "level": 41,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pylon Fragment",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pylon Shard",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5330,10 +1494,10 @@
             "zone": "Stranglethorn Vale",
             "id": 624,
             "title": "Cortello's Riddle",
-            "level": 43,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -5342,19 +1506,11 @@
             "zone": "Stranglethorn Vale",
             "id": 621,
             "title": "Zanzil's Secret",
-            "level": 44,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "4/12 Zanzil's Mixture",
-                "finished": false,
-                "numFulfilled": 4
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5362,19 +1518,11 @@
             "zone": "Stranglethorn Vale",
             "id": 580,
             "title": "Whiskey Slim's Lost Grog",
-            "level": 50,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "12/12 Pupellyverbos Port",
-                "finished": true,
-                "numFulfilled": 12
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5382,19 +1530,11 @@
             "zone": "Sunken Temple",
             "id": 1446,
             "title": "Jammal'an the Prophet",
-            "level": 53,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Head of Jammal'an",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5402,19 +1542,11 @@
             "zone": "The Hinterlands",
             "id": 2932,
             "title": "Grim Message",
-            "level": 42,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Place the grim message.",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5422,19 +1554,11 @@
             "zone": "The Hinterlands",
             "id": 77,
             "title": "A Sticky Situation",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Hinterlands Honey Ripple",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5442,19 +1566,11 @@
             "zone": "The Hinterlands",
             "id": 7830,
             "title": "Avenging the Fallen",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Skylord Plume",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5462,26 +1578,11 @@
             "zone": "The Hinterlands",
             "id": 7844,
             "title": "Cannibalistic Cousins",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 30,
-                "text": "0/30 Vilebranch Scalper slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Vilebranch Soothsayer slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5489,19 +1590,11 @@
             "zone": "The Hinterlands",
             "id": 7829,
             "title": "Hunt the Savages",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "4/20 Savage Owlbeast slain",
-                "finished": false,
-                "numFulfilled": 4
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5509,40 +1602,11 @@
             "zone": "The Hinterlands",
             "id": 7841,
             "title": "Message to the Wildhammer",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Highvale Scout slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Highvale Outrunner slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Highvale Ranger slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Highvale Marksman slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5550,26 +1614,11 @@
             "zone": "The Hinterlands",
             "id": 7828,
             "title": "Stalking the Stalkers",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "2/15 Silvermane Stalker slain",
-                "finished": false,
-                "numFulfilled": 2
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "1/15 Silvermane Howler slain",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5577,19 +1626,11 @@
             "zone": "The Hinterlands",
             "id": 7839,
             "title": "Vilebranch Hooligans",
-            "level": 48,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Slagtree's Lost Tools",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5597,19 +1638,11 @@
             "zone": "The Hinterlands",
             "id": 98203,
             "title": "Witch Doctor Ti'ik",
-            "level": 49,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Witch Doctor Ti'ik's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5617,19 +1650,11 @@
             "zone": "The Hinterlands",
             "id": 7850,
             "title": "Dark Vessels",
-            "level": 50,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Vessel of Tainted Blood",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5637,26 +1662,11 @@
             "zone": "The Hinterlands",
             "id": 7849,
             "title": "Separation Anxiety",
-            "level": 50,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Huntsman Malkhor's Skull",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Huntsman Malkhor's Bones",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5664,40 +1674,11 @@
             "zone": "The Hinterlands",
             "id": 7862,
             "title": "Job Opening: Guard Captain of Revantusk Village",
-            "level": 51,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "0/20 Vilebranch Berserker slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "0/20 Vilebranch Shadow Hunter slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "0/20 Vilebranch Blood Drinker slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "0/20 Vilebranch Soul Eater slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5705,10 +1686,10 @@
             "zone": "The Hinterlands",
             "id": 7845,
             "title": "Kidnapped Elder Torntusk!",
-            "level": 51,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -5717,26 +1698,11 @@
             "zone": "The Hinterlands",
             "id": 7861,
             "title": "WANTED: Vile Priestess Hexx and Her Minions",
-            "level": 51,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Vile Priestess Hexx slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "0/20 Vilebranch Aman'zasi Guard slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5744,19 +1710,11 @@
             "zone": "Uldaman",
             "id": 709,
             "title": "Solution to Doom",
-            "level": 40,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tablet of Ryun'eh",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5764,10 +1722,10 @@
             "zone": "Uldaman",
             "id": 2284,
             "title": "Necklace Recovery, Take 2",
-            "level": 41,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -5776,19 +1734,11 @@
             "zone": "Uldaman",
             "id": 2202,
             "title": "Uldaman Reagent Run",
-            "level": 42,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "8/12 Magenta Fungus Cap",
-                "finished": false,
-                "numFulfilled": 8
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5796,33 +1746,11 @@
             "zone": "Undercity",
             "id": 2995,
             "title": "Lines of Communication",
-            "level": 47,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Burn the Highvale Records",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Burn the Highvale Notes",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Burn the Highvale Report",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5830,19 +1758,11 @@
             "zone": "Zul'Farrak",
             "id": 2936,
             "title": "The Spider God",
-            "level": 45,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Find the Spider God's Name",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5850,19 +1770,11 @@
             "zone": "Zul'Farrak",
             "id": 3042,
             "title": "Troll Temper",
-            "level": 45,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "6/20 Troll Temper",
-                "finished": false,
-                "numFulfilled": 6
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5870,19 +1782,11 @@
             "zone": "Zul'Farrak",
             "id": 2846,
             "title": "Tiara of the Deep",
-            "level": 46,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tiara of the Deep",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5890,19 +1794,11 @@
             "zone": "Zul'Farrak",
             "id": 96775,
             "title": "Zum'rah's Head",
-            "level": 46,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Zum'rah's Head",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5910,26 +1806,11 @@
             "zone": "Zul'Farrak",
             "id": 3527,
             "title": "The Prophecy of Mosh'aru",
-            "level": 47,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 First Mosh'aru Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Second Mosh'aru Tablet",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -5937,37 +1818,29 @@
             "zone": "Zul'Farrak",
             "id": 2770,
             "title": "Gahz'rilla",
-            "level": 50,
+            "level": 0,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Gahz'rilla's Electrified Scale",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
         "activeExpected": 40,
-        "talents": "ok",
-        "equippedCount": 17,
-        "completedNamed": 702,
+        "talents": "stale",
+        "equippedCount": 0,
+        "completedNamed": 0,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795911106,
-        "completedCapturedAt": 1795911106,
+        "activeCapturedAt": 1795911723,
+        "completedCapturedAt": 1795911723,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795911106,
+        "gearCapturedAt": 1795911723,
         "gear": "ok",
         "completedQuests": "ok",
         "activeQuests": "ok",
-        "talentsCapturedAt": 1795911106
+        "talentsCapturedAt": 1795911675
       },
       "client": {
         "clientBuild": "71139",
