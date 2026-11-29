@@ -11,18 +11,18 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T00:22:03+00:00",
+      "updatedAt": "2026-11-29T03:36:19+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
-          "itemLevel": 49,
+          "itemLevel": 48,
           "slot": "Head",
-          "name": "Magister Cowl",
-          "icon": 133111,
+          "name": "Undying Headdress",
+          "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270099::::::::49:1489::11:::::::|h[Magister Cowl]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::49:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
-          "itemId": 270099
+          "itemId": 274644
         },
         {
           "equipLoc": "INVTYPE_NECK",
@@ -47,26 +47,15 @@
           "itemId": 9411
         },
         {
-          "equipLoc": "INVTYPE_BODY",
-          "itemLevel": 1,
-          "slot": "Shirt",
-          "name": "Airy Windseeker's Shirt",
-          "icon": 7813757,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::49:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
-          "slotId": 4,
-          "itemId": 273815
-        },
-        {
-          "equipLoc": "INVTYPE_ROBE",
-          "itemLevel": 31,
+          "equipLoc": "INVTYPE_CHEST",
+          "itemLevel": 49,
           "slot": "Chest",
-          "name": "Death Speaker Robes",
-          "icon": 132661,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:6682::::::::49:1489::1::1:28:5246:::::|h[Death Speaker Robes]|h|r",
+          "name": "Relentless Chain",
+          "icon": 132629,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:17777::::::::49:1489::11:::::::|h[Relentless Chain]|h|r",
           "slotId": 5,
-          "itemId": 6682
+          "itemId": 17777
         },
         {
           "equipLoc": "INVTYPE_WAIST",
@@ -81,25 +70,25 @@
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 29,
+          "itemLevel": 34,
           "slot": "Legs",
-          "name": "Dark Ritual Leggings",
-          "icon": 134582,
+          "name": "Ferine Leggings",
+          "icon": 134594,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270031::::::::49:1489::11:::::::|h[Dark Ritual Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:6690:8484:::::::49:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
-          "itemId": 270031
+          "itemId": 6690
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 39,
+          "itemLevel": 33,
           "slot": "Feet",
-          "name": "Library Walkers",
-          "icon": 132539,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:274294::::::::49:1489::1::1:28:5247:::::|h[Library Walkers]|h|r",
+          "name": "Manascale Treads",
+          "icon": 132551,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:273042::::::::49:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
           "slotId": 8,
-          "itemId": 274294
+          "itemId": 273042
         },
         {
           "equipLoc": "INVTYPE_WRIST",
@@ -114,14 +103,14 @@
         },
         {
           "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 48,
+          "itemLevel": 43,
           "slot": "Hands",
-          "name": "Jumanza Grips",
+          "name": "Bonefingers",
           "icon": 132943,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:18083::::::::49:1489::1::1:28:5255:::::|h[Jumanza Grips]|h|r",
+          "link": "|cnIQ3:|Hitem:10765:8487:::::::49:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
           "slotId": 10,
-          "itemId": 18083
+          "itemId": 10765
         },
         {
           "equipLoc": "INVTYPE_FINGER",
@@ -180,14 +169,14 @@
         },
         {
           "equipLoc": "INVTYPE_2HWEAPON",
-          "itemLevel": 53,
+          "itemLevel": 49,
           "slot": "Main Hand",
-          "name": "Resurgence Rod",
-          "icon": 135225,
+          "name": "The Rockpounder",
+          "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:17743::::::::49:1489::11:::::::|h[Resurgence Rod]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::49:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
-          "itemId": 17743
+          "itemId": 9413
         },
         {
           "equipLoc": "INVTYPE_RELIC",
@@ -2032,6 +2021,11 @@
             "titleSource": "client"
           },
           {
+            "id": 580,
+            "title": "Whiskey Slim's Lost Grog",
+            "titleSource": "client"
+          },
+          {
             "id": 581,
             "title": "Hunt for Yenniku",
             "titleSource": "client"
@@ -2139,6 +2133,11 @@
           {
             "id": 617,
             "title": "Akiris by the Bundle",
+            "titleSource": "client"
+          },
+          {
+            "id": 624,
+            "title": "Cortello's Riddle",
             "titleSource": "client"
           },
           {
@@ -2299,6 +2298,11 @@
           {
             "id": 703,
             "title": "Barbecued Buzzard Wings",
+            "titleSource": "client"
+          },
+          {
+            "id": 709,
+            "title": "Solution to Doom",
             "titleSource": "client"
           },
           {
@@ -2707,6 +2711,11 @@
             "titleSource": "client"
           },
           {
+            "id": 2202,
+            "title": "Uldaman Reagent Run",
+            "titleSource": "client"
+          },
+          {
             "id": 2258,
             "title": "Badlands Reagent Run",
             "titleSource": "client"
@@ -2724,6 +2733,21 @@
           {
             "id": 2283,
             "title": "Necklace Recovery",
+            "titleSource": "client"
+          },
+          {
+            "id": 2284,
+            "title": "Necklace Recovery, Take 2",
+            "titleSource": "client"
+          },
+          {
+            "id": 2318,
+            "title": "Translating the Journal",
+            "titleSource": "client"
+          },
+          {
+            "id": 2338,
+            "title": "Translating the Journal",
             "titleSource": "client"
           },
           {
@@ -4317,6 +4341,11 @@
             "titleSource": "client"
           },
           {
+            "id": 95472,
+            "title": "Consolation Prize",
+            "titleSource": "client"
+          },
+          {
             "id": 95511,
             "title": "Your First Feline Friend",
             "titleSource": "client"
@@ -5067,120 +5096,9 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 1690,
-            "title": "Wastewander Justice",
-            "level": 43,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "3/10 Wastewander Bandit slain",
-                "finished": false,
-                "numFulfilled": 3
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "3/10 Wastewander Thief slain",
-                "finished": false,
-                "numFulfilled": 3
-              }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2875,
-            "title": "WANTED: Andre Firebeard",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Firebeard's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 379,
-            "title": "Slake That Thirst",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Wastewander Water Pouch",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2781,
-            "title": "WANTED: Caliph Scorpidsting",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Caliph Scorpidsting's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 351,
-            "title": "Find OOX-17/TN!",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
+            "objectivesStale": true,
             "title": "Summoning the Princess",
             "level": 50,
             "isFailed": false,
@@ -5194,14 +5112,35 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 728,
+            "objectivesStale": true,
+            "title": "To the Undercity for Yagyin's Digest",
+            "level": 40,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Sigil of the Hammer to Keeper Bel'dugur in the Undercity.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Badlands",
             "id": 793,
+            "objectivesStale": true,
             "title": "Broken Alliances",
             "level": 50,
             "isFailed": false,
@@ -5222,8 +5161,7 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
@@ -5242,6 +5180,7 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 7029,
+            "objectivesStale": true,
             "title": "Vyletongue Corruption",
             "level": 47,
             "isFailed": false,
@@ -5262,14 +5201,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 7066,
+            "objectivesStale": true,
             "title": "Seed of Life",
             "level": 51,
             "isFailed": false,
@@ -5283,35 +5222,14 @@
                 "finished": true,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Riverglades",
-            "id": 95472,
-            "title": "Consolation Prize",
-            "level": 40,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring Tazzik's Sweaty Shirt to Friz Frazzlespark in Powderfuse Port.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Shen'dralas",
             "id": 96010,
+            "objectivesStale": true,
             "title": "Fragments of the Pylons",
             "level": 41,
             "isFailed": false,
@@ -5332,14 +5250,13 @@
                 "finished": true,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Stranglethorn Vale",
-            "id": 624,
+            "id": 625,
             "title": "Cortello's Riddle",
             "level": 43,
             "isFailed": false,
@@ -5352,6 +5269,7 @@
             "isWeekly": false,
             "zone": "Stranglethorn Vale",
             "id": 621,
+            "objectivesStale": true,
             "title": "Zanzil's Secret",
             "level": 44,
             "isFailed": false,
@@ -5365,35 +5283,14 @@
                 "finished": false,
                 "numFulfilled": 4
               }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stranglethorn Vale",
-            "id": 580,
-            "title": "Whiskey Slim's Lost Grog",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "12/12 Pupellyverbos Port",
-                "finished": true,
-                "numFulfilled": 12
-              }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Sunken Temple",
             "id": 1446,
+            "objectivesStale": true,
             "title": "Jammal'an the Prophet",
             "level": 53,
             "isFailed": false,
@@ -5407,14 +5304,126 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 1690,
+            "objectivesStale": true,
+            "title": "Wastewander Justice",
+            "level": 43,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "10/10 Wastewander Bandit slain",
+                "finished": true,
+                "numFulfilled": 10
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "10/10 Wastewander Thief slain",
+                "finished": true,
+                "numFulfilled": 10
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 2875,
+            "objectivesStale": true,
+            "title": "WANTED: Andre Firebeard",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Firebeard's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 379,
+            "objectivesStale": true,
+            "title": "Slake That Thirst",
+            "level": 46,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "5/5 Wastewander Water Pouch",
+                "finished": true,
+                "numFulfilled": 5
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 2781,
+            "objectivesStale": true,
+            "title": "WANTED: Caliph Scorpidsting",
+            "level": 46,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Caliph Scorpidsting's Head",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 351,
+            "objectivesStale": true,
+            "title": "Find OOX-17/TN!",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 2932,
+            "objectivesStale": true,
             "title": "Grim Message",
             "level": 42,
             "isFailed": false,
@@ -5428,14 +5437,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 77,
+            "objectivesStale": true,
             "title": "A Sticky Situation",
             "level": 48,
             "isFailed": false,
@@ -5449,14 +5458,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7830,
+            "objectivesStale": true,
             "title": "Avenging the Fallen",
             "level": 48,
             "isFailed": false,
@@ -5470,14 +5479,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7844,
+            "objectivesStale": true,
             "title": "Cannibalistic Cousins",
             "level": 48,
             "isFailed": false,
@@ -5498,14 +5507,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7829,
+            "objectivesStale": true,
             "title": "Hunt the Savages",
             "level": 48,
             "isFailed": false,
@@ -5519,14 +5528,14 @@
                 "finished": false,
                 "numFulfilled": 4
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7841,
+            "objectivesStale": true,
             "title": "Message to the Wildhammer",
             "level": 48,
             "isFailed": false,
@@ -5561,14 +5570,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7828,
+            "objectivesStale": true,
             "title": "Stalking the Stalkers",
             "level": 48,
             "isFailed": false,
@@ -5589,14 +5598,14 @@
                 "finished": false,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7839,
+            "objectivesStale": true,
             "title": "Vilebranch Hooligans",
             "level": 48,
             "isFailed": false,
@@ -5610,14 +5619,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 98203,
+            "objectivesStale": true,
             "title": "Witch Doctor Ti'ik",
             "level": 49,
             "isFailed": false,
@@ -5631,14 +5640,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7850,
+            "objectivesStale": true,
             "title": "Dark Vessels",
             "level": 50,
             "isFailed": false,
@@ -5652,14 +5661,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7849,
+            "objectivesStale": true,
             "title": "Separation Anxiety",
             "level": 50,
             "isFailed": false,
@@ -5680,14 +5689,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7862,
+            "objectivesStale": true,
             "title": "Job Opening: Guard Captain of Revantusk Village",
             "level": 51,
             "isFailed": false,
@@ -5722,8 +5731,7 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
@@ -5742,6 +5750,7 @@
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7861,
+            "objectivesStale": true,
             "title": "WANTED: Vile Priestess Hexx and Her Minions",
             "level": 51,
             "isFailed": false,
@@ -5762,68 +5771,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Uldaman",
-            "id": 709,
-            "title": "Solution to Doom",
-            "level": 40,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tablet of Ryun'eh",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ],
-            "objectivesStale": true
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Uldaman",
-            "id": 2284,
-            "title": "Necklace Recovery, Take 2",
-            "level": 41,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Uldaman",
-            "id": 2202,
-            "title": "Uldaman Reagent Run",
-            "level": 42,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "8/12 Magenta Fungus Cap",
-                "finished": false,
-                "numFulfilled": 8
-              }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Undercity",
             "id": 2995,
+            "objectivesStale": true,
             "title": "Lines of Communication",
             "level": 47,
             "isFailed": false,
@@ -5851,14 +5806,14 @@
                 "finished": true,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zul'Farrak",
             "id": 2936,
+            "objectivesStale": true,
             "title": "The Spider God",
             "level": 45,
             "isFailed": false,
@@ -5872,14 +5827,14 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zul'Farrak",
             "id": 3042,
+            "objectivesStale": true,
             "title": "Troll Temper",
             "level": 45,
             "isFailed": false,
@@ -5893,14 +5848,14 @@
                 "finished": false,
                 "numFulfilled": 6
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zul'Farrak",
             "id": 2846,
+            "objectivesStale": true,
             "title": "Tiara of the Deep",
             "level": 46,
             "isFailed": false,
@@ -5914,14 +5869,14 @@
                 "finished": true,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zul'Farrak",
             "id": 96775,
+            "objectivesStale": true,
             "title": "Zum'rah's Head",
             "level": 46,
             "isFailed": false,
@@ -5935,14 +5890,14 @@
                 "finished": true,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zul'Farrak",
             "id": 3527,
+            "objectivesStale": true,
             "title": "The Prophecy of Mosh'aru",
             "level": 47,
             "isFailed": false,
@@ -5963,14 +5918,14 @@
                 "finished": true,
                 "numFulfilled": 1
               }
-            ],
-            "objectivesStale": true
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zul'Farrak",
             "id": 2770,
+            "objectivesStale": true,
             "title": "Gahz'rilla",
             "level": 50,
             "isFailed": false,
@@ -5984,26 +5939,25 @@
                 "finished": false,
                 "numFulfilled": 0
               }
-            ],
-            "objectivesStale": true
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 40,
+        "activeExpected": 36,
         "talents": "stale",
-        "equippedCount": 17,
-        "completedNamed": 702,
+        "equippedCount": 16,
+        "completedNamed": 710,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795911106,
-        "completedCapturedAt": 1795911106,
+        "activeCapturedAt": 1795921504,
+        "completedCapturedAt": 1795921504,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795911106,
+        "gearCapturedAt": 1795921504,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795911675
+        "talentsCapturedAt": 1795921504
       },
       "client": {
         "clientBuild": "71139",
