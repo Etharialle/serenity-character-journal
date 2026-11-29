@@ -11,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T07:47:04+00:00",
+      "updatedAt": "2026-11-29T17:01:13+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -59,14 +59,14 @@
         },
         {
           "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 49,
+          "itemLevel": 47,
           "slot": "Chest",
-          "name": "Relentless Chain",
-          "icon": 132629,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:17777::::::::49:1489::11:::::::|h[Relentless Chain]|h|r",
+          "name": "Sacrificial Chain Vest",
+          "icon": 132747,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:274639::::::::49:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
-          "itemId": 17777
+          "itemId": 274639
         },
         {
           "equipLoc": "INVTYPE_WAIST",
@@ -2167,6 +2167,11 @@
             "titleSource": "client"
           },
           {
+            "id": 625,
+            "title": "Cortello's Riddle",
+            "titleSource": "client"
+          },
+          {
             "id": 628,
             "title": "Excelsior",
             "titleSource": "client"
@@ -2807,6 +2812,11 @@
             "titleSource": "client"
           },
           {
+            "id": 2846,
+            "title": "Tiara of the Deep",
+            "titleSource": "client"
+          },
+          {
             "id": 2864,
             "title": "Tran'rek",
             "titleSource": "client"
@@ -2847,6 +2857,11 @@
             "titleSource": "client"
           },
           {
+            "id": 3042,
+            "title": "Troll Temper",
+            "titleSource": "client"
+          },
+          {
             "id": 3221,
             "title": "Speak with Renferrel",
             "titleSource": "client"
@@ -2884,6 +2899,11 @@
           {
             "id": 3525,
             "title": "Extinguishing the Idol",
+            "titleSource": "client"
+          },
+          {
+            "id": 3527,
+            "title": "The Prophecy of Mosh'aru",
             "titleSource": "client"
           },
           {
@@ -4252,6 +4272,11 @@
             "titleSource": "client"
           },
           {
+            "id": 95283,
+            "title": "The Missing Kor'kron",
+            "titleSource": "client"
+          },
+          {
             "id": 95288,
             "title": "Smuggler's Paradise",
             "titleSource": "client"
@@ -5194,48 +5219,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Tanaris",
-            "id": 654,
-            "objectivesStale": true,
-            "title": "Tanaris Field Sampling",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "0/8 Acceptable Basilisk Sample",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "0/8 Acceptable Hyena Sample",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "0/8 Acceptable Scorpid Sample",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Field Testing Kit",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
             "id": 351,
             "objectivesStale": true,
             "title": "Find OOX-17/TN!",
@@ -5248,6 +5231,69 @@
                 "type": "log",
                 "numRequired": 1,
                 "text": "Bring the distress beacon to Oglethorpe's homing robot.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zul'Farrak",
+            "id": 2936,
+            "objectivesStale": true,
+            "title": "The Spider God",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Find the Spider God's Name",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zul'Farrak",
+            "id": 96775,
+            "objectivesStale": true,
+            "title": "Zum'rah's Head",
+            "level": 46,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Zum'rah's Head",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zul'Farrak",
+            "id": 2770,
+            "objectivesStale": true,
+            "title": "Gahz'rilla",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Gahz'rilla's Electrified Scale",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -5327,8 +5373,29 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Dustwallow Marsh",
-            "id": 95283,
-            "title": "The Missing Kor'kron",
+            "id": 1201,
+            "objectivesStale": true,
+            "title": "Theramore Spies",
+            "level": 35,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 9,
+                "text": "0/9 Theramore Infiltrator slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Dustwallow Marsh",
+            "id": 95284,
+            "title": "The Elite of the Elite",
             "level": 53,
             "isFailed": false,
             "isDaily": false,
@@ -5416,9 +5483,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Stranglethorn Vale",
-            "id": 625,
+            "id": 626,
             "title": "Cortello's Riddle",
-            "level": 43,
+            "level": 51,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -5764,6 +5831,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
+            "id": 4787,
+            "objectivesStale": true,
+            "title": "The Ancient Egg",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Ancient Egg",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Hinterlands",
             "id": 7862,
             "objectivesStale": true,
             "title": "Job Opening: Guard Captain of Revantusk Village",
@@ -5876,157 +5964,24 @@
                 "numFulfilled": 1
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 2936,
-            "objectivesStale": true,
-            "title": "The Spider God",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Find the Spider God's Name",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 3042,
-            "objectivesStale": true,
-            "title": "Troll Temper",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "6/20 Troll Temper",
-                "finished": false,
-                "numFulfilled": 6
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 2846,
-            "objectivesStale": true,
-            "title": "Tiara of the Deep",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tiara of the Deep",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 96775,
-            "objectivesStale": true,
-            "title": "Zum'rah's Head",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Zum'rah's Head",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 3527,
-            "objectivesStale": true,
-            "title": "The Prophecy of Mosh'aru",
-            "level": 47,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 First Mosh'aru Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Second Mosh'aru Tablet",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 2770,
-            "objectivesStale": true,
-            "title": "Gahz'rilla",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Gahz'rilla's Electrified Scale",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 34,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 716,
+        "completedNamed": 721,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795938381,
-        "completedCapturedAt": 1795938381,
+        "activeCapturedAt": 1795969835,
+        "completedCapturedAt": 1795969835,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795938381,
+        "gearCapturedAt": 1795969835,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795938381
+        "talentsCapturedAt": 1795969835
       },
       "client": {
         "clientBuild": "71139",
