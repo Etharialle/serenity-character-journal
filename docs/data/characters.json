@@ -11,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T21:14:03+00:00",
+      "updatedAt": "2026-11-29T22:20:02+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -1542,6 +1542,11 @@
             "titleSource": "client"
           },
           {
+            "id": 77,
+            "title": "A Sticky Situation",
+            "titleSource": "client"
+          },
+          {
             "id": 96,
             "title": "Call of Water",
             "titleSource": "client"
@@ -2624,6 +2629,11 @@
           {
             "id": 1424,
             "title": "Pool of Tears",
+            "titleSource": "client"
+          },
+          {
+            "id": 1429,
+            "title": "The Atal'ai Exile",
             "titleSource": "client"
           },
           {
@@ -5351,6 +5361,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Orgrimmar",
+            "id": 81,
+            "objectivesStale": true,
+            "title": "Ripple Delivery",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
             "id": 936,
             "title": "Assisting Arch Druid Runetotem",
             "level": 50,
@@ -5438,27 +5469,6 @@
                 "text": "0/1 Head of Jammal'an",
                 "finished": false,
                 "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Swamp of Sorrows",
-            "id": 1429,
-            "objectivesStale": true,
-            "title": "The Atal'ai Exile",
-            "level": 44,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Bundle of Atal'ai Artifacts to the Atal'ai Exile in the Hinterlands.",
-                "finished": true,
-                "numFulfilled": 1
               }
             ]
           },
@@ -5564,18 +5574,30 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
-            "id": 77,
+            "id": 1444,
+            "title": "Return to Fel'Zerul",
+            "level": 44,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Hinterlands",
+            "id": 2742,
             "objectivesStale": true,
-            "title": "A Sticky Situation",
-            "level": 48,
+            "title": "Rin'ji is Trapped!",
+            "level": 47,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Hinterlands Honey Ripple",
+                "type": "event",
+                "numRequired": 1,
+                "text": "Escort Rin'ji to safety",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -5617,16 +5639,16 @@
               {
                 "type": "monster",
                 "numRequired": 30,
-                "text": "0/30 Vilebranch Scalper slain",
+                "text": "4/30 Vilebranch Scalper slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 4
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Vilebranch Soothsayer slain",
+                "text": "1/15 Vilebranch Soothsayer slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
@@ -5666,30 +5688,30 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Highvale Scout slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "15/15 Highvale Scout slain",
+                "finished": true,
+                "numFulfilled": 15
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Highvale Outrunner slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "15/15 Highvale Outrunner slain",
+                "finished": true,
+                "numFulfilled": 15
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Highvale Ranger slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "15/15 Highvale Ranger slain",
+                "finished": true,
+                "numFulfilled": 15
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Highvale Marksman slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "15/15 Highvale Marksman slain",
+                "finished": true,
+                "numFulfilled": 15
               }
             ]
           },
@@ -5715,9 +5737,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "1/15 Silvermane Howler slain",
+                "text": "2/15 Silvermane Howler slain",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 2
               }
             ]
           },
@@ -5757,9 +5779,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Witch Doctor Ti'ik's Head",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Witch Doctor Ti'ik's Head",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -5930,9 +5952,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Shadra's Venom",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Shadra's Venom",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -6015,19 +6037,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 724,
+        "completedNamed": 726,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795986622,
-        "completedCapturedAt": 1795986622,
+        "activeCapturedAt": 1795990709,
+        "completedCapturedAt": 1795990709,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795986622,
+        "gearCapturedAt": 1795990709,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795986622
+        "talentsCapturedAt": 1795990709
       },
       "client": {
         "clientBuild": "71139",
