@@ -11,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T06:15:07+00:00",
+      "updatedAt": "2026-11-29T07:47:04+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -45,6 +45,17 @@
           "link": "|cnIQ3:|Hitem:9411::::::::49:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
           "itemId": 9411
+        },
+        {
+          "equipLoc": "INVTYPE_BODY",
+          "itemLevel": 1,
+          "slot": "Shirt",
+          "name": "Airy Windseeker's Shirt",
+          "icon": 7813757,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:273815::::::::49:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "slotId": 4,
+          "itemId": 273815
         },
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1691,6 +1702,11 @@
             "titleSource": "client"
           },
           {
+            "id": 379,
+            "title": "Slake That Thirst",
+            "titleSource": "client"
+          },
+          {
             "id": 421,
             "title": "Prove Your Worth",
             "titleSource": "client"
@@ -2066,6 +2082,11 @@
             "titleSource": "client"
           },
           {
+            "id": 594,
+            "title": "Message in a Bottle",
+            "titleSource": "client"
+          },
+          {
             "id": 595,
             "title": "The Bloodsail Buccaneers",
             "titleSource": "client"
@@ -2133,6 +2154,11 @@
           {
             "id": 617,
             "title": "Akiris by the Bundle",
+            "titleSource": "client"
+          },
+          {
+            "id": 621,
+            "title": "Zanzil's Secret",
             "titleSource": "client"
           },
           {
@@ -2591,6 +2617,11 @@
             "titleSource": "client"
           },
           {
+            "id": 1424,
+            "title": "Pool of Tears",
+            "titleSource": "client"
+          },
+          {
             "id": 1431,
             "title": "Alliance Relations",
             "titleSource": "client"
@@ -2711,6 +2742,11 @@
             "titleSource": "client"
           },
           {
+            "id": 1690,
+            "title": "Wastewander Justice",
+            "titleSource": "client"
+          },
+          {
             "id": 2202,
             "title": "Uldaman Reagent Run",
             "titleSource": "client"
@@ -2763,6 +2799,11 @@
           {
             "id": 2768,
             "title": "Divino-matic Rod",
+            "titleSource": "client"
+          },
+          {
+            "id": 2781,
+            "title": "WANTED: Caliph Scorpidsting",
             "titleSource": "client"
           },
           {
@@ -5096,6 +5137,125 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 1691,
+            "objectivesStale": true,
+            "title": "More Wastewander Justice",
+            "level": 44,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Wastewander Rogue slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Wastewander Assassin slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Wastewander Shadow Mage slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 2875,
+            "objectivesStale": true,
+            "title": "WANTED: Andre Firebeard",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Firebeard's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 654,
+            "objectivesStale": true,
+            "title": "Tanaris Field Sampling",
+            "level": 46,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Acceptable Basilisk Sample",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Acceptable Hyena Sample",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Acceptable Scorpid Sample",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Field Testing Kit",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 351,
+            "objectivesStale": true,
+            "title": "Find OOX-17/TN!",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
             "objectivesStale": true,
@@ -5268,34 +5428,22 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Stranglethorn Vale",
-            "id": 621,
+            "id": 630,
             "objectivesStale": true,
-            "title": "Zanzil's Secret",
-            "level": 44,
+            "title": "Message in a Bottle",
+            "level": 51,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 12,
-                "text": "4/12 Zanzil's Mixture",
+                "numRequired": 1,
+                "text": "0/1 Shackle Key",
                 "finished": false,
-                "numFulfilled": 4
+                "numFulfilled": 0
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stranglethorn Vale",
-            "id": 594,
-            "title": "Message in a Bottle",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -5321,102 +5469,11 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 1690,
+            "zone": "Swamp of Sorrows",
+            "id": 1429,
             "objectivesStale": true,
-            "title": "Wastewander Justice",
-            "level": 43,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "10/10 Wastewander Bandit slain",
-                "finished": true,
-                "numFulfilled": 10
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "10/10 Wastewander Thief slain",
-                "finished": true,
-                "numFulfilled": 10
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2875,
-            "objectivesStale": true,
-            "title": "WANTED: Andre Firebeard",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Firebeard's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 379,
-            "objectivesStale": true,
-            "title": "Slake That Thirst",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "5/5 Wastewander Water Pouch",
-                "finished": true,
-                "numFulfilled": 5
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2781,
-            "objectivesStale": true,
-            "title": "WANTED: Caliph Scorpidsting",
-            "level": 46,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Caliph Scorpidsting's Head",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 351,
-            "objectivesStale": true,
-            "title": "Find OOX-17/TN!",
-            "level": 48,
+            "title": "The Atal'ai Exile",
+            "level": 44,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -5424,7 +5481,7 @@
               {
                 "type": "log",
                 "numRequired": 1,
-                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
+                "text": "Bring the Bundle of Atal'ai Artifacts to the Atal'ai Exile in the Hinterlands.",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -5957,19 +6014,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 37,
+        "activeExpected": 36,
         "talents": "stale",
-        "equippedCount": 16,
-        "completedNamed": 710,
+        "equippedCount": 17,
+        "completedNamed": 716,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795932880,
-        "completedCapturedAt": 1795932880,
+        "activeCapturedAt": 1795938381,
+        "completedCapturedAt": 1795938381,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795932880,
+        "gearCapturedAt": 1795938381,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795932880
+        "talentsCapturedAt": 1795938381
       },
       "client": {
         "clientBuild": "71139",
