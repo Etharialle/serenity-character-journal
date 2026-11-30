@@ -11,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-29T22:20:02+00:00",
+      "updatedAt": "2026-11-30T05:04:49+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -26,14 +26,14 @@
         },
         {
           "equipLoc": "INVTYPE_NECK",
-          "itemLevel": 44,
+          "itemLevel": 45,
           "slot": "Neck",
-          "name": "Choker of the High Shaman",
-          "icon": 133291,
+          "name": "Tellurium Necklace of the Knight",
+          "icon": 133290,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:4112::::::::50:1489::11:::::::|h[Choker of the High Shaman]|h|r",
+          "link": "|cnIQ2:|Hitem:12023::::::::50:1489:::1:12755::::::|h[Tellurium Necklace of the Knight]|h|r",
           "slotId": 2,
-          "itemId": 4112
+          "itemId": 12023
         },
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -2173,6 +2173,11 @@
           },
           {
             "id": 625,
+            "title": "Cortello's Riddle",
+            "titleSource": "client"
+          },
+          {
+            "id": 626,
             "title": "Cortello's Riddle",
             "titleSource": "client"
           },
@@ -5208,350 +5213,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Badlands",
-            "id": 728,
-            "objectivesStale": true,
-            "title": "To the Undercity for Yagyin's Digest",
-            "level": 40,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Sigil of the Hammer to Keeper Bel'dugur in the Undercity.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Badlands",
-            "id": 793,
-            "objectivesStale": true,
-            "title": "Broken Alliances",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blacklash's Bindings",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Chains of Hematus",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 97197,
-            "objectivesStale": true,
-            "title": "Fragment of the Firelands",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Fragment of the Firelands",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 95284,
-            "title": "The Elite of the Elite",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Maraudon",
-            "id": 7029,
-            "objectivesStale": true,
-            "title": "Vyletongue Corruption",
-            "level": 47,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Vylestem Vines healed",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Cerulean Vial",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Maraudon",
-            "id": 7066,
-            "objectivesStale": true,
-            "title": "Seed of Life",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Seek out Remulos in Moonglade and give him the Seed of Life.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mulgore",
-            "id": 98477,
-            "objectivesStale": true,
-            "title": "Unstable Magic",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Mote of Unstable Magic",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Orgrimmar",
-            "id": 81,
-            "objectivesStale": true,
-            "title": "Ripple Delivery",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Orgrimmar",
-            "id": 936,
-            "title": "Assisting Arch Druid Runetotem",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Shen'dralas",
-            "id": 96010,
-            "objectivesStale": true,
-            "title": "Fragments of the Pylons",
-            "level": 41,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pylon Fragment",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pylon Shard",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stranglethorn Vale",
-            "id": 626,
-            "title": "Cortello's Riddle",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stranglethorn Vale",
-            "id": 630,
-            "objectivesStale": true,
-            "title": "Message in a Bottle",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Shackle Key",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 1446,
-            "objectivesStale": true,
-            "title": "Jammal'an the Prophet",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Head of Jammal'an",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 1691,
-            "objectivesStale": true,
-            "title": "More Wastewander Justice",
-            "level": 44,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Wastewander Rogue slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Wastewander Assassin slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Wastewander Shadow Mage slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2875,
-            "objectivesStale": true,
-            "title": "WANTED: Andre Firebeard",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Firebeard's Head",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 351,
-            "objectivesStale": true,
-            "title": "Find OOX-17/TN!",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 2932,
             "objectivesStale": true,
@@ -5618,9 +5279,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Skylord Plume",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Skylord Plume",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -5646,9 +5307,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "1/15 Vilebranch Soothsayer slain",
+                "text": "8/15 Vilebranch Soothsayer slain",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 8
               }
             ]
           },
@@ -5730,16 +5391,16 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "8/15 Silvermane Stalker slain",
+                "text": "12/15 Silvermane Stalker slain",
                 "finished": false,
-                "numFulfilled": 8
+                "numFulfilled": 12
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "2/15 Silvermane Howler slain",
+                "text": "7/15 Silvermane Howler slain",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 7
               }
             ]
           },
@@ -5961,6 +5622,338 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Badlands",
+            "id": 728,
+            "objectivesStale": true,
+            "title": "To the Undercity for Yagyin's Digest",
+            "level": 40,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Sigil of the Hammer to Keeper Bel'dugur in the Undercity.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 793,
+            "objectivesStale": true,
+            "title": "Broken Alliances",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Blacklash's Bindings",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Chains of Hematus",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 97197,
+            "objectivesStale": true,
+            "title": "Fragment of the Firelands",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Fragment of the Firelands",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Dustwallow Marsh",
+            "id": 95284,
+            "title": "The Elite of the Elite",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Maraudon",
+            "id": 7029,
+            "objectivesStale": true,
+            "title": "Vyletongue Corruption",
+            "level": 47,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Vylestem Vines healed",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Cerulean Vial",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Maraudon",
+            "id": 7066,
+            "objectivesStale": true,
+            "title": "Seed of Life",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Seek out Remulos in Moonglade and give him the Seed of Life.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mulgore",
+            "id": 98477,
+            "objectivesStale": true,
+            "title": "Unstable Magic",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Mote of Unstable Magic",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 81,
+            "objectivesStale": true,
+            "title": "Ripple Delivery",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 936,
+            "title": "Assisting Arch Druid Runetotem",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Shen'dralas",
+            "id": 96010,
+            "objectivesStale": true,
+            "title": "Fragments of the Pylons",
+            "level": 41,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Pylon Fragment",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Pylon Shard",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stranglethorn Vale",
+            "id": 630,
+            "objectivesStale": true,
+            "title": "Message in a Bottle",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Shackle Key",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 1446,
+            "objectivesStale": true,
+            "title": "Jammal'an the Prophet",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head of Jammal'an",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 1691,
+            "objectivesStale": true,
+            "title": "More Wastewander Justice",
+            "level": 44,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Wastewander Rogue slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Wastewander Assassin slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Wastewander Shadow Mage slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 2875,
+            "objectivesStale": true,
+            "title": "WANTED: Andre Firebeard",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Firebeard's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tanaris",
+            "id": 351,
+            "objectivesStale": true,
+            "title": "Find OOX-17/TN!",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Western Plaguelands",
             "id": 5093,
             "title": "A Call to Arms: The Plaguelands!",
@@ -6037,19 +6030,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 37,
+        "activeExpected": 36,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 726,
+        "completedNamed": 727,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1795990709,
-        "completedCapturedAt": 1795990709,
+        "activeCapturedAt": 1796013221,
+        "completedCapturedAt": 1796013221,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1795990709,
+        "gearCapturedAt": 1796013221,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1795990709
+        "talentsCapturedAt": 1796013221
       },
       "client": {
         "clientBuild": "71139",
