@@ -7,11 +7,11 @@
       "name": "Ethariana",
       "faction": "Horde",
       "sex": 3,
-      "level": 50,
+      "level": 51,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-30T07:46:54+00:00",
+      "updatedAt": "2026-11-30T19:03:52+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -20,20 +20,20 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::50:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::51:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644
         },
         {
           "equipLoc": "INVTYPE_NECK",
-          "itemLevel": 45,
+          "itemLevel": 55,
           "slot": "Neck",
-          "name": "Tellurium Necklace of the Knight",
-          "icon": 133290,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:12023::::::::50:1489:::1:12755::::::|h[Tellurium Necklace of the Knight]|h|r",
+          "name": "Courier's Clasp",
+          "icon": 133302,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:279833::::::::51:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
-          "itemId": 12023
+          "itemId": 279833
         },
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -42,7 +42,7 @@
           "name": "Rockshard Pauldrons",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::50:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
+          "link": "|cnIQ3:|Hitem:9411::::::::51:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
           "itemId": 9411
         },
@@ -53,7 +53,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::50:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::51:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815
         },
@@ -64,20 +64,20 @@
           "name": "Sacrificial Chain Vest",
           "icon": 132747,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274639::::::::50:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
+          "link": "|cnIQ3:|Hitem:274639::::::::51:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
           "itemId": 274639
         },
         {
           "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 40,
+          "itemLevel": 55,
           "slot": "Waist",
-          "name": "Briny Sash",
-          "icon": 132496,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:274605::::::::50:1489::1::1:28:4522:::::|h[Briny Sash]|h|r",
+          "name": "Makeshift Belt",
+          "icon": 237277,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:279473::::::::51:1489::11:::::::|h[Makeshift Belt]|h|r",
           "slotId": 6,
-          "itemId": 274605
+          "itemId": 279473
         },
         {
           "equipLoc": "INVTYPE_LEGS",
@@ -86,7 +86,7 @@
           "name": "Ferine Leggings",
           "icon": 134594,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::50:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:6690:8484:::::::51:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
           "itemId": 6690
         },
@@ -97,7 +97,7 @@
           "name": "Manascale Treads",
           "icon": 132551,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:273042::::::::50:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
+          "link": "|cnIQ3:|Hitem:273042::::::::51:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
           "slotId": 8,
           "itemId": 273042
         },
@@ -108,7 +108,7 @@
           "name": "Gripsteel Wristguards",
           "icon": 132606,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::50:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
+          "link": "|cnIQ2:|Hitem:16794::::::::51:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
           "itemId": 16794
         },
@@ -119,7 +119,7 @@
           "name": "Bonefingers",
           "icon": 132943,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:10765:8487:::::::50:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
+          "link": "|cnIQ3:|Hitem:10765:8487:::::::51:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
           "slotId": 10,
           "itemId": 10765
         },
@@ -130,7 +130,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::50:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::51:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043
         },
@@ -141,31 +141,31 @@
           "name": "Purified Ring",
           "icon": 133343,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270081::::::::50:1489::11:::::::|h[Purified Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:270081::::::::51:1489::11:::::::|h[Purified Ring]|h|r",
           "slotId": 12,
           "itemId": 270081
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 33,
+          "itemLevel": 50,
           "slot": "Trinket 1",
-          "name": "Satchel of Potions",
-          "icon": 133633,
+          "name": "Carrot on a Stick",
+          "icon": 134010,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:280766::::::::50:1489::11:::::::|h[Satchel of Potions]|h|r",
+          "link": "|cnIQ2:|Hitem:11122::::::::51:1489::11:::::::|h[Carrot on a Stick]|h|r",
           "slotId": 13,
-          "itemId": 280766
+          "itemId": 11122
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 48,
+          "itemLevel": 51,
           "slot": "Trinket 2",
-          "name": "Mark of the Chosen",
-          "icon": 133441,
+          "name": "Jewel of the Guard Captain",
+          "icon": 134891,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:17774::::::::50:1489::11:::::::|h[Mark of the Chosen]|h|r",
+          "link": "|cnIQ2:|Hitem:270225::::::::51:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 14,
-          "itemId": 17774
+          "itemId": 270225
         },
         {
           "equipLoc": "INVTYPE_CLOAK",
@@ -174,7 +174,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::50:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::51:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613
         },
@@ -185,7 +185,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::50:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::51:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413
         },
@@ -196,7 +196,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::50:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::51:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412
         }
@@ -550,7 +550,7 @@
           "column": 2,
           "posX": 5620,
           "icon": 132152,
-          "rank": 4,
+          "rank": 5,
           "tab": "Enhancement"
         },
         {
@@ -1073,7 +1073,7 @@
         {
           "treeId": 1082,
           "groupId": 11363,
-          "points": 33,
+          "points": 34,
           "name": "Enhancement",
           "nodes": [
             {
@@ -1216,7 +1216,7 @@
               "column": 2,
               "posX": 5620,
               "icon": 132152,
-              "rank": 4,
+              "rank": 5,
               "tab": "Enhancement"
             },
             {
@@ -2347,6 +2347,11 @@
             "titleSource": "client"
           },
           {
+            "id": 728,
+            "title": "To the Undercity for Yagyin's Digest",
+            "titleSource": "client"
+          },
+          {
             "id": 742,
             "title": "The Ashenvale Hunt",
             "titleSource": "client"
@@ -2469,6 +2474,11 @@
           {
             "id": 914,
             "title": "Leaders of the Fang",
+            "titleSource": "client"
+          },
+          {
+            "id": 936,
+            "title": "Assisting Arch Druid Runetotem",
             "titleSource": "client"
           },
           {
@@ -2657,6 +2667,11 @@
             "titleSource": "client"
           },
           {
+            "id": 1444,
+            "title": "Return to Fel'Zerul",
+            "titleSource": "client"
+          },
+          {
             "id": 1480,
             "title": "The Corrupter",
             "titleSource": "client"
@@ -2822,6 +2837,11 @@
             "titleSource": "client"
           },
           {
+            "id": 2770,
+            "title": "Gahz'rilla",
+            "titleSource": "client"
+          },
+          {
             "id": 2781,
             "title": "WANTED: Caliph Scorpidsting",
             "titleSource": "client"
@@ -2847,6 +2867,11 @@
             "titleSource": "client"
           },
           {
+            "id": 2932,
+            "title": "Grim Message",
+            "titleSource": "client"
+          },
+          {
             "id": 2933,
             "title": "Venom Bottles",
             "titleSource": "client"
@@ -2867,6 +2892,16 @@
             "titleSource": "client"
           },
           {
+            "id": 2937,
+            "title": "Summoning Shadra",
+            "titleSource": "client"
+          },
+          {
+            "id": 2938,
+            "title": "Venom to the Undercity",
+            "titleSource": "client"
+          },
+          {
             "id": 2985,
             "title": "Call of Water",
             "titleSource": "client"
@@ -2884,6 +2919,11 @@
           {
             "id": 3042,
             "title": "Troll Temper",
+            "titleSource": "client"
+          },
+          {
+            "id": 3121,
+            "title": "A Strange Request",
             "titleSource": "client"
           },
           {
@@ -2912,6 +2952,16 @@
             "titleSource": "client"
           },
           {
+            "id": 3380,
+            "title": "The Sunken Temple",
+            "titleSource": "client"
+          },
+          {
+            "id": 3444,
+            "title": "The Stone Circle",
+            "titleSource": "client"
+          },
+          {
             "id": 3520,
             "title": "Screecher Spirits",
             "titleSource": "client"
@@ -2932,6 +2982,16 @@
             "titleSource": "client"
           },
           {
+            "id": 3762,
+            "title": "Assisting Arch Druid Runetotem",
+            "titleSource": "client"
+          },
+          {
+            "id": 3784,
+            "title": "Assisting Arch Druid Runetotem",
+            "titleSource": "client"
+          },
+          {
             "id": 4542,
             "title": "Message to Freewind Post",
             "titleSource": "client"
@@ -2944,6 +3004,11 @@
           {
             "id": 4770,
             "title": "Homeward Bound",
+            "titleSource": "client"
+          },
+          {
+            "id": 4787,
+            "title": "The Ancient Egg",
             "titleSource": "client"
           },
           {
@@ -3282,6 +3347,11 @@
             "titleSource": "client"
           },
           {
+            "id": 7828,
+            "title": "Stalking the Stalkers",
+            "titleSource": "client"
+          },
+          {
             "id": 7830,
             "title": "Avenging the Fallen",
             "titleSource": "client"
@@ -3307,8 +3377,38 @@
             "titleSource": "client"
           },
           {
+            "id": 7847,
+            "title": "Return to Primal Torntusk",
+            "titleSource": "client"
+          },
+          {
+            "id": 7849,
+            "title": "Separation Anxiety",
+            "titleSource": "client"
+          },
+          {
+            "id": 7850,
+            "title": "Dark Vessels",
+            "titleSource": "client"
+          },
+          {
+            "id": 7861,
+            "title": "WANTED: Vile Priestess Hexx and Her Minions",
+            "titleSource": "client"
+          },
+          {
+            "id": 7862,
+            "title": "Job Opening: Guard Captain of Revantusk Village",
+            "titleSource": "client"
+          },
+          {
             "id": 8368,
             "title": "Battle of Warsong Gulch",
+            "titleSource": "client"
+          },
+          {
+            "id": 8410,
+            "title": "Elemental Mastery",
             "titleSource": "client"
           },
           {
@@ -3743,6 +3843,11 @@
             "titleSource": "client"
           },
           {
+            "id": 93016,
+            "title": "A Brief History Lesson",
+            "titleSource": "client"
+          },
+          {
             "id": 93036,
             "title": "Infiltrating the Cult",
             "titleSource": "client"
@@ -3821,6 +3926,16 @@
             "titleSource": "client"
           },
           {
+            "id": 93341,
+            "title": "Forlorn Gardens",
+            "titleSource": "client"
+          },
+          {
+            "id": 93394,
+            "title": "Meeting the Magister",
+            "titleSource": "client"
+          },
+          {
             "id": 93443,
             "title": "Lost Shipping Crate",
             "titleSource": "client"
@@ -3834,6 +3949,11 @@
           {
             "id": 93552,
             "title": "Harvesting Windstones",
+            "titleSource": "client"
+          },
+          {
+            "id": 93594,
+            "title": "Word of the Woods",
             "titleSource": "client"
           },
           {
@@ -4322,6 +4442,16 @@
             "titleSource": "client"
           },
           {
+            "id": 95284,
+            "title": "The Elite of the Elite",
+            "titleSource": "client"
+          },
+          {
+            "id": 95285,
+            "title": "Right Place, Wrong Time",
+            "titleSource": "client"
+          },
+          {
             "id": 95288,
             "title": "Smuggler's Paradise",
             "titleSource": "client"
@@ -4344,6 +4474,11 @@
           {
             "id": 95296,
             "title": "Shipping and Handling",
+            "titleSource": "client"
+          },
+          {
+            "id": 95309,
+            "title": "No Orc Left Behind",
             "titleSource": "client"
           },
           {
@@ -4452,8 +4587,18 @@
             "titleSource": "client"
           },
           {
+            "id": 95454,
+            "title": "The Honor of the Kor'kron",
+            "titleSource": "client"
+          },
+          {
             "id": 95472,
             "title": "Consolation Prize",
+            "titleSource": "client"
+          },
+          {
+            "id": 95483,
+            "title": "Thrall Needs to Know",
             "titleSource": "client"
           },
           {
@@ -4582,8 +4727,18 @@
             "titleSource": "client"
           },
           {
+            "id": 96010,
+            "title": "Fragments of the Pylons",
+            "titleSource": "client"
+          },
+          {
             "id": 96016,
             "title": "The Tempest's Weapons",
+            "titleSource": "client"
+          },
+          {
+            "id": 96018,
+            "title": "Powering the Pylons",
             "titleSource": "client"
           },
           {
@@ -4689,6 +4844,21 @@
           {
             "id": 96261,
             "title": "The Broodmother",
+            "titleSource": "client"
+          },
+          {
+            "id": 96334,
+            "title": "Blood Red Bandanas",
+            "titleSource": "client"
+          },
+          {
+            "id": 96335,
+            "title": "The Man in the Iron Chains",
+            "titleSource": "client"
+          },
+          {
+            "id": 96369,
+            "title": "Bad News for Folkar",
             "titleSource": "client"
           },
           {
@@ -5217,9 +5387,82 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 81,
+            "title": "Ripple Delivery",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Alcaz Prison",
+            "id": 96332,
+            "title": "A Little Payback",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "14/15 Strashaz Soldier slain",
+                "finished": false,
+                "numFulfilled": 14
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "7/8 Strashaz Enchantress slain",
+                "finished": false,
+                "numFulfilled": 7
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Ca'zass's Head",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Alcaz Prison",
+            "id": 96337,
+            "title": "More Valuable Than Gold",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "0/1 Find Mason Connery's Treasure",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
-            "objectivesStale": true,
             "title": "Summoning the Princess",
             "level": 50,
             "isFailed": false,
@@ -5238,376 +5481,20 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 2932,
-            "objectivesStale": true,
-            "title": "Grim Message",
-            "level": 42,
+            "zone": "Azshara",
+            "id": 91734,
+            "title": "Remote Contact",
+            "level": 52,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Place the grim message.",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 1444,
-            "title": "Return to Fel'Zerul",
-            "level": 44,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 2742,
-            "objectivesStale": true,
-            "title": "Rin'ji is Trapped!",
-            "level": 47,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Escort Rin'ji to safety",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7842,
-            "objectivesStale": true,
-            "title": "Another Message to the Wildhammer",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "1/10 Long Elegant Feather",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7844,
-            "objectivesStale": true,
-            "title": "Cannibalistic Cousins",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 30,
-                "text": "5/30 Vilebranch Scalper slain",
-                "finished": false,
-                "numFulfilled": 5
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "11/15 Vilebranch Soothsayer slain",
-                "finished": false,
-                "numFulfilled": 11
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7829,
-            "objectivesStale": true,
-            "title": "Hunt the Savages",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "6/20 Savage Owlbeast slain",
-                "finished": false,
-                "numFulfilled": 6
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7828,
-            "objectivesStale": true,
-            "title": "Stalking the Stalkers",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Silvermane Stalker slain",
-                "finished": true,
-                "numFulfilled": 15
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Silvermane Howler slain",
-                "finished": true,
-                "numFulfilled": 15
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7839,
-            "objectivesStale": true,
-            "title": "Vilebranch Hooligans",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Slagtree's Lost Tools",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7850,
-            "objectivesStale": true,
-            "title": "Dark Vessels",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "10/10 Vessel of Tainted Blood",
-                "finished": true,
-                "numFulfilled": 10
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7849,
-            "objectivesStale": true,
-            "title": "Separation Anxiety",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Huntsman Malkhor's Skull",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Huntsman Malkhor's Bones",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 4787,
-            "objectivesStale": true,
-            "title": "The Ancient Egg",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Ancient Egg",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7862,
-            "objectivesStale": true,
-            "title": "Job Opening: Guard Captain of Revantusk Village",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "20/20 Vilebranch Berserker slain",
-                "finished": true,
-                "numFulfilled": 20
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "20/20 Vilebranch Shadow Hunter slain",
-                "finished": true,
-                "numFulfilled": 20
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "20/20 Vilebranch Blood Drinker slain",
-                "finished": true,
-                "numFulfilled": 20
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "20/20 Vilebranch Soul Eater slain",
-                "finished": true,
-                "numFulfilled": 20
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7847,
-            "title": "Return to Primal Torntusk",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7861,
-            "objectivesStale": true,
-            "title": "WANTED: Vile Priestess Hexx and Her Minions",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "1/1 Vile Priestess Hexx slain",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "20/20 Vilebranch Aman'zasi Guard slain",
-                "finished": true,
-                "numFulfilled": 20
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 2937,
-            "objectivesStale": true,
-            "title": "Summoning Shadra",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Shadra's Venom",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Badlands",
-            "id": 728,
-            "objectivesStale": true,
-            "title": "To the Undercity for Yagyin's Digest",
-            "level": 40,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Sigil of the Hammer to Keeper Bel'dugur in the Undercity.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Badlands",
             "id": 793,
-            "objectivesStale": true,
             "title": "Broken Alliances",
             "level": 50,
             "isFailed": false,
@@ -5635,7 +5522,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 97197,
-            "objectivesStale": true,
             "title": "Fragment of the Firelands",
             "level": 55,
             "isFailed": false,
@@ -5654,21 +5540,40 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 95284,
-            "title": "The Elite of the Elite",
-            "level": 53,
+            "zone": "Blackrock Depths",
+            "id": 4133,
+            "title": "Vivian Lagrave",
+            "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Feralas",
+            "id": 3122,
+            "title": "Return to Witch Doctor Uzer'i",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver Neeru's Herb Pouch to Witch Doctor Uzer'i in Feralas.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 7029,
-            "objectivesStale": true,
             "title": "Vyletongue Corruption",
             "level": 47,
             "isFailed": false,
@@ -5695,13 +5600,39 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Maraudon",
+            "id": 93404,
+            "title": "Rot and Regret",
+            "level": 49,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Vial of Earth Song Water",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Woodwyrd extinguished",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Maraudon",
             "id": 7066,
-            "objectivesStale": true,
             "title": "Seed of Life",
             "level": 51,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "log",
@@ -5717,7 +5648,6 @@
             "isWeekly": false,
             "zone": "Mulgore",
             "id": 98477,
-            "objectivesStale": true,
             "title": "Unstable Magic",
             "level": 60,
             "isFailed": false,
@@ -5736,70 +5666,8 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Orgrimmar",
-            "id": 81,
-            "objectivesStale": true,
-            "title": "Ripple Delivery",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Orgrimmar",
-            "id": 936,
-            "title": "Assisting Arch Druid Runetotem",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Shen'dralas",
-            "id": 96010,
-            "objectivesStale": true,
-            "title": "Fragments of the Pylons",
-            "level": 41,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pylon Fragment",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pylon Shard",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Stranglethorn Vale",
             "id": 630,
-            "objectivesStale": true,
             "title": "Message in a Bottle",
             "level": 51,
             "isFailed": false,
@@ -5819,8 +5687,59 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Sunken Temple",
+            "id": 1445,
+            "title": "The Temple of Atal'Hakkar",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "0/20 Fetish of Hakkar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3446,
+            "title": "Into the Depths",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Find the Altar of Hakkar in the Sunken Temple in Swamp of Sorrows.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3447,
+            "title": "Secret of the Circle",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
             "id": 1446,
-            "objectivesStale": true,
             "title": "Jammal'an the Prophet",
             "level": 53,
             "isFailed": false,
@@ -5839,9 +5758,28 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3528,
+            "title": "The God Hakkar",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Egg of Hakkar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Tanaris",
             "id": 1691,
-            "objectivesStale": true,
             "title": "More Wastewander Justice",
             "level": 44,
             "isFailed": false,
@@ -5876,7 +5814,6 @@
             "isWeekly": false,
             "zone": "Tanaris",
             "id": 2875,
-            "objectivesStale": true,
             "title": "WANTED: Andre Firebeard",
             "level": 45,
             "isFailed": false,
@@ -5897,12 +5834,11 @@
             "isWeekly": false,
             "zone": "Tanaris",
             "id": 351,
-            "objectivesStale": true,
             "title": "Find OOX-17/TN!",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "log",
@@ -5916,32 +5852,39 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 5093,
-            "title": "A Call to Arms: The Plaguelands!",
-            "level": 50,
+            "zone": "The Hinterlands",
+            "id": 2742,
+            "title": "Rin'ji is Trapped!",
+            "level": 47,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
-            "objectives": []
+            "complete": true,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Escort Rin'ji to safety",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Zul'Farrak",
-            "id": 2770,
-            "objectivesStale": true,
-            "title": "Gahz'rilla",
-            "level": 50,
+            "zone": "The Hinterlands",
+            "id": 7842,
+            "title": "Another Message to the Wildhammer",
+            "level": 48,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Gahz'rilla's Electrified Scale",
-                "finished": true,
+                "numRequired": 10,
+                "text": "1/10 Long Elegant Feather",
+                "finished": false,
                 "numFulfilled": 1
               }
             ]
@@ -5949,10 +5892,265 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Shaman",
-            "id": 8410,
-            "objectivesStale": true,
-            "title": "Elemental Mastery",
+            "zone": "The Hinterlands",
+            "id": 7844,
+            "title": "Cannibalistic Cousins",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 30,
+                "text": "5/30 Vilebranch Scalper slain",
+                "finished": false,
+                "numFulfilled": 5
+              },
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "11/15 Vilebranch Soothsayer slain",
+                "finished": false,
+                "numFulfilled": 11
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Hinterlands",
+            "id": 7829,
+            "title": "Hunt the Savages",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 20,
+                "text": "6/20 Savage Owlbeast slain",
+                "finished": false,
+                "numFulfilled": 6
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Hinterlands",
+            "id": 7839,
+            "title": "Vilebranch Hooligans",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Slagtree's Lost Tools",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Thunder Bluff",
+            "id": 3761,
+            "title": "Un'Goro Soil",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "0/20 Un'Goro Soil",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 4145,
+            "title": "Larion and Muigin",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Bloodpetal Lasher slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Bloodpetal Trapper slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Bloodpetal Flayer slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Bloodpetal Thresher slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 4290,
+            "title": "The Fare of Lar'korwi",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Piece of Threshadon Carcass",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 4289,
+            "title": "The Apes of Un'Goro",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Gorilla Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Stomper Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Thunderer Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 87492,
+            "title": "Uncanny Crystal",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Damaged Blue Crystal",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 736,
+            "title": "The Star, the Hand and the Heart",
+            "level": 44,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Star of Xil'yeh",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Hand of Dagun",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 The Legacy Heart",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4293,
+            "title": "A Sample of Slime...",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Corrupted Felwood Sample",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 3568,
+            "title": "Seeping Corruption",
             "level": 52,
             "isFailed": false,
             "isDaily": false,
@@ -5961,30 +6159,89 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Elemental Air",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "0/1 Filled Vial Labeled #1",
+                "finished": false,
+                "numFulfilled": 0
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Elemental Fire",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "0/1 Filled Vial Labeled #2",
+                "finished": false,
+                "numFulfilled": 0
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Elemental Earth",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "0/1 Filled Vial Labeled #3",
+                "finished": false,
+                "numFulfilled": 0
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Elemental Water",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "0/1 Filled Vial Labeled #4",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4294,
+            "title": "... and a Batch of Ooze",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Pure Un'Goro Sample",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5093,
+            "title": "A Call to Arms: The Plaguelands!",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Shaman",
+            "id": 8412,
+            "title": "Spirit Totem",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Bloodshot Spider Eye",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Thick Black Claw",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           }
@@ -5992,19 +6249,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 34,
-        "talents": "stale",
+        "activeExpected": 38,
+        "talents": "ok",
         "equippedCount": 17,
-        "completedNamed": 732,
+        "completedNamed": 766,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796024770,
-        "completedCapturedAt": 1796024770,
+        "activeCapturedAt": 1796065432,
+        "completedCapturedAt": 1796065432,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796024770,
-        "gear": "stale",
-        "completedQuests": "stale",
-        "activeQuests": "stale",
-        "talentsCapturedAt": 1796024770
+        "gearCapturedAt": 1796065432,
+        "gear": "ok",
+        "completedQuests": "ok",
+        "activeQuests": "ok",
+        "talentsCapturedAt": 1796065432
       },
       "client": {
         "clientBuild": "71139",
