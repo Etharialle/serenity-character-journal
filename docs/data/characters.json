@@ -3,6 +3,9 @@
   "characters": [
     {
       "classToken": "SHAMAN",
+      "xp": 132155,
+      "restedXP": 54,
+      "xpMax": 153900,
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
       "faction": "Horde",
@@ -11,7 +14,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-30T19:03:52+00:00",
+      "updatedAt": "2026-11-30T19:18:22+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -22,7 +25,40 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:274644::::::::51:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
-          "itemId": 274644
+          "itemId": 274644,
+          "tooltip": [
+            {
+              "left": "Undying Headdress"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Head",
+              "right": "Mail"
+            },
+            {
+              "left": "235 Armor"
+            },
+            {
+              "left": "+17 Stamina"
+            },
+            {
+              "left": "+8 Intellect"
+            },
+            {
+              "left": "Equip: +26 Attack Power."
+            },
+            {
+              "left": "Equip: Restores 8 Health per 5 sec."
+            },
+            {
+              "left": "Durability 63 / 70"
+            },
+            {
+              "left": "Requires Level 43"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_NECK",
@@ -33,7 +69,30 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:279833::::::::51:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
-          "itemId": 279833
+          "itemId": 279833,
+          "tooltip": [
+            {
+              "left": "Courier's Clasp"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Neck"
+            },
+            {
+              "left": "+10 Intellect"
+            },
+            {
+              "left": "+7 Spirit"
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8."
+            },
+            {
+              "left": "Equip: Increases damage done to Humanoids by magical spells and effects by up to 10."
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -44,7 +103,40 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:9411::::::::51:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
-          "itemId": 9411
+          "itemId": 9411,
+          "tooltip": [
+            {
+              "left": "Rockshard Pauldrons"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Shoulder",
+              "right": "Mail"
+            },
+            {
+              "left": "209 Armor"
+            },
+            {
+              "left": "+3 Strength"
+            },
+            {
+              "left": "+13 Intellect"
+            },
+            {
+              "left": "+6 Spirit"
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
+            },
+            {
+              "left": "Durability 63 / 70"
+            },
+            {
+              "left": "Requires Level 41"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_BODY",
@@ -55,7 +147,15 @@
           "quality": 1,
           "link": "|cnIQ1:|Hitem:273815::::::::51:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
-          "itemId": 273815
+          "itemId": 273815,
+          "tooltip": [
+            {
+              "left": "Airy Windseeker's Shirt"
+            },
+            {
+              "left": "Shirt"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -66,7 +166,37 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:274639::::::::51:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
-          "itemId": 274639
+          "itemId": 274639,
+          "tooltip": [
+            {
+              "left": "Sacrificial Chain Vest"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Chest",
+              "right": "Mail"
+            },
+            {
+              "left": "284 Armor"
+            },
+            {
+              "left": "+6 Intellect"
+            },
+            {
+              "left": "+16 Spirit"
+            },
+            {
+              "left": "Equip: +34 Attack Power."
+            },
+            {
+              "left": "Durability 106 / 120"
+            },
+            {
+              "left": "Requires Level 42"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_WAIST",
@@ -77,7 +207,34 @@
           "quality": 2,
           "link": "|cnIQ2:|Hitem:279473::::::::51:1489::11:::::::|h[Makeshift Belt]|h|r",
           "slotId": 6,
-          "itemId": 279473
+          "itemId": 279473,
+          "tooltip": [
+            {
+              "left": "Makeshift Belt"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Waist",
+              "right": "Cloth"
+            },
+            {
+              "left": "40 Armor"
+            },
+            {
+              "left": "+12 Intellect"
+            },
+            {
+              "left": "+10 Spirit"
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 6."
+            },
+            {
+              "left": "Durability 23 / 25"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_LEGS",
@@ -88,7 +245,37 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:6690:8484:::::::51:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
-          "itemId": 6690
+          "itemId": 6690,
+          "tooltip": [
+            {
+              "left": "Ferine Leggings"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Legs",
+              "right": "Leather"
+            },
+            {
+              "left": "96 Armor"
+            },
+            {
+              "left": "+12 Intellect"
+            },
+            {
+              "left": "Equip: +26 Attack Power."
+            },
+            {
+              "left": "Enchanted: Stamina +3 and Armor +24"
+            },
+            {
+              "left": "Durability 68 / 75"
+            },
+            {
+              "left": "Requires Level 29"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_FEET",
@@ -99,7 +286,37 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:273042::::::::51:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
           "slotId": 8,
-          "itemId": 273042
+          "itemId": 273042,
+          "tooltip": [
+            {
+              "left": "Manascale Treads"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Feet",
+              "right": "Mail"
+            },
+            {
+              "left": "157 Armor"
+            },
+            {
+              "left": "+7 Strength"
+            },
+            {
+              "left": "+7 Intellect"
+            },
+            {
+              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
+            },
+            {
+              "left": "Durability 52 / 60"
+            },
+            {
+              "left": "Requires Level 28"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_WRIST",
@@ -110,7 +327,34 @@
           "quality": 2,
           "link": "|cnIQ2:|Hitem:16794::::::::51:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
-          "itemId": 16794
+          "itemId": 16794,
+          "tooltip": [
+            {
+              "left": "Gripsteel Wristguards"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Wrist",
+              "right": "Mail"
+            },
+            {
+              "left": "98 Armor"
+            },
+            {
+              "left": "+5 Strength"
+            },
+            {
+              "left": "+3 Agility"
+            },
+            {
+              "left": "+5 Stamina"
+            },
+            {
+              "left": "Durability 30 / 35"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_HAND",
@@ -121,7 +365,40 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:10765:8487:::::::51:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
           "slotId": 10,
-          "itemId": 10765
+          "itemId": 10765,
+          "tooltip": [
+            {
+              "left": "Bonefingers"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Hands",
+              "right": "Leather"
+            },
+            {
+              "left": "81 Armor"
+            },
+            {
+              "left": "+9 Stamina"
+            },
+            {
+              "left": "+9 Intellect"
+            },
+            {
+              "left": "Equip: Restores 4 Mana per 5 sec."
+            },
+            {
+              "left": "Enchanted: Stamina +4 and Armor +32"
+            },
+            {
+              "left": "Durability 32 / 35"
+            },
+            {
+              "left": "Requires Level 38"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_FINGER",
@@ -132,7 +409,27 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:275043::::::::51:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
-          "itemId": 275043
+          "itemId": 275043,
+          "tooltip": [
+            {
+              "left": "Bloodmaster's Ring"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Finger"
+            },
+            {
+              "left": "+7 Stamina"
+            },
+            {
+              "left": "+6 Intellect"
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 9."
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_FINGER",
@@ -143,7 +440,24 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:270081::::::::51:1489::11:::::::|h[Purified Ring]|h|r",
           "slotId": 12,
-          "itemId": 270081
+          "itemId": 270081,
+          "tooltip": [
+            {
+              "left": "Purified Ring"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Finger"
+            },
+            {
+              "left": "+12 Intellect"
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 5."
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
@@ -154,7 +468,24 @@
           "quality": 2,
           "link": "|cnIQ2:|Hitem:11122::::::::51:1489::11:::::::|h[Carrot on a Stick]|h|r",
           "slotId": 13,
-          "itemId": 11122
+          "itemId": 11122,
+          "tooltip": [
+            {
+              "left": "Carrot on a Stick"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Unique-Equipped"
+            },
+            {
+              "left": "Trinket"
+            },
+            {
+              "left": "Equip: Increases mount speed by 3%."
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
@@ -165,7 +496,27 @@
           "quality": 2,
           "link": "|cnIQ2:|Hitem:270225::::::::51:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 14,
-          "itemId": 270225
+          "itemId": 270225,
+          "tooltip": [
+            {
+              "left": "Jewel of the Guard Captain"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Unique-Equipped"
+            },
+            {
+              "left": "Trinket"
+            },
+            {
+              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_CLOAK",
@@ -176,7 +527,33 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:274613::::::::51:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
-          "itemId": 274613
+          "itemId": 274613,
+          "tooltip": [
+            {
+              "left": "Priestess Cloak"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Back"
+            },
+            {
+              "left": "29 Armor"
+            },
+            {
+              "left": "+9 Intellect"
+            },
+            {
+              "left": "Equip: Increases healing done by up to 11 and damage done by up to 4 for all magical spells and effects."
+            },
+            {
+              "left": "Equip: Restores 4 Mana per 5 sec."
+            },
+            {
+              "left": "Requires Level 35"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_2HWEAPON",
@@ -187,7 +564,38 @@
           "quality": 3,
           "link": "|cnIQ3:|Hitem:9413::::::::51:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
-          "itemId": 9413
+          "itemId": 9413,
+          "tooltip": [
+            {
+              "left": "The Rockpounder"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Two-Hand",
+              "right": "Mace"
+            },
+            {
+              "left": "126 - 190 Damage",
+              "right": "Speed 3.70"
+            },
+            {
+              "left": "(42.7 damage per second)"
+            },
+            {
+              "left": "+5 Strength"
+            },
+            {
+              "left": "Equip: Improves your chance to get a critical strike by 2.0%."
+            },
+            {
+              "left": "Durability 90 / 100"
+            },
+            {
+              "left": "Requires Level 44"
+            }
+          ]
         },
         {
           "equipLoc": "INVTYPE_RELIC",
@@ -198,656 +606,724 @@
           "quality": 2,
           "link": "|cnIQ2:|Hitem:263412::::::::51:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
-          "itemId": 263412
+          "itemId": 263412,
+          "tooltip": [
+            {
+              "left": "Totem of Charged Flames"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Relic",
+              "right": "Totem"
+            },
+            {
+              "left": "Equip: Reduces the mana cost of Flame Shock and Lightning Bolt by 5 Mana."
+            },
+            {
+              "left": "Classes: Shaman"
+            }
+          ]
         }
       ],
       "talents": [
         {
           "spellId": 16039,
-          "maxRank": 5,
           "tier": 1,
+          "maxRank": 5,
+          "posX": 1620,
           "posY": 2130,
           "nodeId": 104773,
           "name": "Convection",
           "column": 2,
-          "posX": 1620,
+          "description": "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 2%.",
           "icon": 136116,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16035,
-          "maxRank": 5,
           "tier": 1,
+          "maxRank": 5,
+          "posX": 2220,
           "posY": 2130,
           "nodeId": 104772,
           "name": "Concussion",
           "column": 3,
-          "posX": 2220,
+          "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 30160,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 1020,
           "posY": 2730,
           "nodeId": 104769,
           "name": "Elemental Devastation",
           "column": 1,
-          "posX": 1020,
+          "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
           "icon": 135791,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16040,
-          "maxRank": 5,
           "tier": 2,
+          "maxRank": 5,
+          "posX": 1620,
           "posY": 2730,
           "nodeId": 104767,
           "name": "Reverberation",
           "column": 2,
-          "posX": 1620,
+          "description": "Reduces the cooldown of your Shock spells by 0.2 sec.",
           "icon": 135850,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16578,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 2220,
           "posY": 2730,
           "nodeId": 104771,
           "name": "Elemental Alacrity",
           "column": 3,
-          "posX": 2220,
+          "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.20 sec.",
           "icon": 135990,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16038,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 2820,
           "posY": 2730,
           "nodeId": 104770,
           "name": "Call of Flame",
           "column": 4,
-          "posX": 2820,
+          "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
           "icon": 135817,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16164,
-          "maxRank": 1,
           "tier": 3,
+          "maxRank": 1,
+          "posX": 1020,
           "posY": 3330,
           "nodeId": 104768,
           "name": "Elemental Focus",
           "column": 1,
-          "posX": 1020,
+          "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
           "icon": 136170,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 28996,
-          "maxRank": 3,
           "tier": 3,
+          "maxRank": 3,
+          "posX": 1620,
           "posY": 3330,
           "nodeId": 104765,
           "name": "Elemental Warding",
           "column": 2,
-          "posX": 1620,
+          "description": "Reduces damage taken from Fire, Frost, and Nature effects by 4%.",
           "icon": 136094,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16086,
-          "maxRank": 2,
           "tier": 4,
+          "maxRank": 2,
+          "posX": 1020,
           "posY": 3930,
           "nodeId": 104764,
           "name": "Trial by Fire",
           "column": 1,
-          "posX": 1020,
+          "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 2 sec, and increases the duration of your Magma Totem by 20 sec.",
           "icon": 135824,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 29062,
-          "maxRank": 3,
           "tier": 4,
+          "maxRank": 3,
+          "posX": 1620,
           "posY": 3930,
           "nodeId": 104763,
           "name": "Eye of the Storm",
           "column": 2,
-          "posX": 1620,
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
           "icon": 136032,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 1222988,
-          "maxRank": 1,
           "tier": 4,
+          "maxRank": 1,
+          "posX": 2820,
           "posY": 3930,
           "nodeId": 104762,
           "name": "Earthbound",
           "column": 4,
-          "posX": 2820,
+          "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
           "icon": 136100,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 28999,
-          "maxRank": 2,
           "tier": 5,
+          "maxRank": 2,
+          "posX": 1020,
           "posY": 4530,
           "nodeId": 104761,
           "name": "Elemental Reach",
           "column": 1,
-          "posX": 1020,
+          "description": "Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards.",
           "icon": 136099,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16120,
-          "maxRank": 1,
           "tier": 5,
+          "maxRank": 1,
+          "posX": 1620,
           "posY": 4530,
           "nodeId": 104760,
           "name": "Call of Thunder",
           "column": 2,
-          "posX": 1620,
+          "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
           "icon": 136014,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 408438,
-          "maxRank": 3,
           "tier": 5,
+          "maxRank": 3,
+          "posX": 2220,
           "posY": 4530,
           "nodeId": 104759,
           "name": "Lightning Overload",
           "column": 3,
-          "posX": 2220,
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
           "icon": 136050,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16089,
-          "maxRank": 5,
           "tier": 6,
+          "maxRank": 5,
+          "posX": 2220,
           "posY": 5130,
           "nodeId": 104766,
           "name": "Elemental Fury",
           "column": 3,
-          "posX": 2220,
+          "description": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
           "icon": 135830,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16166,
-          "maxRank": 1,
           "tier": 7,
+          "maxRank": 1,
+          "posX": 1620,
           "posY": 5730,
           "nodeId": 104758,
           "name": "Lightning Mastery",
           "column": 2,
-          "posX": 1620,
+          "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
           "icon": 136111,
           "rank": 0,
           "tab": "Elemental Combat"
         },
         {
           "spellId": 16043,
-          "maxRank": 2,
           "tier": 1,
+          "maxRank": 2,
+          "posX": 5020,
           "posY": 2130,
           "nodeId": 104757,
           "name": "Earth's Grasp",
           "column": 1,
-          "posX": 5020,
+          "description": "Increases the health of your Stoneclaw Totem by 25% and the radius of your Earthbind Totem by 10%.",
           "icon": 136097,
           "rank": 0,
           "tab": "Enhancement"
         },
         {
           "spellId": 16255,
-          "maxRank": 5,
           "tier": 1,
+          "maxRank": 5,
+          "posX": 5620,
           "posY": 2130,
           "nodeId": 104753,
           "name": "Thundering Strikes",
           "column": 2,
-          "posX": 5620,
+          "description": "Improves your chance to get a critical strike with all spells and attacks by 1%.",
           "icon": 132325,
           "rank": 5,
           "tab": "Enhancement"
         },
         {
           "spellId": 17485,
-          "maxRank": 5,
           "tier": 1,
+          "maxRank": 5,
+          "posX": 6220,
           "posY": 2130,
           "nodeId": 104756,
           "name": "Ancestral Knowledge",
           "column": 3,
-          "posX": 6220,
+          "description": "Increases your Intellect by 10%.",
           "icon": 136162,
           "rank": 3,
           "tab": "Enhancement"
         },
         {
           "spellId": 16258,
-          "maxRank": 2,
           "tier": 2,
+          "maxRank": 2,
+          "posX": 5020,
           "posY": 2730,
           "nodeId": 104754,
           "name": "Guardian Totems",
           "column": 1,
-          "posX": 5020,
+          "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
           "icon": 136098,
           "rank": 0,
           "tab": "Enhancement"
         },
         {
           "spellId": 415140,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 5620,
           "posY": 2730,
           "nodeId": 104755,
           "name": "Mental Dexterity",
           "column": 2,
-          "posX": 5620,
+          "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
           "icon": 136055,
           "rank": 3,
           "tab": "Enhancement"
         },
         {
           "spellId": 16261,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 6220,
           "posY": 2730,
           "nodeId": 104751,
           "name": "Improved Lightning Shield",
           "column": 3,
-          "posX": 6220,
+          "description": "Increases the damage done by your Lightning Shield orbs by 5%.",
           "icon": 136051,
           "rank": 0,
           "tab": "Enhancement"
         },
         {
           "spellId": 16266,
-          "maxRank": 3,
           "tier": 3,
+          "maxRank": 3,
+          "posX": 5020,
           "posY": 3330,
           "nodeId": 104750,
           "name": "Elemental Weapons",
           "column": 1,
-          "posX": 5020,
+          "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
           "icon": 135814,
           "rank": 3,
           "tab": "Enhancement"
         },
         {
           "spellId": 1223030,
-          "maxRank": 1,
           "tier": 3,
+          "maxRank": 1,
+          "posX": 6220,
           "posY": 3330,
           "nodeId": 104749,
           "name": "Shamanistic Focus",
           "column": 3,
-          "posX": 6220,
+          "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
           "icon": 136027,
           "rank": 1,
           "tab": "Enhancement"
         },
         {
           "spellId": 16254,
-          "maxRank": 3,
           "tier": 3,
+          "maxRank": 3,
+          "posX": 6820,
           "posY": 3330,
           "nodeId": 104748,
           "name": "Anticipation",
           "column": 4,
-          "posX": 6820,
+          "description": "Increases your chance to dodge by an additional 1%.",
           "icon": 136056,
           "rank": 0,
           "tab": "Enhancement"
         },
         {
           "spellId": 16252,
-          "maxRank": 5,
           "tier": 4,
+          "maxRank": 5,
+          "posX": 5020,
           "posY": 3930,
           "nodeId": 104746,
           "name": "Toughness",
           "column": 1,
-          "posX": 5020,
+          "description": "Increases your Stamina by 2%.",
           "icon": 135892,
           "rank": 0,
           "tab": "Enhancement"
         },
         {
           "spellId": 16256,
-          "maxRank": 5,
           "tier": 4,
+          "maxRank": 5,
+          "posX": 5620,
           "posY": 3930,
           "nodeId": 104747,
           "name": "Flurry",
           "column": 2,
-          "posX": 5620,
+          "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
           "icon": 132152,
           "rank": 5,
           "tab": "Enhancement"
         },
         {
           "spellId": 17364,
-          "maxRank": 1,
           "tier": 4,
+          "maxRank": 1,
+          "posX": 6220,
           "posY": 3930,
           "nodeId": 104743,
           "name": "Stormstrike",
           "column": 3,
-          "posX": 6220,
+          "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
           "icon": 132314,
           "rank": 1,
           "tab": "Enhancement"
         },
         {
           "spellId": 16262,
-          "maxRank": 2,
           "tier": 4,
+          "maxRank": 2,
+          "posX": 6820,
           "posY": 3930,
           "nodeId": 104752,
           "name": "Improved Ghost Wolf",
           "column": 4,
-          "posX": 6820,
+          "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
           "icon": 136095,
           "rank": 2,
           "tab": "Enhancement"
         },
         {
           "spellId": 16268,
-          "maxRank": 1,
           "tier": 5,
+          "maxRank": 1,
+          "posX": 5020,
           "posY": 4530,
           "nodeId": 104745,
           "name": "Spirit Weapons",
           "column": 1,
-          "posX": 5020,
+          "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
           "icon": 132269,
           "rank": 1,
           "tab": "Enhancement"
         },
         {
           "spellId": 30812,
-          "maxRank": 2,
           "tier": 5,
+          "maxRank": 2,
+          "posX": 5620,
           "posY": 4530,
           "nodeId": 104744,
           "name": "Mental Quickness",
           "column": 2,
-          "posX": 5620,
+          "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
           "icon": 136090,
           "rank": 2,
           "tab": "Enhancement"
         },
         {
           "spellId": 1223031,
-          "maxRank": 2,
           "tier": 5,
+          "maxRank": 2,
+          "posX": 6220,
           "posY": 4530,
           "nodeId": 104742,
           "name": "Improved Stormstrike",
           "column": 3,
-          "posX": 6220,
+          "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
           "icon": 237581,
           "rank": 2,
           "tab": "Enhancement"
         },
         {
           "spellId": 408498,
-          "maxRank": 5,
           "tier": 6,
+          "maxRank": 5,
+          "posX": 6220,
           "posY": 5130,
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "posX": 6220,
+          "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
           "rank": 5,
           "tab": "Enhancement"
         },
         {
           "spellId": 425336,
-          "maxRank": 1,
           "tier": 7,
+          "maxRank": 1,
+          "posX": 5620,
           "posY": 5730,
           "nodeId": 104740,
           "name": "Rage of the Farseer",
           "column": 2,
-          "posX": 5620,
+          "description": "Increases your attack speed by 30% for 25 sec.",
           "icon": 136012,
           "rank": 1,
           "tab": "Enhancement"
         },
         {
           "spellId": 16182,
-          "maxRank": 5,
           "tier": 1,
+          "maxRank": 5,
+          "posX": 9680,
           "posY": 2130,
           "nodeId": 104739,
           "name": "Improved Healing Wave",
           "column": 2,
-          "posX": 9680,
+          "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
           "icon": 136052,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16179,
-          "maxRank": 5,
           "tier": 1,
+          "maxRank": 5,
+          "posX": 10280,
           "posY": 2130,
           "nodeId": 104729,
           "name": "Tidal Focus",
           "column": 3,
-          "posX": 10280,
+          "description": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
           "icon": 135859,
           "rank": 5,
           "tab": "Restoration"
         },
         {
           "spellId": 1223033,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 9080,
           "posY": 2730,
           "nodeId": 104734,
           "name": "Mindfulness",
           "column": 1,
-          "posX": 9080,
+          "description": "Allows 5% of your Mana regeneration to continue while casting.",
           "icon": 136090,
           "rank": 3,
           "tab": "Restoration"
         },
         {
           "spellId": 29187,
-          "maxRank": 3,
           "tier": 2,
+          "maxRank": 3,
+          "posX": 9680,
           "posY": 2730,
           "nodeId": 104736,
           "name": "Natural Grace",
           "column": 2,
-          "posX": 9680,
+          "description": "Reduces the threat generated by your spells by 30%.",
           "icon": 136041,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16173,
-          "maxRank": 5,
           "tier": 2,
+          "maxRank": 5,
+          "posX": 10280,
           "posY": 2730,
           "nodeId": 104735,
           "name": "Totemic Focus",
           "column": 3,
-          "posX": 10280,
+          "description": "Reduces the Mana cost of your totems and any spells that summon or move them by 5%.",
           "icon": 136057,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16184,
-          "maxRank": 2,
           "tier": 2,
+          "maxRank": 2,
+          "posX": 10880,
           "posY": 2730,
           "nodeId": 104737,
           "name": "Improved Reincarnation",
           "column": 4,
-          "posX": 10880,
+          "description": "Reduces the cooldown of your Reincarnation spell by 10 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 10%.",
           "icon": 136080,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16176,
-          "maxRank": 3,
           "tier": 3,
+          "maxRank": 3,
+          "posX": 9080,
           "posY": 3330,
           "nodeId": 104731,
           "name": "Ancestral Healing",
           "column": 1,
-          "posX": 9080,
+          "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
           "icon": 136109,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16181,
-          "maxRank": 3,
           "tier": 3,
+          "maxRank": 3,
+          "posX": 9680,
           "posY": 3330,
           "nodeId": 104733,
           "name": "Healing Focus",
           "column": 2,
-          "posX": 9680,
+          "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
           "icon": 136043,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 408510,
-          "maxRank": 1,
           "tier": 3,
+          "maxRank": 1,
+          "posX": 10280,
           "posY": 3330,
           "nodeId": 104732,
           "name": "Water Shield",
           "column": 3,
-          "posX": 10280,
+          "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
           "icon": 132315,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16194,
-          "maxRank": 5,
           "tier": 4,
+          "maxRank": 5,
+          "posX": 9080,
           "posY": 3930,
           "nodeId": 104738,
           "name": "Tidal Mastery",
           "column": 1,
-          "posX": 9080,
+          "description": "Increases the critical effect chance of your healing spells by 1%.",
           "icon": 136107,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16187,
-          "maxRank": 5,
           "tier": 4,
+          "maxRank": 5,
+          "posX": 9680,
           "posY": 3930,
           "nodeId": 104730,
           "name": "Restorative Totems",
           "column": 2,
-          "posX": 9680,
+          "description": "Increases the effect of your Mana Spring Totem by 5% and increases the effect of your Healing Stream Totem by 5%.",
           "icon": 136053,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16190,
-          "maxRank": 1,
           "tier": 4,
+          "maxRank": 1,
+          "posX": 10280,
           "posY": 3930,
           "nodeId": 104728,
           "name": "Mana Tide Totem",
           "column": 3,
-          "posX": 10280,
+          "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
           "icon": 135861,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 29206,
-          "maxRank": 3,
           "tier": 5,
+          "maxRank": 3,
+          "posX": 9680,
           "posY": 4530,
           "nodeId": 104727,
           "name": "Healing Way",
           "column": 2,
-          "posX": 9680,
+          "description": "Increases the amount healed by your Healing Wave spell by 33%.",
           "icon": 136044,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16188,
-          "maxRank": 1,
           "tier": 5,
+          "maxRank": 1,
+          "posX": 10280,
           "posY": 4530,
           "nodeId": 104726,
           "name": "Nature's Swiftness",
           "column": 3,
-          "posX": 10280,
+          "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
           "icon": 136076,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 16178,
-          "maxRank": 5,
           "tier": 6,
+          "maxRank": 5,
+          "posX": 10280,
           "posY": 5130,
           "nodeId": 104725,
           "name": "Purification",
           "column": 3,
-          "posX": 10280,
+          "description": "Increases the effectiveness of your healing spells by 10%.",
           "icon": 135865,
           "rank": 0,
           "tab": "Restoration"
         },
         {
           "spellId": 408521,
-          "maxRank": 1,
           "tier": 7,
+          "maxRank": 1,
+          "posX": 9680,
           "posY": 5730,
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "posX": 9680,
+          "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -862,208 +1338,224 @@
           "nodes": [
             {
               "spellId": 16039,
-              "maxRank": 5,
               "tier": 1,
+              "maxRank": 5,
+              "posX": 1620,
               "posY": 2130,
               "nodeId": 104773,
               "name": "Convection",
               "column": 2,
-              "posX": 1620,
+              "description": "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 2%.",
               "icon": 136116,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16035,
-              "maxRank": 5,
               "tier": 1,
+              "maxRank": 5,
+              "posX": 2220,
               "posY": 2130,
               "nodeId": 104772,
               "name": "Concussion",
               "column": 3,
-              "posX": 2220,
+              "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 30160,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 1020,
               "posY": 2730,
               "nodeId": 104769,
               "name": "Elemental Devastation",
               "column": 1,
-              "posX": 1020,
+              "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
               "icon": 135791,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16040,
-              "maxRank": 5,
               "tier": 2,
+              "maxRank": 5,
+              "posX": 1620,
               "posY": 2730,
               "nodeId": 104767,
               "name": "Reverberation",
               "column": 2,
-              "posX": 1620,
+              "description": "Reduces the cooldown of your Shock spells by 0.2 sec.",
               "icon": 135850,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16578,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 2220,
               "posY": 2730,
               "nodeId": 104771,
               "name": "Elemental Alacrity",
               "column": 3,
-              "posX": 2220,
+              "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.20 sec.",
               "icon": 135990,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16038,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 2820,
               "posY": 2730,
               "nodeId": 104770,
               "name": "Call of Flame",
               "column": 4,
-              "posX": 2820,
+              "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
               "icon": 135817,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16164,
-              "maxRank": 1,
               "tier": 3,
+              "maxRank": 1,
+              "posX": 1020,
               "posY": 3330,
               "nodeId": 104768,
               "name": "Elemental Focus",
               "column": 1,
-              "posX": 1020,
+              "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
               "icon": 136170,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 28996,
-              "maxRank": 3,
               "tier": 3,
+              "maxRank": 3,
+              "posX": 1620,
               "posY": 3330,
               "nodeId": 104765,
               "name": "Elemental Warding",
               "column": 2,
-              "posX": 1620,
+              "description": "Reduces damage taken from Fire, Frost, and Nature effects by 4%.",
               "icon": 136094,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16086,
-              "maxRank": 2,
               "tier": 4,
+              "maxRank": 2,
+              "posX": 1020,
               "posY": 3930,
               "nodeId": 104764,
               "name": "Trial by Fire",
               "column": 1,
-              "posX": 1020,
+              "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 2 sec, and increases the duration of your Magma Totem by 20 sec.",
               "icon": 135824,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 29062,
-              "maxRank": 3,
               "tier": 4,
+              "maxRank": 3,
+              "posX": 1620,
               "posY": 3930,
               "nodeId": 104763,
               "name": "Eye of the Storm",
               "column": 2,
-              "posX": 1620,
+              "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
               "icon": 136032,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 1222988,
-              "maxRank": 1,
               "tier": 4,
+              "maxRank": 1,
+              "posX": 2820,
               "posY": 3930,
               "nodeId": 104762,
               "name": "Earthbound",
               "column": 4,
-              "posX": 2820,
+              "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
               "icon": 136100,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 28999,
-              "maxRank": 2,
               "tier": 5,
+              "maxRank": 2,
+              "posX": 1020,
               "posY": 4530,
               "nodeId": 104761,
               "name": "Elemental Reach",
               "column": 1,
-              "posX": 1020,
+              "description": "Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards.",
               "icon": 136099,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16120,
-              "maxRank": 1,
               "tier": 5,
+              "maxRank": 1,
+              "posX": 1620,
               "posY": 4530,
               "nodeId": 104760,
               "name": "Call of Thunder",
               "column": 2,
-              "posX": 1620,
+              "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
               "icon": 136014,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 408438,
-              "maxRank": 3,
               "tier": 5,
+              "maxRank": 3,
+              "posX": 2220,
               "posY": 4530,
               "nodeId": 104759,
               "name": "Lightning Overload",
               "column": 3,
-              "posX": 2220,
+              "description": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
               "icon": 136050,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16089,
-              "maxRank": 5,
               "tier": 6,
+              "maxRank": 5,
+              "posX": 2220,
               "posY": 5130,
               "nodeId": 104766,
               "name": "Elemental Fury",
               "column": 3,
-              "posX": 2220,
+              "description": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
               "icon": 135830,
               "rank": 0,
               "tab": "Elemental Combat"
             },
             {
               "spellId": 16166,
-              "maxRank": 1,
               "tier": 7,
+              "maxRank": 1,
+              "posX": 1620,
               "posY": 5730,
               "nodeId": 104758,
               "name": "Lightning Mastery",
               "column": 2,
-              "posX": 1620,
+              "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
               "icon": 136111,
               "rank": 0,
               "tab": "Elemental Combat"
@@ -1078,234 +1570,252 @@
           "nodes": [
             {
               "spellId": 16043,
-              "maxRank": 2,
               "tier": 1,
+              "maxRank": 2,
+              "posX": 5020,
               "posY": 2130,
               "nodeId": 104757,
               "name": "Earth's Grasp",
               "column": 1,
-              "posX": 5020,
+              "description": "Increases the health of your Stoneclaw Totem by 25% and the radius of your Earthbind Totem by 10%.",
               "icon": 136097,
               "rank": 0,
               "tab": "Enhancement"
             },
             {
               "spellId": 16255,
-              "maxRank": 5,
               "tier": 1,
+              "maxRank": 5,
+              "posX": 5620,
               "posY": 2130,
               "nodeId": 104753,
               "name": "Thundering Strikes",
               "column": 2,
-              "posX": 5620,
+              "description": "Improves your chance to get a critical strike with all spells and attacks by 1%.",
               "icon": 132325,
               "rank": 5,
               "tab": "Enhancement"
             },
             {
               "spellId": 17485,
-              "maxRank": 5,
               "tier": 1,
+              "maxRank": 5,
+              "posX": 6220,
               "posY": 2130,
               "nodeId": 104756,
               "name": "Ancestral Knowledge",
               "column": 3,
-              "posX": 6220,
+              "description": "Increases your Intellect by 10%.",
               "icon": 136162,
               "rank": 3,
               "tab": "Enhancement"
             },
             {
               "spellId": 16258,
-              "maxRank": 2,
               "tier": 2,
+              "maxRank": 2,
+              "posX": 5020,
               "posY": 2730,
               "nodeId": 104754,
               "name": "Guardian Totems",
               "column": 1,
-              "posX": 5020,
+              "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
               "icon": 136098,
               "rank": 0,
               "tab": "Enhancement"
             },
             {
               "spellId": 415140,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 5620,
               "posY": 2730,
               "nodeId": 104755,
               "name": "Mental Dexterity",
               "column": 2,
-              "posX": 5620,
+              "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
               "icon": 136055,
               "rank": 3,
               "tab": "Enhancement"
             },
             {
               "spellId": 16261,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 6220,
               "posY": 2730,
               "nodeId": 104751,
               "name": "Improved Lightning Shield",
               "column": 3,
-              "posX": 6220,
+              "description": "Increases the damage done by your Lightning Shield orbs by 5%.",
               "icon": 136051,
               "rank": 0,
               "tab": "Enhancement"
             },
             {
               "spellId": 16266,
-              "maxRank": 3,
               "tier": 3,
+              "maxRank": 3,
+              "posX": 5020,
               "posY": 3330,
               "nodeId": 104750,
               "name": "Elemental Weapons",
               "column": 1,
-              "posX": 5020,
+              "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
               "icon": 135814,
               "rank": 3,
               "tab": "Enhancement"
             },
             {
               "spellId": 1223030,
-              "maxRank": 1,
               "tier": 3,
+              "maxRank": 1,
+              "posX": 6220,
               "posY": 3330,
               "nodeId": 104749,
               "name": "Shamanistic Focus",
               "column": 3,
-              "posX": 6220,
+              "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
               "icon": 136027,
               "rank": 1,
               "tab": "Enhancement"
             },
             {
               "spellId": 16254,
-              "maxRank": 3,
               "tier": 3,
+              "maxRank": 3,
+              "posX": 6820,
               "posY": 3330,
               "nodeId": 104748,
               "name": "Anticipation",
               "column": 4,
-              "posX": 6820,
+              "description": "Increases your chance to dodge by an additional 1%.",
               "icon": 136056,
               "rank": 0,
               "tab": "Enhancement"
             },
             {
               "spellId": 16252,
-              "maxRank": 5,
               "tier": 4,
+              "maxRank": 5,
+              "posX": 5020,
               "posY": 3930,
               "nodeId": 104746,
               "name": "Toughness",
               "column": 1,
-              "posX": 5020,
+              "description": "Increases your Stamina by 2%.",
               "icon": 135892,
               "rank": 0,
               "tab": "Enhancement"
             },
             {
               "spellId": 16256,
-              "maxRank": 5,
               "tier": 4,
+              "maxRank": 5,
+              "posX": 5620,
               "posY": 3930,
               "nodeId": 104747,
               "name": "Flurry",
               "column": 2,
-              "posX": 5620,
+              "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
               "icon": 132152,
               "rank": 5,
               "tab": "Enhancement"
             },
             {
               "spellId": 17364,
-              "maxRank": 1,
               "tier": 4,
+              "maxRank": 1,
+              "posX": 6220,
               "posY": 3930,
               "nodeId": 104743,
               "name": "Stormstrike",
               "column": 3,
-              "posX": 6220,
+              "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
               "icon": 132314,
               "rank": 1,
               "tab": "Enhancement"
             },
             {
               "spellId": 16262,
-              "maxRank": 2,
               "tier": 4,
+              "maxRank": 2,
+              "posX": 6820,
               "posY": 3930,
               "nodeId": 104752,
               "name": "Improved Ghost Wolf",
               "column": 4,
-              "posX": 6820,
+              "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
               "icon": 136095,
               "rank": 2,
               "tab": "Enhancement"
             },
             {
               "spellId": 16268,
-              "maxRank": 1,
               "tier": 5,
+              "maxRank": 1,
+              "posX": 5020,
               "posY": 4530,
               "nodeId": 104745,
               "name": "Spirit Weapons",
               "column": 1,
-              "posX": 5020,
+              "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
               "icon": 132269,
               "rank": 1,
               "tab": "Enhancement"
             },
             {
               "spellId": 30812,
-              "maxRank": 2,
               "tier": 5,
+              "maxRank": 2,
+              "posX": 5620,
               "posY": 4530,
               "nodeId": 104744,
               "name": "Mental Quickness",
               "column": 2,
-              "posX": 5620,
+              "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
               "icon": 136090,
               "rank": 2,
               "tab": "Enhancement"
             },
             {
               "spellId": 1223031,
-              "maxRank": 2,
               "tier": 5,
+              "maxRank": 2,
+              "posX": 6220,
               "posY": 4530,
               "nodeId": 104742,
               "name": "Improved Stormstrike",
               "column": 3,
-              "posX": 6220,
+              "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
               "icon": 237581,
               "rank": 2,
               "tab": "Enhancement"
             },
             {
               "spellId": 408498,
-              "maxRank": 5,
               "tier": 6,
+              "maxRank": 5,
+              "posX": 6220,
               "posY": 5130,
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "posX": 6220,
+              "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
               "rank": 5,
               "tab": "Enhancement"
             },
             {
               "spellId": 425336,
-              "maxRank": 1,
               "tier": 7,
+              "maxRank": 1,
+              "posX": 5620,
               "posY": 5730,
               "nodeId": 104740,
               "name": "Rage of the Farseer",
               "column": 2,
-              "posX": 5620,
+              "description": "Increases your attack speed by 30% for 25 sec.",
               "icon": 136012,
               "rank": 1,
               "tab": "Enhancement"
@@ -1320,208 +1830,224 @@
           "nodes": [
             {
               "spellId": 16182,
-              "maxRank": 5,
               "tier": 1,
+              "maxRank": 5,
+              "posX": 9680,
               "posY": 2130,
               "nodeId": 104739,
               "name": "Improved Healing Wave",
               "column": 2,
-              "posX": 9680,
+              "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
               "icon": 136052,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16179,
-              "maxRank": 5,
               "tier": 1,
+              "maxRank": 5,
+              "posX": 10280,
               "posY": 2130,
               "nodeId": 104729,
               "name": "Tidal Focus",
               "column": 3,
-              "posX": 10280,
+              "description": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
               "icon": 135859,
               "rank": 5,
               "tab": "Restoration"
             },
             {
               "spellId": 1223033,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 9080,
               "posY": 2730,
               "nodeId": 104734,
               "name": "Mindfulness",
               "column": 1,
-              "posX": 9080,
+              "description": "Allows 5% of your Mana regeneration to continue while casting.",
               "icon": 136090,
               "rank": 3,
               "tab": "Restoration"
             },
             {
               "spellId": 29187,
-              "maxRank": 3,
               "tier": 2,
+              "maxRank": 3,
+              "posX": 9680,
               "posY": 2730,
               "nodeId": 104736,
               "name": "Natural Grace",
               "column": 2,
-              "posX": 9680,
+              "description": "Reduces the threat generated by your spells by 30%.",
               "icon": 136041,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16173,
-              "maxRank": 5,
               "tier": 2,
+              "maxRank": 5,
+              "posX": 10280,
               "posY": 2730,
               "nodeId": 104735,
               "name": "Totemic Focus",
               "column": 3,
-              "posX": 10280,
+              "description": "Reduces the Mana cost of your totems and any spells that summon or move them by 5%.",
               "icon": 136057,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16184,
-              "maxRank": 2,
               "tier": 2,
+              "maxRank": 2,
+              "posX": 10880,
               "posY": 2730,
               "nodeId": 104737,
               "name": "Improved Reincarnation",
               "column": 4,
-              "posX": 10880,
+              "description": "Reduces the cooldown of your Reincarnation spell by 10 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 10%.",
               "icon": 136080,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16176,
-              "maxRank": 3,
               "tier": 3,
+              "maxRank": 3,
+              "posX": 9080,
               "posY": 3330,
               "nodeId": 104731,
               "name": "Ancestral Healing",
               "column": 1,
-              "posX": 9080,
+              "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
               "icon": 136109,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16181,
-              "maxRank": 3,
               "tier": 3,
+              "maxRank": 3,
+              "posX": 9680,
               "posY": 3330,
               "nodeId": 104733,
               "name": "Healing Focus",
               "column": 2,
-              "posX": 9680,
+              "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
               "icon": 136043,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 408510,
-              "maxRank": 1,
               "tier": 3,
+              "maxRank": 1,
+              "posX": 10280,
               "posY": 3330,
               "nodeId": 104732,
               "name": "Water Shield",
               "column": 3,
-              "posX": 10280,
+              "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
               "icon": 132315,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16194,
-              "maxRank": 5,
               "tier": 4,
+              "maxRank": 5,
+              "posX": 9080,
               "posY": 3930,
               "nodeId": 104738,
               "name": "Tidal Mastery",
               "column": 1,
-              "posX": 9080,
+              "description": "Increases the critical effect chance of your healing spells by 1%.",
               "icon": 136107,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16187,
-              "maxRank": 5,
               "tier": 4,
+              "maxRank": 5,
+              "posX": 9680,
               "posY": 3930,
               "nodeId": 104730,
               "name": "Restorative Totems",
               "column": 2,
-              "posX": 9680,
+              "description": "Increases the effect of your Mana Spring Totem by 5% and increases the effect of your Healing Stream Totem by 5%.",
               "icon": 136053,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16190,
-              "maxRank": 1,
               "tier": 4,
+              "maxRank": 1,
+              "posX": 10280,
               "posY": 3930,
               "nodeId": 104728,
               "name": "Mana Tide Totem",
               "column": 3,
-              "posX": 10280,
+              "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
               "icon": 135861,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 29206,
-              "maxRank": 3,
               "tier": 5,
+              "maxRank": 3,
+              "posX": 9680,
               "posY": 4530,
               "nodeId": 104727,
               "name": "Healing Way",
               "column": 2,
-              "posX": 9680,
+              "description": "Increases the amount healed by your Healing Wave spell by 33%.",
               "icon": 136044,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16188,
-              "maxRank": 1,
               "tier": 5,
+              "maxRank": 1,
+              "posX": 10280,
               "posY": 4530,
               "nodeId": 104726,
               "name": "Nature's Swiftness",
               "column": 3,
-              "posX": 10280,
+              "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
               "icon": 136076,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 16178,
-              "maxRank": 5,
               "tier": 6,
+              "maxRank": 5,
+              "posX": 10280,
               "posY": 5130,
               "nodeId": 104725,
               "name": "Purification",
               "column": 3,
-              "posX": 10280,
+              "description": "Increases the effectiveness of your healing spells by 10%.",
               "icon": 135865,
               "rank": 0,
               "tab": "Restoration"
             },
             {
               "spellId": 408521,
-              "maxRank": 1,
               "tier": 7,
+              "maxRank": 1,
+              "posX": 9680,
               "posY": 5730,
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "posX": 9680,
+              "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -3550,6 +4076,21 @@
             "titleSource": "client"
           },
           {
+            "id": 91734,
+            "title": "Remote Contact",
+            "titleSource": "previous"
+          },
+          {
+            "id": 91735,
+            "title": "Remote Contact",
+            "titleSource": "client"
+          },
+          {
+            "id": 91737,
+            "title": "Remote Contact",
+            "titleSource": "client"
+          },
+          {
             "id": 91920,
             "title": "Wild Eyes",
             "titleSource": "client"
@@ -5387,26 +5928,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Orgrimmar",
-            "id": 81,
-            "title": "Ripple Delivery",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Alcaz Prison",
             "id": 96332,
             "title": "A Little Payback",
@@ -5482,9 +6003,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Azshara",
-            "id": 91734,
-            "title": "Remote Contact",
-            "level": 52,
+            "id": 92346,
+            "title": "Beneath Nordrassil",
+            "level": 55,
             "isFailed": false,
             "isDaily": false,
             "complete": true,
@@ -5666,6 +6187,26 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 81,
+            "title": "Ripple Delivery",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the barrel to Dran Droffers in Orgrimmar.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Stranglethorn Vale",
             "id": 630,
             "title": "Message in a Bottle",
@@ -5804,26 +6345,6 @@
                 "type": "monster",
                 "numRequired": 10,
                 "text": "0/10 Wastewander Shadow Mage slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 2875,
-            "title": "WANTED: Andre Firebeard",
-            "level": 45,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Firebeard's Head",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6249,21 +6770,22 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 38,
+        "activeExpected": 37,
         "talents": "ok",
         "equippedCount": 17,
-        "completedNamed": 766,
+        "completedNamed": 769,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796065432,
-        "completedCapturedAt": 1796065432,
+        "activeCapturedAt": 1796066302,
+        "completedCapturedAt": 1796066302,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796065432,
+        "gearCapturedAt": 1796066302,
         "gear": "ok",
         "completedQuests": "ok",
         "activeQuests": "ok",
-        "talentsCapturedAt": 1796065432
+        "talentsCapturedAt": 1796066302
       },
       "client": {
+        "addonVersion": "1.0.5",
         "clientBuild": "71139",
         "interfaceVersion": 16001,
         "locale": "enUS",
