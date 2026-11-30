@@ -1,5 +1,5 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
-local ADDON_VERSION = "1.0.4"
+local ADDON_VERSION = "1.0.5"
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
 local lastDiagnostic = "No capture attempted"
@@ -36,9 +36,13 @@ local function character()
     if not (name and realm and level and level>0) then error("Identity unavailable: name="..tostring(name~=nil)..", realm="..tostring(realm~=nil)..", level="..tostring(level~=nil)) end
     local race,raceToken=safe(UnitRace,"player")
     local class,classToken=safe(UnitClass,"player")
+    local xp,xpMax=num(safe(UnitXP,"player")),num(safe(UnitXPMax,"player"))
+    local restedXP=num(safe(GetXPExhaustion))
+    if not xp or xp<0 or not xpMax or xpMax<=0 or xp>xpMax then xp,xpMax,restedXP=nil,nil,nil end
+    if restedXP and restedXP<0 then restedXP=nil end
     return {name=name,realm=realm,level=level,race=str(race),raceToken=str(raceToken),
         class=str(class),classToken=str(classToken),faction=str(safe(UnitFactionGroup,"player")),
-        sex=num(safe(UnitSex,"player"))}
+        sex=num(safe(UnitSex,"player")),xp=xp,xpMax=xpMax,restedXP=restedXP}
 end
 
 -- Capture the actual equipped item tooltip, including enchantments and random bonuses.
@@ -514,7 +518,7 @@ end
 for _,event in ipairs({
     "PLAYER_LOGIN","PLAYER_ENTERING_WORLD","PLAYER_LOGOUT","PLAYER_EQUIPMENT_CHANGED","GET_ITEM_INFO_RECEIVED",
     "PLAYER_TALENT_UPDATE","TRAIT_CONFIG_UPDATED","ACTIVE_TALENT_GROUP_CHANGED","CHARACTER_POINTS_CHANGED",
-    "SPELLS_CHANGED","PLAYER_LEVEL_UP","QUEST_LOG_UPDATE","QUEST_ACCEPTED","QUEST_REMOVED","QUEST_TURNED_IN",
+    "SPELLS_CHANGED","PLAYER_LEVEL_UP","PLAYER_XP_UPDATE","UPDATE_EXHAUSTION","QUEST_LOG_UPDATE","QUEST_ACCEPTED","QUEST_REMOVED","QUEST_TURNED_IN",
     "QUEST_QUERY_COMPLETE","QUEST_DATA_LOAD_RESULT","PLAYER_REGEN_ENABLED"
 }) do pcall(frame.RegisterEvent,frame,event) end
 frame:SetScript("OnEvent",function(_,event,...)
@@ -545,6 +549,8 @@ SlashCmdList.SERENITYCHARACTERJOURNAL=function(msg)
             local gearDetails,talentDetails=0,0
             for _,g in ipairs(s.gear) do if tbl(g.tooltip) and #g.tooltip>0 then gearDetails=gearDetails+1 end end
             for _,tree in ipairs(s.talents) do for _,t in ipairs(tree.nodes or {}) do if str(t.description) then talentDetails=talentDetails+1 end end end
+            local c=s.character
+            if c.xp and c.xpMax then print("XP: "..c.xp.."/"..c.xpMax.."; rested: "..tostring(c.restedXP or "unavailable")) end
             print("Tooltip data: "..gearDetails.." gear items, "..talentDetails.." talent descriptions.")
             print("Coverage: gear "..s.coverage.gear.."; talents "..s.coverage.talents..
                 "; completed quests "..s.coverage.completedQuests.."; active quests "..s.coverage.activeQuests)

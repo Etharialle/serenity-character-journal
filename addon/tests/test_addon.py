@@ -24,6 +24,9 @@ function GetServerTime() return now end
 function UnitName() return "Testshaman" end
 function GetRealmName() return "Forever Mock" end
 function UnitLevel() return 45 end
+function UnitXP() return 12500 end
+function UnitXPMax() return 50000 end
+function GetXPExhaustion() return 2200 end
 function UnitRace() return "Troll","Troll" end
 function UnitClass() return "Shaman","SHAMAN" end
 function UnitFactionGroup() return "Horde" end
@@ -99,6 +102,8 @@ def run():
     lua.execute('''
         local s=SerenityCharacterJournalDB
         assert(s.schemaVersion==1 and s.character.name=="Testshaman" and s.character.classToken=="SHAMAN")
+        assert(s.character.xp==12500 and s.character.xpMax==50000 and s.character.restedXP==2200)
+        assert(s.addonVersion=="1.0.5")
         assert(s.interfaceVersion==16001 and s.clientBuild=="70959" and s.exportedAt==10000)
         assert(#s.gear==2 and s.gear[1].itemId==9470 and s.gear[1].itemLevel==49)
         assert(s.gear[1].tooltip[3].left=="+12 Intellect" and s.gear[1].tooltip[2].right=="Cloth")

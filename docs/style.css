@@ -128,3 +128,12 @@ tbody tr:hover{background:var(--surface2)}
 .item-icon[data-quality="2"]{border-color:#69c445}.item-icon[data-quality="3"]{border-color:#4c99df}.item-icon[data-quality="4"]{border-color:#b47beb}.item-icon[data-quality="5"]{border-color:#ec9b47}
 .item-icon img,.talent-icon img{display:block;width:100%;height:100%;object-fit:cover}
 .talent-position.spent .talent-icon{box-shadow:0 0 0 1px #a88646}
+
+/* Character experience and the remaining rested-XP segment. */
+.xp-panel{grid-column:1/-1;min-width:0;z-index:1;border-top:1px solid var(--stroke);padding-top:15px}
+.xp-heading,.xp-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.xp-heading{margin-bottom:7px;font-size:12px;color:var(--muted)}.xp-heading strong{font-variant-numeric:tabular-nums;color:var(--text);font-size:12px}
+.xp-track{height:15px;position:relative;overflow:hidden;background:#111819;border:1px solid #62503c;border-radius:3px}
+.xp-rested,.xp-fill{position:absolute;left:0;top:0;bottom:0;width:0;display:block}.xp-rested{background:#557fa5}.xp-fill{background:#9874bc;border-right:1px solid #c4a9df}
+.xp-track.unknown{border-color:var(--stroke);background:#131a1b}.xp-footer{margin-top:7px;color:var(--muted);font-size:11px}.xp-footer #xp-rested-label{color:#92b9dc}
+@media(max-width:760px){.xp-track{height:16px}.xp-heading strong{font-size:11px}}

@@ -289,6 +289,25 @@ function roster() {
     btn.append(mark,name);btn.addEventListener("click",()=>select(c));return btn;
   }));
 }
+function renderXP(c){
+  const xp=num(c.xp),max=num(c.xpMax),rested=num(c.restedXP),level=num(c.level);
+  const track=byId("xp-track"),fill=byId("xp-fill"),rest=byId("xp-rested");
+  const available=xp!==null&&max!==null&&max>0&&xp>=0&&xp<=max;
+  byId("xp-label").textContent=level!==null?"Level "+level+" experience":"Experience";
+  if(!available){
+    byId("xp-values").textContent="Awaiting XP export";byId("xp-percent").textContent="XP not captured yet";
+    byId("xp-rested-label").textContent="";fill.style.width="0%";rest.style.width="0%";
+    track.removeAttribute("aria-valuenow");track.setAttribute("aria-valuetext","Experience unavailable");track.classList.add("unknown");
+    return;
+  }
+  const percent=xp/max*100,restPercent=rested!==null&&rested>=0?Math.min(100,(xp+rested)/max*100):percent;
+  track.classList.remove("unknown");track.setAttribute("aria-valuenow",String(percent));
+  track.setAttribute("aria-valuetext",count(xp)+" of "+count(max)+" XP ("+percent.toFixed(1)+"%)");
+  byId("xp-values").textContent=count(xp)+" / "+count(max)+" XP";
+  byId("xp-percent").textContent=percent.toFixed(1)+"% • "+count(max-xp)+" XP to level "+(level!==null?level+1:"up");
+  byId("xp-rested-label").textContent=rested!==null&&rested>=0?"Rested bonus: "+count(rested)+" XP":"";
+  fill.style.width=percent+"%";rest.style.width=restPercent+"%";
+}
 function select(c) {
   hideTip();current=c;roster();byId("empty").hidden=true;byId("record").hidden=false;byId("journal-nav").hidden=false;
   byId("character-name").textContent=value(c.name,"Unknown character");
@@ -298,7 +317,7 @@ function select(c) {
   const gear=normalizedGear(c).filter(equipped),tl=talents(c),cq=completedQuests(c),aq=activeQuests(c);
   byId("stats").replaceChildren(metric(coverage(c,"gear")==="stale"?"Equipment (older)":"Equipped items",gear.length||(!array(c.gear).length?null:0)),metric(coverage(c,"talents")==="stale"?"Talent points (older)":"Talent points",tl.length?spentPoints(c):null),metric(coverage(c,"activeQuests")==="stale"?"Active quests (older)":"Active quests",c.quests?.activeAvailable===false||coverage(c,"activeQuests")==="unavailable"?null:aq.length),metric(coverage(c,"completedQuests")==="stale"?"Completions (older)":c.quests?.completedAvailable===false||coverage(c,"completedQuests")==="partial"?"Locally captured quests":"Completed captured",cq.length||((c.quests?.completedAvailable===false||c.quests?.completed===undefined)?null:0)));
   byId("snapshot-time").textContent="Snapshot: "+timestamp(c.updatedAt??c.exportedAt??c.timestamp);
-  renderGear(c);renderTalents(c);renderActive(c);renderCompleted(c);
+  renderXP(c);renderGear(c);renderTalents(c);renderActive(c);renderCompleted(c);
   // Keep selection bookmarkable across refreshes without leaking data in a query string.
   try { localStorage.setItem("serenity.character",key(c)); } catch(_) {}
 }

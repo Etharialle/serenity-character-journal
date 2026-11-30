@@ -20,6 +20,8 @@ with tempfile.TemporaryDirectory() as temp:
     result=collect(base)
     char=result["characters"][0]
     assert char["name"]=="Testshaman" and char["className"]=="Shaman"
+    assert (char["xp"],char["xpMax"],char["restedXP"])==(12500,50000,2200)
+    assert char["client"]["addonVersion"]=="1.0.5"
     assert len(char["gear"])==2 and len(char["talents"])==3
     assert char["gear"][0]["tooltip"][2]["left"]=="+12 Intellect"
     assert any(t.get("description")=="Description for 601" for t in char["talents"])

@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="A World of Warcraft Forever character journal of equipment, talents, and quest progression.">
   <title>Serenity • Character Journal</title>
-  <link rel="stylesheet" href="./style.css?v=1.0.4">
-  <script src="./app.js?v=1.0.4" defer></script>
+  <link rel="stylesheet" href="./style.css?v=1.0.5">
+  <script src="./app.js?v=1.0.5" defer></script>
 </head>
 <body>
   <a href="#main" class="skip">Skip to journal</a>
@@ -41,6 +41,13 @@
           <div><p id="character-realm" class="eyebrow"></p><h1 id="character-name"></h1><div id="character-details" class="details"></div></div>
         </div>
         <div class="hero-metrics" id="stats"></div>
+        <div class="xp-panel" id="xp-panel">
+          <div class="xp-heading"><span id="xp-label">Experience</span><strong id="xp-values">Awaiting XP export</strong></div>
+          <div class="xp-track" id="xp-track" role="progressbar" aria-label="Experience toward next level" aria-valuemin="0" aria-valuemax="100">
+            <span class="xp-rested" id="xp-rested"></span><span class="xp-fill" id="xp-fill"></span>
+          </div>
+          <div class="xp-footer"><span id="xp-percent">No XP recorded</span><span id="xp-rested-label"></span></div>
+        </div>
       </section>
       <div class="snapshot"><span class="dot"></span><span id="snapshot-time"></span><span class="divider"></span><span>Last saved snapshot, not live game state</span></div>
       <section class="section" id="equipment" aria-labelledby="gear-heading">

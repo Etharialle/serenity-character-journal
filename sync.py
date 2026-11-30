@@ -66,9 +66,14 @@ def obj(x): return x if isinstance(x,dict) else {}
 def pick(x,keys): return {k:v for k,v in obj(x).items() if k in keys and isinstance(v,(str,int,float,bool)) and v is not None}
 def sanitize(raw):
     if raw.get("schemaVersion")!=1: raise ValueError("Unsupported snapshot schema")
-    c=pick(raw.get("character"),"name realm race raceToken class classToken faction level sex".split())
+    c=pick(raw.get("character"),"name realm race raceToken class classToken faction level sex xp xpMax restedXP".split())
     if not c.get("name") or not c.get("realm"): raise ValueError("Missing character identity")
     c["className"]=c.pop("class","Unknown")
+    def valid_xp(n): return type(n) in (int,float) and n>=0 and n==int(n) and n<=2**53-1
+    xp,maximum=c.get("xp"),c.get("xpMax")
+    if not (valid_xp(xp) and valid_xp(maximum) and maximum>0 and xp<=maximum):
+        for field in ("xp","xpMax","restedXP"): c.pop(field,None)
+    elif not valid_xp(c.get("restedXP")): c.pop("restedXP",None)
     stamp=raw.get("exportedAt")
     if not isinstance(stamp,(int,float)) or stamp<=0: raise ValueError("Missing export time")
     c["updatedAt"]=dt.datetime.fromtimestamp(stamp,dt.timezone.utc).isoformat()
