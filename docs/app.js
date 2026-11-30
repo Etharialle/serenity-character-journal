@@ -19,6 +19,7 @@ const slots = [
 ];
 const shortSlot = {Head:"HD",Neck:"NK",Shoulders:"SH",Back:"BK",Chest:"CH",Shirt:"ST",Tabard:"TB",Wrists:"WR",Hands:"HN",Waist:"WT",Legs:"LG",Feet:"FT","Finger 1":"F1","Finger 2":"F2","Trinket 1":"T1","Trinket 2":"T2","Main hand":"MH","Off hand":"OH","Ranged / Relic":"RG"};
 let data = [], current = null, completed = [], filtered = [], page = 0;
+let iconIndex = Object.create(null);
 const PAGE_SIZE = 35;
 function key(c) { return value(c.name,"Unknown") + "@" + value(c.realm,""); }
 function qualityColor(n) {return num(n) === null ? "" : String(n);}
@@ -26,16 +27,31 @@ function coverage(c,k){return c.coverage?.[k]||"unreported"}
 function coverageNote(c,k){const v=coverage(c,k),field={gear:"gearCapturedAt",talents:"talentsCapturedAt",completedQuests:"completedCapturedAt",activeQuests:"activeCapturedAt"}[k];const when=field&&c.coverage?.[field];return v==="stale"?" (older snapshot"+(when?" · "+timestamp(when):"")+")":v==="partial"?" (partial)":v==="unavailable"?" (unavailable)":"";}
 function spentPoints(c){const trees=array(c.talentTrees);return trees.length&&trees.every(t=>num(t.points)!==null)?trees.reduce((n,t)=>n+num(t.points),0):talents(c).reduce((n,t)=>n+(num(t.rank)||0),0);}
 function icon(parent, fallback, raw) {
-  // Numeric IDs and game client texture paths cannot be resolved by a static page.
-  // Only allow same-origin assets; all text is rendered with textContent.
-  parent.textContent = fallback;
-  if (typeof raw !== "string" || !/^(?:\.\/assets\/|assets\/)/i.test(raw)) return;
-  let src;
-  try { src = new URL(raw, location.href); } catch (_) { return; }
-  if (src.origin !== location.origin || !src.pathname.startsWith(new URL("./assets/",location.href).pathname)) return;
-  const img = element("img"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
-  img.addEventListener("error",()=>{parent.replaceChildren(document.createTextNode(fallback));},{once:true});
-  img.src=src.href; parent.replaceChildren(img);
+  // Resolve game FileDataIDs to icon filenames. Never load arbitrary external URLs from exports.
+  parent.textContent=fallback;
+  const key=value(raw);
+  const local=/^(?:\.\/assets\/|assets\/)/i.test(key)?key:null;
+  let candidates=[];
+  if(local){
+    try{
+      const src=new URL(local,location.href);
+      if(src.origin===location.origin&&src.pathname.startsWith(new URL("./assets/",location.href).pathname))candidates.push(src.href);
+    }catch(_){}
+  }else{
+    const mapped=/^\d+$/.test(key)?iconIndex[key]:key.match(/^interface[\\/]icons[\\/]([a-z0-9_-]+)(?:\.blp)?$/i)?.[1];
+    if(typeof mapped==="string"&&/^[a-z0-9_-]+$/i.test(mapped)){
+      const filename=mapped.toLowerCase()+".jpg";
+      candidates=["https://render.worldofwarcraft.com/us/icons/56/"+filename,"https://wow.zamimg.com/images/wow/icons/large/"+filename];
+    }
+  }
+  if(!candidates.length)return;
+  const img=element("img");img.alt="";img.loading="lazy";img.decoding="async";img.referrerPolicy="no-referrer";
+  let index=0;
+  img.addEventListener("error",()=>{
+    if(++index<candidates.length)img.src=candidates[index];
+    else parent.replaceChildren(document.createTextNode(fallback));
+  });
+  img.src=candidates[0];parent.replaceChildren(img);
 }
 function reference(kind,id,label,cls) {
   const n=num(id); if(n===null || n<=0 || !Number.isInteger(n))return element("span",cls,label);
@@ -120,6 +136,7 @@ function renderGear(c) {
     const row=element("article","gear-row");
     const slot=value(g.slot, "Slot "+value(g.slotId,"?"));
     const square=element("div","item-icon"); icon(square,shortSlot[slot]||slot.slice(0,2).toUpperCase(),g.icon);
+    square.dataset.quality=qualityColor(g.quality);
     const label=element("div");
     const itemName=value(g.name, g.itemId ? "Item #"+g.itemId : (g.link?.match(/\[([^\]]+)\]/)?.[1] || (g.link ? "Equipped item" : "Empty")));
     const name=reference("item",g.itemId,itemName,"item-name");name.dataset.quality=qualityColor(g.quality);
@@ -288,6 +305,12 @@ function select(c) {
 async function load() {
   const status=byId("status");status.className="status";status.textContent="Checking for the latest saved snapshot…";byId("refresh").disabled=true;byId("retry").disabled=true;
   try {
+    if(!Object.keys(iconIndex).length){
+      try{
+        const icons=await fetch("./data/icon-index.json");
+        if(icons.ok){const index=await icons.json();if(index&&typeof index==="object"&&!Array.isArray(index))iconIndex=index;}
+      }catch(_){/* optional; the journal still works with letter placeholders */}
+    }
     let res=await fetch("./data/characters.json",{cache:"no-store"});
     if(res.status===404) res=await fetch("./data/characters.example.json",{cache:"no-store"});
     if(!res.ok)throw new Error("HTTP "+res.status);

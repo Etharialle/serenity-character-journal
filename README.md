@@ -17,3 +17,9 @@ The local data is ignored by Git until explicitly published. A public GitHub Pag
 Completed quest IDs come from the client API and include all IDs it returns, rather than only journal dungeon quests. Completed names are best effort dependent on available game metadata; unknown names retain their quest IDs. Active quests include objectives and completion state. Gear item details or talent data may be unavailable until client data has loaded; the coverage flags document missing API data. Quest completion history may exclude repeatable quests or historical progress not returned by the server. Exported snapshots are per character, retained across logouts and aggregated across the selected Forever installation. Each character needs to log in with the addon at least once. No game memory reading, automation of gameplay, or network access from the addon itself.
 
 Run tests with `python -m unittest discover -s tests -v`.
+
+### Equipment and talent icons
+
+The static dashboard resolves the exported numeric game texture IDs using `docs/data/icon-index.json`, a compact filename lookup derived from the public [wowdev/wow-listfile interface index](https://github.com/wowdev/wow-listfile/blob/master/parts/interface.csv). Image pixels are not copied or hosted in this repository. The browser displays Blizzard's publicly hosted icon render when available, with a Wowhead CDN fallback and a letter placeholder if neither image is available. Only these two fixed image hosts and validated local asset paths are allowed; the image requests have no referrer. All game artwork belongs to its respective owners.
+
+To update the index, download the interface CSV from the source above and run `python build_icon_index.py path/to/interface.csv`. Existing numeric IDs, valid client icon paths, and missing icon IDs are supported.
