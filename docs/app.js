@@ -20,6 +20,7 @@ const slots = [
 const shortSlot = {Head:"HD",Neck:"NK",Shoulders:"SH",Back:"BK",Chest:"CH",Shirt:"ST",Tabard:"TB",Wrists:"WR",Hands:"HN",Waist:"WT",Legs:"LG",Feet:"FT","Finger 1":"F1","Finger 2":"F2","Trinket 1":"T1","Trinket 2":"T2","Main hand":"MH","Off hand":"OH","Ranged / Relic":"RG"};
 let data = [], current = null, completed = [], filtered = [], page = 0;
 let iconIndex = Object.create(null);
+let attunementCatalog=null;
 const PAGE_SIZE = 35;
 function key(c) { return value(c.name,"Unknown") + "@" + value(c.realm,""); }
 function qualityColor(n) {return num(n) === null ? "" : String(n);}
@@ -289,6 +290,91 @@ function roster() {
     btn.append(mark,name);btn.addEventListener("click",()=>select(c));return btn;
   }));
 }
+function renderAttunements(c){
+  const target=byId("attunement-groups"),summary=byId("attunement-summary"),note=byId("attunement-coverage");
+  if(!attunementCatalog||!Array.isArray(attunementCatalog.chains)){placeholder(target,"Attunement catalog unavailable.");summary.textContent="";return;}
+  const done=new Set(completedQuests(c).map(q=>q.id)),active=new Map(activeQuests(c).map(q=>[num(q.id),q]));
+  const completeCoverage=c.quests?.completedAvailable===true&&coverage(c,"completedQuests")==="ok";
+  const activeCoverage=coverage(c,"activeQuests")==="ok";
+  const faction=value(c.faction).toLowerCase(),level=num(c.level);
+  const entries=attunementCatalog.chains.filter(a=>a.faction==="Both"||value(a.faction).toLowerCase()===faction);
+  const ids=s=>Array.isArray(s.ids)?s.ids:[s.id];
+  const isDone=s=>ids(s).some(id=>done.has(id)),isActive=s=>ids(s).some(id=>active.has(id));
+  const stepsOf=a=>array(a.steps);
+  const state=a=>{
+    const steps=stepsOf(a),completed=steps.filter(isDone).length;
+    const goal=([a.goalId,...array(a.goalIds)].filter(Number.isInteger)).some(i=>done.has(i));
+    const keyKnown=!!a.itemId&&Object.prototype.hasOwnProperty.call(c.attunementItems||{},String(a.itemId));
+    const carried=keyKnown?c.attunementItems[String(a.itemId)]:null;
+    const todo=steps.find(s=>!isDone(s)&&isActive(s))||steps.find(s=>!isDone(s)&&(!s.requires||s.requires.every(id=>done.has(id))));
+    return {steps,completed,goal,keyKnown,carried,todo};
+  };
+  const progress=entries.filter(a=>a.category==="raid"||a.category==="dungeon").filter(a=>stepsOf(a).length);
+  summary.textContent=progress.filter(a=>state(a).goal).length+" / "+progress.length+" quest chains complete";
+  note.textContent=(completeCoverage&&activeCoverage?"Based on the exported character quest log. ":"Quest coverage is incomplete or older; unrecorded steps may already be complete. ")+"Quest completion and carrying a key are tracked separately. Legacy raids are not confirmed for Forever.";
+  const groups=[["raid","Raid attunements"],["dungeon","Dungeon keys & shortcuts"],["item","Looted keys"],["legacy","Legacy raids — not announced"]];
+  const out=[];
+  for(const [category,title] of groups){
+    const list=entries.filter(a=>a.category===category);if(!list.length)continue;
+    const group=element("section","attunement-group");group.append(element("h3","attunement-group-title",title));
+    const grid=element("div","attunement-grid");
+    for(const a of list){
+      const {steps,completed,goal,keyKnown,carried,todo}=state(a),full=goal||steps.length>0&&completed===steps.length;
+      const card=element("details","attunement-card");card.dataset.attunement=a.id;
+      if(a.category==="raid"&&steps.length)card.open=true;
+      const head=element("summary","attunement-card-head"),main=element("div","attunement-card-name");
+      main.append(element("strong","",a.name),element("span","muted",a.itemName||(!a.noChain?"Quest unlock":"Raid entry")));
+      let status="Not started",tone="";
+      if(a.noChain)status="No chain announced";
+      else if(steps.length){
+        if(full){status=completed===steps.length?"Chain complete":"Final quest complete";tone="done";}
+        else if(steps.some(isActive)){status="In progress";tone="progress";} else if(a.breadcrumb?.ids.some(id=>active.has(id))){status="Intro active";tone="progress";}
+        else if(level!==null&&num(a.level)!==null&&level<a.level)status="Starts at level "+a.level;
+        else if(completed>0){status="In progress";tone="progress";}
+        else if(!completeCoverage)status="Not recorded";
+      }else if(keyKnown){status=carried>0?"Carried":"Not carried";tone=carried>0?"done":"";}
+      else status="Key count unavailable";
+      head.append(main,element("span","badge "+tone,status));card.append(head);
+      if(steps.length){
+        const info=element("div","attunement-progress-info");info.append(element("span","",completed+" / "+steps.length+" steps completed"),element("span","",Math.round(100*completed/steps.length)+"%"));
+        const bar=element("div","attunement-meter"),fill=element("span","");fill.style.width=(100*completed/steps.length)+"%";bar.append(fill);bar.setAttribute("role","progressbar");bar.setAttribute("aria-label",a.name+" quest steps");bar.setAttribute("aria-valuemin","0");bar.setAttribute("aria-valuemax",String(steps.length));bar.setAttribute("aria-valuenow",String(completed));
+        const progressBox=element("div","attunement-progress");progressBox.append(info,bar);head.append(progressBox);
+      }
+      const body=element("div","attunement-body");
+      if(a.hint)body.append(element("p","attunement-hint",a.hint));
+      if(a.itemId){
+        const keyrow=element("div","attunement-key");keyrow.append(reference("item",a.itemId,a.itemName,"quest-ref"),element("span",carried>0?"key-owned":"muted",keyKnown?(carried>0?"Carried ("+carried+")":"Not carried in captured inventory"):"Carried count not exported yet"));body.append(keyrow);
+      }
+      if(a.breadcrumb){
+        const b=a.breadcrumb,hasDone=b.ids.some(id=>done.has(id)),activeId=b.ids.find(id=>active.has(id));
+        const line=element("p","attunement-hint");
+        line.append(element("strong","", "Optional introduction: "),reference("quest",activeId||b.ids.find(id=>done.has(id))||b.ids[0],b.name,"quest-ref"),element("span","",hasDone?" — complete":activeId?" — active":" — not required"));body.append(line);
+      }
+      if(todo&&!full){
+        const next=element("p","attunement-next");next.append(element("strong","",isActive(todo)?"Current: ":"Next: "),reference("quest",ids(todo)[0],todo.name,"quest-ref"));if(level!==null&&todo.level>level)next.append(element("span","muted"," (level "+todo.level+" required)"));body.append(next);
+      }
+      if(steps.length){
+        const ol=element("ol","attunement-steps");
+        for(const s of steps){
+          const qid=ids(s).find(i=>done.has(i))||ids(s).find(i=>active.has(i))||ids(s)[0],q=active.get(qid);
+          let statusText=isDone(s)?"Complete":q?(q.complete===true||q.complete===1?"Ready to turn in":"Active"):level!==null&&s.level>level?"Lvl "+s.level:!completeCoverage?"Not recorded":s.requires?.some(i=>!done.has(i))?"Prerequisite":"Remaining";
+          const row=element("li","attunement-step"+(isDone(s)?" done":q?" active":""));row.append(element("span","step-mark",isDone(s)?"✓":q?"●":"○"),reference("quest",qid,s.name,"quest-ref"),element("span","step-status",statusText));
+          if(q&&array(q.objectives).length){const obj=element("ul","attunement-objectives");for(const o of array(q.objectives))obj.append(element("li",o.finished?"done":"",value(o.text??o.description)));row.append(obj);}
+          ol.append(row);
+        }
+        body.append(ol);
+      }
+      card.append(body);grid.append(card);
+    }
+    group.append(grid);out.push(group);
+  }
+  const sources=element("p","attunement-sources");sources.append(document.createTextNode("Sources: "));
+  for(const [i,[name,url]] of Object.entries(attunementCatalog.sources||{}).entries()){
+    if(i)sources.append(document.createTextNode(" · "));
+    const link=element("a","",name==="blizzard"?"Blizzard raid overview":name==="questIds"?"Get Ready / QuestieDB":"Dungeon Journal");if(/^https:\/\//.test(url)){link.href=url;link.target="_blank";link.rel="noopener noreferrer";sources.append(link);}
+  }
+  target.replaceChildren(...out,sources);
+}
 function renderXP(c){
   const xp=num(c.xp),max=num(c.xpMax),rested=num(c.restedXP),level=num(c.level);
   const track=byId("xp-track"),fill=byId("xp-fill"),rest=byId("xp-rested");
@@ -317,13 +403,16 @@ function select(c) {
   const gear=normalizedGear(c).filter(equipped),tl=talents(c),cq=completedQuests(c),aq=activeQuests(c);
   byId("stats").replaceChildren(metric(coverage(c,"gear")==="stale"?"Equipment (older)":"Equipped items",gear.length||(!array(c.gear).length?null:0)),metric(coverage(c,"talents")==="stale"?"Talent points (older)":"Talent points",tl.length?spentPoints(c):null),metric(coverage(c,"activeQuests")==="stale"?"Active quests (older)":"Active quests",c.quests?.activeAvailable===false||coverage(c,"activeQuests")==="unavailable"?null:aq.length),metric(coverage(c,"completedQuests")==="stale"?"Completions (older)":c.quests?.completedAvailable===false||coverage(c,"completedQuests")==="partial"?"Locally captured quests":"Completed captured",cq.length||((c.quests?.completedAvailable===false||c.quests?.completed===undefined)?null:0)));
   byId("snapshot-time").textContent="Snapshot: "+timestamp(c.updatedAt??c.exportedAt??c.timestamp);
-  renderXP(c);renderGear(c);renderTalents(c);renderActive(c);renderCompleted(c);
+  renderXP(c);renderGear(c);renderTalents(c);renderAttunements(c);renderActive(c);renderCompleted(c);
   // Keep selection bookmarkable across refreshes without leaking data in a query string.
   try { localStorage.setItem("serenity.character",key(c)); } catch(_) {}
 }
 async function load() {
   const status=byId("status");status.className="status";status.textContent="Checking for the latest saved snapshot…";byId("refresh").disabled=true;byId("retry").disabled=true;
   try {
+    if(!attunementCatalog){
+      try{const response=await fetch("./data/attunements.json",{cache:"no-cache"});if(response.ok)attunementCatalog=await response.json();}catch(_){}
+    }
     if(!Object.keys(iconIndex).length){
       try{
         const icons=await fetch("./data/icon-index.json");

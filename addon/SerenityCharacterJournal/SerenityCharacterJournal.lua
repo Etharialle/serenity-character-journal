@@ -1,5 +1,5 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
-local ADDON_VERSION = "1.0.5"
+local ADDON_VERSION = "1.0.6"
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
 local lastDiagnostic = "No capture attempted"
@@ -30,6 +30,15 @@ local function safe(fn,...)
 end
 local function now() return num(safe(GetServerTime)) or num(safe(time)) or 0 end
 
+local accessItemIds={16309,277507,17191,11000,13704,12344,7146,6893,12382,18249,11140}
+local function accessItems()
+    local result={}
+    for _,id in ipairs(accessItemIds) do
+        local count=num(safe(C_Item and C_Item.GetItemCount,id,false)) or num(safe(GetItemCount,id,false))
+        if count and count>=0 then result[id]=count end
+    end
+    return result
+end
 local function character()
     local fullName,fullRealm=safe(UnitFullName,"player")
     local name,realm,level=str(safe(UnitName,"player")) or str(fullName),str(safe(GetRealmName)) or str(fullRealm) or str(safe(GetNormalizedRealmName)),num(safe(UnitLevel,"player"))
@@ -42,7 +51,7 @@ local function character()
     if restedXP and restedXP<0 then restedXP=nil end
     return {name=name,realm=realm,level=level,race=str(race),raceToken=str(raceToken),
         class=str(class),classToken=str(classToken),faction=str(safe(UnitFactionGroup,"player")),
-        sex=num(safe(UnitSex,"player")),xp=xp,xpMax=xpMax,restedXP=restedXP}
+        sex=num(safe(UnitSex,"player")),xp=xp,xpMax=xpMax,restedXP=restedXP,attunementItems=accessItems()}
 end
 
 -- Capture the actual equipped item tooltip, including enchantments and random bonuses.
@@ -518,7 +527,7 @@ end
 for _,event in ipairs({
     "PLAYER_LOGIN","PLAYER_ENTERING_WORLD","PLAYER_LOGOUT","PLAYER_EQUIPMENT_CHANGED","GET_ITEM_INFO_RECEIVED",
     "PLAYER_TALENT_UPDATE","TRAIT_CONFIG_UPDATED","ACTIVE_TALENT_GROUP_CHANGED","CHARACTER_POINTS_CHANGED",
-    "SPELLS_CHANGED","PLAYER_LEVEL_UP","PLAYER_XP_UPDATE","UPDATE_EXHAUSTION","QUEST_LOG_UPDATE","QUEST_ACCEPTED","QUEST_REMOVED","QUEST_TURNED_IN",
+    "BAG_UPDATE_DELAYED","SPELLS_CHANGED","PLAYER_LEVEL_UP","PLAYER_XP_UPDATE","UPDATE_EXHAUSTION","QUEST_LOG_UPDATE","QUEST_ACCEPTED","QUEST_REMOVED","QUEST_TURNED_IN",
     "QUEST_QUERY_COMPLETE","QUEST_DATA_LOAD_RESULT","PLAYER_REGEN_ENABLED"
 }) do pcall(frame.RegisterEvent,frame,event) end
 frame:SetScript("OnEvent",function(_,event,...)

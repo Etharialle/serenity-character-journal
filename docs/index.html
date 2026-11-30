@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="A World of Warcraft Forever character journal of equipment, talents, and quest progression.">
   <title>Serenity • Character Journal</title>
-  <link rel="stylesheet" href="./style.css?v=1.0.5">
-  <script src="./app.js?v=1.0.5" defer></script>
+  <link rel="stylesheet" href="./style.css?v=1.0.6">
+  <script src="./app.js?v=1.0.6" defer></script>
 </head>
 <body>
   <a href="#main" class="skip">Skip to journal</a>
@@ -18,8 +18,9 @@
     <nav id="journal-nav" class="journal-nav" aria-label="Journal sections" hidden>
       <a href="#equipment">Equipment <span aria-hidden="true">01</span></a>
       <a href="#talents">Talents <span aria-hidden="true">02</span></a>
-      <a href="#active">Active quests <span aria-hidden="true">03</span></a>
-      <a href="#completed">Completed quests <span aria-hidden="true">04</span></a>
+      <a href="#attunements">Attunements <span aria-hidden="true">03</span></a>
+      <a href="#active">Active quests <span aria-hidden="true">04</span></a>
+      <a href="#completed">Completed quests <span aria-hidden="true">05</span></a>
     </nav>
     <footer class="sidebar-footer"><span class="dot"></span> WoW Forever<br><small>Read-only exported snapshot</small></footer>
   </aside>
@@ -58,12 +59,17 @@
         <div class="section-heading"><div><p class="eyebrow">02 / SPECIALIZATION</p><h2 id="talent-heading">Talents</h2></div><span id="talent-summary" class="section-meta"></span></div>
         <div id="talent-trees" class="talent-trees"></div>
       </section>
+      <section class="section" id="attunements" aria-labelledby="attunement-heading">
+        <div class="section-heading"><div><p class="eyebrow">03 / ACCESS</p><h2 id="attunement-heading">Attunements &amp; keys</h2></div><span id="attunement-summary" class="section-meta"></span></div>
+        <p class="coverage" id="attunement-coverage">Quest completion is separate from having a key in your inventory.</p>
+        <div class="attunement-groups" id="attunement-groups"><div class="placeholder">Loading attunement catalog.</div></div>
+      </section>
       <section class="section" id="active" aria-labelledby="active-heading">
-        <div class="section-heading"><div><p class="eyebrow">03 / FIELD NOTES</p><h2 id="active-heading">Active quest log</h2></div><span id="active-summary" class="section-meta"></span></div>
+        <div class="section-heading"><div><p class="eyebrow">04 / FIELD NOTES</p><h2 id="active-heading">Active quest log</h2></div><span id="active-summary" class="section-meta"></span></div>
         <div id="active-quests" class="active-quests"></div>
       </section>
       <section class="section" id="completed" aria-labelledby="completed-heading">
-        <div class="section-heading"><div><p class="eyebrow">04 / CHRONICLE</p><h2 id="completed-heading">Completed quests</h2></div><span id="completed-summary" class="section-meta"></span></div>
+        <div class="section-heading"><div><p class="eyebrow">05 / CHRONICLE</p><h2 id="completed-heading">Completed quests</h2></div><span id="completed-summary" class="section-meta"></span></div>
         <p id="coverage" class="coverage"></p>
         <div class="quest-controls"><label class="search"><span class="sr-only">Search completed quests</span><input id="quest-search" type="search" placeholder="Search by quest name or ID" autocomplete="off"></label><select id="quest-sort" aria-label="Sort completed quests"><option value="id">Quest ID</option><option value="title">Quest name</option></select><span id="matches" aria-live="polite"></span></div>
         <div class="table-wrap"><table><thead><tr><th scope="col">QUEST ID</th><th scope="col">QUEST NAME</th><th scope="col">STATUS</th></tr></thead><tbody id="completed-quests"></tbody></table></div>

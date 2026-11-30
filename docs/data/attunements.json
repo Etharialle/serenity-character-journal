@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "blizzard": "https://worldofwarcraft.blizzard.com/en-gb/news/24303009",
+    "questIds": "https://github.com/m9/GetReady-Forever",
+    "foreverDungeonJournal": "https://www.curseforge.com/wow/addons/forever-dungeon-journal"
+  },
+  "chains": [
+    {
+      "id": "onyxia-h",
+      "name": "Onyxia's Lair",
+      "category": "raid",
+      "faction": "Horde",
+      "level": 55,
+      "steps": [
+        {
+          "id": 98325,
+          "name": "Blood and Thunder",
+          "level": 55
+        },
+        {
+          "id": 4903,
+          "name": "Warlord's Command",
+          "level": 55,
+          "requires": [
+            98325
+          ]
+        },
+        {
+          "id": 4941,
+          "name": "Eitrigg's Wisdom",
+          "level": 55,
+          "requires": [
+            4903
+          ]
+        },
+        {
+          "id": 4974,
+          "name": "For The Horde!",
+          "level": 55,
+          "requires": [
+            4941
+          ]
+        },
+        {
+          "id": 6566,
+          "name": "What the Wind Carries",
+          "level": 55,
+          "requires": [
+            4974
+          ]
+        },
+        {
+          "id": 6567,
+          "name": "The Champion of the Horde",
+          "level": 55,
+          "requires": [
+            6566
+          ]
+        },
+        {
+          "id": 6568,
+          "name": "The Testament of Rexxar",
+          "level": 55,
+          "requires": [
+            6567
+          ]
+        },
+        {
+          "id": 6569,
+          "name": "Oculus Illusions",
+          "level": 55,
+          "requires": [
+            6568
+          ]
+        },
+        {
+          "id": 6570,
+          "name": "Emberstrife",
+          "level": 55,
+          "requires": [
+            6569
+          ]
+        },
+        {
+          "id": 6582,
+          "name": "The Test of Skulls, Scryer",
+          "level": 55,
+          "requires": [
+            6570
+          ]
+        },
+        {
+          "id": 6583,
+          "name": "The Test of Skulls, Somnus",
+          "level": 55,
+          "requires": [
+            6570
+          ]
+        },
+        {
+          "id": 6584,
+          "name": "The Test of Skulls, Chronalis",
+          "level": 55,
+          "requires": [
+            6570
+          ]
+        },
+        {
+          "id": 6585,
+          "name": "The Test of Skulls, Axtroz",
+          "level": 55,
+          "requires": [
+            6582,
+            6583,
+            6584
+          ]
+        },
+        {
+          "id": 6601,
+          "name": "Ascension...",
+          "level": 55,
+          "requires": [
+            6585
+          ]
+        },
+        {
+          "id": 6602,
+          "name": "Blood of the Black Dragon Champion",
+          "level": 55,
+          "requires": [
+            6601
+          ]
+        }
+      ],
+      "itemId": 16309,
+      "itemName": "Drakefire Amulet",
+      "goalId": 6602,
+      "hint": "Start with Warlord Goretooth in Kargath, Badlands. The amulet must be carried to enter the raid.",
+      "source": "blizzard"
+    },
+    {
+      "id": "onyxia-a",
+      "name": "Onyxia's Lair",
+      "category": "raid",
+      "faction": "Alliance",
+      "level": 48,
+      "steps": [
+        {
+          "id": 4182,
+          "name": "Dragonkin Menace",
+          "level": 48
+        },
+        {
+          "id": 4183,
+          "name": "The True Masters",
+          "level": 48,
+          "requires": [
+            4182
+          ]
+        },
+        {
+          "id": 4184,
+          "name": "The True Masters",
+          "level": 48,
+          "requires": [
+            4183
+          ]
+        },
+        {
+          "id": 4185,
+          "name": "The True Masters",
+          "level": 48,
+          "requires": [
+            4184
+          ]
+        },
+        {
+          "id": 4186,
+          "name": "The True Masters",
+          "level": 48,
+          "requires": [
+            4185
+          ]
+        },
+        {
+          "id": 4223,
+          "name": "The True Masters",
+          "level": 48,
+          "requires": [
+            4186
+          ]
+        },
+        {
+          "id": 4224,
+          "name": "The True Masters",
+          "level": 48,
+          "requires": [
+            4223
+          ]
+        },
+        {
+          "id": 4241,
+          "name": "Marshal Windsor",
+          "level": 48,
+          "requires": [
+            4224
+          ]
+        },
+        {
+          "id": 4242,
+          "name": "Abandoned Hope",
+          "level": 48,
+          "requires": [
+            4241
+          ]
+        },
+        {
+          "id": 4264,
+          "name": "A Crumpled Up Note",
+          "level": 50,
+          "requires": [
+            4242
+          ]
+        },
+        {
+          "id": 4282,
+          "name": "A Shred of Hope",
+          "level": 50,
+          "requires": [
+            4264
+          ]
+        },
+        {
+          "id": 4322,
+          "name": "Jail Break!",
+          "level": 50,
+          "requires": [
+            4282
+          ]
+        },
+        {
+          "id": 6402,
+          "name": "Stormwind Rendezvous",
+          "level": 50,
+          "requires": [
+            4322
+          ]
+        },
+        {
+          "id": 6403,
+          "name": "The Great Masquerade",
+          "level": 50,
+          "requires": [
+            6402
+          ]
+        },
+        {
+          "id": 6501,
+          "name": "The Dragon's Eye",
+          "level": 50,
+          "requires": [
+            6403
+          ]
+        },
+        {
+          "id": 6502,
+          "name": "Drakefire Amulet",
+          "level": 50,
+          "requires": [
+            6501
+          ]
+        }
+      ],
+      "itemId": 16309,
+      "itemName": "Drakefire Amulet",
+      "goalId": 6502,
+      "hint": "Begin at Morgan's Vigil in Burning Steppes. The amulet must be carried to enter the raid.",
+      "source": "blizzard"
+    },
+    {
+      "id": "barrow",
+      "name": "Barrow Deeps",
+      "category": "raid",
+      "faction": "Both",
+      "level": 60,
+      "steps": [],
+      "noChain": true,
+      "hint": "10-player raid opens Dec 9; no quest attunement announced by Blizzard.",
+      "source": "blizzard"
+    },
+    {
+      "id": "hyjal",
+      "name": "Hyjal Summit",
+      "category": "raid",
+      "faction": "Both",
+      "level": 60,
+      "steps": [],
+      "noChain": true,
+      "hint": "20-player raid opens Dec 9; no quest attunement announced by Blizzard.",
+      "source": "blizzard"
+    },
+    {
+      "id": "dalaran-h",
+      "name": "City of Dalaran",
+      "category": "dungeon",
+      "faction": "Horde",
+      "level": 30,
+      "steps": [
+        {
+          "id": 544,
+          "name": "Prison Break In",
+          "level": 30
+        },
+        {
+          "id": 93680,
+          "name": "Key to the City",
+          "level": 30
+        },
+        {
+          "id": 545,
+          "name": "Dalaran Patrols",
+          "level": 30,
+          "requires": [
+            544,
+            93680
+          ]
+        },
+        {
+          "id": 92434,
+          "name": "Blood in the Streets",
+          "level": 30,
+          "requires": [
+            545
+          ]
+        },
+        {
+          "id": 96984,
+          "name": "Heart of Disruption",
+          "level": 30,
+          "requires": [
+            92434
+          ]
+        }
+      ],
+      "itemId": 277507,
+      "itemName": "Dalaran Sewer Key",
+      "goalId": 96984,
+      "keyProvidedOn": 96984,
+      "hint": "Start both first quests in Tarren Mill. The sewer key is provided when Heart of Disruption is accepted."
+    },
+    {
+      "id": "dalaran-a",
+      "name": "City of Dalaran",
+      "category": "dungeon",
+      "faction": "Alliance",
+      "level": 30,
+      "steps": [
+        {
+          "id": 92432,
+          "name": "An Alarming Request",
+          "level": 30
+        },
+        {
+          "id": 92458,
+          "name": "Heart of Disruption",
+          "level": 30,
+          "requires": [
+            92432
+          ]
+        }
+      ],
+      "itemId": 277507,
+      "itemName": "Dalaran Sewer Key",
+      "goalId": 92458,
+      "keyProvidedOn": 92458,
+      "hint": "Start in Southshore; the key is provided when Heart of Disruption is accepted."
+    },
+    {
+      "id": "mara",
+      "name": "Maraudon shortcut",
+      "category": "dungeon",
+      "faction": "Both",
+      "level": 41,
+      "steps": [
+        {
+          "id": 7044,
+          "name": "Legends of Maraudon",
+          "level": 41
+        },
+        {
+          "id": 7046,
+          "name": "The Scepter of Celebras",
+          "level": 41,
+          "requires": [
+            7044
+          ]
+        }
+      ],
+      "itemId": 17191,
+      "itemName": "Scepter of Celebras",
+      "goalId": 7046,
+      "hint": "The scepter opens the inner Maraudon portal."
+    },
+    {
+      "id": "shadowforge",
+      "name": "Blackrock Depths",
+      "category": "dungeon",
+      "faction": "Both",
+      "level": 48,
+      "steps": [
+        {
+          "id": 3801,
+          "name": "Dark Iron Legacy",
+          "level": 48
+        },
+        {
+          "id": 3802,
+          "name": "Dark Iron Legacy",
+          "level": 48,
+          "requires": [
+            3801
+          ]
+        }
+      ],
+      "itemId": 11000,
+      "itemName": "Shadowforge Key",
+      "goalId": 3802,
+      "hint": "Speak with Franclorn Forgewright while dead in Blackrock Mountain."
+    },
+    {
+      "id": "scholomance-h",
+      "name": "Scholomance",
+      "category": "dungeon",
+      "faction": "Horde",
+      "level": 50,
+      "steps": [
+        {
+          "id": 5096,
+          "name": "Scarlet Diversions",
+          "level": 50
+        },
+        {
+          "id": 5098,
+          "name": "All Along the Watchtowers",
+          "level": 50,
+          "requires": [
+            5096
+          ]
+        },
+        {
+          "id": 838,
+          "name": "Scholomance",
+          "level": 55,
+          "requires": [
+            5098
+          ]
+        },
+        {
+          "id": 964,
+          "name": "Skeletal Fragments",
+          "level": 55,
+          "requires": [
+            838
+          ]
+        },
+        {
+          "id": 5514,
+          "name": "Mold Rhymes With...",
+          "level": 55,
+          "requires": [
+            964
+          ]
+        },
+        {
+          "id": 5802,
+          "name": "Fire Plume Forged",
+          "level": 55,
+          "requires": [
+            5514
+          ]
+        },
+        {
+          "id": 5804,
+          "name": "Araj's Scarab",
+          "level": 55,
+          "requires": [
+            5802
+          ]
+        },
+        {
+          "id": 5511,
+          "name": "The Key to Scholomance",
+          "level": 55,
+          "requires": [
+            5804
+          ]
+        }
+      ],
+      "itemId": 13704,
+      "itemName": "Skeleton Key",
+      "goalId": 5511,
+      "breadcrumb": {
+        "ids": [
+          5093,
+          5094,
+          5095
+        ],
+        "name": "A Call to Arms: The Plaguelands!"
+      },
+      "hint": "Visit High Executor Derrington at the Bulwark. The introductory breadcrumb is optional; later key quests require level 55."
+    },
+    {
+      "id": "scholomance-a",
+      "name": "Scholomance",
+      "category": "dungeon",
+      "faction": "Alliance",
+      "level": 50,
+      "steps": [
+        {
+          "id": 5092,
+          "name": "Clear the Way",
+          "level": 50
+        },
+        {
+          "id": 5097,
+          "name": "All Along the Watchtowers",
+          "level": 50,
+          "requires": [
+            5092
+          ]
+        },
+        {
+          "id": 5533,
+          "name": "Scholomance",
+          "level": 55,
+          "requires": [
+            5097
+          ]
+        },
+        {
+          "id": 5537,
+          "name": "Skeletal Fragments",
+          "level": 55,
+          "requires": [
+            5533
+          ]
+        },
+        {
+          "id": 5538,
+          "name": "Mold Rhymes With...",
+          "level": 55,
+          "requires": [
+            5537
+          ]
+        },
+        {
+          "id": 5801,
+          "name": "Fire Plume Forged",
+          "level": 55,
+          "requires": [
+            5538
+          ]
+        },
+        {
+          "id": 5803,
+          "name": "Araj's Scarab",
+          "level": 55,
+          "requires": [
+            5801
+          ]
+        },
+        {
+          "id": 5505,
+          "name": "The Key to Scholomance",
+          "level": 55,
+          "requires": [
+            5803
+          ]
+        }
+      ],
+      "itemId": 13704,
+      "itemName": "Skeleton Key",
+      "goalId": 5505,
+      "breadcrumb": {
+        "ids": [
+          5066,
+          5090,
+          5091
+        ],
+        "name": "A Call to Arms: The Plaguelands!"
+      },
+      "hint": "Visit Commander Ashlam Valorfist at Chillwind Camp. The introductory breadcrumb is optional."
+    },
+    {
+      "id": "ubrs",
+      "name": "Upper Blackrock Spire",
+      "category": "dungeon",
+      "faction": "Both",
+      "level": 57,
+      "steps": [
+        {
+          "id": 4742,
+          "name": "Seal of Ascension",
+          "level": 57
+        },
+        {
+          "id": 4743,
+          "name": "Seal of Ascension",
+          "level": 57,
+          "requires": [
+            4742
+          ]
+        }
+      ],
+      "itemId": 12344,
+      "itemName": "Seal of Ascension",
+      "goalId": 4743,
+      "hint": "Begin with Vaelan in Lower Blackrock Spire; a group can use a party member's key."
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet Monastery",
+      "category": "item",
+      "faction": "Both",
+      "level": null,
+      "steps": [],
+      "itemId": 7146,
+      "itemName": "The Scarlet Key",
+      "hint": "Loot the key from the chest in the Library after Arcanist Doan."
+    },
+    {
+      "id": "gnomer",
+      "name": "Gnomeregan",
+      "category": "item",
+      "faction": "Both",
+      "level": null,
+      "steps": [],
+      "itemId": 6893,
+      "itemName": "Workshop Key",
+      "hint": "Loot this key from Electrocutioner 6000 for the workshop entrance."
+    },
+    {
+      "id": "strath",
+      "name": "Stratholme",
+      "category": "item",
+      "faction": "Both",
+      "level": null,
+      "steps": [],
+      "itemId": 12382,
+      "itemName": "Key to the City",
+      "hint": "Drops from Magistrate Barthilas; opens locked internal gates."
+    },
+    {
+      "id": "diremaul",
+      "name": "Dire Maul",
+      "category": "item",
+      "faction": "Both",
+      "level": null,
+      "steps": [],
+      "itemId": 18249,
+      "itemName": "Crescent Key",
+      "hint": "Obtained from Pusillin in Dire Maul East."
+    },
+    {
+      "id": "prison",
+      "name": "Blackrock Depths prison",
+      "category": "item",
+      "faction": "Both",
+      "level": null,
+      "steps": [],
+      "itemId": 11140,
+      "itemName": "Prison Cell Key",
+      "hint": "Loot High Interrogator Gerstahn to open prison cells."
+    },
+    {
+      "id": "mc",
+      "name": "Molten Core",
+      "category": "legacy",
+      "faction": "Both",
+      "level": 55,
+      "steps": [
+        {
+          "id": 7848,
+          "name": "Attunement to the Core",
+          "level": 55
+        }
+      ],
+      "goalId": 7848,
+      "hint": "Legacy shortcut quest exists in the data; raid opening has not been announced for Forever."
+    },
+    {
+      "id": "bwl",
+      "name": "Blackwing Lair",
+      "category": "legacy",
+      "faction": "Both",
+      "level": 55,
+      "steps": [
+        {
+          "id": 7761,
+          "name": "Blackhand's Command",
+          "level": 55
+        }
+      ],
+      "goalId": 7761,
+      "hint": "Legacy raid entry quest; raid opening has not been announced for Forever."
+    },
+    {
+      "id": "naxx",
+      "name": "Naxxramas",
+      "category": "legacy",
+      "faction": "Both",
+      "level": 60,
+      "steps": [
+        {
+          "ids": [
+            9121,
+            9122,
+            9123
+          ],
+          "name": "The Dread Citadel - Naxxramas",
+          "level": 60
+        }
+      ],
+      "goalIds": [
+        9121,
+        9122,
+        9123
+      ],
+      "hint": "Alternative legacy quests depend on Argent Dawn reputation; not an announced Forever raid."
+    }
+  ]
+}

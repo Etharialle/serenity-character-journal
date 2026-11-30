@@ -27,6 +27,7 @@ function UnitLevel() return 45 end
 function UnitXP() return 12500 end
 function UnitXPMax() return 50000 end
 function GetXPExhaustion() return 2200 end
+function GetItemCount(id,bank) assert(bank==false); if id==17191 then return 1 else return 0 end end
 function UnitRace() return "Troll","Troll" end
 function UnitClass() return "Shaman","SHAMAN" end
 function UnitFactionGroup() return "Horde" end
@@ -103,7 +104,8 @@ def run():
         local s=SerenityCharacterJournalDB
         assert(s.schemaVersion==1 and s.character.name=="Testshaman" and s.character.classToken=="SHAMAN")
         assert(s.character.xp==12500 and s.character.xpMax==50000 and s.character.restedXP==2200)
-        assert(s.addonVersion=="1.0.5")
+        assert(s.addonVersion=="1.0.6")
+        assert(s.character.attunementItems[17191]==1 and s.character.attunementItems[16309]==0)
         assert(s.interfaceVersion==16001 and s.clientBuild=="70959" and s.exportedAt==10000)
         assert(#s.gear==2 and s.gear[1].itemId==9470 and s.gear[1].itemLevel==49)
         assert(s.gear[1].tooltip[3].left=="+12 Intellect" and s.gear[1].tooltip[2].right=="Cloth")

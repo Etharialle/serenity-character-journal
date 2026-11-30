@@ -69,6 +69,9 @@ def sanitize(raw):
     c=pick(raw.get("character"),"name realm race raceToken class classToken faction level sex xp xpMax restedXP".split())
     if not c.get("name") or not c.get("realm"): raise ValueError("Missing character identity")
     c["className"]=c.pop("class","Unknown")
+    allowed_access_items={16309,277507,17191,11000,13704,12344,7146,6893,12382,18249,11140}
+    items=obj(obj(raw.get("character")).get("attunementItems"))
+    c["attunementItems"]={str(k):v for k,v in items.items() if type(k) is int and k in allowed_access_items and type(v) is int and v>=0}
     def valid_xp(n): return type(n) in (int,float) and n>=0 and n==int(n) and n<=2**53-1
     xp,maximum=c.get("xp"),c.get("xpMax")
     if not (valid_xp(xp) and valid_xp(maximum) and maximum>0 and xp<=maximum):

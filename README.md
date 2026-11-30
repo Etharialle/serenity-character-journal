@@ -23,3 +23,9 @@ Run tests with `python -m unittest discover -s tests -v`.
 The static dashboard resolves the exported numeric game texture IDs using `docs/data/icon-index.json`, a compact filename lookup derived from the public [wowdev/wow-listfile interface index](https://github.com/wowdev/wow-listfile/blob/master/parts/interface.csv). Image pixels are not copied or hosted in this repository. The browser displays Blizzard's publicly hosted icon render when available, with a Wowhead CDN fallback and a letter placeholder if neither image is available. Only these two fixed image hosts and validated local asset paths are allowed; the image requests have no referrer. All game artwork belongs to its respective owners.
 
 To update the index, download the interface CSV from the source above and run `python build_icon_index.py path/to/interface.csv`. Existing numeric IDs, valid client icon paths, and missing icon IDs are supported.
+
+### Attunements and access keys
+
+The Attunements & keys section derives quest progress from each character's recorded completed quest IDs and active quest log. It filters faction-specific chains, displays level and prerequisite gates, and treats alternative quest IDs as a single step. Optional introductions are excluded from the required-step denominator. The catalog records the Forever-specific Onyxia and Dalaran chains, dungeon keys/shortcuts, and unannounced legacy raid quest data separately; see the source links in `docs/data/attunements.json`. No raid readiness is inferred from an unannounced chain or from completion of a quest when the key itself has not been observed.
+
+Addon 1.0.6 records only a fixed allowlist of access-key item counts from the character's carried inventory, never the rest of their bags or bank. Older snapshots remain valid; they show quest progression with key ownership unavailable. The section updates with the existing public export flow.
