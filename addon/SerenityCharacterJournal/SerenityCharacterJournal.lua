@@ -1,4 +1,5 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
+local ADDON_VERSION = "1.0.4"
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
 local lastDiagnostic = "No capture attempted"
@@ -51,15 +52,49 @@ local function tooltipLines(data)
     end
     if #lines>1 then return lines end
 end
+-- Some client builds provide only classic GameTooltip access rather than C_TooltipInfo.
+local scanTooltip
+local function hiddenLines(method,...)
+    if not scanTooltip then
+        scanTooltip=safe(CreateFrame,"GameTooltip","SerenityCharacterJournalScanTooltip",UIParent,"GameTooltipTemplate")
+    end
+    if not scanTooltip or not scanTooltip.SetOwner or not scanTooltip[method] then return nil end
+    scanTooltip:SetOwner(UIParent,"ANCHOR_NONE")
+    scanTooltip:ClearLines()
+    scanTooltip[method](scanTooltip,...)
+    local lines={}
+    local count=num(safe(scanTooltip.NumLines,scanTooltip)) or 0
+    for i=1,math.min(count,80) do
+        local l=_G["SerenityCharacterJournalScanTooltipTextLeft"..i]
+        local r=_G["SerenityCharacterJournalScanTooltipTextRight"..i]
+        local left=l and str(safe(l.GetText,l))
+        local right=r and str(safe(r.GetText,r))
+        if left or right then lines[#lines+1]={left=left,right=right} end
+    end
+    scanTooltip:Hide()
+    if #lines>1 then return lines end
+end
 local function itemTooltip(slotId,link)
     local api=C_TooltipInfo
-    if not api then return nil end
-    return tooltipLines(tbl(safe(api.GetInventoryItem,"player",slotId)))
-        or (link and tooltipLines(tbl(safe(api.GetHyperlink,link))))
+    local lines=api and (tooltipLines(tbl(safe(api.GetInventoryItem,"player",slotId)))
+        or (link and tooltipLines(tbl(safe(api.GetHyperlink,link)))))
+    return lines or safe(hiddenLines,"SetInventoryItem","player",slotId)
+        or (link and safe(hiddenLines,"SetHyperlink",link))
 end
 local function spellDescription(id)
     if not id then return nil end
-    return str(safe(C_Spell and C_Spell.GetSpellDescription,id)) or str(safe(GetSpellDescription,id))
+    local description=str(safe(C_Spell and C_Spell.GetSpellDescription,id)) or str(safe(GetSpellDescription,id))
+    if description then return description end
+    local lines=C_TooltipInfo and tooltipLines(tbl(safe(C_TooltipInfo.GetSpellByID,id)))
+        or safe(hiddenLines,"SetSpellByID",id)
+    if lines then
+        local text={}
+        for i=2,#lines do
+            local line=lines[i]
+            text[#text+1]=(line.left or "")..(line.right and ("  "..line.right) or "")
+        end
+        return str(table.concat(text,"\n"))
+    end
 end
 local function gear()
     local out,missing,occupied={},0,0
@@ -436,7 +471,7 @@ local function snapshot(reason)
             activeAt=prevCov.activeCapturedAt or prev.exportedAt
         end
     end
-    return {schemaVersion=1,exportedAt=stamp,reason=reason,localDiagnostic=lastDiagnostic,
+    return {schemaVersion=1,addonVersion=ADDON_VERSION,exportedAt=stamp,reason=reason,localDiagnostic=lastDiagnostic,
         clientVersion=str(version),clientBuild=str(build) or num(build),interfaceVersion=num(interface),
         locale=str(safe(GetLocale)),character=char,gear=items,talents=trees,
         quests={completedIds=completedIds,completed=completed,active=active},
@@ -502,10 +537,15 @@ end)
 SLASH_SERENITYCHARACTERJOURNAL1="/scj"
 SlashCmdList.SERENITYCHARACTERJOURNAL=function(msg)
     if str(msg)=="status" then
+        print("Serenity Character Journal addon v"..ADDON_VERSION)
         local s=SerenityCharacterJournalDB
         if tbl(s) and tbl(s.coverage) and tbl(s.quests) and tbl(s.gear) and tbl(s.talents) then
             print("Serenity Character Journal: "..#s.gear.." gear items, "..#s.talents..
                 " talent groups, "..#s.quests.completedIds.." completed, "..#s.quests.active.." active quests.")
+            local gearDetails,talentDetails=0,0
+            for _,g in ipairs(s.gear) do if tbl(g.tooltip) and #g.tooltip>0 then gearDetails=gearDetails+1 end end
+            for _,tree in ipairs(s.talents) do for _,t in ipairs(tree.nodes or {}) do if str(t.description) then talentDetails=talentDetails+1 end end end
+            print("Tooltip data: "..gearDetails.." gear items, "..talentDetails.." talent descriptions.")
             print("Coverage: gear "..s.coverage.gear.."; talents "..s.coverage.talents..
                 "; completed quests "..s.coverage.completedQuests.."; active quests "..s.coverage.activeQuests)
         else print("Serenity Character Journal: waiting for character data.") end

@@ -106,7 +106,7 @@ def sanitize(raw):
         active.append(a)
     c["quests"]={"completed":[completed[k] for k in sorted(completed)],"active":active,"completedAvailable":covered.get("completedQuests") in (True,"ok","partial","stale")}
     c["coverage"]=pick(covered,"gear talents completedQuests activeQuests gearDetails completeQuestTitles talentDetails equippedCount talentSource completedSource completedNamed activeExpected gearCapturedAt talentsCapturedAt completedCapturedAt activeCapturedAt".split())
-    c["client"]=pick(raw,"clientVersion clientBuild interfaceVersion locale reason".split())
+    c["client"]=pick(raw,"addonVersion clientVersion clientBuild interfaceVersion locale reason".split())
     return c
 
 def collect(wtf):
