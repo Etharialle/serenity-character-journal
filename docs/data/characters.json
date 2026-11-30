@@ -11,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-30T05:04:49+00:00",
+      "updatedAt": "2026-11-30T07:46:54+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -3282,8 +3282,28 @@
             "titleSource": "client"
           },
           {
+            "id": 7830,
+            "title": "Avenging the Fallen",
+            "titleSource": "client"
+          },
+          {
             "id": 7840,
             "title": "Lard Lost His Lunch",
+            "titleSource": "client"
+          },
+          {
+            "id": 7841,
+            "title": "Message to the Wildhammer",
+            "titleSource": "client"
+          },
+          {
+            "id": 7845,
+            "title": "Kidnapped Elder Torntusk!",
+            "titleSource": "client"
+          },
+          {
+            "id": 7846,
+            "title": "Recover the Key!",
             "titleSource": "client"
           },
           {
@@ -5147,6 +5167,11 @@
             "titleSource": "client"
           },
           {
+            "id": 98203,
+            "title": "Witch Doctor Ti'ik",
+            "titleSource": "client"
+          },
+          {
             "id": 98247,
             "title": "Shipping Label",
             "titleSource": "client"
@@ -5268,9 +5293,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
-            "id": 7830,
+            "id": 7842,
             "objectivesStale": true,
-            "title": "Avenging the Fallen",
+            "title": "Another Message to the Wildhammer",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
@@ -5278,9 +5303,9 @@
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Skylord Plume",
-                "finished": true,
+                "numRequired": 10,
+                "text": "1/10 Long Elegant Feather",
+                "finished": false,
                 "numFulfilled": 1
               }
             ]
@@ -5300,16 +5325,16 @@
               {
                 "type": "monster",
                 "numRequired": 30,
-                "text": "4/30 Vilebranch Scalper slain",
+                "text": "5/30 Vilebranch Scalper slain",
                 "finished": false,
-                "numFulfilled": 4
+                "numFulfilled": 5
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "8/15 Vilebranch Soothsayer slain",
+                "text": "11/15 Vilebranch Soothsayer slain",
                 "finished": false,
-                "numFulfilled": 8
+                "numFulfilled": 11
               }
             ]
           },
@@ -5328,51 +5353,9 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "4/20 Savage Owlbeast slain",
+                "text": "6/20 Savage Owlbeast slain",
                 "finished": false,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 7841,
-            "objectivesStale": true,
-            "title": "Message to the Wildhammer",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Highvale Scout slain",
-                "finished": true,
-                "numFulfilled": 15
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Highvale Outrunner slain",
-                "finished": true,
-                "numFulfilled": 15
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Highvale Ranger slain",
-                "finished": true,
-                "numFulfilled": 15
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Highvale Marksman slain",
-                "finished": true,
-                "numFulfilled": 15
+                "numFulfilled": 6
               }
             ]
           },
@@ -5391,16 +5374,16 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "12/15 Silvermane Stalker slain",
-                "finished": false,
-                "numFulfilled": 12
+                "text": "15/15 Silvermane Stalker slain",
+                "finished": true,
+                "numFulfilled": 15
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "7/15 Silvermane Howler slain",
-                "finished": false,
-                "numFulfilled": 7
+                "text": "15/15 Silvermane Howler slain",
+                "finished": true,
+                "numFulfilled": 15
               }
             ]
           },
@@ -5429,27 +5412,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
-            "id": 98203,
-            "objectivesStale": true,
-            "title": "Witch Doctor Ti'ik",
-            "level": 49,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Witch Doctor Ti'ik's Head",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
             "id": 7850,
             "objectivesStale": true,
             "title": "Dark Vessels",
@@ -5461,9 +5423,9 @@
               {
                 "type": "item",
                 "numRequired": 10,
-                "text": "0/10 Vessel of Tainted Blood",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "10/10 Vessel of Tainted Blood",
+                "finished": true,
+                "numFulfilled": 10
               }
             ]
           },
@@ -5482,16 +5444,16 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Huntsman Malkhor's Skull",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Huntsman Malkhor's Skull",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Huntsman Malkhor's Bones",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Huntsman Malkhor's Bones",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -5510,9 +5472,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Ancient Egg",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Ancient Egg",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -5531,30 +5493,30 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "0/20 Vilebranch Berserker slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "20/20 Vilebranch Berserker slain",
+                "finished": true,
+                "numFulfilled": 20
               },
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "0/20 Vilebranch Shadow Hunter slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "20/20 Vilebranch Shadow Hunter slain",
+                "finished": true,
+                "numFulfilled": 20
               },
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "0/20 Vilebranch Blood Drinker slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "20/20 Vilebranch Blood Drinker slain",
+                "finished": true,
+                "numFulfilled": 20
               },
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "0/20 Vilebranch Soul Eater slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "20/20 Vilebranch Soul Eater slain",
+                "finished": true,
+                "numFulfilled": 20
               }
             ]
           },
@@ -5562,8 +5524,8 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
-            "id": 7845,
-            "title": "Kidnapped Elder Torntusk!",
+            "id": 7847,
+            "title": "Return to Primal Torntusk",
             "level": 51,
             "isFailed": false,
             "isDaily": false,
@@ -5585,16 +5547,16 @@
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 Vile Priestess Hexx slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Vile Priestess Hexx slain",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "0/20 Vilebranch Aman'zasi Guard slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "20/20 Vilebranch Aman'zasi Guard slain",
+                "finished": true,
+                "numFulfilled": 20
               }
             ]
           },
@@ -6030,19 +5992,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 34,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 727,
+        "completedNamed": 732,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796013221,
-        "completedCapturedAt": 1796013221,
+        "activeCapturedAt": 1796024770,
+        "completedCapturedAt": 1796024770,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796013221,
+        "gearCapturedAt": 1796024770,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796013221
+        "talentsCapturedAt": 1796024770
       },
       "client": {
         "clientBuild": "71139",
