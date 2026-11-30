@@ -11,50 +11,53 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "attunementItems": {},
-      "updatedAt": "2026-11-30T22:02:11+00:00",
+      "attunementItems": {
+        "16309": 0,
+        "277507": 0,
+        "17191": 0,
+        "12344": 0,
+        "11140": 0,
+        "11000": 0,
+        "12382": 0,
+        "13704": 0,
+        "18249": 0,
+        "6893": 0,
+        "7146": 0
+      },
+      "updatedAt": "2026-11-30T23:09:33+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
-          "itemLevel": 48,
+          "itemLevel": 49,
           "slot": "Head",
-          "name": "Undying Headdress",
-          "icon": 133119,
+          "name": "Magister Cowl",
+          "icon": 133111,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::52:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:270099::::::::52:1489::11:::::::|h[Magister Cowl]|h|r",
           "slotId": 1,
-          "itemId": 274644,
+          "itemId": 270099,
           "tooltip": [
             {
-              "left": "Undying Headdress"
+              "left": "Magister Cowl"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Head",
-              "right": "Mail"
+              "right": "Cloth"
             },
             {
-              "left": "235 Armor"
+              "left": "57 Armor"
             },
             {
-              "left": "+17 Stamina"
+              "left": "Equip: Restores 8 Mana per 5 sec."
             },
             {
-              "left": "+8 Intellect"
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 18."
             },
             {
-              "left": "Equip: +26 Attack Power."
-            },
-            {
-              "left": "Equip: Restores 8 Health per 5 sec."
-            },
-            {
-              "left": "Durability 60 / 70"
-            },
-            {
-              "left": "Requires Level 43"
+              "left": "Durability 44 / 50"
             }
           ]
         },
@@ -129,7 +132,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 63 / 70"
+              "left": "Durability 53 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -156,43 +159,43 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 47,
+          "equipLoc": "INVTYPE_ROBE",
+          "itemLevel": 31,
           "slot": "Chest",
-          "name": "Sacrificial Chain Vest",
-          "icon": 132747,
+          "name": "Death Speaker Robes",
+          "icon": 132661,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274639::::::::52:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
+          "link": "|cnIQ3:|Hitem:6682::::::::52:1489::1::1:28:5246:::::|h[Death Speaker Robes]|h|r",
           "slotId": 5,
-          "itemId": 274639,
+          "itemId": 6682,
           "tooltip": [
             {
-              "left": "Sacrificial Chain Vest"
+              "left": "Death Speaker Robes"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Chest",
-              "right": "Mail"
+              "right": "Cloth"
             },
             {
-              "left": "284 Armor"
+              "left": "48 Armor"
             },
             {
-              "left": "+6 Intellect"
+              "left": "+4 Stamina"
             },
             {
-              "left": "+16 Spirit"
+              "left": "+11 Intellect"
             },
             {
-              "left": "Equip: +34 Attack Power."
+              "left": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects."
             },
             {
-              "left": "Durability 104 / 120"
+              "left": "Durability 67 / 80"
             },
             {
-              "left": "Requires Level 42"
+              "left": "Requires Level 26"
             }
           ]
         },
@@ -230,23 +233,23 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 6."
             },
             {
-              "left": "Durability 21 / 25"
+              "left": "Durability 17 / 25"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 34,
+          "itemLevel": 29,
           "slot": "Legs",
-          "name": "Ferine Leggings",
-          "icon": 134594,
+          "name": "Dark Ritual Leggings",
+          "icon": 134582,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::52:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:270031::::::::52:1489::11:::::::|h[Dark Ritual Leggings]|h|r",
           "slotId": 7,
-          "itemId": 6690,
+          "itemId": 270031,
           "tooltip": [
             {
-              "left": "Ferine Leggings"
+              "left": "Dark Ritual Leggings"
             },
             {
               "left": "Soulbound"
@@ -256,63 +259,54 @@
               "right": "Leather"
             },
             {
-              "left": "96 Armor"
+              "left": "88 Armor"
             },
             {
-              "left": "+12 Intellect"
+              "left": "+9 Stamina"
             },
             {
-              "left": "Equip: +26 Attack Power."
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 14."
             },
             {
-              "left": "Enchanted: Stamina +3 and Armor +24"
-            },
-            {
-              "left": "Durability 65 / 75"
-            },
-            {
-              "left": "Requires Level 29"
+              "left": "Durability 64 / 75"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 33,
+          "itemLevel": 39,
           "slot": "Feet",
-          "name": "Manascale Treads",
-          "icon": 132551,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:273042::::::::52:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
+          "name": "Library Walkers",
+          "icon": 132539,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:274294::::::::52:1489::1::1:28:5247:::::|h[Library Walkers]|h|r",
           "slotId": 8,
-          "itemId": 273042,
+          "itemId": 274294,
           "tooltip": [
             {
-              "left": "Manascale Treads"
+              "left": "Library Walkers"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Feet",
-              "right": "Mail"
+              "right": "Cloth"
             },
             {
-              "left": "157 Armor"
+              "left": "35 Armor"
             },
             {
-              "left": "+7 Strength"
+              "left": "+9 Intellect"
             },
             {
-              "left": "+7 Intellect"
+              "left": "Equip: Increases healing done by up to 13 and damage done by up to 5 for all magical spells and effects."
             },
             {
-              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
+              "left": "Durability 29 / 35"
             },
             {
-              "left": "Durability 49 / 60"
-            },
-            {
-              "left": "Requires Level 28"
+              "left": "Requires Level 34"
             }
           ]
         },
@@ -350,51 +344,51 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 30 / 35"
+              "left": "Durability 25 / 35"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 43,
+          "itemLevel": 48,
           "slot": "Hands",
-          "name": "Bonefingers",
+          "name": "Jumanza Grips",
           "icon": 132943,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:10765:8487:::::::52:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
+          "link": "|cnIQ3:|Hitem:18083::::::::52:1489::1::1:28:5255:::::|h[Jumanza Grips]|h|r",
           "slotId": 10,
-          "itemId": 10765,
+          "itemId": 18083,
           "tooltip": [
             {
-              "left": "Bonefingers"
+              "left": "Jumanza Grips"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Hands",
-              "right": "Leather"
+              "right": "Cloth"
             },
             {
-              "left": "81 Armor"
+              "left": "43 Armor"
             },
             {
-              "left": "+9 Stamina"
+              "left": "+10 Stamina"
             },
             {
-              "left": "+9 Intellect"
+              "left": "+7 Intellect"
+            },
+            {
+              "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Enchanted: Stamina +4 and Armor +32"
+              "left": "Durability 23 / 30"
             },
             {
-              "left": "Durability 32 / 35"
-            },
-            {
-              "left": "Requires Level 38"
+              "left": "Requires Level 43"
             }
           ]
         },
@@ -459,17 +453,17 @@
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 50,
+          "itemLevel": 48,
           "slot": "Trinket 1",
-          "name": "Carrot on a Stick",
-          "icon": 134010,
+          "name": "Mark of the Chosen",
+          "icon": 133441,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:11122::::::::52:1489::11:::::::|h[Carrot on a Stick]|h|r",
+          "link": "|cnIQ2:|Hitem:17774::::::::52:1489::11:::::::|h[Mark of the Chosen]|h|r",
           "slotId": 13,
-          "itemId": 11122,
+          "itemId": 17774,
           "tooltip": [
             {
-              "left": "Carrot on a Stick"
+              "left": "Mark of the Chosen"
             },
             {
               "left": "Soulbound"
@@ -481,7 +475,7 @@
               "left": "Trinket"
             },
             {
-              "left": "Equip: Increases mount speed by 3%."
+              "left": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
             }
           ]
         },
@@ -555,43 +549,43 @@
         },
         {
           "equipLoc": "INVTYPE_2HWEAPON",
-          "itemLevel": 49,
+          "itemLevel": 53,
           "slot": "Main Hand",
-          "name": "The Rockpounder",
-          "icon": 133049,
+          "name": "Resurgence Rod",
+          "icon": 135225,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::52:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:17743::::::::52:1489::11:::::::|h[Resurgence Rod]|h|r",
           "slotId": 16,
-          "itemId": 9413,
+          "itemId": 17743,
           "tooltip": [
             {
-              "left": "The Rockpounder"
+              "left": "Resurgence Rod"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Two-Hand",
-              "right": "Mace"
+              "right": "Staff"
             },
             {
-              "left": "126 - 190 Damage",
-              "right": "Speed 3.70"
+              "left": "103 - 156 Damage",
+              "right": "Speed 3.80"
             },
             {
-              "left": "(42.7 damage per second)"
+              "left": "(34.1 damage per second)"
             },
             {
-              "left": "+5 Strength"
+              "left": "Equip: Increases healing done by up to 112 and damage done by up to 37 for all magical spells and effects."
             },
             {
-              "left": "Equip: Improves your chance to get a critical strike by 2.0%."
+              "left": "Equip: Restores 11 Mana per 5 sec."
             },
             {
-              "left": "Durability 89 / 100"
+              "left": "Equip: Restores 11 Health per 5 sec."
             },
             {
-              "left": "Requires Level 44"
+              "left": "Durability 88 / 100"
             }
           ]
         },
@@ -651,7 +645,7 @@
           "column": 3,
           "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
-          "rank": 1,
+          "rank": 0,
           "tab": "Elemental Combat"
         },
         {
@@ -889,7 +883,7 @@
           "column": 3,
           "description": "Increases your Intellect by 10%.",
           "icon": 136162,
-          "rank": 3,
+          "rank": 5,
           "tab": "Enhancement"
         },
         {
@@ -903,7 +897,7 @@
           "column": 1,
           "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
           "icon": 136098,
-          "rank": 0,
+          "rank": 1,
           "tab": "Enhancement"
         },
         {
@@ -917,7 +911,7 @@
           "column": 2,
           "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
           "icon": 136055,
-          "rank": 3,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -945,7 +939,7 @@
           "column": 1,
           "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
           "icon": 135814,
-          "rank": 3,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1001,7 +995,7 @@
           "column": 2,
           "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
           "icon": 132152,
-          "rank": 5,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1015,7 +1009,7 @@
           "column": 3,
           "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
           "icon": 132314,
-          "rank": 1,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1029,7 +1023,7 @@
           "column": 4,
           "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
           "icon": 136095,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1043,7 +1037,7 @@
           "column": 1,
           "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
           "icon": 132269,
-          "rank": 1,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1057,7 +1051,7 @@
           "column": 2,
           "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
           "icon": 136090,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1071,7 +1065,7 @@
           "column": 3,
           "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
           "icon": 237581,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1083,9 +1077,9 @@
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+          "description": "When you deal damage with a melee attack, you have a 13% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
-          "rank": 5,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1099,7 +1093,7 @@
           "column": 2,
           "description": "Increases your attack speed by 30% for 25 sec.",
           "icon": 136012,
-          "rank": 1,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1113,7 +1107,7 @@
           "column": 2,
           "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
           "icon": 136052,
-          "rank": 0,
+          "rank": 5,
           "tab": "Restoration"
         },
         {
@@ -1197,7 +1191,7 @@
           "column": 1,
           "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
           "icon": 136109,
-          "rank": 0,
+          "rank": 3,
           "tab": "Restoration"
         },
         {
@@ -1211,7 +1205,7 @@
           "column": 2,
           "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
           "icon": 136043,
-          "rank": 0,
+          "rank": 3,
           "tab": "Restoration"
         },
         {
@@ -1225,7 +1219,7 @@
           "column": 3,
           "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
           "icon": 132315,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         },
         {
@@ -1267,7 +1261,7 @@
           "column": 3,
           "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
           "icon": 135861,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         },
         {
@@ -1281,7 +1275,7 @@
           "column": 2,
           "description": "Increases the amount healed by your Healing Wave spell by 33%.",
           "icon": 136044,
-          "rank": 0,
+          "rank": 3,
           "tab": "Restoration"
         },
         {
@@ -1295,7 +1289,7 @@
           "column": 3,
           "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
           "icon": 136076,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         },
         {
@@ -1309,7 +1303,7 @@
           "column": 3,
           "description": "Increases the effectiveness of your healing spells by 10%.",
           "icon": 135865,
-          "rank": 0,
+          "rank": 5,
           "tab": "Restoration"
         },
         {
@@ -1321,9 +1315,9 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 629 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         }
       ],
@@ -1331,7 +1325,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 1,
+          "points": 0,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1359,7 +1353,7 @@
               "column": 3,
               "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
-              "rank": 1,
+              "rank": 0,
               "tab": "Elemental Combat"
             },
             {
@@ -1563,7 +1557,7 @@
         {
           "treeId": 1082,
           "groupId": 11363,
-          "points": 34,
+          "points": 12,
           "name": "Enhancement",
           "nodes": [
             {
@@ -1605,7 +1599,7 @@
               "column": 3,
               "description": "Increases your Intellect by 10%.",
               "icon": 136162,
-              "rank": 3,
+              "rank": 5,
               "tab": "Enhancement"
             },
             {
@@ -1619,7 +1613,7 @@
               "column": 1,
               "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
               "icon": 136098,
-              "rank": 0,
+              "rank": 1,
               "tab": "Enhancement"
             },
             {
@@ -1633,7 +1627,7 @@
               "column": 2,
               "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
               "icon": 136055,
-              "rank": 3,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1661,7 +1655,7 @@
               "column": 1,
               "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
               "icon": 135814,
-              "rank": 3,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1717,7 +1711,7 @@
               "column": 2,
               "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
               "icon": 132152,
-              "rank": 5,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1731,7 +1725,7 @@
               "column": 3,
               "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
               "icon": 132314,
-              "rank": 1,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1745,7 +1739,7 @@
               "column": 4,
               "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
               "icon": 136095,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1759,7 +1753,7 @@
               "column": 1,
               "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
               "icon": 132269,
-              "rank": 1,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1773,7 +1767,7 @@
               "column": 2,
               "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
               "icon": 136090,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1787,7 +1781,7 @@
               "column": 3,
               "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
               "icon": 237581,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1799,9 +1793,9 @@
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+              "description": "When you deal damage with a melee attack, you have a 13% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
-              "rank": 5,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1815,7 +1809,7 @@
               "column": 2,
               "description": "Increases your attack speed by 30% for 25 sec.",
               "icon": 136012,
-              "rank": 1,
+              "rank": 0,
               "tab": "Enhancement"
             }
           ]
@@ -1823,7 +1817,7 @@
         {
           "treeId": 1082,
           "groupId": 11362,
-          "points": 8,
+          "points": 31,
           "name": "Restoration",
           "nodes": [
             {
@@ -1837,7 +1831,7 @@
               "column": 2,
               "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
               "icon": 136052,
-              "rank": 0,
+              "rank": 5,
               "tab": "Restoration"
             },
             {
@@ -1921,7 +1915,7 @@
               "column": 1,
               "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
               "icon": 136109,
-              "rank": 0,
+              "rank": 3,
               "tab": "Restoration"
             },
             {
@@ -1935,7 +1929,7 @@
               "column": 2,
               "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
               "icon": 136043,
-              "rank": 0,
+              "rank": 3,
               "tab": "Restoration"
             },
             {
@@ -1949,7 +1943,7 @@
               "column": 3,
               "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
               "icon": 132315,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             },
             {
@@ -1991,7 +1985,7 @@
               "column": 3,
               "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
               "icon": 135861,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             },
             {
@@ -2005,7 +1999,7 @@
               "column": 2,
               "description": "Increases the amount healed by your Healing Wave spell by 33%.",
               "icon": 136044,
-              "rank": 0,
+              "rank": 3,
               "tab": "Restoration"
             },
             {
@@ -2019,7 +2013,7 @@
               "column": 3,
               "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
               "icon": 136076,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             },
             {
@@ -2033,7 +2027,7 @@
               "column": 3,
               "description": "Increases the effectiveness of your healing spells by 10%.",
               "icon": 135865,
-              "rank": 0,
+              "rank": 5,
               "tab": "Restoration"
             },
             {
@@ -2045,9 +2039,9 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 629 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             }
           ]
@@ -5436,6 +5430,11 @@
             "titleSource": "client"
           },
           {
+            "id": 96332,
+            "title": "A Little Payback",
+            "titleSource": "client"
+          },
+          {
             "id": 96334,
             "title": "Blood Red Bandanas",
             "titleSource": "client"
@@ -5976,33 +5975,19 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Undercity",
-            "id": 736,
+            "zone": "Thunder Bluff",
+            "id": 3761,
             "objectivesStale": true,
-            "title": "The Star, the Hand and the Heart",
-            "level": 44,
+            "title": "Un'Goro Soil",
+            "level": 50,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Star of Xil'yeh",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Hand of Dagun",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 The Legacy Heart",
+                "numRequired": 20,
+                "text": "0/20 Un'Goro Soil",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6011,82 +5996,40 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Undercity",
-            "id": 4293,
+            "zone": "Un'Goro Crater",
+            "id": 4145,
             "objectivesStale": true,
-            "title": "A Sample of Slime...",
+            "title": "Larion and Muigin",
             "level": 52,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
+                "type": "monster",
                 "numRequired": 5,
-                "text": "0/5 Corrupted Felwood Sample",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 3568,
-            "objectivesStale": true,
-            "title": "Seeping Corruption",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #1",
+                "text": "0/5 Bloodpetal Lasher slain",
                 "finished": false,
                 "numFulfilled": 0
               },
               {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #2",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #3",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #4",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 4294,
-            "objectivesStale": true,
-            "title": "... and a Batch of Ooze",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
+                "type": "monster",
                 "numRequired": 5,
-                "text": "0/5 Pure Un'Goro Sample",
+                "text": "0/5 Bloodpetal Trapper slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Bloodpetal Flayer slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Bloodpetal Thresher slain",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6095,35 +6038,77 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Alcaz Prison",
-            "id": 96332,
+            "zone": "Un'Goro Crater",
+            "id": 4290,
             "objectivesStale": true,
-            "title": "A Little Payback",
+            "title": "The Fare of Lar'korwi",
             "level": 53,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "14/15 Strashaz Soldier slain",
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Piece of Threshadon Carcass",
                 "finished": false,
-                "numFulfilled": 14
-              },
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 4289,
+            "objectivesStale": true,
+            "title": "The Apes of Un'Goro",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
               {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "7/8 Strashaz Enchantress slain",
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Gorilla Pelt",
                 "finished": false,
-                "numFulfilled": 7
+                "numFulfilled": 0
               },
               {
                 "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Stomper Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Thunderer Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 87492,
+            "objectivesStale": true,
+            "title": "Uncanny Crystal",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Ca'zass's Head",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "0/1 Damaged Blue Crystal",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -6728,27 +6713,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Thunder Bluff",
-            "id": 3761,
-            "objectivesStale": true,
-            "title": "Un'Goro Soil",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "0/20 Un'Goro Soil",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
             "objectivesStale": true,
@@ -6784,40 +6748,54 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 4145,
+            "zone": "Undercity",
+            "id": 736,
             "objectivesStale": true,
-            "title": "Larion and Muigin",
+            "title": "The Star, the Hand and the Heart",
+            "level": 44,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Star of Xil'yeh",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Hand of Dagun",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 The Legacy Heart",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4293,
+            "objectivesStale": true,
+            "title": "A Sample of Slime...",
             "level": 52,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
+                "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Bloodpetal Lasher slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "0/5 Bloodpetal Trapper slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "0/5 Bloodpetal Flayer slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "0/5 Bloodpetal Thresher slain",
+                "text": "0/5 Corrupted Felwood Sample",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6826,11 +6804,11 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 4290,
+            "zone": "Undercity",
+            "id": 3568,
             "objectivesStale": true,
-            "title": "The Fare of Lar'korwi",
-            "level": 53,
+            "title": "Seeping Corruption",
+            "level": 52,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6838,63 +6816,49 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Piece of Threshadon Carcass",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 4289,
-            "objectivesStale": true,
-            "title": "The Apes of Un'Goro",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 2,
-                "text": "0/2 Un'Goro Gorilla Pelt",
+                "text": "0/1 Filled Vial Labeled #1",
                 "finished": false,
                 "numFulfilled": 0
               },
-              {
-                "type": "item",
-                "numRequired": 2,
-                "text": "0/2 Un'Goro Stomper Pelt",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 2,
-                "text": "0/2 Un'Goro Thunderer Pelt",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 87492,
-            "objectivesStale": true,
-            "title": "Uncanny Crystal",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Damaged Blue Crystal",
+                "text": "0/1 Filled Vial Labeled #2",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #3",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #4",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4294,
+            "objectivesStale": true,
+            "title": "... and a Batch of Ooze",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Pure Un'Goro Sample",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6944,22 +6908,22 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 39,
+        "activeExpected": 38,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 779,
+        "completedNamed": 780,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796076129,
-        "completedCapturedAt": 1796076129,
+        "activeCapturedAt": 1796080168,
+        "completedCapturedAt": 1796080168,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796076129,
+        "gearCapturedAt": 1796080168,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796076129
+        "talentsCapturedAt": 1796080168
       },
       "client": {
-        "addonVersion": "1.0.5",
+        "addonVersion": "1.0.6",
         "clientBuild": "71139",
         "interfaceVersion": 16001,
         "locale": "enUS",
