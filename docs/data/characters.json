@@ -3,9 +3,6 @@
   "characters": [
     {
       "classToken": "SHAMAN",
-      "xp": 132155,
-      "restedXP": 54,
-      "xpMax": 153900,
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
       "faction": "Horde",
@@ -14,7 +11,7 @@
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
-      "updatedAt": "2026-11-30T19:18:22+00:00",
+      "updatedAt": "2026-11-30T21:11:07+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -23,7 +20,7 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::51:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::52:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644,
           "tooltip": [
@@ -53,7 +50,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 63 / 70"
+              "left": "Durability 60 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -67,7 +64,7 @@
           "name": "Courier's Clasp",
           "icon": 133302,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:279833::::::::51:1489::11:::::::|h[Courier's Clasp]|h|r",
+          "link": "|cnIQ3:|Hitem:279833::::::::52:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
           "itemId": 279833,
           "tooltip": [
@@ -101,7 +98,7 @@
           "name": "Rockshard Pauldrons",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::51:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
+          "link": "|cnIQ3:|Hitem:9411::::::::52:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
           "itemId": 9411,
           "tooltip": [
@@ -145,7 +142,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::51:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::52:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815,
           "tooltip": [
@@ -164,7 +161,7 @@
           "name": "Sacrificial Chain Vest",
           "icon": 132747,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274639::::::::51:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
+          "link": "|cnIQ3:|Hitem:274639::::::::52:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
           "itemId": 274639,
           "tooltip": [
@@ -191,7 +188,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 106 / 120"
+              "left": "Durability 104 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -205,7 +202,7 @@
           "name": "Makeshift Belt",
           "icon": 237277,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:279473::::::::51:1489::11:::::::|h[Makeshift Belt]|h|r",
+          "link": "|cnIQ2:|Hitem:279473::::::::52:1489::11:::::::|h[Makeshift Belt]|h|r",
           "slotId": 6,
           "itemId": 279473,
           "tooltip": [
@@ -232,7 +229,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 6."
             },
             {
-              "left": "Durability 23 / 25"
+              "left": "Durability 21 / 25"
             }
           ]
         },
@@ -243,7 +240,7 @@
           "name": "Ferine Leggings",
           "icon": 134594,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::51:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:6690:8484:::::::52:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
           "itemId": 6690,
           "tooltip": [
@@ -270,7 +267,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 68 / 75"
+              "left": "Durability 65 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -284,7 +281,7 @@
           "name": "Manascale Treads",
           "icon": 132551,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:273042::::::::51:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
+          "link": "|cnIQ3:|Hitem:273042::::::::52:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
           "slotId": 8,
           "itemId": 273042,
           "tooltip": [
@@ -311,7 +308,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Durability 52 / 60"
+              "left": "Durability 49 / 60"
             },
             {
               "left": "Requires Level 28"
@@ -325,7 +322,7 @@
           "name": "Gripsteel Wristguards",
           "icon": 132606,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::51:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
+          "link": "|cnIQ2:|Hitem:16794::::::::52:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
           "itemId": 16794,
           "tooltip": [
@@ -363,7 +360,7 @@
           "name": "Bonefingers",
           "icon": 132943,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:10765:8487:::::::51:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
+          "link": "|cnIQ3:|Hitem:10765:8487:::::::52:1489::1::1:28:5245:::::|h[Bonefingers]|h|r",
           "slotId": 10,
           "itemId": 10765,
           "tooltip": [
@@ -407,7 +404,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::51:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::52:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043,
           "tooltip": [
@@ -438,7 +435,7 @@
           "name": "Purified Ring",
           "icon": 133343,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270081::::::::51:1489::11:::::::|h[Purified Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:270081::::::::52:1489::11:::::::|h[Purified Ring]|h|r",
           "slotId": 12,
           "itemId": 270081,
           "tooltip": [
@@ -466,7 +463,7 @@
           "name": "Carrot on a Stick",
           "icon": 134010,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:11122::::::::51:1489::11:::::::|h[Carrot on a Stick]|h|r",
+          "link": "|cnIQ2:|Hitem:11122::::::::52:1489::11:::::::|h[Carrot on a Stick]|h|r",
           "slotId": 13,
           "itemId": 11122,
           "tooltip": [
@@ -494,7 +491,7 @@
           "name": "Jewel of the Guard Captain",
           "icon": 134891,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:270225::::::::51:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
+          "link": "|cnIQ2:|Hitem:270225::::::::52:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 14,
           "itemId": 270225,
           "tooltip": [
@@ -525,7 +522,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::51:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::52:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613,
           "tooltip": [
@@ -562,7 +559,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::51:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::52:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413,
           "tooltip": [
@@ -590,7 +587,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Durability 90 / 100"
+              "left": "Durability 89 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -604,7 +601,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::51:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::52:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412,
           "tooltip": [
@@ -653,7 +650,7 @@
           "column": 3,
           "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
-          "rank": 0,
+          "rank": 1,
           "tab": "Elemental Combat"
         },
         {
@@ -1323,7 +1320,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 505 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -1333,7 +1330,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 0,
+          "points": 1,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1361,7 +1358,7 @@
               "column": 3,
               "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
-              "rank": 0,
+              "rank": 1,
               "tab": "Elemental Combat"
             },
             {
@@ -2047,7 +2044,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 505 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -3453,6 +3450,11 @@
             "titleSource": "client"
           },
           {
+            "id": 3122,
+            "title": "Return to Witch Doctor Uzer'i",
+            "titleSource": "client"
+          },
+          {
             "id": 3221,
             "title": "Speak with Renferrel",
             "titleSource": "client"
@@ -3838,6 +3840,11 @@
             "titleSource": "client"
           },
           {
+            "id": 7066,
+            "title": "Seed of Life",
+            "titleSource": "client"
+          },
+          {
             "id": 7067,
             "title": "The Pariah's Instructions",
             "titleSource": "client"
@@ -3965,6 +3972,26 @@
           {
             "id": 8458,
             "title": "<UNUSED>",
+            "titleSource": "client"
+          },
+          {
+            "id": 8460,
+            "title": "Timbermaw Ally",
+            "titleSource": "client"
+          },
+          {
+            "id": 8461,
+            "title": "Deadwood of the North",
+            "titleSource": "client"
+          },
+          {
+            "id": 8462,
+            "title": "Speak to Nafien",
+            "titleSource": "client"
+          },
+          {
+            "id": 8465,
+            "title": "Speak to Salfa",
             "titleSource": "client"
           },
           {
@@ -4098,6 +4125,16 @@
           {
             "id": 91921,
             "title": "Return to Quinn (Again)",
+            "titleSource": "client"
+          },
+          {
+            "id": 92345,
+            "title": "Beneath Nordrassil",
+            "titleSource": "client"
+          },
+          {
+            "id": 92346,
+            "title": "Beneath Nordrassil",
             "titleSource": "client"
           },
           {
@@ -5930,6 +5967,7 @@
             "isWeekly": false,
             "zone": "Alcaz Prison",
             "id": 96332,
+            "objectivesStale": true,
             "title": "A Little Payback",
             "level": 53,
             "isFailed": false,
@@ -5964,6 +6002,7 @@
             "isWeekly": false,
             "zone": "Alcaz Prison",
             "id": 96337,
+            "objectivesStale": true,
             "title": "More Valuable Than Gold",
             "level": 53,
             "isFailed": false,
@@ -5984,6 +6023,7 @@
             "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
+            "objectivesStale": true,
             "title": "Summoning the Princess",
             "level": 50,
             "isFailed": false,
@@ -6002,20 +6042,9 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Azshara",
-            "id": 92346,
-            "title": "Beneath Nordrassil",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Badlands",
             "id": 793,
+            "objectivesStale": true,
             "title": "Broken Alliances",
             "level": 50,
             "isFailed": false,
@@ -6043,6 +6072,7 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 97197,
+            "objectivesStale": true,
             "title": "Fragment of the Firelands",
             "level": 55,
             "isFailed": false,
@@ -6067,26 +6097,174 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Feralas",
-            "id": 3122,
-            "title": "Return to Witch Doctor Uzer'i",
-            "level": 45,
+            "zone": "Felwood",
+            "id": 5155,
+            "objectivesStale": true,
+            "title": "Forces of Jaedenar",
+            "level": 51,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
-                "type": "log",
+                "type": "monster",
+                "numRequired": 4,
+                "text": "0/4 Jaedenar Hound slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 4,
+                "text": "0/4 Jaedenar Guardian slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Jaedenar Adept slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Jaedenar Cultist slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 5156,
+            "objectivesStale": true,
+            "title": "Verifying the Corruption",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 2,
+                "text": "0/2 Entropic Beast slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 2,
+                "text": "0/2 Entropic Horror slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "event",
                 "numRequired": 1,
-                "text": "Deliver Neeru's Herb Pouch to Witch Doctor Uzer'i in Feralas.",
-                "finished": true,
+                "text": "Explore the craters in Shatter Scar Vale",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 86577,
+            "objectivesStale": true,
+            "title": "A Sampling of Putrescence",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "1/8 Putrescent Bear Organs",
+                "finished": false,
                 "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Putrescent Wolf Organs",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 4102,
+            "objectivesStale": true,
+            "title": "Cleansing Felwood",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 15,
+                "text": "0/15 Blood Amber",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 8470,
+            "objectivesStale": true,
+            "title": "Deadwood Ritual Totem",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "reputation",
+                "numRequired": 1,
+                "text": "Unfriendly / Neutral Timbermaw Hold",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Feralas",
+            "id": 3123,
+            "objectivesStale": true,
+            "title": "Testing the Vessel",
+            "level": 47,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Wildkin Muisek",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -6095,6 +6273,7 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 7029,
+            "objectivesStale": true,
             "title": "Vyletongue Corruption",
             "level": 47,
             "isFailed": false,
@@ -6122,6 +6301,7 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 93404,
+            "objectivesStale": true,
             "title": "Rot and Regret",
             "level": 49,
             "isFailed": false,
@@ -6147,28 +6327,9 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Maraudon",
-            "id": 7066,
-            "title": "Seed of Life",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Seek out Remulos in Moonglade and give him the Seed of Life.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Mulgore",
             "id": 98477,
+            "objectivesStale": true,
             "title": "Unstable Magic",
             "level": 60,
             "isFailed": false,
@@ -6189,11 +6350,12 @@
             "isWeekly": false,
             "zone": "Orgrimmar",
             "id": 81,
+            "objectivesStale": true,
             "title": "Ripple Delivery",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -6209,6 +6371,7 @@
             "isWeekly": false,
             "zone": "Stranglethorn Vale",
             "id": 630,
+            "objectivesStale": true,
             "title": "Message in a Bottle",
             "level": 51,
             "isFailed": false,
@@ -6229,6 +6392,7 @@
             "isWeekly": false,
             "zone": "Sunken Temple",
             "id": 1445,
+            "objectivesStale": true,
             "title": "The Temple of Atal'Hakkar",
             "level": 50,
             "isFailed": false,
@@ -6249,11 +6413,12 @@
             "isWeekly": false,
             "zone": "Sunken Temple",
             "id": 3446,
+            "objectivesStale": true,
             "title": "Into the Depths",
             "level": 51,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -6273,7 +6438,7 @@
             "level": 51,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -6281,6 +6446,7 @@
             "isWeekly": false,
             "zone": "Sunken Temple",
             "id": 1446,
+            "objectivesStale": true,
             "title": "Jammal'an the Prophet",
             "level": 53,
             "isFailed": false,
@@ -6301,6 +6467,7 @@
             "isWeekly": false,
             "zone": "Sunken Temple",
             "id": 3528,
+            "objectivesStale": true,
             "title": "The God Hakkar",
             "level": 53,
             "isFailed": false,
@@ -6319,67 +6486,14 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 1691,
-            "title": "More Wastewander Justice",
-            "level": 44,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Wastewander Rogue slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Wastewander Assassin slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Wastewander Shadow Mage slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tanaris",
-            "id": 351,
-            "title": "Find OOX-17/TN!",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the distress beacon to Oglethorpe's homing robot.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 2742,
+            "objectivesStale": true,
             "title": "Rin'ji is Trapped!",
             "level": 47,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "event",
@@ -6395,6 +6509,7 @@
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7842,
+            "objectivesStale": true,
             "title": "Another Message to the Wildhammer",
             "level": 48,
             "isFailed": false,
@@ -6415,6 +6530,7 @@
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7844,
+            "objectivesStale": true,
             "title": "Cannibalistic Cousins",
             "level": 48,
             "isFailed": false,
@@ -6442,6 +6558,7 @@
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7829,
+            "objectivesStale": true,
             "title": "Hunt the Savages",
             "level": 48,
             "isFailed": false,
@@ -6462,6 +6579,7 @@
             "isWeekly": false,
             "zone": "The Hinterlands",
             "id": 7839,
+            "objectivesStale": true,
             "title": "Vilebranch Hooligans",
             "level": 48,
             "isFailed": false,
@@ -6482,6 +6600,7 @@
             "isWeekly": false,
             "zone": "Thunder Bluff",
             "id": 3761,
+            "objectivesStale": true,
             "title": "Un'Goro Soil",
             "level": 50,
             "isFailed": false,
@@ -6500,8 +6619,44 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Timbermaw Hold",
+            "id": 8464,
+            "objectivesStale": true,
+            "title": "Winterfall Activity",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Shaman slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Den Watcher slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Ursa slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4145,
+            "objectivesStale": true,
             "title": "Larion and Muigin",
             "level": 52,
             "isFailed": false,
@@ -6543,6 +6698,7 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4290,
+            "objectivesStale": true,
             "title": "The Fare of Lar'korwi",
             "level": 53,
             "isFailed": false,
@@ -6563,6 +6719,7 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4289,
+            "objectivesStale": true,
             "title": "The Apes of Un'Goro",
             "level": 55,
             "isFailed": false,
@@ -6597,6 +6754,7 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 87492,
+            "objectivesStale": true,
             "title": "Uncanny Crystal",
             "level": 55,
             "isFailed": false,
@@ -6617,6 +6775,7 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 736,
+            "objectivesStale": true,
             "title": "The Star, the Hand and the Heart",
             "level": 44,
             "isFailed": false,
@@ -6651,6 +6810,7 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 4293,
+            "objectivesStale": true,
             "title": "A Sample of Slime...",
             "level": 52,
             "isFailed": false,
@@ -6671,6 +6831,7 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 3568,
+            "objectivesStale": true,
             "title": "Seeping Corruption",
             "level": 52,
             "isFailed": false,
@@ -6712,6 +6873,7 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 4294,
+            "objectivesStale": true,
             "title": "... and a Batch of Ooze",
             "level": 56,
             "isFailed": false,
@@ -6736,7 +6898,7 @@
             "level": 50,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -6744,6 +6906,7 @@
             "isWeekly": false,
             "zone": "Shaman",
             "id": 8412,
+            "objectivesStale": true,
             "title": "Spirit Totem",
             "level": 52,
             "isFailed": false,
@@ -6770,19 +6933,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 37,
-        "talents": "ok",
+        "activeExpected": 39,
+        "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 769,
+        "completedNamed": 777,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796066302,
-        "completedCapturedAt": 1796066302,
+        "activeCapturedAt": 1796073064,
+        "completedCapturedAt": 1796073064,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796066302,
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796066302
+        "gearCapturedAt": 1796073064,
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796073064
       },
       "client": {
         "addonVersion": "1.0.5",
