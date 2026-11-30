@@ -40,6 +40,27 @@ local function character()
         sex=num(safe(UnitSex,"player"))}
 end
 
+-- Capture the actual equipped item tooltip, including enchantments and random bonuses.
+local function tooltipLines(data)
+    local lines={}
+    for _,line in ipairs(tbl(data and data.lines) or {}) do
+        local left,right=str(line.leftText),str(line.rightText)
+        if left or right then
+            lines[#lines+1]={left=left,right=right}
+        end
+    end
+    if #lines>1 then return lines end
+end
+local function itemTooltip(slotId,link)
+    local api=C_TooltipInfo
+    if not api then return nil end
+    return tooltipLines(tbl(safe(api.GetInventoryItem,"player",slotId)))
+        or (link and tooltipLines(tbl(safe(api.GetHyperlink,link))))
+end
+local function spellDescription(id)
+    if not id then return nil end
+    return str(safe(C_Spell and C_Spell.GetSpellDescription,id)) or str(safe(GetSpellDescription,id))
+end
 local function gear()
     local out,missing,occupied={},0,0
     if not GetInventoryItemID then return out,"unavailable",0 end
@@ -66,7 +87,7 @@ local function gear()
             end
         end
         out[#out+1]={slotId=slotId,slot=slot,itemId=id,name=name,link=link,quality=quality,
-            itemLevel=ilvl,equipLoc=str(loc) or str(instantLoc),
+            itemLevel=ilvl,equipLoc=str(loc) or str(instantLoc),tooltip=safe(itemTooltip,slotId,link),
             icon=tex(icon) or tex(instantIcon) or tex(safe(GetInventoryItemTexture,"player",slotId))}
     end
     if num(safe(GetInventorySlotInfo,"AmmoSlot"))==0 then scan(0,"Ammo") end
@@ -154,6 +175,7 @@ local function traitTalents()
                     local rank=num(info.currentRank) or num(info.activeRank) or purchased
                     local node={nodeId=id,spellId=sid,name=(def and str(def.overrideName)) or name,
                         icon=(def and tex(def.overrideIcon)) or icon,rank=rank,purchasedRank=purchased,
+                        description=(def and str(def.overrideDescription)) or spellDescription(sid),
                         maxRank=num(info.maxRanks) or (entry and num(entry.maxRanks)),
                         posX=num(info.posX),posY=num(info.posY)}
                     if not node.name or not rank or not node.posX or not node.posY then partial=true end
@@ -197,7 +219,12 @@ local function legacyTalents()
             if num(rank) and str(title) then
                 tree.points=tree.points+rank
                 tree.nodes[#tree.nodes+1]={nodeId=i,name=title,icon=tex(icon),
-                    rank=rank,maxRank=num(maxRank),tier=num(tier),column=num(column)}
+                    rank=rank,maxRank=num(maxRank),tier=num(tier),column=num(column),
+                    description=(function()
+                        local link=str(safe(GetTalentLink,tab,i))
+                        local sid=link and tonumber(link:match("spell:(%d+)"))
+                        return spellDescription(sid)
+                    end)()}
             else partial=true end
         end
         trees[#trees+1]=tree

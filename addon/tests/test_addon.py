@@ -63,7 +63,11 @@ C_Traits={
     GetEntryInfo=function(_,id) return {definitionID=id+100} end,
     GetDefinitionInfo=function(id) return {spellID=id+100} end
 }
-C_Spell={GetSpellInfo=function(id) return {name="Talent "..id,iconID=999} end}
+C_TooltipInfo={GetInventoryItem=function(unit,slot)
+    if slot==1 then return {lines={{leftText="Test Crown"},{leftText="Head",rightText="Cloth"},{leftText="+12 Intellect"},{leftText="Equip: Increases healing."}}} end
+end}
+C_Spell={GetSpellInfo=function(id) return {name="Talent "..id,iconID=999} end,
+    GetSpellDescription=function(id) return "Description for "..id end}
 LibQuestieDB={Quest={Get=function(id,field) assert(field=="name"); if id==10 then return "DB Quest" end end}}
 C_QuestLog={
     GetAllCompletedQuestIDs=function() return {30,10,20,20} end,
@@ -97,6 +101,8 @@ def run():
         assert(s.schemaVersion==1 and s.character.name=="Testshaman" and s.character.classToken=="SHAMAN")
         assert(s.interfaceVersion==16001 and s.clientBuild=="70959" and s.exportedAt==10000)
         assert(#s.gear==2 and s.gear[1].itemId==9470 and s.gear[1].itemLevel==49)
+        assert(s.gear[1].tooltip[3].left=="+12 Intellect" and s.gear[1].tooltip[2].right=="Cloth")
+        assert(s.talents[2].nodes[1].description=="Description for 601")
         assert(s.gear[2].itemId==7717 and s.coverage.gear=="partial" and requestedItem==7717)
         assert(#s.talents==2 and s.talents[1].name=="Restoration" and s.talents[1].points==1)
         assert(s.talents[2].name=="Elemental" and s.talents[2].points==3)

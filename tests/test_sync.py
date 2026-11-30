@@ -4,8 +4,8 @@ from sync import Parser,sanitize,collect,write_json
 SAMPLE=r'''SerenityCharacterJournalDB = {
  ["schemaVersion"]=1, ["exportedAt"]=1795900000,
  ["character"]={["name"]="Example", ["realm"]="Sample", ["class"]="Shaman", ["level"]=45, ["secret"]="omit"},
- ["gear"]={{["slotId"]=16,["name"]="Test Wand",["itemId"]=123}},
- ["talents"]={{["name"]="Restoration",["nodes"]={{["name"]="Heal",["rank"]=3,["maxRank"]=5}}}},
+ ["gear"]={{["slotId"]=16,["name"]="Test Wand",["itemId"]=123,["tooltip"]={{["left"]="+12 Intellect",["private"]="omit"},{["left"]="Head",["right"]="Cloth"}}}},
+ ["talents"]={{["name"]="Restoration",["nodes"]={{["name"]="Heal",["rank"]=3,["maxRank"]=5,["description"]="Improves healing."}}}},
  ["quests"]={["completedIds"]={42,15,42},["completed"]={{["id"]=42,["title"]="A quest"}},["active"]={{["id"]=91,["title"]="Active",["isComplete"]=false,["objectives"]={{["text"]="Collect 2/3",["finished"]=false}}}}},
  ["coverage"]={["completedQuests"]=true}
 }'''
@@ -14,6 +14,8 @@ class SyncTests(unittest.TestCase):
     c=sanitize(Parser(SAMPLE).parse())
     self.assertEqual(c['className'],'Shaman'); self.assertNotIn('secret',c)
     self.assertEqual(c['gear'][0]['itemId'],123)
+    self.assertEqual(c['gear'][0]['tooltip'],[{'left':'+12 Intellect'},{'left':'Head','right':'Cloth'}])
+    self.assertEqual(c['talents'][0]['description'],'Improves healing.')
     self.assertEqual(c['talents'][0]['tab'],'Restoration')
     self.assertEqual(c['quests']['completed'],[{'id':15},{'id':42,'title':'A quest'}])
     self.assertEqual(c['quests']['active'][0]['objectives'][0]['text'],'Collect 2/3')

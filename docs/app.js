@@ -57,6 +57,60 @@ function normalizedGear(c) {
   return result.concat(remaining);
 }
 function equipped(g) { return !g.empty && !!(g.name || g.itemId || g.link); }
+// Keep all exported tooltip text inert; strip the game's visual escape codes.
+const plain = s => value(s).replace(/\|c(?:[a-f0-9]{8}|n[A-Za-z0-9_]+:)/gi,"").replace(/\|r/g,"").replace(/\|H[^|]*\|h(.*?)\|h/g,"$1").replace(/\|[TA][^|]*\|[ta]/g,"").replace(/\|n/g,"\n");
+const tip = element("div","wow-tooltip");
+tip.id="wow-tooltip";tip.setAttribute("role","tooltip");tip.hidden=true;document.body.append(tip);
+let tipAnchor=null, tipPinned=false;
+function hideTip(){if(tipAnchor)tipAnchor.removeAttribute("aria-describedby");tip.hidden=true;tipAnchor=null;tipPinned=false;}
+function placeTip(){
+  if(!tipAnchor||tip.hidden)return;
+  const r=tipAnchor.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+  let x=Math.min(Math.max(8,r.left),Math.max(8,innerWidth-w-8));
+  let y=r.bottom+8;
+  if(y+h>innerHeight-8)y=r.top-h-8;
+  y=Math.max(8,Math.min(y,innerHeight-h-8));
+  tip.style.left=x+"px";tip.style.top=y+"px";
+}
+function showTip(anchor,build,pin=false){
+  if(tipAnchor&&tipAnchor!==anchor)tipAnchor.removeAttribute("aria-describedby");
+  tipAnchor=anchor;tipPinned=pin;tip.replaceChildren(...build());tip.hidden=false;
+  anchor.setAttribute("aria-describedby",tip.id);placeTip();
+}
+function bindTip(anchor,build,button=anchor){
+  anchor.classList.add("has-tooltip");
+  anchor.addEventListener("pointerenter",e=>{if(e.pointerType!=="touch"&&!tipPinned)showTip(anchor,build);});
+  anchor.addEventListener("pointerleave",()=>{if(tipAnchor===anchor&&!tipPinned&&!anchor.contains(document.activeElement))hideTip();});
+  anchor.addEventListener("focusin",()=>{if(!tipPinned)showTip(anchor,build);});
+  anchor.addEventListener("focusout",e=>{if(tipAnchor===anchor&&!tipPinned&&!anchor.contains(e.relatedTarget))hideTip();});
+  button.addEventListener("click",e=>{e.stopPropagation();if(tipAnchor===anchor&&tipPinned)hideTip();else showTip(anchor,build,true);});
+}
+document.addEventListener("pointerdown",e=>{if(tipAnchor&&!tipAnchor.contains(e.target)&&!tip.contains(e.target))hideTip();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")hideTip();});
+window.addEventListener("resize",()=>{if(tipPinned)placeTip();else hideTip();});
+window.addEventListener("scroll",()=>{if(tipPinned)placeTip();else hideTip();},{passive:true,capture:true});
+function gearTip(g,name){
+  const heading=element("strong","item-name",name);heading.dataset.quality=qualityColor(g.quality);
+  const nodes=[heading],lines=array(g.tooltip).filter(line=>line&&typeof line==="object");
+  if(num(g.itemLevel)>0)nodes.push(element("div","tip-muted","Item level "+g.itemLevel));
+  if(lines.length){
+    for(const [i,line] of lines.entries()){
+      const left=plain(line.left),right=plain(line.right);
+      if(i===0&&left===name&&!right)continue;
+      const row=element("div","tip-line");
+      if(left.startsWith("Equip:")||left.startsWith("Chance on hit:")||left.startsWith("Use:")||left.startsWith("+"))row.classList.add("tip-stat");
+      row.append(element("span","",left));if(right)row.append(element("span","",right));nodes.push(row);
+    }
+  }else nodes.push(element("div","tip-muted","Detailed stats not yet captured from the game. Reload the updated addon to populate them."));
+  return nodes;
+}
+function talentTip(t,name){
+  const rank=num(t.rank),max=num(t.maxRank);
+  const nodes=[element("strong","tip-title",name),element("div","tip-muted","Rank "+(rank??"—")+(max===null?"":"/"+max))];
+  if(t.description)nodes.push(element("div","tip-description",plain(t.description)));
+  else nodes.push(element("div","tip-muted","Description not yet captured from the game. Reload the updated addon to populate it."));
+  return nodes;
+}
 function renderGear(c) {
   const target=byId("gear"),gear=normalizedGear(c);
   const filled=gear.filter(equipped);
@@ -73,7 +127,11 @@ function renderGear(c) {
     if(g.itemId)label.append(element("div","item-id","#"+g.itemId));
     const lvl=num(g.itemLevel);
     row.append(square,label,element("span","ilvl",lvl!==null && lvl>0 ? "iLvl "+lvl : ""));
-    if (g.link) row.title=value(g.link);
+    if(equipped(g)){
+      const info=element("button","tip-trigger","i");info.type="button";info.setAttribute("aria-label","Show stats for "+itemName);
+      const right=row.lastElementChild;right.append(info);
+      bindTip(row,()=>gearTip(g,itemName),info);
+    }
     return row;
   });
   target.replaceChildren(...nodes);
@@ -106,7 +164,9 @@ function renderTalents(c) {
         const cell=element("div","talent-position"+(rank>0?" spent":""));
         cell.style.gridRow=String(num(t.tier));cell.style.gridColumn=String(num(t.column));
         const label=value(t.name,"Unnamed talent")+" "+(rank===null?"—":max===null?String(rank):rank+"/"+max);
-        cell.title=label;cell.setAttribute("aria-label",label);
+        cell.tabIndex=0;cell.setAttribute("role","button");cell.setAttribute("aria-label",label);
+        bindTip(cell,()=>talentTip(t,value(t.name,"Unnamed talent")));
+        cell.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();cell.click();}});
         const square=element("div","talent-icon");icon(square,value(t.name,"?").slice(0,2).toUpperCase(),t.icon);
         cell.append(square,element("span","talent-rank",rank===null?"—":max===null?String(rank):rank+"/"+max));
         grid.append(cell);
@@ -118,6 +178,9 @@ function renderTalents(c) {
       const square=element("div","talent-icon");icon(square,t.name?String(t.name).slice(0,1).toUpperCase():"?",t.icon);
       const title=element("span","talent-title",value(t.name,"Unnamed talent"));
       const rankText=rank===null?"—":max===null?String(rank):rank+"/"+max;
+      row.tabIndex=0;row.setAttribute("role","button");row.setAttribute("aria-label",value(t.name,"Unnamed talent")+" "+rankText);
+      bindTip(row,()=>talentTip(t,value(t.name,"Unnamed talent")));
+      row.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();row.click();}});
       row.append(square,title,element("span","talent-rank",rankText));tree.append(row);
     }
     return tree;
@@ -210,7 +273,7 @@ function roster() {
   }));
 }
 function select(c) {
-  current=c;roster();byId("empty").hidden=true;byId("record").hidden=false;byId("journal-nav").hidden=false;
+  hideTip();current=c;roster();byId("empty").hidden=true;byId("record").hidden=false;byId("journal-nav").hidden=false;
   byId("character-name").textContent=value(c.name,"Unknown character");
   byId("character-realm").textContent=value(c.realm,"Realm unavailable").toUpperCase();
   byId("character-emblem").textContent=value(c.name,"?").slice(0,1).toUpperCase();

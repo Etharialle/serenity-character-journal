@@ -21,6 +21,8 @@ with tempfile.TemporaryDirectory() as temp:
     char=result["characters"][0]
     assert char["name"]=="Testshaman" and char["className"]=="Shaman"
     assert len(char["gear"])==2 and len(char["talents"])==3
+    assert char["gear"][0]["tooltip"][2]["left"]=="+12 Intellect"
+    assert any(t.get("description")=="Description for 601" for t in char["talents"])
     assert len(char["quests"]["completed"])==3 and char["quests"]["completedAvailable"]
     assert char["quests"]["completed"][0]["title"]=="DB Quest"
     assert len(char["quests"]["active"])==3 and char["quests"]["active"][1]["isHidden"]

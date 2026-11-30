@@ -73,6 +73,10 @@ def sanitize(raw):
     if not isinstance(stamp,(int,float)) or stamp<=0: raise ValueError("Missing export time")
     c["updatedAt"]=dt.datetime.fromtimestamp(stamp,dt.timezone.utc).isoformat()
     c["gear"]=[pick(g,"slotId slot itemId name link icon quality itemLevel equipLoc".split()) for g in rows(raw.get("gear"))]
+    for gear, original in zip(c["gear"], rows(raw.get("gear"))):
+        lines=[{k:v[:2000] for k,v in obj(line).items() if k in ("left","right") and isinstance(v,str)} for line in rows(obj(original).get("tooltip"))[:80]]
+        lines=[line for line in lines if line]
+        if lines: gear["tooltip"]=lines
     c["talents"]=[]
     c["talentTrees"]=[]
     for group in rows(raw.get("talents")):
@@ -80,7 +84,9 @@ def sanitize(raw):
         tree=pick(group,"treeId groupId name points".split())
         tree["nodes"]=[]
         for n in rows(group.get("nodes")):
-            node=pick(n,"nodeId spellId name icon rank maxRank tier column posX posY".split())
+            node=pick(n,"nodeId spellId name icon rank maxRank tier column posX posY description".split())
+            if "description" in node and not isinstance(node["description"],str): node.pop("description")
+            if "description" in node: node["description"]=node["description"][:8000]
             node["tab"]=group.get("name","Talents")
             tree["nodes"].append(node)
             c["talents"].append(node)
