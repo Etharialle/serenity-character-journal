@@ -6921,6 +6921,2273 @@
         "clientVersion": "1.60.1",
         "reason": "logout"
       }
+    },
+    {
+      "classToken": "WARRIOR",
+      "race": "Windshaper Skyborne",
+      "name": "Ethy",
+      "faction": "Horde",
+      "sex": 3,
+      "level": 5,
+      "raceToken": "Skyborne",
+      "realm": "Cloudcast",
+      "className": "Warrior",
+      "attunementItems": {
+        "16309": 0,
+        "277507": 0,
+        "17191": 0,
+        "12344": 0,
+        "11140": 0,
+        "11000": 0,
+        "12382": 0,
+        "13704": 0,
+        "18249": 0,
+        "6893": 0,
+        "7146": 0
+      },
+      "updatedAt": "2026-12-01T08:09:05+00:00",
+      "gear": [
+        {
+          "equipLoc": "INVTYPE_BODY",
+          "itemLevel": 1,
+          "slot": "Shirt",
+          "name": "Thendal Warrior's Shirt",
+          "icon": 7813752,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:271669::::::::6:1491::75:::::::|h[Thendal Warrior's Shirt]|h|r",
+          "slotId": 4,
+          "itemId": 271669,
+          "tooltip": [
+            {
+              "left": "Thendal Warrior's Shirt"
+            },
+            {
+              "left": "Shirt"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_CHEST",
+          "itemLevel": 5,
+          "slot": "Chest",
+          "name": "Watcher's Mail Chest",
+          "icon": 132624,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:263410::::::::6:1491::11:::::::|h[Watcher's Mail Chest]|h|r",
+          "slotId": 5,
+          "itemId": 263410,
+          "tooltip": [
+            {
+              "left": "Watcher's Mail Chest"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Chest",
+              "right": "Mail"
+            },
+            {
+              "left": "67 Armor"
+            },
+            {
+              "left": "Durability 51 / 55"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_WAIST",
+          "itemLevel": 5,
+          "slot": "Waist",
+          "name": "Skychain Belt",
+          "icon": 7737711,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:257272::::::::6:1491::11:::::::|h[Skychain Belt]|h|r",
+          "slotId": 6,
+          "itemId": 257272,
+          "tooltip": [
+            {
+              "left": "Skychain Belt"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Waist",
+              "right": "Mail"
+            },
+            {
+              "left": "38 Armor"
+            },
+            {
+              "left": "Durability 18 / 18"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_LEGS",
+          "itemLevel": 2,
+          "slot": "Legs",
+          "name": "Flimsy Chain Pants",
+          "icon": 134583,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2654::::::::6:1491:::::::::|h[Flimsy Chain Pants]|h|r",
+          "slotId": 7,
+          "itemId": 2654,
+          "tooltip": [
+            {
+              "left": "Flimsy Chain Pants"
+            },
+            {
+              "left": "Legs",
+              "right": "Mail"
+            },
+            {
+              "left": "37 Armor"
+            },
+            {
+              "left": "Durability 33 / 35"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_FEET",
+          "itemLevel": 5,
+          "slot": "Feet",
+          "name": "Thendal Ranger's Shoes",
+          "icon": 7734169,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:257257::::::::6:1491::11:::::::|h[Thendal Ranger's Shoes]|h|r",
+          "slotId": 8,
+          "itemId": 257257,
+          "tooltip": [
+            {
+              "left": "Thendal Ranger's Shoes"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Feet",
+              "right": "Mail"
+            },
+            {
+              "left": "46 Armor"
+            },
+            {
+              "left": "Durability 25 / 25"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_WRIST",
+          "itemLevel": 4,
+          "slot": "Wrists",
+          "name": "Flimsy Chain Bracers",
+          "icon": 132602,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2651::::::::6:1491:::::::::|h[Flimsy Chain Bracers]|h|r",
+          "slotId": 9,
+          "itemId": 2651,
+          "tooltip": [
+            {
+              "left": "Flimsy Chain Bracers"
+            },
+            {
+              "left": "Wrist",
+              "right": "Mail"
+            },
+            {
+              "left": "25 Armor"
+            },
+            {
+              "left": "Durability 18 / 18"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_HAND",
+          "itemLevel": 4,
+          "slot": "Hands",
+          "name": "Flimsy Chain Gloves",
+          "icon": 132938,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2653::::::::6:1491:::::::::|h[Flimsy Chain Gloves]|h|r",
+          "slotId": 10,
+          "itemId": 2653,
+          "tooltip": [
+            {
+              "left": "Flimsy Chain Gloves"
+            },
+            {
+              "left": "Hands",
+              "right": "Mail"
+            },
+            {
+              "left": "35 Armor"
+            },
+            {
+              "left": "Durability 18 / 18"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_FINGER",
+          "itemLevel": 1,
+          "slot": "Finger 1",
+          "name": "Ancient Heirloom",
+          "icon": 629694,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:264908::::::::6:1491::11:::::::|h[Ancient Heirloom]|h|r",
+          "slotId": 11,
+          "itemId": 264908,
+          "tooltip": [
+            {
+              "left": "Ancient Heirloom"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Finger"
+            },
+            {
+              "left": "\"Deep dents and scratches mar the dull surface of the intricate Kaldorei patterns. Faded but legible script on the inside of the band reads 'With love always, KG'.\""
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_CLOAK",
+          "itemLevel": 5,
+          "slot": "Back",
+          "name": "Flimsy Chain Cloak",
+          "icon": 133754,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2652::::::::6:1491:::::::::|h[Flimsy Chain Cloak]|h|r",
+          "slotId": 15,
+          "itemId": 2652,
+          "tooltip": [
+            {
+              "left": "Flimsy Chain Cloak"
+            },
+            {
+              "left": "Back"
+            },
+            {
+              "left": "5 Armor"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_WEAPONMAINHAND",
+          "itemLevel": 5,
+          "slot": "Main Hand",
+          "name": "Peacekeeper's Pickhammer",
+          "icon": 133057,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:257276::::::::6:1491::11:::::::|h[Peacekeeper's Pickhammer]|h|r",
+          "slotId": 16,
+          "itemId": 257276,
+          "tooltip": [
+            {
+              "left": "Peacekeeper's Pickhammer"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Main Hand",
+              "right": "Mace"
+            },
+            {
+              "left": "3 - 6 Damage",
+              "right": "Speed 2.30"
+            },
+            {
+              "left": "(2.0 damage per second)"
+            },
+            {
+              "left": "Durability 29 / 30"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_SHIELD",
+          "itemLevel": 4,
+          "slot": "Off Hand",
+          "name": "Bent Large Shield",
+          "icon": 134955,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2211::::::::6:1491:::::::::|h[Bent Large Shield]|h|r",
+          "slotId": 17,
+          "itemId": 2211,
+          "tooltip": [
+            {
+              "left": "Bent Large Shield"
+            },
+            {
+              "left": "Off Hand",
+              "right": "Shield"
+            },
+            {
+              "left": "32 Armor"
+            },
+            {
+              "left": "1 Block"
+            },
+            {
+              "left": "Durability 30 / 30"
+            }
+          ]
+        }
+      ],
+      "talents": [
+        {
+          "spellId": 12282,
+          "tier": 1,
+          "maxRank": 3,
+          "posX": 1020,
+          "posY": 2130,
+          "nodeId": 105958,
+          "name": "Improved Heroic Strike",
+          "column": 1,
+          "description": "Reduces the cost of your Heroic Strike ability by 1 Rage.",
+          "icon": 132282,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 16462,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 1620,
+          "posY": 2130,
+          "nodeId": 105957,
+          "name": "Deflection",
+          "column": 2,
+          "description": "Increases your Parry chance by 1%.",
+          "icon": 132269,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12286,
+          "tier": 1,
+          "maxRank": 3,
+          "posX": 2220,
+          "posY": 2130,
+          "nodeId": 105956,
+          "name": "Improved Rend",
+          "column": 3,
+          "description": "Increases the Bleed damage done by your Rend ability by 15%.",
+          "icon": 132155,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12285,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 1020,
+          "posY": 2730,
+          "nodeId": 105955,
+          "name": "Improved Charge",
+          "column": 1,
+          "description": "Increases the Rage generated by your Charge ability by 3.",
+          "icon": 132337,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12295,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 1620,
+          "posY": 2730,
+          "nodeId": 105954,
+          "name": "Improved Tactical Mastery",
+          "column": 2,
+          "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
+          "icon": 136031,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12290,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 2820,
+          "posY": 2730,
+          "nodeId": 105952,
+          "name": "Improved Overpower",
+          "column": 4,
+          "description": "Increases the critical strike chance of your Overpower ability by 25%.",
+          "icon": 135275,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12296,
+          "tier": 3,
+          "maxRank": 1,
+          "posX": 1620,
+          "posY": 3330,
+          "nodeId": 105951,
+          "name": "Anger Management",
+          "column": 2,
+          "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
+          "icon": 135881,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12834,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 2220,
+          "posY": 3330,
+          "nodeId": 105950,
+          "name": "Deep Wounds",
+          "column": 3,
+          "description": "Your critical strikes cause your opponent to Bleed, dealing 0% of your melee weapon's average damage over 12 sec.",
+          "icon": 132090,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 1310222,
+          "tier": 4,
+          "maxRank": 1,
+          "posX": 1020,
+          "posY": 3930,
+          "nodeId": 105949,
+          "name": "Spearing Strike",
+          "column": 1,
+          "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+          "icon": 135124,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12163,
+          "tier": 4,
+          "maxRank": 3,
+          "posX": 1620,
+          "posY": 3930,
+          "nodeId": 105948,
+          "name": "Two-Handed Weapon Specialization",
+          "column": 2,
+          "description": "Increases the damage you deal with two-handed melee weapons by 1%.",
+          "icon": 132400,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 16493,
+          "tier": 4,
+          "maxRank": 2,
+          "posX": 2220,
+          "posY": 3930,
+          "nodeId": 105947,
+          "name": "Impale",
+          "column": 3,
+          "description": "Increases the critical strike damage bonus of your abilities by 10%.",
+          "icon": 132312,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 1289682,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 1020,
+          "posY": 4530,
+          "nodeId": 110524,
+          "name": "Bloodthrill",
+          "column": 1,
+          "description": "Grants your Main Hand melee attacks against enemies afflicted by your Rend a 15% chance to allow an activation of Overpower.",
+          "icon": 135271,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12292,
+          "tier": 5,
+          "maxRank": 1,
+          "posX": 1620,
+          "posY": 4530,
+          "nodeId": 105945,
+          "name": "Sweeping Strikes",
+          "column": 2,
+          "description": "Your next 5 melee attacks strike an additional nearby opponent.",
+          "icon": 132306,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 1290261,
+          "tier": 5,
+          "maxRank": 5,
+          "posX": 2220,
+          "posY": 4530,
+          "nodeId": 105944,
+          "name": "Weaponmaster",
+          "column": 3,
+          "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    |CFFFFFFFFAxe/Polearm:|R Increases your\r\n    critical strike chance by 5%.\r\n\r\n    |CFFFFFFFFMace/Staff:|R Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    |CFFFFFFFFSword:|R Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
+          "icon": 1085608,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12862,
+          "tier": 6,
+          "maxRank": 2,
+          "posX": 1020,
+          "posY": 5130,
+          "nodeId": 110858,
+          "name": "Improved Slam",
+          "column": 1,
+          "description": "Reduces the cooldown of your Slam ability by 5.0 sec, the cast time and global cooldown by 0.50 sec, and Slam no longer interrupts or delays your melee swing.",
+          "icon": 132340,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12289,
+          "tier": 6,
+          "maxRank": 3,
+          "posX": 2220,
+          "posY": 5130,
+          "nodeId": 105942,
+          "name": "Improved Hamstring",
+          "column": 3,
+          "description": "Gives your Hamstring ability a 0% chance to immobilize the target for 5 sec.",
+          "icon": 132316,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12294,
+          "tier": 7,
+          "maxRank": 1,
+          "posX": 1620,
+          "posY": 5730,
+          "nodeId": 105941,
+          "name": "Mortal Strike",
+          "column": 2,
+          "description": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+          "icon": 132355,
+          "rank": 0,
+          "tab": "Arms"
+        },
+        {
+          "spellId": 12321,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 5620,
+          "posY": 2130,
+          "nodeId": 105938,
+          "name": "Booming Voice",
+          "column": 2,
+          "description": "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%.",
+          "icon": 136075,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12320,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 6220,
+          "posY": 2130,
+          "nodeId": 105939,
+          "name": "Cruelty",
+          "column": 3,
+          "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
+          "icon": 132292,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 1323964,
+          "tier": 2,
+          "maxRank": 5,
+          "posX": 5620,
+          "posY": 2730,
+          "nodeId": 110857,
+          "name": "Lingering Rage",
+          "column": 2,
+          "description": "Increases the time before your Rage begins to decay after leaving combat by 0 sec.",
+          "icon": 132356,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12322,
+          "tier": 2,
+          "maxRank": 5,
+          "posX": 6220,
+          "posY": 2730,
+          "nodeId": 105937,
+          "name": "Unbridled Wrath",
+          "column": 3,
+          "description": "Gives you a 0% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+          "icon": 136097,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 1323963,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 5020,
+          "posY": 3330,
+          "nodeId": 105953,
+          "name": "Furious Precision",
+          "column": 1,
+          "description": "Increases your chance to hit with off-hand attacks by 10%.",
+          "icon": 236309,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12323,
+          "tier": 3,
+          "maxRank": 1,
+          "posX": 5620,
+          "posY": 3330,
+          "nodeId": 105935,
+          "name": "Piercing Howl",
+          "column": 2,
+          "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
+          "icon": 136147,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 16487,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 6220,
+          "posY": 3330,
+          "nodeId": 105934,
+          "name": "Blood Craze",
+          "column": 3,
+          "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
+          "icon": 136218,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12317,
+          "tier": 3,
+          "maxRank": 5,
+          "posX": 6820,
+          "posY": 3330,
+          "nodeId": 105931,
+          "name": "Enrage",
+          "column": 4,
+          "description": "Gives you a 30% chance to deal 0% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+          "icon": 136224,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 23584,
+          "tier": 4,
+          "maxRank": 5,
+          "posX": 5020,
+          "posY": 3930,
+          "nodeId": 105933,
+          "name": "Dual Wield Specialization",
+          "column": 1,
+          "description": "Increases the damage done by your off-hand weapon by 5% and the Rage generated by your off-hand attacks by 5%.",
+          "icon": 132147,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 1329555,
+          "tier": 4,
+          "maxRank": 1,
+          "posX": 5620,
+          "posY": 3930,
+          "nodeId": 113636,
+          "name": "Reckless Swings",
+          "column": 2,
+          "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
+          "icon": 132334,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 20502,
+          "tier": 4,
+          "maxRank": 2,
+          "posX": 6820,
+          "posY": 3930,
+          "nodeId": 105932,
+          "name": "Improved Execute",
+          "column": 4,
+          "description": "Reduces the Rage cost of your Execute ability by 5.",
+          "icon": 135358,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 20500,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 5020,
+          "posY": 4530,
+          "nodeId": 105978,
+          "name": "Improved Berserker Rage",
+          "column": 1,
+          "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
+          "icon": 136009,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12328,
+          "tier": 5,
+          "maxRank": 1,
+          "posX": 5620,
+          "posY": 4530,
+          "nodeId": 105927,
+          "name": "Death Wish",
+          "column": 2,
+          "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
+          "icon": 136146,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 1323967,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 6220,
+          "posY": 4530,
+          "nodeId": 113569,
+          "name": "Gore Drinker",
+          "column": 3,
+          "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
+          "icon": 135727,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 20504,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 6820,
+          "posY": 4530,
+          "nodeId": 105926,
+          "name": "Improved Intercept",
+          "column": 4,
+          "description": "Reduces the cooldown of your Intercept ability by 10 sec.",
+          "icon": 132307,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 1310315,
+          "tier": 6,
+          "maxRank": 2,
+          "posX": 5020,
+          "posY": 5130,
+          "nodeId": 105977,
+          "name": "Improved Whirlwind",
+          "column": 1,
+          "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
+          "icon": 132369,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12319,
+          "tier": 6,
+          "maxRank": 3,
+          "posX": 6220,
+          "posY": 5130,
+          "nodeId": 105928,
+          "name": "Flurry",
+          "column": 3,
+          "description": "Increases your melee attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
+          "icon": 132152,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 23881,
+          "tier": 7,
+          "maxRank": 1,
+          "posX": 5620,
+          "posY": 5730,
+          "nodeId": 105930,
+          "name": "Bloodthirst",
+          "column": 2,
+          "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
+          "icon": 136012,
+          "rank": 0,
+          "tab": "Fury"
+        },
+        {
+          "spellId": 12301,
+          "tier": 1,
+          "maxRank": 2,
+          "posX": 9080,
+          "posY": 2130,
+          "nodeId": 105974,
+          "name": "Improved Bloodrage",
+          "column": 1,
+          "description": "Increases all the Rage generated by your Bloodrage ability by 50%.",
+          "icon": 132277,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12298,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 9680,
+          "posY": 2130,
+          "nodeId": 105976,
+          "name": "Shield Specialization",
+          "column": 2,
+          "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
+          "icon": 134952,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12962,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 10280,
+          "posY": 2130,
+          "nodeId": 113570,
+          "name": "Iron Will",
+          "column": 3,
+          "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
+          "icon": 135995,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12297,
+          "tier": 2,
+          "maxRank": 5,
+          "posX": 9080,
+          "posY": 2730,
+          "nodeId": 105975,
+          "name": "Anticipation",
+          "column": 1,
+          "description": "Increases your Defense Skill by 20.",
+          "icon": 136056,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12797,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 10280,
+          "posY": 2730,
+          "nodeId": 105969,
+          "name": "Improved Revenge",
+          "column": 3,
+          "description": "Increases damage dealt by your Revenge ability by 60%.",
+          "icon": 132353,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12287,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 10880,
+          "posY": 2730,
+          "nodeId": 105972,
+          "name": "Improved Thunder Clap",
+          "column": 4,
+          "description": "Reduces the Rage cost of your Thunder Clap ability by 6.",
+          "icon": 132326,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12975,
+          "tier": 3,
+          "maxRank": 1,
+          "posX": 9080,
+          "posY": 3330,
+          "nodeId": 105970,
+          "name": "Last Stand",
+          "column": 1,
+          "description": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
+          "icon": 135871,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1310316,
+          "tier": 3,
+          "maxRank": 2,
+          "posX": 9680,
+          "posY": 3330,
+          "nodeId": 105971,
+          "name": "Master of Defense",
+          "column": 2,
+          "description": "Grants you a 0% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
+          "icon": 132359,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12313,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 10280,
+          "posY": 3330,
+          "nodeId": 105967,
+          "name": "Improved Disarm",
+          "column": 3,
+          "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
+          "icon": 132343,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12792,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 10880,
+          "posY": 3330,
+          "nodeId": 110856,
+          "name": "Defiance",
+          "column": 4,
+          "description": "Increases all threat generated in Defensive stance by an additional 15% while a shield is equipped.",
+          "icon": 132347,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12308,
+          "tier": 4,
+          "maxRank": 3,
+          "posX": 9080,
+          "posY": 3930,
+          "nodeId": 105968,
+          "name": "Improved Sunder Armor",
+          "column": 1,
+          "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
+          "icon": 132363,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1310317,
+          "tier": 4,
+          "maxRank": 1,
+          "posX": 9680,
+          "posY": 3930,
+          "nodeId": 105966,
+          "name": "Vanguard",
+          "column": 2,
+          "description": "Your Charge ability is now usable while in Defensive Stance.",
+          "icon": 4667427,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12311,
+          "tier": 4,
+          "maxRank": 2,
+          "posX": 10280,
+          "posY": 3930,
+          "nodeId": 105963,
+          "name": "Improved Shield Bash",
+          "column": 3,
+          "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
+          "icon": 132357,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12312,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 9080,
+          "posY": 4530,
+          "nodeId": 105964,
+          "name": "Improved Shield Wall",
+          "column": 1,
+          "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
+          "icon": 132362,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 12809,
+          "tier": 5,
+          "maxRank": 1,
+          "posX": 9680,
+          "posY": 4530,
+          "nodeId": 105965,
+          "name": "Concussion Blow",
+          "column": 2,
+          "description": "Stuns the target for 5 sec.",
+          "icon": 132325,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 29787,
+          "tier": 5,
+          "maxRank": 3,
+          "posX": 10280,
+          "posY": 4530,
+          "nodeId": 105961,
+          "name": "Focused Rage",
+          "column": 3,
+          "description": "Reduces the Rage cost of your offensive abilities by 3.",
+          "icon": 132345,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 16538,
+          "tier": 6,
+          "maxRank": 5,
+          "posX": 10280,
+          "posY": 5130,
+          "nodeId": 105962,
+          "name": "Bastion",
+          "column": 3,
+          "description": "Increases all damage you deal by 10% while a shield is equipped.",
+          "icon": 134950,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 23922,
+          "tier": 7,
+          "maxRank": 1,
+          "posX": 9680,
+          "posY": 5730,
+          "nodeId": 105959,
+          "name": "Shield Slam",
+          "column": 2,
+          "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
+          "icon": 134951,
+          "rank": 0,
+          "tab": "Protection"
+        }
+      ],
+      "talentTrees": [
+        {
+          "treeId": 1117,
+          "groupId": 11650,
+          "points": 0,
+          "name": "Arms",
+          "nodes": [
+            {
+              "spellId": 12282,
+              "tier": 1,
+              "maxRank": 3,
+              "posX": 1020,
+              "posY": 2130,
+              "nodeId": 105958,
+              "name": "Improved Heroic Strike",
+              "column": 1,
+              "description": "Reduces the cost of your Heroic Strike ability by 1 Rage.",
+              "icon": 132282,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 16462,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 1620,
+              "posY": 2130,
+              "nodeId": 105957,
+              "name": "Deflection",
+              "column": 2,
+              "description": "Increases your Parry chance by 1%.",
+              "icon": 132269,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12286,
+              "tier": 1,
+              "maxRank": 3,
+              "posX": 2220,
+              "posY": 2130,
+              "nodeId": 105956,
+              "name": "Improved Rend",
+              "column": 3,
+              "description": "Increases the Bleed damage done by your Rend ability by 15%.",
+              "icon": 132155,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12285,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 1020,
+              "posY": 2730,
+              "nodeId": 105955,
+              "name": "Improved Charge",
+              "column": 1,
+              "description": "Increases the Rage generated by your Charge ability by 3.",
+              "icon": 132337,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12295,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 1620,
+              "posY": 2730,
+              "nodeId": 105954,
+              "name": "Improved Tactical Mastery",
+              "column": 2,
+              "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
+              "icon": 136031,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12290,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 2820,
+              "posY": 2730,
+              "nodeId": 105952,
+              "name": "Improved Overpower",
+              "column": 4,
+              "description": "Increases the critical strike chance of your Overpower ability by 25%.",
+              "icon": 135275,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12296,
+              "tier": 3,
+              "maxRank": 1,
+              "posX": 1620,
+              "posY": 3330,
+              "nodeId": 105951,
+              "name": "Anger Management",
+              "column": 2,
+              "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
+              "icon": 135881,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12834,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 2220,
+              "posY": 3330,
+              "nodeId": 105950,
+              "name": "Deep Wounds",
+              "column": 3,
+              "description": "Your critical strikes cause your opponent to Bleed, dealing 0% of your melee weapon's average damage over 12 sec.",
+              "icon": 132090,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 1310222,
+              "tier": 4,
+              "maxRank": 1,
+              "posX": 1020,
+              "posY": 3930,
+              "nodeId": 105949,
+              "name": "Spearing Strike",
+              "column": 1,
+              "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+              "icon": 135124,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12163,
+              "tier": 4,
+              "maxRank": 3,
+              "posX": 1620,
+              "posY": 3930,
+              "nodeId": 105948,
+              "name": "Two-Handed Weapon Specialization",
+              "column": 2,
+              "description": "Increases the damage you deal with two-handed melee weapons by 1%.",
+              "icon": 132400,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 16493,
+              "tier": 4,
+              "maxRank": 2,
+              "posX": 2220,
+              "posY": 3930,
+              "nodeId": 105947,
+              "name": "Impale",
+              "column": 3,
+              "description": "Increases the critical strike damage bonus of your abilities by 10%.",
+              "icon": 132312,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 1289682,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 1020,
+              "posY": 4530,
+              "nodeId": 110524,
+              "name": "Bloodthrill",
+              "column": 1,
+              "description": "Grants your Main Hand melee attacks against enemies afflicted by your Rend a 15% chance to allow an activation of Overpower.",
+              "icon": 135271,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12292,
+              "tier": 5,
+              "maxRank": 1,
+              "posX": 1620,
+              "posY": 4530,
+              "nodeId": 105945,
+              "name": "Sweeping Strikes",
+              "column": 2,
+              "description": "Your next 5 melee attacks strike an additional nearby opponent.",
+              "icon": 132306,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 1290261,
+              "tier": 5,
+              "maxRank": 5,
+              "posX": 2220,
+              "posY": 4530,
+              "nodeId": 105944,
+              "name": "Weaponmaster",
+              "column": 3,
+              "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    |CFFFFFFFFAxe/Polearm:|R Increases your\r\n    critical strike chance by 5%.\r\n\r\n    |CFFFFFFFFMace/Staff:|R Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    |CFFFFFFFFSword:|R Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
+              "icon": 1085608,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12862,
+              "tier": 6,
+              "maxRank": 2,
+              "posX": 1020,
+              "posY": 5130,
+              "nodeId": 110858,
+              "name": "Improved Slam",
+              "column": 1,
+              "description": "Reduces the cooldown of your Slam ability by 5.0 sec, the cast time and global cooldown by 0.50 sec, and Slam no longer interrupts or delays your melee swing.",
+              "icon": 132340,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12289,
+              "tier": 6,
+              "maxRank": 3,
+              "posX": 2220,
+              "posY": 5130,
+              "nodeId": 105942,
+              "name": "Improved Hamstring",
+              "column": 3,
+              "description": "Gives your Hamstring ability a 0% chance to immobilize the target for 5 sec.",
+              "icon": 132316,
+              "rank": 0,
+              "tab": "Arms"
+            },
+            {
+              "spellId": 12294,
+              "tier": 7,
+              "maxRank": 1,
+              "posX": 1620,
+              "posY": 5730,
+              "nodeId": 105941,
+              "name": "Mortal Strike",
+              "column": 2,
+              "description": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+              "icon": 132355,
+              "rank": 0,
+              "tab": "Arms"
+            }
+          ]
+        },
+        {
+          "treeId": 1117,
+          "groupId": 11657,
+          "points": 0,
+          "name": "Fury",
+          "nodes": [
+            {
+              "spellId": 12321,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 5620,
+              "posY": 2130,
+              "nodeId": 105938,
+              "name": "Booming Voice",
+              "column": 2,
+              "description": "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%.",
+              "icon": 136075,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 12320,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 6220,
+              "posY": 2130,
+              "nodeId": 105939,
+              "name": "Cruelty",
+              "column": 3,
+              "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
+              "icon": 132292,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 1323964,
+              "tier": 2,
+              "maxRank": 5,
+              "posX": 5620,
+              "posY": 2730,
+              "nodeId": 110857,
+              "name": "Lingering Rage",
+              "column": 2,
+              "description": "Increases the time before your Rage begins to decay after leaving combat by 0 sec.",
+              "icon": 132356,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 12322,
+              "tier": 2,
+              "maxRank": 5,
+              "posX": 6220,
+              "posY": 2730,
+              "nodeId": 105937,
+              "name": "Unbridled Wrath",
+              "column": 3,
+              "description": "Gives you a 0% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+              "icon": 136097,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 1323963,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 5020,
+              "posY": 3330,
+              "nodeId": 105953,
+              "name": "Furious Precision",
+              "column": 1,
+              "description": "Increases your chance to hit with off-hand attacks by 10%.",
+              "icon": 236309,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 12323,
+              "tier": 3,
+              "maxRank": 1,
+              "posX": 5620,
+              "posY": 3330,
+              "nodeId": 105935,
+              "name": "Piercing Howl",
+              "column": 2,
+              "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
+              "icon": 136147,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 16487,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 6220,
+              "posY": 3330,
+              "nodeId": 105934,
+              "name": "Blood Craze",
+              "column": 3,
+              "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
+              "icon": 136218,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 12317,
+              "tier": 3,
+              "maxRank": 5,
+              "posX": 6820,
+              "posY": 3330,
+              "nodeId": 105931,
+              "name": "Enrage",
+              "column": 4,
+              "description": "Gives you a 30% chance to deal 0% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "icon": 136224,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 23584,
+              "tier": 4,
+              "maxRank": 5,
+              "posX": 5020,
+              "posY": 3930,
+              "nodeId": 105933,
+              "name": "Dual Wield Specialization",
+              "column": 1,
+              "description": "Increases the damage done by your off-hand weapon by 5% and the Rage generated by your off-hand attacks by 5%.",
+              "icon": 132147,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 1329555,
+              "tier": 4,
+              "maxRank": 1,
+              "posX": 5620,
+              "posY": 3930,
+              "nodeId": 113636,
+              "name": "Reckless Swings",
+              "column": 2,
+              "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
+              "icon": 132334,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 20502,
+              "tier": 4,
+              "maxRank": 2,
+              "posX": 6820,
+              "posY": 3930,
+              "nodeId": 105932,
+              "name": "Improved Execute",
+              "column": 4,
+              "description": "Reduces the Rage cost of your Execute ability by 5.",
+              "icon": 135358,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 20500,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 5020,
+              "posY": 4530,
+              "nodeId": 105978,
+              "name": "Improved Berserker Rage",
+              "column": 1,
+              "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
+              "icon": 136009,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 12328,
+              "tier": 5,
+              "maxRank": 1,
+              "posX": 5620,
+              "posY": 4530,
+              "nodeId": 105927,
+              "name": "Death Wish",
+              "column": 2,
+              "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
+              "icon": 136146,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 1323967,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 6220,
+              "posY": 4530,
+              "nodeId": 113569,
+              "name": "Gore Drinker",
+              "column": 3,
+              "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
+              "icon": 135727,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 20504,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 6820,
+              "posY": 4530,
+              "nodeId": 105926,
+              "name": "Improved Intercept",
+              "column": 4,
+              "description": "Reduces the cooldown of your Intercept ability by 10 sec.",
+              "icon": 132307,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 1310315,
+              "tier": 6,
+              "maxRank": 2,
+              "posX": 5020,
+              "posY": 5130,
+              "nodeId": 105977,
+              "name": "Improved Whirlwind",
+              "column": 1,
+              "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
+              "icon": 132369,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 12319,
+              "tier": 6,
+              "maxRank": 3,
+              "posX": 6220,
+              "posY": 5130,
+              "nodeId": 105928,
+              "name": "Flurry",
+              "column": 3,
+              "description": "Increases your melee attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
+              "icon": 132152,
+              "rank": 0,
+              "tab": "Fury"
+            },
+            {
+              "spellId": 23881,
+              "tier": 7,
+              "maxRank": 1,
+              "posX": 5620,
+              "posY": 5730,
+              "nodeId": 105930,
+              "name": "Bloodthirst",
+              "column": 2,
+              "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
+              "icon": 136012,
+              "rank": 0,
+              "tab": "Fury"
+            }
+          ]
+        },
+        {
+          "treeId": 1117,
+          "groupId": 11670,
+          "points": 0,
+          "name": "Protection",
+          "nodes": [
+            {
+              "spellId": 12301,
+              "tier": 1,
+              "maxRank": 2,
+              "posX": 9080,
+              "posY": 2130,
+              "nodeId": 105974,
+              "name": "Improved Bloodrage",
+              "column": 1,
+              "description": "Increases all the Rage generated by your Bloodrage ability by 50%.",
+              "icon": 132277,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12298,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 9680,
+              "posY": 2130,
+              "nodeId": 105976,
+              "name": "Shield Specialization",
+              "column": 2,
+              "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
+              "icon": 134952,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12962,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 10280,
+              "posY": 2130,
+              "nodeId": 113570,
+              "name": "Iron Will",
+              "column": 3,
+              "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
+              "icon": 135995,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12297,
+              "tier": 2,
+              "maxRank": 5,
+              "posX": 9080,
+              "posY": 2730,
+              "nodeId": 105975,
+              "name": "Anticipation",
+              "column": 1,
+              "description": "Increases your Defense Skill by 20.",
+              "icon": 136056,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12797,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 10280,
+              "posY": 2730,
+              "nodeId": 105969,
+              "name": "Improved Revenge",
+              "column": 3,
+              "description": "Increases damage dealt by your Revenge ability by 60%.",
+              "icon": 132353,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12287,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 10880,
+              "posY": 2730,
+              "nodeId": 105972,
+              "name": "Improved Thunder Clap",
+              "column": 4,
+              "description": "Reduces the Rage cost of your Thunder Clap ability by 6.",
+              "icon": 132326,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12975,
+              "tier": 3,
+              "maxRank": 1,
+              "posX": 9080,
+              "posY": 3330,
+              "nodeId": 105970,
+              "name": "Last Stand",
+              "column": 1,
+              "description": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
+              "icon": 135871,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1310316,
+              "tier": 3,
+              "maxRank": 2,
+              "posX": 9680,
+              "posY": 3330,
+              "nodeId": 105971,
+              "name": "Master of Defense",
+              "column": 2,
+              "description": "Grants you a 0% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
+              "icon": 132359,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12313,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 10280,
+              "posY": 3330,
+              "nodeId": 105967,
+              "name": "Improved Disarm",
+              "column": 3,
+              "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
+              "icon": 132343,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12792,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 10880,
+              "posY": 3330,
+              "nodeId": 110856,
+              "name": "Defiance",
+              "column": 4,
+              "description": "Increases all threat generated in Defensive stance by an additional 15% while a shield is equipped.",
+              "icon": 132347,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12308,
+              "tier": 4,
+              "maxRank": 3,
+              "posX": 9080,
+              "posY": 3930,
+              "nodeId": 105968,
+              "name": "Improved Sunder Armor",
+              "column": 1,
+              "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
+              "icon": 132363,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1310317,
+              "tier": 4,
+              "maxRank": 1,
+              "posX": 9680,
+              "posY": 3930,
+              "nodeId": 105966,
+              "name": "Vanguard",
+              "column": 2,
+              "description": "Your Charge ability is now usable while in Defensive Stance.",
+              "icon": 4667427,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12311,
+              "tier": 4,
+              "maxRank": 2,
+              "posX": 10280,
+              "posY": 3930,
+              "nodeId": 105963,
+              "name": "Improved Shield Bash",
+              "column": 3,
+              "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
+              "icon": 132357,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12312,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 9080,
+              "posY": 4530,
+              "nodeId": 105964,
+              "name": "Improved Shield Wall",
+              "column": 1,
+              "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
+              "icon": 132362,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 12809,
+              "tier": 5,
+              "maxRank": 1,
+              "posX": 9680,
+              "posY": 4530,
+              "nodeId": 105965,
+              "name": "Concussion Blow",
+              "column": 2,
+              "description": "Stuns the target for 5 sec.",
+              "icon": 132325,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 29787,
+              "tier": 5,
+              "maxRank": 3,
+              "posX": 10280,
+              "posY": 4530,
+              "nodeId": 105961,
+              "name": "Focused Rage",
+              "column": 3,
+              "description": "Reduces the Rage cost of your offensive abilities by 3.",
+              "icon": 132345,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 16538,
+              "tier": 6,
+              "maxRank": 5,
+              "posX": 10280,
+              "posY": 5130,
+              "nodeId": 105962,
+              "name": "Bastion",
+              "column": 3,
+              "description": "Increases all damage you deal by 10% while a shield is equipped.",
+              "icon": 134950,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 23922,
+              "tier": 7,
+              "maxRank": 1,
+              "posX": 9680,
+              "posY": 5730,
+              "nodeId": 105959,
+              "name": "Shield Slam",
+              "column": 2,
+              "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
+              "icon": 134951,
+              "rank": 0,
+              "tab": "Protection"
+            }
+          ]
+        }
+      ],
+      "quests": {
+        "completed": [
+          {
+            "id": 92460,
+            "title": "Coming of Age",
+            "titleSource": "client"
+          },
+          {
+            "id": 92461,
+            "title": "Harmony in Balance",
+            "titleSource": "client"
+          },
+          {
+            "id": 92462,
+            "title": "Infestation Investigation",
+            "titleSource": "client"
+          },
+          {
+            "id": 92463,
+            "title": "The Cirrusfly Queen",
+            "titleSource": "client"
+          },
+          {
+            "id": 92464,
+            "title": "Elemental Unrest",
+            "titleSource": "client"
+          },
+          {
+            "id": 92465,
+            "title": "Agitators",
+            "titleSource": "client"
+          },
+          {
+            "id": 92469,
+            "title": "Return to Rorian",
+            "titleSource": "client"
+          },
+          {
+            "id": 92470,
+            "title": "Foul Matriarch",
+            "titleSource": "client"
+          },
+          {
+            "id": 92471,
+            "title": "Aetheen of the Gales",
+            "titleSource": "client"
+          },
+          {
+            "id": 92472,
+            "title": "The Next Step",
+            "titleSource": "client"
+          },
+          {
+            "id": 92473,
+            "title": "Aggressive Encroachment",
+            "titleSource": "client"
+          },
+          {
+            "id": 92474,
+            "title": "Falling With Style",
+            "titleSource": "client"
+          },
+          {
+            "id": 92514,
+            "title": "Welcome to Shen'dar Village",
+            "titleSource": "client"
+          },
+          {
+            "id": 92532,
+            "title": "The Warrior's Path",
+            "titleSource": "client"
+          },
+          {
+            "id": 92544,
+            "title": "Al'Aketh Thugs",
+            "titleSource": "client"
+          },
+          {
+            "id": 92595,
+            "title": "The Windshapers",
+            "titleSource": "client"
+          },
+          {
+            "id": 92598,
+            "title": "The Gift of Skysight",
+            "titleSource": "client"
+          },
+          {
+            "id": 93462
+          },
+          {
+            "id": 93552,
+            "title": "Harvesting Windstones",
+            "titleSource": "client"
+          },
+          {
+            "id": 94414,
+            "title": "The Anchors of Zephras",
+            "titleSource": "client"
+          },
+          {
+            "id": 95998,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96101,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96604,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96605,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96606,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96607,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96608,
+            "title": "The Great Outdoors",
+            "titleSource": "client"
+          },
+          {
+            "id": 96626,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 96627,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96628,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96629,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 96630,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96634,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 96638,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96646,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 96652,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96655,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 96656,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96658,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 96659,
+            "title": "The Adventurer",
+            "titleSource": "client"
+          },
+          {
+            "id": 96661,
+            "title": "Camping 101: Cooking",
+            "titleSource": "client"
+          },
+          {
+            "id": 98289
+          },
+          {
+            "id": 99582
+          }
+        ],
+        "active": [
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 94411,
+            "objectivesStale": true,
+            "title": "Meddlesome Mages",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 High Order Apprentice defeated",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 92553,
+            "objectivesStale": true,
+            "title": "Restocking the Larders",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Small Egg",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "2/8 Strider Meat",
+                "finished": false,
+                "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 92515,
+            "objectivesStale": true,
+            "title": "The Problem With Prideclaws",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "3/10 Prideclaw Pelt",
+                "finished": false,
+                "numFulfilled": 3
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 93951,
+            "objectivesStale": true,
+            "title": "A Little Beauty",
+            "level": 7,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Hippogryph Down",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 92516,
+            "objectivesStale": true,
+            "title": "Hippogryph Harassment",
+            "level": 7,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Hippogryph Youth slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Hippogryph Protector slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Hippogryph Matriarch slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 93319,
+            "objectivesStale": true,
+            "title": "Pilfered Windstones",
+            "level": 7,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Pilfered Windstone",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 92517,
+            "objectivesStale": true,
+            "title": "The Criminal Element",
+            "level": 7,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Highlands Bandit slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 \"Badwind\" Bennic slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Camping",
+            "id": 97970,
+            "objectivesStale": true,
+            "title": "Camping 101: Mining",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "Raise your mining skill to 20",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          }
+        ],
+        "completedAvailable": true
+      },
+      "coverage": {
+        "activeExpected": 8,
+        "talents": "stale",
+        "equippedCount": 11,
+        "completedNamed": 40,
+        "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
+        "activeCapturedAt": 1796112542,
+        "completedCapturedAt": 1796112542,
+        "talentSource": "C_Traits",
+        "gearCapturedAt": 1796112542,
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796112542
+      },
+      "client": {
+        "addonVersion": "1.0.6",
+        "clientBuild": "71139",
+        "interfaceVersion": 16001,
+        "locale": "enUS",
+        "clientVersion": "1.60.1",
+        "reason": "logout"
+      }
     }
   ]
 }
