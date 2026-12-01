@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T07:12:37+00:00",
+      "updatedAt": "2026-12-01T07:56:28+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 68 / 70"
+              "left": "Durability 67 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 117 / 120"
+              "left": "Durability 116 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -471,17 +471,17 @@
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 50,
+          "itemLevel": 51,
           "slot": "Trinket 1",
-          "name": "Carrot on a Stick",
-          "icon": 134010,
+          "name": "Jewel of the Guard Captain",
+          "icon": 134891,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:11122::::::::52:1489::11:::::::|h[Carrot on a Stick]|h|r",
+          "link": "|cnIQ2:|Hitem:270225::::::::52:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 13,
-          "itemId": 11122,
+          "itemId": 270225,
           "tooltip": [
             {
-              "left": "Carrot on a Stick"
+              "left": "Jewel of the Guard Captain"
             },
             {
               "left": "Soulbound"
@@ -493,7 +493,10 @@
               "left": "Trinket"
             },
             {
-              "left": "Equip: Increases mount speed by 3%."
+              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
             }
           ]
         },
@@ -600,7 +603,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (51 min)"
+              "left": "Windfury 3 (17 min)"
             },
             {
               "left": "Durability 99 / 100"
@@ -1336,7 +1339,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 504 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 514 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2060,7 +2063,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 504 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 514 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -2916,6 +2919,11 @@
             "titleSource": "client"
           },
           {
+            "id": 836,
+            "title": "Rescue OOX-09/HL!",
+            "titleSource": "client"
+          },
+          {
             "id": 847,
             "title": "Guile of the Raptor",
             "titleSource": "client"
@@ -3558,6 +3566,16 @@
           {
             "id": 3884,
             "title": "Williden's Journal",
+            "titleSource": "client"
+          },
+          {
+            "id": 4145,
+            "title": "Larion and Muigin",
+            "titleSource": "client"
+          },
+          {
+            "id": 4147,
+            "title": "Marvon's Workshop",
             "titleSource": "client"
           },
           {
@@ -6086,6 +6104,102 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 1445,
+            "objectivesStale": true,
+            "title": "The Temple of Atal'Hakkar",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "0/20 Fetish of Hakkar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3446,
+            "objectivesStale": true,
+            "title": "Into the Depths",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Find the Altar of Hakkar in the Sunken Temple in Swamp of Sorrows.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3447,
+            "title": "Secret of the Circle",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 1446,
+            "objectivesStale": true,
+            "title": "Jammal'an the Prophet",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head of Jammal'an",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3528,
+            "objectivesStale": true,
+            "title": "The God Hakkar",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Egg of Hakkar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Alcaz Prison",
             "id": 96337,
             "objectivesStale": true,
@@ -6455,123 +6569,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 1445,
-            "objectivesStale": true,
-            "title": "The Temple of Atal'Hakkar",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "0/20 Fetish of Hakkar",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 3446,
-            "objectivesStale": true,
-            "title": "Into the Depths",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Find the Altar of Hakkar in the Sunken Temple in Swamp of Sorrows.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 3447,
-            "title": "Secret of the Circle",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 1446,
-            "objectivesStale": true,
-            "title": "Jammal'an the Prophet",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Head of Jammal'an",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 3528,
-            "objectivesStale": true,
-            "title": "The God Hakkar",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Egg of Hakkar",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Hinterlands",
-            "id": 836,
-            "objectivesStale": true,
-            "title": "Rescue OOX-09/HL!",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Escort OOX-09/HL to the shoreline beyond Overlook Cliff",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Thunder Bluff",
             "id": 3761,
             "objectivesStale": true,
@@ -6584,9 +6581,9 @@
               {
                 "type": "item",
                 "numRequired": 20,
-                "text": "2/20 Un'Goro Soil",
+                "text": "4/20 Un'Goro Soil",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 4
               }
             ]
           },
@@ -6629,41 +6626,20 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Un'Goro Crater",
-            "id": 4145,
+            "id": 4146,
             "objectivesStale": true,
-            "title": "Larion and Muigin",
+            "title": "Zapper Fuel",
             "level": 52,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
+                "type": "item",
                 "numRequired": 5,
-                "text": "5/5 Bloodpetal Lasher slain",
-                "finished": true,
-                "numFulfilled": 5
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "0/5 Bloodpetal Trapper slain",
+                "text": "0/5 Atal'ai Haze",
                 "finished": false,
                 "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "5/5 Bloodpetal Flayer slain",
-                "finished": true,
-                "numFulfilled": 5
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "5/5 Bloodpetal Thresher slain",
-                "finished": true,
-                "numFulfilled": 5
               }
             ]
           },
@@ -6923,19 +6899,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 33,
+        "activeExpected": 32,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 798,
+        "completedNamed": 801,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796109126,
-        "completedCapturedAt": 1796109126,
+        "activeCapturedAt": 1796111637,
+        "completedCapturedAt": 1796111637,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796109126,
+        "gearCapturedAt": 1796111637,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796109126
+        "talentsCapturedAt": 1796111637
       },
       "client": {
         "addonVersion": "1.0.6",
