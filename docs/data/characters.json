@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T20:22:46+00:00",
+      "updatedAt": "2026-12-01T20:38:56+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 116 / 120"
+              "left": "Durability 115 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -603,7 +603,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (45 min)"
+              "left": "Windfury 3 (44 min)"
             },
             {
               "left": "Durability 99 / 100"
@@ -1339,7 +1339,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 517 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 514 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2063,7 +2063,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 517 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 514 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -6904,14 +6904,14 @@
         "equippedCount": 17,
         "completedNamed": 801,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796156549,
-        "completedCapturedAt": 1796156549,
+        "activeCapturedAt": 1796157517,
+        "completedCapturedAt": 1796157517,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796156549,
+        "gearCapturedAt": 1796157517,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796156549
+        "talentsCapturedAt": 1796157517
       },
       "client": {
         "addonVersion": "1.0.6",
