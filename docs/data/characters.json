@@ -3,6 +3,9 @@
   "characters": [
     {
       "classToken": "SHAMAN",
+      "xp": 146423,
+      "restedXP": 7296,
+      "xpMax": 160400,
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
       "faction": "Horde",
@@ -13,7 +16,7 @@
       "className": "Shaman",
       "attunementItems": {
         "16309": 0,
-        "277507": 0,
+        "277507": 1,
         "17191": 0,
         "12344": 0,
         "11140": 0,
@@ -22,9 +25,9 @@
         "13704": 0,
         "18249": 0,
         "6893": 0,
-        "7146": 0
+        "7146": 1
       },
-      "updatedAt": "2026-12-01T07:56:28+00:00",
+      "updatedAt": "2026-12-01T14:55:34+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -603,7 +606,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (17 min)"
+              "left": "Windfury 3 (50 min)"
             },
             {
               "left": "Durability 99 / 100"
@@ -6104,105 +6107,8 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 1445,
-            "objectivesStale": true,
-            "title": "The Temple of Atal'Hakkar",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "0/20 Fetish of Hakkar",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 3446,
-            "objectivesStale": true,
-            "title": "Into the Depths",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Find the Altar of Hakkar in the Sunken Temple in Swamp of Sorrows.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 3447,
-            "title": "Secret of the Circle",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 1446,
-            "objectivesStale": true,
-            "title": "Jammal'an the Prophet",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Head of Jammal'an",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Sunken Temple",
-            "id": 3528,
-            "objectivesStale": true,
-            "title": "The God Hakkar",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Egg of Hakkar",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Alcaz Prison",
             "id": 96337,
-            "objectivesStale": true,
             "title": "More Valuable Than Gold",
             "level": 53,
             "isFailed": false,
@@ -6223,7 +6129,6 @@
             "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
-            "objectivesStale": true,
             "title": "Summoning the Princess",
             "level": 50,
             "isFailed": false,
@@ -6244,7 +6149,6 @@
             "isWeekly": false,
             "zone": "Badlands",
             "id": 793,
-            "objectivesStale": true,
             "title": "Broken Alliances",
             "level": 50,
             "isFailed": false,
@@ -6272,7 +6176,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 97197,
-            "objectivesStale": true,
             "title": "Fragment of the Firelands",
             "level": 55,
             "isFailed": false,
@@ -6297,7 +6200,7 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
           },
           {
@@ -6305,7 +6208,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 5155,
-            "objectivesStale": true,
             "title": "Forces of Jaedenar",
             "level": 51,
             "isFailed": false,
@@ -6347,7 +6249,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 5156,
-            "objectivesStale": true,
             "title": "Verifying the Corruption",
             "level": 54,
             "isFailed": false,
@@ -6382,7 +6283,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 86577,
-            "objectivesStale": true,
             "title": "A Sampling of Putrescence",
             "level": 55,
             "isFailed": false,
@@ -6410,7 +6310,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 4102,
-            "objectivesStale": true,
             "title": "Cleansing Felwood",
             "level": 55,
             "isFailed": false,
@@ -6431,7 +6330,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 8470,
-            "objectivesStale": true,
             "title": "Deadwood Ritual Totem",
             "level": 55,
             "isFailed": false,
@@ -6452,7 +6350,6 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 7029,
-            "objectivesStale": true,
             "title": "Vyletongue Corruption",
             "level": 47,
             "isFailed": false,
@@ -6480,7 +6377,6 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 93404,
-            "objectivesStale": true,
             "title": "Rot and Regret",
             "level": 49,
             "isFailed": false,
@@ -6508,7 +6404,6 @@
             "isWeekly": false,
             "zone": "Mulgore",
             "id": 98477,
-            "objectivesStale": true,
             "title": "Unstable Magic",
             "level": 60,
             "isFailed": false,
@@ -6529,12 +6424,11 @@
             "isWeekly": false,
             "zone": "Orgrimmar",
             "id": 81,
-            "objectivesStale": true,
             "title": "Ripple Delivery",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "log",
@@ -6550,7 +6444,6 @@
             "isWeekly": false,
             "zone": "Stranglethorn Vale",
             "id": 630,
-            "objectivesStale": true,
             "title": "Message in a Bottle",
             "level": 51,
             "isFailed": false,
@@ -6569,9 +6462,100 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 1445,
+            "title": "The Temple of Atal'Hakkar",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "0/20 Fetish of Hakkar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3446,
+            "title": "Into the Depths",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Find the Altar of Hakkar in the Sunken Temple in Swamp of Sorrows.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3447,
+            "title": "Secret of the Circle",
+            "level": 51,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 1446,
+            "title": "Jammal'an the Prophet",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head of Jammal'an",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Sunken Temple",
+            "id": 3528,
+            "title": "The God Hakkar",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Egg of Hakkar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Thunder Bluff",
             "id": 3761,
-            "objectivesStale": true,
             "title": "Un'Goro Soil",
             "level": 50,
             "isFailed": false,
@@ -6592,7 +6576,6 @@
             "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
-            "objectivesStale": true,
             "title": "Winterfall Activity",
             "level": 58,
             "isFailed": false,
@@ -6627,7 +6610,6 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4146,
-            "objectivesStale": true,
             "title": "Zapper Fuel",
             "level": 52,
             "isFailed": false,
@@ -6648,7 +6630,6 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4290,
-            "objectivesStale": true,
             "title": "The Fare of Lar'korwi",
             "level": 53,
             "isFailed": false,
@@ -6669,7 +6650,6 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4289,
-            "objectivesStale": true,
             "title": "The Apes of Un'Goro",
             "level": 55,
             "isFailed": false,
@@ -6704,7 +6684,6 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 87492,
-            "objectivesStale": true,
             "title": "Uncanny Crystal",
             "level": 55,
             "isFailed": false,
@@ -6725,7 +6704,6 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 736,
-            "objectivesStale": true,
             "title": "The Star, the Hand and the Heart",
             "level": 44,
             "isFailed": false,
@@ -6760,7 +6738,6 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 4293,
-            "objectivesStale": true,
             "title": "A Sample of Slime...",
             "level": 52,
             "isFailed": false,
@@ -6781,7 +6758,6 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 3568,
-            "objectivesStale": true,
             "title": "Seeping Corruption",
             "level": 52,
             "isFailed": false,
@@ -6823,7 +6799,6 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 4294,
-            "objectivesStale": true,
             "title": "... and a Batch of Ooze",
             "level": 56,
             "isFailed": false,
@@ -6844,7 +6819,6 @@
             "isWeekly": false,
             "zone": "Western Plaguelands",
             "id": 5096,
-            "objectivesStale": true,
             "title": "Scarlet Diversions",
             "level": 53,
             "isFailed": false,
@@ -6865,7 +6839,6 @@
             "isWeekly": false,
             "zone": "Shaman",
             "id": 8413,
-            "objectivesStale": true,
             "title": "Da Voodoo",
             "level": 52,
             "isFailed": false,
@@ -6900,18 +6873,18 @@
       },
       "coverage": {
         "activeExpected": 32,
-        "talents": "stale",
+        "talents": "ok",
         "equippedCount": 17,
         "completedNamed": 801,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796111637,
-        "completedCapturedAt": 1796111637,
+        "activeCapturedAt": 1796136934,
+        "completedCapturedAt": 1796136934,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796111637,
-        "gear": "stale",
-        "completedQuests": "stale",
-        "activeQuests": "stale",
-        "talentsCapturedAt": 1796111637
+        "gearCapturedAt": 1796136934,
+        "gear": "ok",
+        "completedQuests": "ok",
+        "activeQuests": "ok",
+        "talentsCapturedAt": 1796136934
       },
       "client": {
         "addonVersion": "1.0.6",
