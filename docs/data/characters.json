@@ -7,7 +7,7 @@
       "name": "Ethariana",
       "faction": "Horde",
       "sex": 3,
-      "level": 52,
+      "level": 53,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T22:10:25+00:00",
+      "updatedAt": "2026-12-01T23:09:48+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 65 / 70"
+              "left": "Durability 61 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 67 / 70"
+              "left": "Durability 65 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 111 / 120"
+              "left": "Durability 106 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 72 / 75"
+              "left": "Durability 68 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -321,7 +321,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Durability 55 / 60"
+              "left": "Durability 53 / 60"
             },
             {
               "left": "Requires Level 28"
@@ -403,7 +403,7 @@
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Durability 28 / 30"
+              "left": "Durability 26 / 30"
             },
             {
               "left": "Requires Level 43"
@@ -603,7 +603,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (26 min)"
+              "left": "Windfury 3 (22 min)"
             },
             {
               "left": "Durability 98 / 100"
@@ -669,7 +669,7 @@
           "column": 3,
           "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
-          "rank": 1,
+          "rank": 2,
           "tab": "Elemental Combat"
         },
         {
@@ -1349,7 +1349,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 1,
+          "points": 2,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1377,7 +1377,7 @@
               "column": 3,
               "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
-              "rank": 1,
+              "rank": 2,
               "tab": "Elemental Combat"
             },
             {
@@ -6544,6 +6544,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Searing Gorge",
+            "id": 4451,
+            "objectivesStale": true,
+            "title": "The Key to Freedom",
+            "level": 47,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Search Searing Gorge and find a use for the Grimesilt Outhouse Key you have found.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Searing Gorge",
             "id": 7728,
             "objectivesStale": true,
             "title": "STOLEN: Smithing Tuyere and Lookout's Spyglass",
@@ -6555,9 +6576,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Smithing Tuyere",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Smithing Tuyere",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
@@ -6583,16 +6604,16 @@
               {
                 "type": "item",
                 "numRequired": 4,
-                "text": "0/4 Heart of Flame",
+                "text": "1/4 Heart of Flame",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               },
               {
                 "type": "item",
                 "numRequired": 4,
-                "text": "1/4 Golem Oil",
-                "finished": false,
-                "numFulfilled": 1
+                "text": "4/4 Golem Oil",
+                "finished": true,
+                "numFulfilled": 4
               }
             ]
           },
@@ -6611,9 +6632,9 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "9/20 Heavy War Golem slain",
+                "text": "19/20 Heavy War Golem slain",
                 "finished": false,
-                "numFulfilled": 9
+                "numFulfilled": 19
               }
             ]
           },
@@ -6632,9 +6653,9 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "5/20 Searing Lava Spider slain",
-                "finished": false,
-                "numFulfilled": 5
+                "text": "20/20 Searing Lava Spider slain",
+                "finished": true,
+                "numFulfilled": 20
               }
             ]
           },
@@ -7032,19 +7053,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
         "completedNamed": 808,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796163023,
-        "completedCapturedAt": 1796163023,
+        "activeCapturedAt": 1796166580,
+        "completedCapturedAt": 1796166580,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796163023,
+        "gearCapturedAt": 1796166580,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796163023
+        "talentsCapturedAt": 1796166580
       },
       "client": {
         "addonVersion": "1.0.6",
