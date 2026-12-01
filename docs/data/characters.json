@@ -6928,7 +6928,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 6,
+      "level": 7,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -6945,7 +6945,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T17:55:21+00:00",
+      "updatedAt": "2026-12-01T20:10:28+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -6991,7 +6991,7 @@
               "left": "67 Armor"
             },
             {
-              "left": "Durability 49 / 55"
+              "left": "Durability 41 / 55"
             }
           ]
         },
@@ -7020,7 +7020,7 @@
               "left": "38 Armor"
             },
             {
-              "left": "Durability 18 / 18"
+              "left": "Durability 17 / 18"
             }
           ]
         },
@@ -7046,7 +7046,7 @@
               "left": "37 Armor"
             },
             {
-              "left": "Durability 31 / 35"
+              "left": "Durability 28 / 35"
             }
           ]
         },
@@ -7075,7 +7075,7 @@
               "left": "46 Armor"
             },
             {
-              "left": "Durability 24 / 25"
+              "left": "Durability 17 / 25"
             }
           ]
         },
@@ -7101,7 +7101,7 @@
               "left": "25 Armor"
             },
             {
-              "left": "Durability 18 / 18"
+              "left": "Durability 16 / 18"
             }
           ]
         },
@@ -7127,7 +7127,7 @@
               "left": "35 Armor"
             },
             {
-              "left": "Durability 18 / 18"
+              "left": "Durability 15 / 18"
             }
           ]
         },
@@ -7207,7 +7207,7 @@
               "left": "(2.0 damage per second)"
             },
             {
-              "left": "Durability 29 / 30"
+              "left": "Durability 24 / 30"
             }
           ]
         },
@@ -7236,7 +7236,7 @@
               "left": "1 Block"
             },
             {
-              "left": "Durability 28 / 30"
+              "left": "Durability 25 / 30"
             }
           ]
         }
@@ -8821,6 +8821,11 @@
             "titleSource": "client"
           },
           {
+            "id": 92515,
+            "title": "The Problem With Prideclaws",
+            "titleSource": "client"
+          },
+          {
             "id": 92532,
             "title": "The Warrior's Path",
             "titleSource": "client"
@@ -8846,6 +8851,11 @@
           {
             "id": 93552,
             "title": "Harvesting Windstones",
+            "titleSource": "client"
+          },
+          {
+            "id": 94411,
+            "title": "Meddlesome Mages",
             "titleSource": "client"
           },
           {
@@ -9005,27 +9015,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 94411,
-            "objectivesStale": true,
-            "title": "Meddlesome Mages",
-            "level": 6,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 High Order Apprentice defeated",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
             "id": 92553,
             "objectivesStale": true,
             "title": "Restocking the Larders",
@@ -9037,36 +9026,15 @@
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "1/3 Small Egg",
+                "text": "2/3 Small Egg",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 2
               },
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "6/8 Strider Meat",
-                "finished": false,
-                "numFulfilled": 6
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 92515,
-            "objectivesStale": true,
-            "title": "The Problem With Prideclaws",
-            "level": 6,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "8/10 Prideclaw Pelt",
-                "finished": false,
+                "text": "8/8 Strider Meat",
+                "finished": true,
                 "numFulfilled": 8
               }
             ]
@@ -9142,9 +9110,9 @@
               {
                 "type": "item",
                 "numRequired": 10,
-                "text": "1/10 Pilfered Windstone",
+                "text": "2/10 Pilfered Windstone",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 2
               }
             ]
           },
@@ -9163,9 +9131,9 @@
               {
                 "type": "monster",
                 "numRequired": 10,
-                "text": "1/10 Highlands Bandit slain",
+                "text": "3/10 Highlands Bandit slain",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 3
               },
               {
                 "type": "monster",
@@ -9201,19 +9169,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 8,
+        "activeExpected": 6,
         "talents": "stale",
         "equippedCount": 11,
-        "completedNamed": 47,
+        "completedNamed": 49,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796147714,
-        "completedCapturedAt": 1796147714,
+        "activeCapturedAt": 1796155813,
+        "completedCapturedAt": 1796155813,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796147714,
+        "gearCapturedAt": 1796155813,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796147714
+        "talentsCapturedAt": 1796155813
       },
       "client": {
         "addonVersion": "1.0.6",
