@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T02:19:02+00:00",
+      "updatedAt": "2026-12-01T02:36:02+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -601,6 +601,9 @@
             },
             {
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
+            },
+            {
+              "left": "Windfury 3 (56 min)"
             },
             {
               "left": "Durability 89 / 100"
@@ -3371,6 +3374,11 @@
             "titleSource": "client"
           },
           {
+            "id": 2742,
+            "title": "Rin'ji is Trapped!",
+            "titleSource": "client"
+          },
+          {
             "id": 2768,
             "title": "Divino-matic Rod",
             "titleSource": "client"
@@ -6018,20 +6026,20 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Hinterlands",
-            "id": 2742,
+            "id": 2782,
             "objectivesStale": true,
-            "title": "Rin'ji is Trapped!",
+            "title": "Rin'ji's Secret",
             "level": 47,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "event",
+                "type": "log",
                 "numRequired": 1,
-                "text": "Escort Rin'ji to safety",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "Oran Snakewrithe, a well known scholar on matters concerning the Witherbark trolls, may be able to decipher the tablet. She is known to reside within the Magic Quarter of the Undercity.",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -6932,16 +6940,16 @@
         "activeExpected": 38,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 780,
+        "completedNamed": 781,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796091529,
-        "completedCapturedAt": 1796091529,
+        "activeCapturedAt": 1796092559,
+        "completedCapturedAt": 1796092559,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796091529,
+        "gearCapturedAt": 1796092559,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796091529
+        "talentsCapturedAt": 1796092559
       },
       "client": {
         "addonVersion": "1.0.6",
