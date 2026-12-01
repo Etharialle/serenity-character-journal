@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T20:38:56+00:00",
+      "updatedAt": "2026-12-01T20:40:05+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -603,7 +603,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (44 min)"
+              "left": "Windfury 3 (42 min)"
             },
             {
               "left": "Durability 99 / 100"
@@ -5574,6 +5574,11 @@
             "titleSource": "client"
           },
           {
+            "id": 96337,
+            "title": "More Valuable Than Gold",
+            "titleSource": "client"
+          },
+          {
             "id": 96369,
             "title": "Bad News for Folkar",
             "titleSource": "client"
@@ -6101,27 +6106,6 @@
           }
         ],
         "active": [
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Alcaz Prison",
-            "id": 96337,
-            "objectivesStale": true,
-            "title": "More Valuable Than Gold",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "0/1 Find Mason Connery's Treasure",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
           {
             "isHidden": false,
             "isWeekly": false,
@@ -6899,19 +6883,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 32,
+        "activeExpected": 31,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 801,
+        "completedNamed": 802,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796157517,
-        "completedCapturedAt": 1796157517,
+        "activeCapturedAt": 1796157602,
+        "completedCapturedAt": 1796157602,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796157517,
+        "gearCapturedAt": 1796157602,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796157517
+        "talentsCapturedAt": 1796157602
       },
       "client": {
         "addonVersion": "1.0.6",
