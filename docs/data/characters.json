@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T20:40:05+00:00",
+      "updatedAt": "2026-12-01T22:10:25+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -33,7 +33,7 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::52:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::53:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644,
           "tooltip": [
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 67 / 70"
+              "left": "Durability 65 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -77,7 +77,7 @@
           "name": "Courier's Clasp",
           "icon": 133302,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:279833::::::::52:1489::11:::::::|h[Courier's Clasp]|h|r",
+          "link": "|cnIQ3:|Hitem:279833::::::::53:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
           "itemId": 279833,
           "tooltip": [
@@ -111,7 +111,7 @@
           "name": "Rockshard Pauldrons",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::52:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
+          "link": "|cnIQ3:|Hitem:9411::::::::53:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
           "itemId": 9411,
           "tooltip": [
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 68 / 70"
+              "left": "Durability 67 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -155,7 +155,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::52:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::53:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815,
           "tooltip": [
@@ -174,7 +174,7 @@
           "name": "Sacrificial Chain Vest",
           "icon": 132747,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274639::::::::52:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
+          "link": "|cnIQ3:|Hitem:274639::::::::53:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
           "itemId": 274639,
           "tooltip": [
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 115 / 120"
+              "left": "Durability 111 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -215,7 +215,7 @@
           "name": "Champion's Girdle of the Tiger",
           "icon": 132493,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:7546::::::::52:1489:::1:12727::::::|h[Champion's Girdle of the Tiger]|h|r",
+          "link": "|cnIQ2:|Hitem:7546::::::::53:1489:::1:12727::::::|h[Champion's Girdle of the Tiger]|h|r",
           "slotId": 6,
           "itemId": 7546,
           "tooltip": [
@@ -239,7 +239,7 @@
               "left": "+9 Agility"
             },
             {
-              "left": "Durability 34 / 35"
+              "left": "Durability 33 / 35"
             },
             {
               "left": "Requires Level 41"
@@ -253,7 +253,7 @@
           "name": "Ferine Leggings",
           "icon": 134594,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::52:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:6690:8484:::::::53:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
           "itemId": 6690,
           "tooltip": [
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 74 / 75"
+              "left": "Durability 72 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -294,7 +294,7 @@
           "name": "Manascale Treads",
           "icon": 132551,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:273042::::::::52:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
+          "link": "|cnIQ3:|Hitem:273042::::::::53:1489::1::1:28:4512:::::|h[Manascale Treads]|h|r",
           "slotId": 8,
           "itemId": 273042,
           "tooltip": [
@@ -321,7 +321,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Durability 59 / 60"
+              "left": "Durability 55 / 60"
             },
             {
               "left": "Requires Level 28"
@@ -335,7 +335,7 @@
           "name": "Gripsteel Wristguards",
           "icon": 132606,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::52:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
+          "link": "|cnIQ2:|Hitem:16794::::::::53:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
           "itemId": 16794,
           "tooltip": [
@@ -373,7 +373,7 @@
           "name": "Jumanza Grips",
           "icon": 132943,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:18083::::::::52:1489::1::1:28:5255:::::|h[Jumanza Grips]|h|r",
+          "link": "|cnIQ3:|Hitem:18083::::::::53:1489::1::1:28:5255:::::|h[Jumanza Grips]|h|r",
           "slotId": 10,
           "itemId": 18083,
           "tooltip": [
@@ -403,7 +403,7 @@
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Durability 30 / 30"
+              "left": "Durability 28 / 30"
             },
             {
               "left": "Requires Level 43"
@@ -417,7 +417,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::52:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::53:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043,
           "tooltip": [
@@ -448,7 +448,7 @@
           "name": "Purified Ring",
           "icon": 133343,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270081::::::::52:1489::11:::::::|h[Purified Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:270081::::::::53:1489::11:::::::|h[Purified Ring]|h|r",
           "slotId": 12,
           "itemId": 270081,
           "tooltip": [
@@ -476,7 +476,7 @@
           "name": "Jewel of the Guard Captain",
           "icon": 134891,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:270225::::::::52:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
+          "link": "|cnIQ2:|Hitem:270225::::::::53:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 13,
           "itemId": 270225,
           "tooltip": [
@@ -507,7 +507,7 @@
           "name": "Rune of the Guard Captain",
           "icon": 134420,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:19120::::::::52:1489::11:::::::|h[Rune of the Guard Captain]|h|r",
+          "link": "|cnIQ2:|Hitem:19120::::::::53:1489::11:::::::|h[Rune of the Guard Captain]|h|r",
           "slotId": 14,
           "itemId": 19120,
           "tooltip": [
@@ -538,7 +538,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::52:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::53:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613,
           "tooltip": [
@@ -575,7 +575,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::52:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::53:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413,
           "tooltip": [
@@ -603,10 +603,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (42 min)"
+              "left": "Windfury 3 (26 min)"
             },
             {
-              "left": "Durability 99 / 100"
+              "left": "Durability 98 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -620,7 +620,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::52:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::53:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412,
           "tooltip": [
@@ -1339,7 +1339,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 514 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 508 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2063,7 +2063,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 514 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 508 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -3529,6 +3529,11 @@
             "titleSource": "client"
           },
           {
+            "id": 3441,
+            "title": "Divine Retribution",
+            "titleSource": "client"
+          },
+          {
             "id": 3444,
             "title": "The Stone Circle",
             "titleSource": "client"
@@ -3566,6 +3571,11 @@
           {
             "id": 3884,
             "title": "Williden's Journal",
+            "titleSource": "client"
+          },
+          {
+            "id": 4133,
+            "title": "Vivian Lagrave",
             "titleSource": "client"
           },
           {
@@ -3961,6 +3971,26 @@
           {
             "id": 7321,
             "title": "Soothing Turtle Bisque",
+            "titleSource": "client"
+          },
+          {
+            "id": 7701,
+            "title": "WANTED: Overseer Maltorius",
+            "titleSource": "client"
+          },
+          {
+            "id": 7722,
+            "title": "What the Flux?",
+            "titleSource": "client"
+          },
+          {
+            "id": 7727,
+            "title": "Incendosaurs? Whateverosaur is More Like It",
+            "titleSource": "client"
+          },
+          {
+            "id": 7729,
+            "title": "JOB OPPORTUNITY: Culling the Competition",
             "titleSource": "client"
           },
           {
@@ -6131,25 +6161,44 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Badlands",
-            "id": 793,
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4081,
             "objectivesStale": true,
-            "title": "Broken Alliances",
-            "level": 50,
+            "title": "KILL ON SIGHT: Dark Iron Dwarves",
+            "level": 52,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blacklash's Bindings",
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Anvilrage Guardsman slain",
                 "finished": false,
                 "numFulfilled": 0
               },
               {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Chains of Hematus",
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Warden slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Anvilrage Footman slain",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6180,13 +6229,64 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Blackrock Depths",
-            "id": 4133,
-            "title": "Vivian Lagrave",
+            "id": 4134,
+            "objectivesStale": true,
+            "title": "Lost Thunderbrew Recipe",
             "level": 55,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Lost Thunderbrew Recipe",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Mountain",
+            "id": 3906,
+            "objectivesStale": true,
+            "title": "Disharmony of Flame",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Overmaster Pyron slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Burning Steppes",
+            "id": 4061,
+            "objectivesStale": true,
+            "title": "The Rise of the Machines",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Fractured Elemental Shard",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -6317,27 +6417,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Felwood",
-            "id": 8470,
-            "objectivesStale": true,
-            "title": "Deadwood Ritual Totem",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "reputation",
-                "numRequired": 1,
-                "text": "Unfriendly / Neutral Timbermaw Hold",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Maraudon",
             "id": 7029,
             "objectivesStale": true,
@@ -6436,11 +6515,39 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Stranglethorn Vale",
-            "id": 630,
+            "zone": "Searing Gorge",
+            "id": 4449,
             "objectivesStale": true,
-            "title": "Message in a Bottle",
-            "level": 51,
+            "title": "Caught!",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "8/8 Dark Iron Geologist slain",
+                "finished": true,
+                "numFulfilled": 8
+              },
+              {
+                "type": "item",
+                "numRequired": 15,
+                "text": "0/15 Silk Cloth",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Searing Gorge",
+            "id": 7728,
+            "objectivesStale": true,
+            "title": "STOLEN: Smithing Tuyere and Lookout's Spyglass",
+            "level": 48,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6448,9 +6555,86 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Shackle Key",
+                "text": "0/1 Smithing Tuyere",
                 "finished": false,
                 "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Lookout's Spyglass",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Searing Gorge",
+            "id": 3442,
+            "objectivesStale": true,
+            "title": "The Flawless Flame",
+            "level": 48,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Heart of Flame",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "1/4 Golem Oil",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Searing Gorge",
+            "id": 7723,
+            "objectivesStale": true,
+            "title": "Curse These Fat Fingers",
+            "level": 49,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 20,
+                "text": "9/20 Heavy War Golem slain",
+                "finished": false,
+                "numFulfilled": 9
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Searing Gorge",
+            "id": 7724,
+            "objectivesStale": true,
+            "title": "Fiery Menace!",
+            "level": 49,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 20,
+                "text": "5/20 Searing Lava Spider slain",
+                "finished": false,
+                "numFulfilled": 5
               }
             ]
           },
@@ -6708,41 +6892,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Undercity",
-            "id": 736,
-            "objectivesStale": true,
-            "title": "The Star, the Hand and the Heart",
-            "level": 44,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Star of Xil'yeh",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Hand of Dagun",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 The Legacy Heart",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
             "id": 4293,
             "objectivesStale": true,
             "title": "A Sample of Slime...",
@@ -6883,19 +7032,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 31,
+        "activeExpected": 36,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 802,
+        "completedNamed": 808,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796157602,
-        "completedCapturedAt": 1796157602,
+        "activeCapturedAt": 1796163023,
+        "completedCapturedAt": 1796163023,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796157602,
+        "gearCapturedAt": 1796163023,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796157602
+        "talentsCapturedAt": 1796163023
       },
       "client": {
         "addonVersion": "1.0.6",
