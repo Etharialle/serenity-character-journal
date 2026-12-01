@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T02:36:02+00:00",
+      "updatedAt": "2026-12-01T03:25:06+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -321,7 +321,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Durability 49 / 60"
+              "left": "Durability 48 / 60"
             },
             {
               "left": "Requires Level 28"
@@ -603,7 +603,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (56 min)"
+              "left": "Windfury 3 (59 min)"
             },
             {
               "left": "Durability 89 / 100"
@@ -6942,14 +6942,14 @@
         "equippedCount": 17,
         "completedNamed": 781,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796092559,
-        "completedCapturedAt": 1796092559,
+        "activeCapturedAt": 1796095504,
+        "completedCapturedAt": 1796095504,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796092559,
+        "gearCapturedAt": 1796095504,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796092559
+        "talentsCapturedAt": 1796095504
       },
       "client": {
         "addonVersion": "1.0.6",
