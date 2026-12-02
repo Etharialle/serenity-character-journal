@@ -3,6 +3,8 @@
   "characters": [
     {
       "classToken": "SHAMAN",
+      "xp": 134238,
+      "xpMax": 173900,
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
       "faction": "Horde",
@@ -13,18 +15,18 @@
       "className": "Shaman",
       "attunementItems": {
         "16309": 0,
-        "277507": 0,
+        "277507": 1,
         "17191": 0,
         "12344": 0,
         "11140": 0,
-        "11000": 0,
+        "11000": 1,
         "12382": 0,
         "13704": 0,
         "18249": 0,
         "6893": 0,
-        "7146": 0
+        "7146": 1
       },
-      "updatedAt": "2026-12-02T20:52:43+00:00",
+      "updatedAt": "2026-12-02T21:08:46+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +65,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 54 / 70"
+              "left": "Durability 70 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +143,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 16 / 70"
+              "left": "Durability 70 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +203,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 100 / 120"
+              "left": "Durability 119 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -239,7 +241,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 9 / 30"
+              "left": "Durability 30 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -280,7 +282,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 66 / 75"
+              "left": "Durability 75 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -321,7 +323,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Durability 51 / 60"
+              "left": "Durability 60 / 60"
             },
             {
               "left": "Requires Level 28"
@@ -362,7 +364,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 10 / 35"
+              "left": "Durability 35 / 35"
             }
           ]
         },
@@ -406,7 +408,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 36 / 40"
+              "left": "Durability 40 / 40"
             }
           ]
         },
@@ -576,32 +578,46 @@
         },
         {
           "equipLoc": "INVTYPE_2HWEAPON",
-          "itemLevel": 1,
+          "itemLevel": 49,
           "slot": "Main Hand",
-          "name": "Torch of Retribution",
-          "icon": 135466,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:10515::::::::54:1489::11:::::::|h[Torch of Retribution]|h|r",
+          "name": "The Rockpounder",
+          "icon": 133049,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:9413::::::::54:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
-          "itemId": 10515,
+          "itemId": 9413,
           "tooltip": [
             {
-              "left": "Torch of Retribution"
+              "left": "The Rockpounder"
             },
             {
-              "left": "Quest Item"
+              "left": "Soulbound"
             },
             {
-              "left": "Unique"
+              "left": "Two-Hand",
+              "right": "Mace"
             },
             {
-              "left": "Two-Hand"
+              "left": "126 - 190 Damage",
+              "right": "Speed 3.70"
             },
             {
-              "left": "Use: Use on a Sentry Brazier."
+              "left": "(42.7 damage per second)"
             },
             {
-              "left": "\"The flame never falters\""
+              "left": "+5 Strength"
+            },
+            {
+              "left": "Equip: Improves your chance to get a critical strike by 2.0%."
+            },
+            {
+              "left": "Windfury 3 (52 min)"
+            },
+            {
+              "left": "Durability 100 / 100"
+            },
+            {
+              "left": "Requires Level 44"
             }
           ]
         },
@@ -1093,7 +1109,7 @@
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "description": "When you deal damage with a melee attack, you have a 7% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+          "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
           "rank": 5,
           "tab": "Enhancement"
@@ -1331,7 +1347,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 512 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -1809,7 +1825,7 @@
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "description": "When you deal damage with a melee attack, you have a 7% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+              "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
               "rank": 5,
               "tab": "Enhancement"
@@ -2055,7 +2071,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 512 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -3693,6 +3709,11 @@
           {
             "id": 4449,
             "title": "Caught!",
+            "titleSource": "client"
+          },
+          {
+            "id": 4450,
+            "title": "Ledger from Tanaris",
             "titleSource": "client"
           },
           {
@@ -6306,7 +6327,7 @@
             "level": 52,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
           },
           {
@@ -6314,7 +6335,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4081,
-            "objectivesStale": true,
             "title": "KILL ON SIGHT: Dark Iron Dwarves",
             "level": 52,
             "isFailed": false,
@@ -6349,7 +6369,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4136,
-            "objectivesStale": true,
             "title": "Ribbly Screwspigot",
             "level": 53,
             "isFailed": false,
@@ -6370,7 +6389,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 7201,
-            "objectivesStale": true,
             "title": "The Last Element",
             "level": 54,
             "isFailed": false,
@@ -6391,7 +6409,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4201,
-            "objectivesStale": true,
             "title": "The Love Potion",
             "level": 54,
             "isFailed": false,
@@ -6426,7 +6443,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 97197,
-            "objectivesStale": true,
             "title": "Fragment of the Firelands",
             "level": 55,
             "isFailed": false,
@@ -6447,7 +6463,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4123,
-            "objectivesStale": true,
             "title": "The Heart of the Mountain",
             "level": 55,
             "isFailed": false,
@@ -6468,7 +6483,6 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 3907,
-            "objectivesStale": true,
             "title": "Disharmony of Fire",
             "level": 56,
             "isFailed": false,
@@ -6494,23 +6508,42 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Dire Maul",
-            "id": 7492,
-            "title": "Camp Mojache",
-            "level": 57,
+            "zone": "Thunder Bluff",
+            "id": 3761,
+            "title": "Un'Goro Soil",
+            "level": 50,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "4/20 Un'Goro Soil",
+                "finished": false,
+                "numFulfilled": 4
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Thunder Bluff",
+            "id": 1123,
+            "title": "Rabine Saturna",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
             "objectives": []
           },
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 1205,
-            "objectivesStale": true,
-            "title": "Deadmire",
-            "level": 45,
+            "zone": "Un'Goro Crater",
+            "id": 4290,
+            "title": "The Fare of Lar'korwi",
+            "level": 53,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6518,7 +6551,7 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Deadmire's Tooth",
+                "text": "0/1 Piece of Threshadon Carcass",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6527,11 +6560,44 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Searing Gorge",
-            "id": 4450,
-            "objectivesStale": true,
-            "title": "Ledger from Tanaris",
-            "level": 46,
+            "zone": "Un'Goro Crater",
+            "id": 4289,
+            "title": "The Apes of Un'Goro",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Gorilla Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Stomper Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 2,
+                "text": "0/2 Un'Goro Thunderer Pelt",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Un'Goro Crater",
+            "id": 87492,
+            "title": "Uncanny Crystal",
+            "level": 55,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6539,30 +6605,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Goodsteel Ledger",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "20/20 Solid Crystal Leg Shaft",
-                "finished": true,
-                "numFulfilled": 20
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Overdue Package",
+                "text": "0/1 Damaged Blue Crystal",
                 "finished": false,
                 "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Goodsteel's Balanced Flameberge",
-                "finished": true,
-                "numFulfilled": 1
               }
             ]
           },
@@ -6571,7 +6616,6 @@
             "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
-            "objectivesStale": true,
             "title": "Summoning the Princess",
             "level": 50,
             "isFailed": false,
@@ -6592,7 +6636,6 @@
             "isWeekly": false,
             "zone": "Badlands",
             "id": 793,
-            "objectivesStale": true,
             "title": "Broken Alliances",
             "level": 50,
             "isFailed": false,
@@ -6624,7 +6667,7 @@
             "level": 52,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
           },
           {
@@ -6632,7 +6675,6 @@
             "isWeekly": false,
             "zone": "Blackmaw Hold",
             "id": 92343,
-            "objectivesStale": true,
             "title": "Get to the Roots of It",
             "level": 55,
             "isFailed": false,
@@ -6653,7 +6695,6 @@
             "isWeekly": false,
             "zone": "Blackmaw Hold",
             "id": 97198,
-            "objectivesStale": true,
             "title": "Blackmaw Magic",
             "level": 59,
             "isFailed": false,
@@ -6674,7 +6715,6 @@
             "isWeekly": false,
             "zone": "Burning Steppes",
             "id": 4296,
-            "objectivesStale": true,
             "title": "Tablet of the Seven",
             "level": 50,
             "isFailed": false,
@@ -6695,7 +6735,6 @@
             "isWeekly": false,
             "zone": "Burning Steppes",
             "id": 4061,
-            "objectivesStale": true,
             "title": "The Rise of the Machines",
             "level": 54,
             "isFailed": false,
@@ -6714,9 +6753,40 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Dire Maul",
+            "id": 7492,
+            "title": "Camp Mojache",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Dustwallow Marsh",
+            "id": 1205,
+            "title": "Deadmire",
+            "level": 45,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Deadmire's Tooth",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Eastern Plaguelands",
             "id": 5065,
-            "objectivesStale": true,
             "title": "The Lost Tablets of Mosh'aru",
             "level": 58,
             "isFailed": false,
@@ -6744,7 +6814,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 5155,
-            "objectivesStale": true,
             "title": "Forces of Jaedenar",
             "level": 51,
             "isFailed": false,
@@ -6786,7 +6855,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 5156,
-            "objectivesStale": true,
             "title": "Verifying the Corruption",
             "level": 54,
             "isFailed": false,
@@ -6821,7 +6889,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 86577,
-            "objectivesStale": true,
             "title": "A Sampling of Putrescence",
             "level": 55,
             "isFailed": false,
@@ -6849,7 +6916,6 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 4102,
-            "objectivesStale": true,
             "title": "Cleansing Felwood",
             "level": 55,
             "isFailed": false,
@@ -6870,7 +6936,6 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 7029,
-            "objectivesStale": true,
             "title": "Vyletongue Corruption",
             "level": 47,
             "isFailed": false,
@@ -6898,7 +6963,6 @@
             "isWeekly": false,
             "zone": "Maraudon",
             "id": 93404,
-            "objectivesStale": true,
             "title": "Rot and Regret",
             "level": 49,
             "isFailed": false,
@@ -6926,12 +6990,11 @@
             "isWeekly": false,
             "zone": "Orgrimmar",
             "id": 81,
-            "objectivesStale": true,
             "title": "Ripple Delivery",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "log",
@@ -6945,42 +7008,8 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Thunder Bluff",
-            "id": 3761,
-            "objectivesStale": true,
-            "title": "Un'Goro Soil",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "4/20 Un'Goro Soil",
-                "finished": false,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Thunder Bluff",
-            "id": 1123,
-            "title": "Rabine Saturna",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
-            "objectivesStale": true,
             "title": "Winterfall Activity",
             "level": 58,
             "isFailed": false,
@@ -7013,86 +7042,8 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 4290,
-            "objectivesStale": true,
-            "title": "The Fare of Lar'korwi",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Piece of Threshadon Carcass",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 4289,
-            "objectivesStale": true,
-            "title": "The Apes of Un'Goro",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 2,
-                "text": "0/2 Un'Goro Gorilla Pelt",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 2,
-                "text": "0/2 Un'Goro Stomper Pelt",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 2,
-                "text": "0/2 Un'Goro Thunderer Pelt",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 87492,
-            "objectivesStale": true,
-            "title": "Uncanny Crystal",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Damaged Blue Crystal",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Undercity",
             "id": 4293,
-            "objectivesStale": true,
             "title": "A Sample of Slime...",
             "level": 52,
             "isFailed": false,
@@ -7113,7 +7064,6 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 3568,
-            "objectivesStale": true,
             "title": "Seeping Corruption",
             "level": 52,
             "isFailed": false,
@@ -7155,7 +7105,6 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 4294,
-            "objectivesStale": true,
             "title": "... and a Batch of Ooze",
             "level": 56,
             "isFailed": false,
@@ -7176,7 +7125,6 @@
             "isWeekly": false,
             "zone": "Western Plaguelands",
             "id": 5096,
-            "objectivesStale": true,
             "title": "Scarlet Diversions",
             "level": 53,
             "isFailed": false,
@@ -7196,19 +7144,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
-        "talents": "stale",
+        "activeExpected": 35,
+        "talents": "ok",
         "equippedCount": 17,
-        "completedNamed": 837,
+        "completedNamed": 838,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796244374,
-        "completedCapturedAt": 1796244374,
+        "activeCapturedAt": 1796245726,
+        "completedCapturedAt": 1796245726,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796244374,
-        "gear": "stale",
-        "completedQuests": "stale",
-        "activeQuests": "stale",
-        "talentsCapturedAt": 1796244374
+        "gearCapturedAt": 1796245726,
+        "gear": "ok",
+        "completedQuests": "ok",
+        "activeQuests": "ok",
+        "talentsCapturedAt": 1796245726
       },
       "client": {
         "addonVersion": "1.0.6",
