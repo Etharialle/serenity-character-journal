@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-02T08:58:44+00:00",
+      "updatedAt": "2026-12-02T18:53:18+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 70 / 70"
+              "left": "Durability 61 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 70 / 70"
+              "left": "Durability 18 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 120 / 120"
+              "left": "Durability 107 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -210,39 +210,39 @@
         },
         {
           "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 46,
+          "itemLevel": 53,
           "slot": "Waist",
-          "name": "Champion's Girdle of the Tiger",
-          "icon": 132493,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:7546::::::::54:1489:::1:12727::::::|h[Champion's Girdle of the Tiger]|h|r",
+          "name": "Dawnspire Cord",
+          "icon": 132500,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:12466::::::::54:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
           "slotId": 6,
-          "itemId": 7546,
+          "itemId": 12466,
           "tooltip": [
             {
-              "left": "Champion's Girdle of the Tiger"
+              "left": "Dawnspire Cord"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Waist",
-              "right": "Mail"
+              "right": "Cloth"
             },
             {
-              "left": "143 Armor"
+              "left": "43 Armor"
             },
             {
-              "left": "+9 Strength"
+              "left": "+19 Intellect"
             },
             {
-              "left": "+9 Agility"
+              "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "Durability 10 / 30"
             },
             {
-              "left": "Requires Level 41"
+              "left": "Requires Level 48"
             }
           ]
         },
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 75 / 75"
+              "left": "Durability 67 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -321,7 +321,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Durability 60 / 60"
+              "left": "Durability 54 / 60"
             },
             {
               "left": "Requires Level 28"
@@ -362,7 +362,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "Durability 11 / 35"
             }
           ]
         },
@@ -406,7 +406,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 40 / 40"
+              "left": "Durability 36 / 40"
             }
           ]
         },
@@ -471,50 +471,13 @@
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 55,
-          "slot": "Trinket 1",
-          "name": "Zarla's Snack Pouch",
-          "icon": 133627,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:276744::::::::54:1489::1::1:28:6061:::::|h[Zarla's Snack Pouch]|h|r",
-          "slotId": 13,
-          "itemId": 276744,
-          "tooltip": [
-            {
-              "left": "Zarla's Snack Pouch"
-            },
-            {
-              "left": "Soulbound"
-            },
-            {
-              "left": "Unique-Equipped"
-            },
-            {
-              "left": "Trinket"
-            },
-            {
-              "left": "+13 Nature Resistance"
-            },
-            {
-              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
-            },
-            {
-              "left": "Use: Calls forth a Black Dragon Whelp to protect you in battle for a short period of time. (15 |4Min:Min; Cooldown)"
-            },
-            {
-              "left": "Requires Level 50"
-            }
-          ]
-        },
-        {
-          "equipLoc": "INVTYPE_TRINKET",
           "itemLevel": 51,
-          "slot": "Trinket 2",
+          "slot": "Trinket 1",
           "name": "Jewel of the Guard Captain",
           "icon": 134891,
           "quality": 2,
           "link": "|cnIQ2:|Hitem:270225::::::::54:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
-          "slotId": 14,
+          "slotId": 13,
           "itemId": 270225,
           "tooltip": [
             {
@@ -534,6 +497,43 @@
             },
             {
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_TRINKET",
+          "itemLevel": 52,
+          "slot": "Trinket 2",
+          "name": "Enamored Water Spirit",
+          "icon": 135463,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:20503::::::::54:1489::11:::::::|h[Enamored Water Spirit]|h|r",
+          "slotId": 14,
+          "itemId": 20503,
+          "tooltip": [
+            {
+              "left": "Enamored Water Spirit"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Unique"
+            },
+            {
+              "left": "Trinket"
+            },
+            {
+              "left": "+15 Frost Resistance"
+            },
+            {
+              "left": "Equip: Restores 4 Mana per 5 sec."
+            },
+            {
+              "left": "Use: Summons a Mana Spring Totem for 24 sec, restoring 33 Mana every 2 sec to party members within 30 yards. (10 |4Min:Min; Cooldown)"
+            },
+            {
+              "left": "Classes: Shaman"
             }
           ]
         },
@@ -609,7 +609,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Durability 100 / 100"
+              "left": "Durability 90 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -1342,7 +1342,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 503 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2066,7 +2066,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 503 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 510 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -3567,6 +3567,11 @@
             "titleSource": "client"
           },
           {
+            "id": 3442,
+            "title": "The Flawless Flame",
+            "titleSource": "client"
+          },
+          {
             "id": 3444,
             "title": "The Stone Circle",
             "titleSource": "client"
@@ -3617,13 +3622,33 @@
             "titleSource": "client"
           },
           {
+            "id": 3801,
+            "title": "Dark Iron Legacy",
+            "titleSource": "client"
+          },
+          {
+            "id": 3802,
+            "title": "Dark Iron Legacy",
+            "titleSource": "client"
+          },
+          {
             "id": 3884,
             "title": "Williden's Journal",
             "titleSource": "client"
           },
           {
+            "id": 3906,
+            "title": "Disharmony of Flame",
+            "titleSource": "client"
+          },
+          {
             "id": 4133,
             "title": "Vivian Lagrave",
+            "titleSource": "client"
+          },
+          {
+            "id": 4134,
+            "title": "Lost Thunderbrew Recipe",
             "titleSource": "client"
           },
           {
@@ -3639,6 +3664,16 @@
           {
             "id": 4147,
             "title": "Marvon's Workshop",
+            "titleSource": "client"
+          },
+          {
+            "id": 4449,
+            "title": "Caught!",
+            "titleSource": "client"
+          },
+          {
+            "id": 4451,
+            "title": "The Key to Freedom",
             "titleSource": "client"
           },
           {
@@ -4333,6 +4368,30 @@
             "id": 79980,
             "title": "Scramble",
             "titleSource": "client"
+          },
+          {
+            "id": 83939
+          },
+          {
+            "id": 83940
+          },
+          {
+            "id": 83941
+          },
+          {
+            "id": 83942
+          },
+          {
+            "id": 83943
+          },
+          {
+            "id": 83944
+          },
+          {
+            "id": 83945
+          },
+          {
+            "id": 83946
           },
           {
             "id": 84399,
@@ -5642,21 +5701,6 @@
             "titleSource": "client"
           },
           {
-            "id": 96185
-          },
-          {
-            "id": 96186
-          },
-          {
-            "id": 96187
-          },
-          {
-            "id": 96189
-          },
-          {
-            "id": 96190
-          },
-          {
             "id": 96241,
             "title": "Talkin' bout Toxins, Mon",
             "titleSource": "client"
@@ -6336,6 +6380,18 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Blackrock Depths",
+            "id": 3981,
+            "title": "Commander Gor'shak",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
             "id": 4081,
             "objectivesStale": true,
             "title": "KILL ON SIGHT: Dark Iron Dwarves",
@@ -6347,9 +6403,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Anvilrage Guardsman slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "15/15 Anvilrage Guardsman slain",
+                "finished": true,
+                "numFulfilled": 15
               },
               {
                 "type": "monster",
@@ -6361,7 +6417,84 @@
               {
                 "type": "monster",
                 "numRequired": 5,
-                "text": "0/5 Anvilrage Footman slain",
+                "text": "5/5 Anvilrage Footman slain",
+                "finished": true,
+                "numFulfilled": 5
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4136,
+            "objectivesStale": true,
+            "title": "Ribbly Screwspigot",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Ribbly's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 7201,
+            "objectivesStale": true,
+            "title": "The Last Element",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Essence of the Elements",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4201,
+            "objectivesStale": true,
+            "title": "The Love Potion",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Gromsblood",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Giant Silver Vein",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Nagmara's Filled Vial",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6392,9 +6525,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Blackrock Depths",
-            "id": 4134,
+            "id": 4123,
             "objectivesStale": true,
-            "title": "Lost Thunderbrew Recipe",
+            "title": "The Heart of the Mountain",
             "level": 55,
             "isFailed": false,
             "isDaily": false,
@@ -6403,7 +6536,7 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Lost Thunderbrew Recipe",
+                "text": "0/1 The Heart of the Mountain",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6412,11 +6545,11 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Blackrock Mountain",
-            "id": 3906,
+            "zone": "Blackrock Depths",
+            "id": 3907,
             "objectivesStale": true,
-            "title": "Disharmony of Flame",
-            "level": 52,
+            "title": "Disharmony of Fire",
+            "level": 56,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6424,7 +6557,35 @@
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 Overmaster Pyron slain",
+                "text": "0/1 Lord Incendius slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Tablet of Kurniya",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Burning Steppes",
+            "id": 4296,
+            "objectivesStale": true,
+            "title": "Tablet of the Seven",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Tablet Transcript",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6719,48 +6880,41 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Searing Gorge",
-            "id": 4449,
+            "id": 4450,
             "objectivesStale": true,
-            "title": "Caught!",
-            "level": 45,
+            "title": "Ledger from Tanaris",
+            "level": 46,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "8/8 Dark Iron Geologist slain",
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Goodsteel Ledger",
                 "finished": true,
-                "numFulfilled": 8
+                "numFulfilled": 1
               },
               {
                 "type": "item",
-                "numRequired": 15,
-                "text": "15/15 Silk Cloth",
-                "finished": true,
-                "numFulfilled": 15
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Searing Gorge",
-            "id": 4451,
-            "objectivesStale": true,
-            "title": "The Key to Freedom",
-            "level": 47,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
+                "numRequired": 20,
+                "text": "5/20 Solid Crystal Leg Shaft",
+                "finished": false,
+                "numFulfilled": 5
+              },
               {
-                "type": "log",
+                "type": "item",
                 "numRequired": 1,
-                "text": "Search Searing Gorge and find a use for the Grimesilt Outhouse Key you have found.",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "0/1 Overdue Package",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Goodsteel's Balanced Flameberge",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -6768,9 +6922,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Searing Gorge",
-            "id": 3442,
+            "id": 3443,
             "objectivesStale": true,
-            "title": "The Flawless Flame",
+            "title": "Forging the Shaft",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
@@ -6778,17 +6932,10 @@
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 4,
-                "text": "2/4 Heart of Flame",
+                "numRequired": 8,
+                "text": "0/8 Thorium Plated Dagger",
                 "finished": false,
-                "numFulfilled": 2
-              },
-              {
-                "type": "item",
-                "numRequired": 4,
-                "text": "4/4 Golem Oil",
-                "finished": true,
-                "numFulfilled": 4
+                "numFulfilled": 0
               }
             ]
           },
@@ -7046,19 +7193,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 33,
+        "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 823,
+        "completedNamed": 830,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796201859,
-        "completedCapturedAt": 1796201859,
+        "activeCapturedAt": 1796237591,
+        "completedCapturedAt": 1796237591,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796201859,
+        "gearCapturedAt": 1796237591,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796201859
+        "talentsCapturedAt": 1796237591
       },
       "client": {
         "addonVersion": "1.0.6",
