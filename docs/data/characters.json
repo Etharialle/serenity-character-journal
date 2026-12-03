@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-03T19:19:27+00:00",
+      "updatedAt": "2026-12-03T20:13:34+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 57 / 70"
+              "left": "Durability 54 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 98 / 120"
+              "left": "Durability 94 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 64 / 75"
+              "left": "Durability 63 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -324,7 +324,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 50 / 60"
+              "left": "Durability 47 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -409,7 +409,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 35 / 40"
+              "left": "Durability 33 / 40"
             }
           ]
         },
@@ -612,10 +612,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (18 min)"
+              "left": "Windfury 3 (47 min)"
             },
             {
-              "left": "Durability 89 / 100"
+              "left": "Durability 87 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -4521,6 +4521,11 @@
             "titleSource": "client"
           },
           {
+            "id": 89013,
+            "title": "Gettin' Buzzed",
+            "titleSource": "client"
+          },
+          {
             "id": 89015,
             "title": "Deadliest Catch",
             "titleSource": "client"
@@ -4533,6 +4538,11 @@
           {
             "id": 91488,
             "title": "Home on the Range",
+            "titleSource": "client"
+          },
+          {
+            "id": 91608,
+            "title": "Gettin' Buzzed",
             "titleSource": "client"
           },
           {
@@ -6429,27 +6439,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Azshara",
-            "id": 91608,
-            "objectivesStale": true,
-            "title": "Gettin' Buzzed",
-            "level": 48,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "1/5 Wild Honey",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Azshara",
             "id": 91568,
             "objectivesStale": true,
             "title": "Long Walks on the Beach",
@@ -6496,16 +6485,16 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Tablet of Markri",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Tablet of Markri",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Tablet of Sael'hai",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Tablet of Sael'hai",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -6555,6 +6544,41 @@
                 "text": "0/1 Mana-Siphoning Wand",
                 "finished": false,
                 "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Azshara",
+            "id": 86746,
+            "objectivesStale": true,
+            "title": "The Legashi Threat",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "5/5 Legashi Satyr slain",
+                "finished": true,
+                "numFulfilled": 5
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "5/5 Legashi Rogue slain",
+                "finished": true,
+                "numFulfilled": 5
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "5/5 Legashi Hellcaller slain",
+                "finished": true,
+                "numFulfilled": 5
               }
             ]
           },
@@ -6615,9 +6639,9 @@
               {
                 "type": "item",
                 "numRequired": 10,
-                "text": "2/10 Giant Silver Vein",
+                "text": "4/10 Giant Silver Vein",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 4
               },
               {
                 "type": "item",
@@ -6768,6 +6792,27 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "0/1 Blackmaw Ritual Totem",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97327,
+            "objectivesStale": true,
+            "title": "Blackmaw Pouches",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Blackmaw Pouch",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7396,19 +7441,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 38,
+        "activeExpected": 39,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 864,
+        "completedNamed": 866,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796325551,
-        "completedCapturedAt": 1796325551,
+        "activeCapturedAt": 1796328813,
+        "completedCapturedAt": 1796328813,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796325551,
+        "gearCapturedAt": 1796328813,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796325551
+        "talentsCapturedAt": 1796328813
       },
       "client": {
         "addonVersion": "1.0.6",
