@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-03T17:58:35+00:00",
+      "updatedAt": "2026-12-03T19:19:27+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 69 / 70"
+              "left": "Durability 57 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 70 / 70"
+              "left": "Durability 61 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 114 / 120"
+              "left": "Durability 98 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -239,7 +239,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 26 / 30"
+              "left": "Durability 23 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 75 / 75"
+              "left": "Durability 64 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -324,7 +324,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 58 / 60"
+              "left": "Durability 50 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -365,7 +365,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "Durability 32 / 35"
             }
           ]
         },
@@ -409,7 +409,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 39 / 40"
+              "left": "Durability 35 / 40"
             }
           ]
         },
@@ -612,10 +612,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (29 min)"
+              "left": "Windfury 3 (18 min)"
             },
             {
-              "left": "Durability 100 / 100"
+              "left": "Durability 89 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -4516,6 +4516,36 @@
             "titleSource": "client"
           },
           {
+            "id": 89001,
+            "title": "Home on the Range",
+            "titleSource": "client"
+          },
+          {
+            "id": 89015,
+            "title": "Deadliest Catch",
+            "titleSource": "client"
+          },
+          {
+            "id": 89228,
+            "title": "Winter Frontier Fishery",
+            "titleSource": "client"
+          },
+          {
+            "id": 91488,
+            "title": "Home on the Range",
+            "titleSource": "client"
+          },
+          {
+            "id": 91610,
+            "title": "Winter Frontier Fishery",
+            "titleSource": "client"
+          },
+          {
+            "id": 91611,
+            "title": "Deadliest Catch",
+            "titleSource": "client"
+          },
+          {
             "id": 91734,
             "title": "Remote Contact",
             "titleSource": "previous"
@@ -6398,31 +6428,10 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Arathi Highlands",
-            "id": 656,
-            "objectivesStale": true,
-            "title": "Summoning the Princess",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Eldritch Shackles",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Azshara",
-            "id": 91488,
+            "id": 91608,
             "objectivesStale": true,
-            "title": "Home on the Range",
+            "title": "Gettin' Buzzed",
             "level": 48,
             "isFailed": false,
             "isDaily": false,
@@ -6431,9 +6440,9 @@
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "2/5 Mosshoof Hide",
+                "text": "1/5 Wild Honey",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 1
               }
             ]
           },
@@ -6473,16 +6482,16 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Tablet of Beth'Amara",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Tablet of Beth'Amara",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Tablet of Jin'yael",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Tablet of Jin'yael",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
@@ -6552,60 +6561,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Badlands",
-            "id": 3821,
-            "title": "Dreadmaul Rock",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 92343,
-            "objectivesStale": true,
-            "title": "Get to the Roots of It",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Nordrassil Root Cap",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97198,
-            "objectivesStale": true,
-            "title": "Blackmaw Magic",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blackmaw Ritual Totem",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4082,
             "objectivesStale": true,
@@ -6660,9 +6615,9 @@
               {
                 "type": "item",
                 "numRequired": 10,
-                "text": "0/10 Giant Silver Vein",
+                "text": "2/10 Giant Silver Vein",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               },
               {
                 "type": "item",
@@ -6738,6 +6693,81 @@
                 "type": "monster",
                 "numRequired": 1,
                 "text": "0/1 Emperor Dagran Thaurissan slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Arathi Highlands",
+            "id": 656,
+            "objectivesStale": true,
+            "title": "Summoning the Princess",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Eldritch Shackles",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 92343,
+            "objectivesStale": true,
+            "title": "Get to the Roots of It",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Nordrassil Root Cap",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97198,
+            "objectivesStale": true,
+            "title": "Blackmaw Magic",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Blackmaw Ritual Totem",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7369,16 +7399,16 @@
         "activeExpected": 38,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 858,
+        "completedNamed": 864,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796320714,
-        "completedCapturedAt": 1796320714,
+        "activeCapturedAt": 1796325551,
+        "completedCapturedAt": 1796325551,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796320714,
+        "gearCapturedAt": 1796325551,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796320714
+        "talentsCapturedAt": 1796325551
       },
       "client": {
         "addonVersion": "1.0.6",
