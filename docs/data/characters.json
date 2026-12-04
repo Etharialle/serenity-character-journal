@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-04T17:42:13+00:00",
+      "updatedAt": "2026-12-04T18:13:03+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 44 / 70"
+              "left": "Durability 43 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 46 / 70"
+              "left": "Durability 43 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 74 / 120"
+              "left": "Durability 73 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 46 / 75"
+              "left": "Durability 42 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -365,7 +365,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 25 / 35"
+              "left": "Durability 24 / 35"
             }
           ]
         },
@@ -537,6 +537,9 @@
             },
             {
               "left": "Classes: Shaman"
+            },
+            {
+              "left": "Cooldown remaining: 1 |4Sec:Sec;"
             }
           ]
         },
@@ -610,6 +613,9 @@
             },
             {
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
+            },
+            {
+              "left": "Windfury 3 (52 min)"
             },
             {
               "left": "Durability 72 / 100"
@@ -5648,6 +5654,11 @@
             "titleSource": "client"
           },
           {
+            "id": 95317,
+            "title": "Notation, Notation, Notation",
+            "titleSource": "client"
+          },
+          {
             "id": 95318,
             "title": "Taste of Ash",
             "titleSource": "client"
@@ -6050,6 +6061,11 @@
           {
             "id": 96261,
             "title": "The Broodmother",
+            "titleSource": "client"
+          },
+          {
+            "id": 96262,
+            "title": "Prickly Pinecones",
             "titleSource": "client"
           },
           {
@@ -7147,21 +7163,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
-            "id": 96830,
-            "title": "Farsight Guided",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 95317,
+            "id": 95380,
             "objectivesStale": true,
-            "title": "Notation, Notation, Notation",
+            "title": "A Prolific Source",
             "level": 57,
             "isFailed": false,
             "isDaily": false,
@@ -7169,12 +7173,24 @@
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 12,
-                "text": "8/12 Fel Ash Experimentation Notes",
+                "numRequired": 8,
+                "text": "1/8 Fel-Slime Ooze",
                 "finished": false,
-                "numFulfilled": 8
+                "numFulfilled": 1
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 96830,
+            "title": "Farsight Guided",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -7487,16 +7503,16 @@
         "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 902,
+        "completedNamed": 904,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796406128,
-        "completedCapturedAt": 1796406128,
+        "activeCapturedAt": 1796407964,
+        "completedCapturedAt": 1796407964,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796406128,
+        "gearCapturedAt": 1796407964,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796406128
+        "talentsCapturedAt": 1796407964
       },
       "client": {
         "addonVersion": "1.0.6",
