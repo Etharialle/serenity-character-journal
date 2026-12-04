@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-03T20:13:34+00:00",
+      "updatedAt": "2026-12-04T06:55:49+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -33,7 +33,7 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::55:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::56:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644,
           "tooltip": [
@@ -77,7 +77,7 @@
           "name": "Courier's Clasp",
           "icon": 133302,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:279833::::::::55:1489::11:::::::|h[Courier's Clasp]|h|r",
+          "link": "|cnIQ3:|Hitem:279833::::::::56:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
           "itemId": 279833,
           "tooltip": [
@@ -111,7 +111,7 @@
           "name": "Rockshard Pauldrons",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::55:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
+          "link": "|cnIQ3:|Hitem:9411::::::::56:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
           "slotId": 3,
           "itemId": 9411,
           "tooltip": [
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 61 / 70"
+              "left": "Durability 60 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -155,7 +155,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::55:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::56:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815,
           "tooltip": [
@@ -174,7 +174,7 @@
           "name": "Sacrificial Chain Vest",
           "icon": 132747,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274639::::::::55:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
+          "link": "|cnIQ3:|Hitem:274639::::::::56:1489::1::1:28:5255:::::|h[Sacrificial Chain Vest]|h|r",
           "slotId": 5,
           "itemId": 274639,
           "tooltip": [
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 94 / 120"
+              "left": "Durability 91 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -215,7 +215,7 @@
           "name": "Dawnspire Cord",
           "icon": 132500,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:12466::::::::55:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
+          "link": "|cnIQ3:|Hitem:12466::::::::56:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
           "slotId": 6,
           "itemId": 12466,
           "tooltip": [
@@ -253,7 +253,7 @@
           "name": "Ferine Leggings",
           "icon": 134594,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::55:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:6690:8484:::::::56:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
           "slotId": 7,
           "itemId": 6690,
           "tooltip": [
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 63 / 75"
+              "left": "Durability 62 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -294,7 +294,7 @@
           "name": "Greaves of Withering Despair",
           "icon": 132547,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:22240::::::::55:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
+          "link": "|cnIQ3:|Hitem:22240::::::::56:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
           "slotId": 8,
           "itemId": 22240,
           "tooltip": [
@@ -324,7 +324,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 47 / 60"
+              "left": "Durability 46 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -338,7 +338,7 @@
           "name": "Gripsteel Wristguards",
           "icon": 132606,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::55:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
+          "link": "|cnIQ2:|Hitem:16794::::::::56:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
           "itemId": 16794,
           "tooltip": [
@@ -365,7 +365,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 32 / 35"
+              "left": "Durability 31 / 35"
             }
           ]
         },
@@ -376,7 +376,7 @@
           "name": "Azurite Fists",
           "icon": 132964,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:20369::::::::55:1489::11:::::::|h[Azurite Fists]|h|r",
+          "link": "|cnIQ3:|Hitem:20369::::::::56:1489::11:::::::|h[Azurite Fists]|h|r",
           "slotId": 10,
           "itemId": 20369,
           "tooltip": [
@@ -409,7 +409,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 33 / 40"
+              "left": "Durability 31 / 40"
             }
           ]
         },
@@ -420,7 +420,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::55:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::56:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043,
           "tooltip": [
@@ -451,7 +451,7 @@
           "name": "Purified Ring",
           "icon": 133343,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270081::::::::55:1489::11:::::::|h[Purified Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:270081::::::::56:1489::11:::::::|h[Purified Ring]|h|r",
           "slotId": 12,
           "itemId": 270081,
           "tooltip": [
@@ -479,7 +479,7 @@
           "name": "Jewel of the Guard Captain",
           "icon": 134891,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:270225::::::::55:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
+          "link": "|cnIQ2:|Hitem:270225::::::::56:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 13,
           "itemId": 270225,
           "tooltip": [
@@ -510,7 +510,7 @@
           "name": "Enamored Water Spirit",
           "icon": 135463,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:20503::::::::55:1489::11:::::::|h[Enamored Water Spirit]|h|r",
+          "link": "|cnIQ3:|Hitem:20503::::::::56:1489::11:::::::|h[Enamored Water Spirit]|h|r",
           "slotId": 14,
           "itemId": 20503,
           "tooltip": [
@@ -547,7 +547,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::55:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::56:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613,
           "tooltip": [
@@ -584,7 +584,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::55:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::56:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413,
           "tooltip": [
@@ -612,10 +612,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (47 min)"
+              "left": "Windfury 3 (35 min)"
             },
             {
-              "left": "Durability 87 / 100"
+              "left": "Durability 86 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -629,7 +629,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::55:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::56:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412,
           "tooltip": [
@@ -678,7 +678,7 @@
           "column": 3,
           "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
-          "rank": 4,
+          "rank": 5,
           "tab": "Elemental Combat"
         },
         {
@@ -1358,7 +1358,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 4,
+          "points": 5,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1386,7 +1386,7 @@
               "column": 3,
               "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
-              "rank": 4,
+              "rank": 5,
               "tab": "Elemental Combat"
             },
             {
@@ -3638,6 +3638,21 @@
             "titleSource": "client"
           },
           {
+            "id": 3505,
+            "title": "Betrayed",
+            "titleSource": "client"
+          },
+          {
+            "id": 3517,
+            "title": "Stealing Knowledge",
+            "titleSource": "client"
+          },
+          {
+            "id": 3518,
+            "title": "Delivery to Magatha Grimtotem",
+            "titleSource": "client"
+          },
+          {
             "id": 3520,
             "title": "Screecher Spirits",
             "titleSource": "client"
@@ -3661,6 +3676,31 @@
             "id": 3528,
             "title": "The God Hakkar",
             "titleSource": "previous"
+          },
+          {
+            "id": 3541,
+            "title": "Delivery to Jes'rimon",
+            "titleSource": "client"
+          },
+          {
+            "id": 3561,
+            "title": "Delivery to Archmage Xylem",
+            "titleSource": "client"
+          },
+          {
+            "id": 3562,
+            "title": "Magatha's Payment to Jediga",
+            "titleSource": "client"
+          },
+          {
+            "id": 3563,
+            "title": "Jes'rimon's Payment to Jediga",
+            "titleSource": "client"
+          },
+          {
+            "id": 3565,
+            "title": "Xylem's Payment to Jediga",
+            "titleSource": "client"
           },
           {
             "id": 3761,
@@ -4516,6 +4556,11 @@
             "titleSource": "client"
           },
           {
+            "id": 86746,
+            "title": "The Legashi Threat",
+            "titleSource": "client"
+          },
+          {
             "id": 89001,
             "title": "Home on the Range",
             "titleSource": "client"
@@ -4536,8 +4581,56 @@
             "titleSource": "client"
           },
           {
+            "id": 90487,
+            "title": "Ancient Allies",
+            "titleSource": "client"
+          },
+          {
+            "id": 90813,
+            "title": "Pay Dirt!",
+            "titleSource": "client"
+          },
+          {
+            "id": 90817
+          },
+          {
             "id": 91488,
             "title": "Home on the Range",
+            "titleSource": "client"
+          },
+          {
+            "id": 91497,
+            "title": "Seals of the Sin'dorei",
+            "titleSource": "client"
+          },
+          {
+            "id": 91500,
+            "title": "An Explosive Gambit",
+            "titleSource": "client"
+          },
+          {
+            "id": 91531,
+            "title": "Revenge Exacted",
+            "titleSource": "client"
+          },
+          {
+            "id": 91538,
+            "title": "Sin'dorei Tome of Summoning",
+            "titleSource": "client"
+          },
+          {
+            "id": 91547,
+            "title": "Sin'dorei Tome of Summoning",
+            "titleSource": "client"
+          },
+          {
+            "id": 91569,
+            "title": "Blue Gold",
+            "titleSource": "client"
+          },
+          {
+            "id": 91607,
+            "title": "Pay Dirt!",
             "titleSource": "client"
           },
           {
@@ -4571,6 +4664,11 @@
             "titleSource": "client"
           },
           {
+            "id": 91754,
+            "title": "Rub Some Dirt In It",
+            "titleSource": "client"
+          },
+          {
             "id": 91920,
             "title": "Wild Eyes",
             "titleSource": "client"
@@ -4578,6 +4676,11 @@
           {
             "id": 91921,
             "title": "Return to Quinn (Again)",
+            "titleSource": "client"
+          },
+          {
+            "id": 91923,
+            "title": "Celastrus the Bitter",
             "titleSource": "client"
           },
           {
@@ -5028,6 +5131,16 @@
             "titleSource": "client"
           },
           {
+            "id": 93747,
+            "title": "Violence Into Verdure",
+            "titleSource": "client"
+          },
+          {
+            "id": 93759,
+            "title": "The Bounty of Nature",
+            "titleSource": "client"
+          },
+          {
             "id": 93786,
             "title": "A Message in Blood",
             "titleSource": "client"
@@ -5110,6 +5223,11 @@
           {
             "id": 94414,
             "title": "The Anchors of Zephras",
+            "titleSource": "client"
+          },
+          {
+            "id": 94479,
+            "title": "One Person's Trash",
             "titleSource": "client"
           },
           {
@@ -5643,6 +5761,16 @@
             "titleSource": "client"
           },
           {
+            "id": 95568,
+            "title": "Seeds for a New Season",
+            "titleSource": "client"
+          },
+          {
+            "id": 95569,
+            "title": "Hope for Hatchlings",
+            "titleSource": "client"
+          },
+          {
             "id": 95601,
             "title": "The Purple Ones",
             "titleSource": "client"
@@ -5650,6 +5778,11 @@
           {
             "id": 95602,
             "title": "Sickening Lights",
+            "titleSource": "client"
+          },
+          {
+            "id": 95611,
+            "title": "Rites of Respect",
             "titleSource": "client"
           },
           {
@@ -6438,11 +6571,65 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Azshara",
-            "id": 91568,
+            "zone": "Arathi Highlands",
+            "id": 656,
             "objectivesStale": true,
-            "title": "Long Walks on the Beach",
-            "level": 51,
+            "title": "Summoning the Princess",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Eldritch Shackles",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Azshara",
+            "id": 3542,
+            "objectivesStale": true,
+            "title": "Delivery to Andron Gant",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Tablet of Markri to Andron Gant in Undercity.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 92343,
+            "objectivesStale": true,
+            "title": "Get to the Roots of It",
+            "level": 55,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6450,7 +6637,7 @@
               {
                 "type": "item",
                 "numRequired": 10,
-                "text": "0/10 Highborne Treasure Fragment",
+                "text": "0/10 Nordrassil Root Cap",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6459,11 +6646,11 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Azshara",
-            "id": 3517,
+            "zone": "Blackmaw Hold",
+            "id": 97198,
             "objectivesStale": true,
-            "title": "Stealing Knowledge",
-            "level": 52,
+            "title": "Blackmaw Magic",
+            "level": 59,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -6471,56 +6658,7 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "1/1 Tablet of Beth'Amara",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tablet of Jin'yael",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tablet of Markri",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Tablet of Sael'hai",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Azshara",
-            "id": 3505,
-            "objectivesStale": true,
-            "title": "Betrayed",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Blood Elf Reclaimer slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Blood Elf Surveyor slain",
+                "text": "0/1 Blackmaw Ritual Totem",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6529,56 +6667,21 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Azshara",
-            "id": 91569,
+            "zone": "Blackmaw Hold",
+            "id": 97327,
             "objectivesStale": true,
-            "title": "Blue Gold",
-            "level": 53,
+            "title": "Blackmaw Pouches",
+            "level": 60,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Mana-Siphoning Wand",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Azshara",
-            "id": 86746,
-            "objectivesStale": true,
-            "title": "The Legashi Threat",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
                 "numRequired": 5,
-                "text": "5/5 Legashi Satyr slain",
-                "finished": true,
-                "numFulfilled": 5
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "5/5 Legashi Rogue slain",
-                "finished": true,
-                "numFulfilled": 5
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "5/5 Legashi Hellcaller slain",
-                "finished": true,
-                "numFulfilled": 5
+                "text": "0/5 Blackmaw Pouch",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -6717,102 +6820,6 @@
                 "type": "monster",
                 "numRequired": 1,
                 "text": "0/1 Emperor Dagran Thaurissan slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Arathi Highlands",
-            "id": 656,
-            "objectivesStale": true,
-            "title": "Summoning the Princess",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Eldritch Shackles",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Badlands",
-            "id": 3821,
-            "title": "Dreadmaul Rock",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 92343,
-            "objectivesStale": true,
-            "title": "Get to the Roots of It",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Nordrassil Root Cap",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97198,
-            "objectivesStale": true,
-            "title": "Blackmaw Magic",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blackmaw Ritual Totem",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97327,
-            "objectivesStale": true,
-            "title": "Blackmaw Pouches",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Blackmaw Pouch",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -6988,48 +6995,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Felwood",
-            "id": 5155,
-            "objectivesStale": true,
-            "title": "Forces of Jaedenar",
-            "level": 51,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 4,
-                "text": "0/4 Jaedenar Hound slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 4,
-                "text": "0/4 Jaedenar Guardian slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Jaedenar Adept slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Jaedenar Cultist slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
             "id": 5156,
             "objectivesStale": true,
             "title": "Verifying the Corruption",
@@ -7113,58 +7078,68 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Maraudon",
-            "id": 7029,
+            "zone": "Mount Hyjal",
+            "id": 91755,
             "objectivesStale": true,
-            "title": "Vyletongue Corruption",
-            "level": 47,
+            "title": "Leaves to Ligatures",
+            "level": 56,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Vylestem Vines healed",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
                 "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Cerulean Vial",
+                "numRequired": 12,
+                "text": "4/12 Verdant Leaves",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 4
               }
             ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Maraudon",
-            "id": 93404,
+            "zone": "Mount Hyjal",
+            "id": 96796,
             "objectivesStale": true,
-            "title": "Rot and Regret",
-            "level": 49,
+            "title": "Woods Workshop",
+            "level": 56,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
+                "type": "log",
                 "numRequired": 1,
-                "text": "0/1 Vial of Earth Song Water",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Woodwyrd extinguished",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "Bring the Spare Part to the tinker known as Kaylaena in lower Hyjal.",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 96830,
+            "title": "Farsight Guided",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 2981,
+            "title": "A Threat in Feralas",
+            "level": 43,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -7441,19 +7416,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 39,
+        "activeExpected": 36,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 866,
+        "completedNamed": 892,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796328813,
-        "completedCapturedAt": 1796328813,
+        "activeCapturedAt": 1796367345,
+        "completedCapturedAt": 1796367345,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796328813,
+        "gearCapturedAt": 1796367345,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796328813
+        "talentsCapturedAt": 1796367345
       },
       "client": {
         "addonVersion": "1.0.6",
