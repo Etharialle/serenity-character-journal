@@ -7,7 +7,7 @@
       "name": "Ethariana",
       "faction": "Horde",
       "sex": 3,
-      "level": 55,
+      "level": 56,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-04T06:55:49+00:00",
+      "updatedAt": "2026-12-04T17:08:39+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 54 / 70"
+              "left": "Durability 52 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 60 / 70"
+              "left": "Durability 56 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 91 / 120"
+              "left": "Durability 88 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -239,7 +239,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 23 / 30"
+              "left": "Durability 22 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 62 / 75"
+              "left": "Durability 56 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -324,7 +324,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 46 / 60"
+              "left": "Durability 44 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -365,7 +365,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 31 / 35"
+              "left": "Durability 30 / 35"
             }
           ]
         },
@@ -409,7 +409,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 31 / 40"
+              "left": "Durability 29 / 40"
             }
           ]
         },
@@ -612,10 +612,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (35 min)"
+              "left": "Windfury 3 (19 min)"
             },
             {
-              "left": "Durability 86 / 100"
+              "left": "Durability 83 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -4669,6 +4669,16 @@
             "titleSource": "client"
           },
           {
+            "id": 91755,
+            "title": "Leaves to Ligatures",
+            "titleSource": "client"
+          },
+          {
+            "id": 91770,
+            "title": "Bark Bite",
+            "titleSource": "client"
+          },
+          {
             "id": 91920,
             "title": "Wild Eyes",
             "titleSource": "client"
@@ -4974,6 +4984,11 @@
           {
             "id": 92947,
             "title": "Making Our Move",
+            "titleSource": "client"
+          },
+          {
+            "id": 92959,
+            "title": "The Dying Ancients",
             "titleSource": "client"
           },
           {
@@ -5636,6 +5651,16 @@
             "titleSource": "client"
           },
           {
+            "id": 95318,
+            "title": "Taste of Ash",
+            "titleSource": "client"
+          },
+          {
+            "id": 95320,
+            "title": "A Curious Question",
+            "titleSource": "client"
+          },
+          {
             "id": 95321,
             "title": "Tazzik's Dues",
             "titleSource": "client"
@@ -5808,6 +5833,11 @@
           {
             "id": 95748,
             "title": "The Gurubashi Legends of Old",
+            "titleSource": "client"
+          },
+          {
+            "id": 95766,
+            "title": "Fine Feathered Friend",
             "titleSource": "client"
           },
           {
@@ -7079,27 +7109,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
-            "id": 91755,
-            "objectivesStale": true,
-            "title": "Leaves to Ligatures",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "4/12 Verdant Leaves",
-                "finished": false,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
             "id": 96796,
             "objectivesStale": true,
             "title": "Woods Workshop",
@@ -7121,6 +7130,34 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
+            "id": 95319,
+            "objectivesStale": true,
+            "title": "Crystalline Collection",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "5/8 Fel-Slime Crystal",
+                "finished": false,
+                "numFulfilled": 5
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Pristine Fel-Slime Crystal",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
             "id": 96830,
             "title": "Farsight Guided",
             "level": 57,
@@ -7128,6 +7165,27 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 95317,
+            "objectivesStale": true,
+            "title": "Notation, Notation, Notation",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 12,
+                "text": "5/12 Fel Ash Experimentation Notes",
+                "finished": false,
+                "numFulfilled": 5
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -7416,19 +7474,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 892,
+        "completedNamed": 898,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796367345,
-        "completedCapturedAt": 1796367345,
+        "activeCapturedAt": 1796404107,
+        "completedCapturedAt": 1796404107,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796367345,
+        "gearCapturedAt": 1796404107,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796367345
+        "talentsCapturedAt": 1796404107
       },
       "client": {
         "addonVersion": "1.0.6",
