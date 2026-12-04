@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-04T17:08:39+00:00",
+      "updatedAt": "2026-12-04T17:42:13+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 52 / 70"
+              "left": "Durability 44 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 56 / 70"
+              "left": "Durability 46 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +201,7 @@
               "left": "Equip: +34 Attack Power."
             },
             {
-              "left": "Durability 88 / 120"
+              "left": "Durability 74 / 120"
             },
             {
               "left": "Requires Level 42"
@@ -239,7 +239,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 22 / 30"
+              "left": "Durability 18 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -280,7 +280,7 @@
               "left": "Enchanted: Stamina +3 and Armor +24"
             },
             {
-              "left": "Durability 56 / 75"
+              "left": "Durability 46 / 75"
             },
             {
               "left": "Requires Level 29"
@@ -324,7 +324,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 44 / 60"
+              "left": "Durability 38 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -365,7 +365,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 30 / 35"
+              "left": "Durability 25 / 35"
             }
           ]
         },
@@ -409,7 +409,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 29 / 40"
+              "left": "Durability 25 / 40"
             }
           ]
         },
@@ -612,10 +612,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (19 min)"
-            },
-            {
-              "left": "Durability 83 / 100"
+              "left": "Durability 72 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -5656,6 +5653,11 @@
             "titleSource": "client"
           },
           {
+            "id": 95319,
+            "title": "Crystalline Collection",
+            "titleSource": "client"
+          },
+          {
             "id": 95320,
             "title": "A Curious Question",
             "titleSource": "client"
@@ -5693,6 +5695,16 @@
           {
             "id": 95350,
             "title": "Welcome to Azeroth",
+            "titleSource": "client"
+          },
+          {
+            "id": 95378,
+            "title": "The Hydra's Head",
+            "titleSource": "client"
+          },
+          {
+            "id": 95379,
+            "title": "A Revenge So Sweet",
             "titleSource": "client"
           },
           {
@@ -6063,6 +6075,11 @@
           {
             "id": 96369,
             "title": "Bad News for Folkar",
+            "titleSource": "client"
+          },
+          {
+            "id": 96435,
+            "title": "A Fitting End",
             "titleSource": "client"
           },
           {
@@ -7130,34 +7147,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
-            "id": 95319,
-            "objectivesStale": true,
-            "title": "Crystalline Collection",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "5/8 Fel-Slime Crystal",
-                "finished": false,
-                "numFulfilled": 5
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Pristine Fel-Slime Crystal",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
             "id": 96830,
             "title": "Farsight Guided",
             "level": 57,
@@ -7181,9 +7170,30 @@
               {
                 "type": "item",
                 "numRequired": 12,
-                "text": "5/12 Fel Ash Experimentation Notes",
+                "text": "8/12 Fel Ash Experimentation Notes",
                 "finished": false,
-                "numFulfilled": 5
+                "numFulfilled": 8
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 96255,
+            "objectivesStale": true,
+            "title": "Amalgamated Marrow",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Awakened Fel Ash Slime slain",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -7477,16 +7487,16 @@
         "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 898,
+        "completedNamed": 902,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796404107,
-        "completedCapturedAt": 1796404107,
+        "activeCapturedAt": 1796406128,
+        "completedCapturedAt": 1796406128,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796404107,
+        "gearCapturedAt": 1796406128,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796404107
+        "talentsCapturedAt": 1796406128
       },
       "client": {
         "addonVersion": "1.0.6",
