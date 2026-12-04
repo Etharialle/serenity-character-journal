@@ -24,49 +24,43 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-04T22:09:33+00:00",
+      "updatedAt": "2026-12-04T23:33:14+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
-          "itemLevel": 48,
+          "itemLevel": 56,
           "slot": "Head",
-          "name": "Undying Headdress",
-          "icon": 133119,
+          "name": "Bad Hat",
+          "icon": 133152,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::57:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:260212::::::::57:1489::11:::::::|h[Bad Hat]|h|r",
           "slotId": 1,
-          "itemId": 274644,
+          "itemId": 260212,
           "tooltip": [
             {
-              "left": "Undying Headdress"
+              "left": "Bad Hat"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Head",
-              "right": "Mail"
+              "right": "Cloth"
             },
             {
-              "left": "235 Armor"
+              "left": "65 Armor"
             },
             {
-              "left": "+17 Stamina"
+              "left": "+17 Intellect"
             },
             {
-              "left": "+8 Intellect"
+              "left": "+17 Spirit"
             },
             {
-              "left": "Equip: +26 Attack Power."
+              "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Equip: Restores 8 Health per 5 sec."
-            },
-            {
-              "left": "Durability 18 / 70"
-            },
-            {
-              "left": "Requires Level 43"
+              "left": "Durability 50 / 50"
             }
           ]
         },
@@ -141,7 +135,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 18 / 70"
+              "left": "Durability 63 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -201,7 +195,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 49 / 85"
+              "left": "Durability 78 / 85"
             }
           ]
         },
@@ -236,7 +230,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 6 / 30"
+              "left": "Durability 28 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -245,17 +239,17 @@
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 34,
+          "itemLevel": 59,
           "slot": "Legs",
-          "name": "Ferine Leggings",
-          "icon": 134594,
+          "name": "Luminary Kilt",
+          "icon": 134593,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6690:8484:::::::57:1489::1::1:28:5246:::::|h[Ferine Leggings]|h|r",
+          "link": "|cnIQ3:|Hitem:11823::::::::57:1489::1:::::::|h[Luminary Kilt]|h|r",
           "slotId": 7,
-          "itemId": 6690,
+          "itemId": 11823,
           "tooltip": [
             {
-              "left": "Ferine Leggings"
+              "left": "Luminary Kilt"
             },
             {
               "left": "Soulbound"
@@ -265,22 +259,25 @@
               "right": "Leather"
             },
             {
-              "left": "96 Armor"
+              "left": "147 Armor"
             },
             {
-              "left": "+12 Intellect"
+              "left": "+8 Stamina"
             },
             {
-              "left": "Equip: +26 Attack Power."
+              "left": "+20 Intellect"
             },
             {
-              "left": "Enchanted: Stamina +3 and Armor +24"
+              "left": "+8 Spirit"
             },
             {
-              "left": "Durability 11 / 75"
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Requires Level 29"
+              "left": "Durability 74 / 75"
+            },
+            {
+              "left": "Requires Level 54"
             }
           ]
         },
@@ -321,7 +318,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 17 / 60"
+              "left": "Durability 58 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -362,7 +359,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 14 / 35"
+              "left": "Durability 29 / 35"
             }
           ]
         },
@@ -406,7 +403,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 10 / 40"
+              "left": "Durability 39 / 40"
             }
           ]
         },
@@ -575,47 +572,88 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_2HWEAPON",
-          "itemLevel": 49,
+          "equipLoc": "INVTYPE_WEAPONMAINHAND",
+          "itemLevel": 57,
           "slot": "Main Hand",
-          "name": "The Rockpounder",
-          "icon": 133049,
+          "name": "The Hammer of Grace",
+          "icon": 133044,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::57:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:11923::::::::57:1489::1:::::::|h[The Hammer of Grace]|h|r",
           "slotId": 16,
-          "itemId": 9413,
+          "itemId": 11923,
           "tooltip": [
             {
-              "left": "The Rockpounder"
+              "left": "The Hammer of Grace"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Two-Hand",
+              "left": "Main Hand",
               "right": "Mace"
             },
             {
-              "left": "126 - 190 Damage",
-              "right": "Speed 3.70"
+              "left": "47 - 88 Damage",
+              "right": "Speed 2.70"
             },
             {
-              "left": "(42.7 damage per second)"
+              "left": "(25 damage per second)"
             },
             {
-              "left": "+5 Strength"
+              "left": "Equip: Increases healing done by up to 124 and damage done by up to 41 for all magical spells and effects."
             },
             {
-              "left": "Equip: Improves your chance to get a critical strike by 2.0%."
+              "left": "Equip: Dying heals all party members within 40 yds for 1,082 to 1,270."
             },
             {
-              "left": "Windfury 3 (45 min)"
+              "left": "Windfury 3 (51 min)"
             },
             {
-              "left": "Durability 36 / 100"
+              "left": "Durability 89 / 90"
             },
             {
-              "left": "Requires Level 44"
+              "left": "Requires Level 52"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_SHIELD",
+          "itemLevel": 55,
+          "slot": "Off Hand",
+          "name": "Sunderbark Vigil",
+          "icon": 134959,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:276754::::::::57:1489::11:::::::|h[Sunderbark Vigil]|h|r",
+          "slotId": 17,
+          "itemId": 276754,
+          "tooltip": [
+            {
+              "left": "Sunderbark Vigil"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Off Hand",
+              "right": "Shield"
+            },
+            {
+              "left": "1,898 Armor"
+            },
+            {
+              "left": "34 Block"
+            },
+            {
+              "left": "+12 Stamina"
+            },
+            {
+              "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
+            },
+            {
+              "left": "Equip: Restores 3 Mana per 5 sec."
+            },
+            {
+              "left": "Durability 100 / 100"
             }
           ]
         },
@@ -675,7 +713,7 @@
           "column": 3,
           "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
-          "rank": 5,
+          "rank": 0,
           "tab": "Elemental Combat"
         },
         {
@@ -689,7 +727,7 @@
           "column": 1,
           "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
           "icon": 135791,
-          "rank": 1,
+          "rank": 0,
           "tab": "Elemental Combat"
         },
         {
@@ -913,7 +951,7 @@
           "column": 3,
           "description": "Increases your Intellect by 10%.",
           "icon": 136162,
-          "rank": 3,
+          "rank": 5,
           "tab": "Enhancement"
         },
         {
@@ -927,7 +965,7 @@
           "column": 1,
           "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
           "icon": 136098,
-          "rank": 0,
+          "rank": 2,
           "tab": "Enhancement"
         },
         {
@@ -941,7 +979,7 @@
           "column": 2,
           "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
           "icon": 136055,
-          "rank": 3,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -969,7 +1007,7 @@
           "column": 1,
           "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
           "icon": 135814,
-          "rank": 3,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -997,7 +1035,7 @@
           "column": 4,
           "description": "Increases your chance to dodge by an additional 1%.",
           "icon": 136056,
-          "rank": 0,
+          "rank": 2,
           "tab": "Enhancement"
         },
         {
@@ -1025,7 +1063,7 @@
           "column": 2,
           "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
           "icon": 132152,
-          "rank": 5,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1039,7 +1077,7 @@
           "column": 3,
           "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
           "icon": 132314,
-          "rank": 1,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1067,7 +1105,7 @@
           "column": 1,
           "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
           "icon": 132269,
-          "rank": 1,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1081,7 +1119,7 @@
           "column": 2,
           "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
           "icon": 136090,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1095,7 +1133,7 @@
           "column": 3,
           "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
           "icon": 237581,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1107,9 +1145,9 @@
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+          "description": "When you deal damage with a melee attack, you have a 9% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
-          "rank": 5,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1123,7 +1161,7 @@
           "column": 2,
           "description": "Increases your attack speed by 30% for 25 sec.",
           "icon": 136012,
-          "rank": 1,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -1137,7 +1175,7 @@
           "column": 2,
           "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
           "icon": 136052,
-          "rank": 0,
+          "rank": 5,
           "tab": "Restoration"
         },
         {
@@ -1221,7 +1259,7 @@
           "column": 1,
           "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
           "icon": 136109,
-          "rank": 0,
+          "rank": 3,
           "tab": "Restoration"
         },
         {
@@ -1235,7 +1273,7 @@
           "column": 2,
           "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
           "icon": 136043,
-          "rank": 0,
+          "rank": 3,
           "tab": "Restoration"
         },
         {
@@ -1249,7 +1287,7 @@
           "column": 3,
           "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
           "icon": 132315,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         },
         {
@@ -1291,7 +1329,7 @@
           "column": 3,
           "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
           "icon": 135861,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         },
         {
@@ -1305,7 +1343,7 @@
           "column": 2,
           "description": "Increases the amount healed by your Healing Wave spell by 33%.",
           "icon": 136044,
-          "rank": 0,
+          "rank": 3,
           "tab": "Restoration"
         },
         {
@@ -1319,7 +1357,7 @@
           "column": 3,
           "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
           "icon": 136076,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         },
         {
@@ -1333,7 +1371,7 @@
           "column": 3,
           "description": "Increases the effectiveness of your healing spells by 10%.",
           "icon": 135865,
-          "rank": 0,
+          "rank": 5,
           "tab": "Restoration"
         },
         {
@@ -1345,9 +1383,9 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 535 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 656 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
-          "rank": 0,
+          "rank": 1,
           "tab": "Restoration"
         }
       ],
@@ -1355,7 +1393,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 6,
+          "points": 0,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1383,7 +1421,7 @@
               "column": 3,
               "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
-              "rank": 5,
+              "rank": 0,
               "tab": "Elemental Combat"
             },
             {
@@ -1397,7 +1435,7 @@
               "column": 1,
               "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
               "icon": 135791,
-              "rank": 1,
+              "rank": 0,
               "tab": "Elemental Combat"
             },
             {
@@ -1587,7 +1625,7 @@
         {
           "treeId": 1082,
           "groupId": 11363,
-          "points": 34,
+          "points": 17,
           "name": "Enhancement",
           "nodes": [
             {
@@ -1629,7 +1667,7 @@
               "column": 3,
               "description": "Increases your Intellect by 10%.",
               "icon": 136162,
-              "rank": 3,
+              "rank": 5,
               "tab": "Enhancement"
             },
             {
@@ -1643,7 +1681,7 @@
               "column": 1,
               "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
               "icon": 136098,
-              "rank": 0,
+              "rank": 2,
               "tab": "Enhancement"
             },
             {
@@ -1657,7 +1695,7 @@
               "column": 2,
               "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
               "icon": 136055,
-              "rank": 3,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1685,7 +1723,7 @@
               "column": 1,
               "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
               "icon": 135814,
-              "rank": 3,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1713,7 +1751,7 @@
               "column": 4,
               "description": "Increases your chance to dodge by an additional 1%.",
               "icon": 136056,
-              "rank": 0,
+              "rank": 2,
               "tab": "Enhancement"
             },
             {
@@ -1741,7 +1779,7 @@
               "column": 2,
               "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
               "icon": 132152,
-              "rank": 5,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1755,7 +1793,7 @@
               "column": 3,
               "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
               "icon": 132314,
-              "rank": 1,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1783,7 +1821,7 @@
               "column": 1,
               "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
               "icon": 132269,
-              "rank": 1,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1797,7 +1835,7 @@
               "column": 2,
               "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
               "icon": 136090,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1811,7 +1849,7 @@
               "column": 3,
               "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
               "icon": 237581,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1823,9 +1861,9 @@
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "description": "When you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+              "description": "When you deal damage with a melee attack, you have a 9% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
-              "rank": 5,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -1839,7 +1877,7 @@
               "column": 2,
               "description": "Increases your attack speed by 30% for 25 sec.",
               "icon": 136012,
-              "rank": 1,
+              "rank": 0,
               "tab": "Enhancement"
             }
           ]
@@ -1847,7 +1885,7 @@
         {
           "treeId": 1082,
           "groupId": 11362,
-          "points": 8,
+          "points": 31,
           "name": "Restoration",
           "nodes": [
             {
@@ -1861,7 +1899,7 @@
               "column": 2,
               "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
               "icon": 136052,
-              "rank": 0,
+              "rank": 5,
               "tab": "Restoration"
             },
             {
@@ -1945,7 +1983,7 @@
               "column": 1,
               "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
               "icon": 136109,
-              "rank": 0,
+              "rank": 3,
               "tab": "Restoration"
             },
             {
@@ -1959,7 +1997,7 @@
               "column": 2,
               "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
               "icon": 136043,
-              "rank": 0,
+              "rank": 3,
               "tab": "Restoration"
             },
             {
@@ -1973,7 +2011,7 @@
               "column": 3,
               "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
               "icon": 132315,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             },
             {
@@ -2015,7 +2053,7 @@
               "column": 3,
               "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
               "icon": 135861,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             },
             {
@@ -2029,7 +2067,7 @@
               "column": 2,
               "description": "Increases the amount healed by your Healing Wave spell by 33%.",
               "icon": 136044,
-              "rank": 0,
+              "rank": 3,
               "tab": "Restoration"
             },
             {
@@ -2043,7 +2081,7 @@
               "column": 3,
               "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
               "icon": 136076,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             },
             {
@@ -2057,7 +2095,7 @@
               "column": 3,
               "description": "Increases the effectiveness of your healing spells by 10%.",
               "icon": 135865,
-              "rank": 0,
+              "rank": 5,
               "tab": "Restoration"
             },
             {
@@ -2069,9 +2107,9 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 535 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 656 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
-              "rank": 0,
+              "rank": 1,
               "tab": "Restoration"
             }
           ]
@@ -3677,6 +3715,11 @@
           {
             "id": 3541,
             "title": "Delivery to Jes'rimon",
+            "titleSource": "client"
+          },
+          {
+            "id": 3542,
+            "title": "Delivery to Andron Gant",
             "titleSource": "client"
           },
           {
@@ -6721,265 +6764,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Felwood",
-            "id": 86577,
-            "objectivesStale": true,
-            "title": "A Sampling of Putrescence",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "1/8 Putrescent Bear Organs",
-                "finished": false,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Putrescent Wolf Organs",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 96796,
-            "objectivesStale": true,
-            "title": "Woods Workshop",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Spare Part to the tinker known as Kaylaena in lower Hyjal.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 94504,
-            "objectivesStale": true,
-            "title": "Barkskin Beginnings",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "reputation",
-                "numRequired": 1,
-                "text": "Unfriendly / Neutral Barkskin Burrow",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93826,
-            "objectivesStale": true,
-            "title": "Deal Dread to Deadwood",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Deadwood Totemic slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Deadwood Fel-Tender slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 96616,
-            "objectivesStale": true,
-            "title": "Herbs for the Bruised and Weary",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 12,
-                "text": "0/12 Hyjal Silphium",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 95026,
-            "objectivesStale": true,
-            "title": "Blight No More",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 3,
-                "text": "3/3 Forgotten Soldier slain",
-                "finished": true,
-                "numFulfilled": 3
-              },
-              {
-                "type": "monster",
-                "numRequired": 12,
-                "text": "6/12 Fleshflay Ravener slain",
-                "finished": false,
-                "numFulfilled": 6
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 90865,
-            "objectivesStale": true,
-            "title": "Eyes of the Watchers",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "0/8 Watcher's Eye",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 92101,
-            "objectivesStale": true,
-            "title": "Lifted by Legacy",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Tobin's spot visited",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 92592,
-            "objectivesStale": true,
-            "title": "Final Death",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Reanimator's Amulet",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 91794,
-            "objectivesStale": true,
-            "title": "Flags of Our Forebears",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Horde Flag",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "1/3 Scrap of Horde Heraldry",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 92446,
-            "objectivesStale": true,
-            "title": "Head Scratcher",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Head Scratcher's Scratchers",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
             "objectivesStale": true,
@@ -7001,27 +6785,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Azshara",
-            "id": 3542,
-            "objectivesStale": true,
-            "title": "Delivery to Andron Gant",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Tablet of Markri to Andron Gant in Undercity.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Badlands",
             "id": 3821,
             "title": "Dreadmaul Rock",
@@ -7030,69 +6793,6 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 92343,
-            "objectivesStale": true,
-            "title": "Get to the Roots of It",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Nordrassil Root Cap",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97198,
-            "objectivesStale": true,
-            "title": "Blackmaw Magic",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blackmaw Ritual Totem",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97327,
-            "objectivesStale": true,
-            "title": "Blackmaw Pouches",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Blackmaw Pouch",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
           },
           {
             "isHidden": false,
@@ -7403,6 +7103,223 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4293,
+            "objectivesStale": true,
+            "title": "A Sample of Slime...",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Corrupted Felwood Sample",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 3568,
+            "objectivesStale": true,
+            "title": "Seeping Corruption",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #1",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #2",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #3",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #4",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4294,
+            "objectivesStale": true,
+            "title": "... and a Batch of Ooze",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Pure Un'Goro Sample",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5096,
+            "objectivesStale": true,
+            "title": "Scarlet Diversions",
+            "level": 53,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Destroy the command tent and plant the Scourge banner in the camp",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Azshara",
+            "id": 3564,
+            "objectivesStale": true,
+            "title": "Andron's Payment to Jediga",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver Andron's Note to Jediga in Azshara.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 92343,
+            "objectivesStale": true,
+            "title": "Get to the Roots of It",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Nordrassil Root Cap",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97198,
+            "objectivesStale": true,
+            "title": "Blackmaw Magic",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Blackmaw Ritual Totem",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97327,
+            "objectivesStale": true,
+            "title": "Blackmaw Pouches",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Blackmaw Pouch",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 86577,
+            "objectivesStale": true,
+            "title": "A Sampling of Putrescence",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "1/8 Putrescent Bear Organs",
+                "finished": false,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Putrescent Wolf Organs",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Moonglade",
             "id": 92612,
             "objectivesStale": true,
@@ -7418,6 +7335,237 @@
                 "text": "Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.",
                 "finished": true,
                 "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 96796,
+            "objectivesStale": true,
+            "title": "Woods Workshop",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Spare Part to the tinker known as Kaylaena in lower Hyjal.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 94504,
+            "objectivesStale": true,
+            "title": "Barkskin Beginnings",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "reputation",
+                "numRequired": 1,
+                "text": "Unfriendly / Neutral Barkskin Burrow",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 93826,
+            "objectivesStale": true,
+            "title": "Deal Dread to Deadwood",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Deadwood Totemic slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Deadwood Fel-Tender slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 96616,
+            "objectivesStale": true,
+            "title": "Herbs for the Bruised and Weary",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 12,
+                "text": "0/12 Hyjal Silphium",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 95026,
+            "objectivesStale": true,
+            "title": "Blight No More",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 3,
+                "text": "3/3 Forgotten Soldier slain",
+                "finished": true,
+                "numFulfilled": 3
+              },
+              {
+                "type": "monster",
+                "numRequired": 12,
+                "text": "6/12 Fleshflay Ravener slain",
+                "finished": false,
+                "numFulfilled": 6
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 90865,
+            "objectivesStale": true,
+            "title": "Eyes of the Watchers",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Watcher's Eye",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 92101,
+            "objectivesStale": true,
+            "title": "Lifted by Legacy",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Tobin's spot visited",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 92592,
+            "objectivesStale": true,
+            "title": "Final Death",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Reanimator's Amulet",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 91794,
+            "objectivesStale": true,
+            "title": "Flags of Our Forebears",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Horde Flag",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "1/3 Scrap of Horde Heraldry",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 92446,
+            "objectivesStale": true,
+            "title": "Head Scratcher",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head Scratcher's Scratchers",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -7565,111 +7713,6 @@
                 "numFulfilled": 0
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 4293,
-            "objectivesStale": true,
-            "title": "A Sample of Slime...",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Corrupted Felwood Sample",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 3568,
-            "objectivesStale": true,
-            "title": "Seeping Corruption",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #1",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #2",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #3",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #4",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 4294,
-            "objectivesStale": true,
-            "title": "... and a Batch of Ooze",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Pure Un'Goro Sample",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 5096,
-            "objectivesStale": true,
-            "title": "Scarlet Diversions",
-            "level": 53,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Destroy the command tent and plant the Scourge banner in the camp",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
           }
         ],
         "completedAvailable": true
@@ -7677,17 +7720,17 @@
       "coverage": {
         "activeExpected": 40,
         "talents": "stale",
-        "equippedCount": 17,
-        "completedNamed": 922,
+        "equippedCount": 18,
+        "completedNamed": 923,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796422172,
-        "completedCapturedAt": 1796422172,
+        "activeCapturedAt": 1796427191,
+        "completedCapturedAt": 1796427191,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796422172,
+        "gearCapturedAt": 1796427191,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796422172
+        "talentsCapturedAt": 1796427191
       },
       "client": {
         "addonVersion": "1.0.6",
