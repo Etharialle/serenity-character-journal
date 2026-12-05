@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-05T17:11:04+00:00",
+      "updatedAt": "2026-12-05T19:06:40+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 66 / 70"
+              "left": "Durability 57 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -180,7 +180,7 @@
               "left": " "
             },
             {
-              "left": "Durability 65 / 70"
+              "left": "Durability 54 / 70"
             },
             {
               "left": "Requires Level 52"
@@ -240,7 +240,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 77 / 85"
+              "left": "Durability 66 / 85"
             }
           ]
         },
@@ -275,7 +275,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 27 / 30"
+              "left": "Durability 23 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -319,7 +319,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 70 / 75"
+              "left": "Durability 60 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -328,42 +328,45 @@
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 59,
+          "itemLevel": 53,
           "slot": "Feet",
-          "name": "Omnicast Boots",
-          "icon": 132539,
+          "name": "Greaves of Withering Despair",
+          "icon": 132547,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:11822::::::::58:1489::1::1:28:5238:::::|h[Omnicast Boots]|h|r",
+          "link": "|cnIQ3:|Hitem:22240::::::::58:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
           "slotId": 8,
-          "itemId": 11822,
+          "itemId": 22240,
           "tooltip": [
             {
-              "left": "Omnicast Boots"
+              "left": "Greaves of Withering Despair"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Feet",
-              "right": "Cloth"
+              "right": "Mail"
             },
             {
-              "left": "58 Armor"
+              "left": "218 Armor"
             },
             {
-              "left": "+8 Stamina"
+              "left": "+10 Stamina"
             },
             {
-              "left": "+12 Intellect"
+              "left": "+10 Intellect"
             },
             {
-              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
+              "left": "Equip: Improves your chance to hit by 1.0%."
             },
             {
-              "left": "Durability 36 / 40"
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Requires Level 54"
+              "left": "Durability 56 / 60"
+            },
+            {
+              "left": "Requires Level 48"
             }
           ]
         },
@@ -401,7 +404,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 32 / 35"
+              "left": "Durability 27 / 35"
             }
           ]
         },
@@ -445,7 +448,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 37 / 40"
+              "left": "Durability 32 / 40"
             }
           ]
         },
@@ -651,10 +654,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (44 min)"
+              "left": "Windfury 3 (33 min)"
             },
             {
-              "left": "Durability 94 / 100"
+              "left": "Durability 84 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -1387,7 +1390,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 550 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 548 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2111,7 +2114,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 550 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 548 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -5003,6 +5006,11 @@
             "titleSource": "client"
           },
           {
+            "id": 92533,
+            "title": "Twisted Tools",
+            "titleSource": "client"
+          },
+          {
             "id": 92542
           },
           {
@@ -5274,6 +5282,11 @@
             "titleSource": "client"
           },
           {
+            "id": 93407,
+            "title": "A Thorn in the Paw",
+            "titleSource": "client"
+          },
+          {
             "id": 93443,
             "title": "Lost Shipping Crate",
             "titleSource": "client"
@@ -5285,8 +5298,18 @@
             "id": 93462
           },
           {
+            "id": 93547,
+            "title": "A Thorny Solution",
+            "titleSource": "client"
+          },
+          {
             "id": 93552,
             "title": "Harvesting Windstones",
+            "titleSource": "client"
+          },
+          {
+            "id": 93584,
+            "title": "Cult Closure",
             "titleSource": "client"
           },
           {
@@ -7563,16 +7586,16 @@
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Grand Hippogryph Feather",
+                "text": "3/5 Grand Hippogryph Feather",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 3
               },
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "0/3 Oily Chimaera Hair",
+                "text": "1/3 Oily Chimaera Hair",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
@@ -7580,30 +7603,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
-            "id": 93407,
+            "id": 96303,
             "objectivesStale": true,
-            "title": "A Thorn in the Paw",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 18,
-                "text": "0/18 Thorn Seed",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93584,
-            "objectivesStale": true,
-            "title": "Cult Closure",
+            "title": "Memory Mist",
             "level": 60,
             "isFailed": false,
             "isDaily": false,
@@ -7611,15 +7613,8 @@
             "objectives": [
               {
                 "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Blackthorne Cultist slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Blackthorne Adept slain",
+                "numRequired": 5,
+                "text": "0/5 Wisp released",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7629,25 +7624,32 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
-            "id": 92533,
+            "id": 93127,
             "objectivesStale": true,
-            "title": "Twisted Tools",
+            "title": "Summit Sentries",
             "level": 60,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
+                "type": "object",
                 "numRequired": 1,
-                "text": "0/1 Wicked Ritualist's Kris",
+                "text": "0/1 Northern Sentinel Stone empowered",
                 "finished": false,
                 "numFulfilled": 0
               },
               {
-                "type": "item",
+                "type": "object",
                 "numRequired": 1,
-                "text": "0/1 Recoiling Gnarlybark Staff",
+                "text": "0/1 Western Sentinel Stone empowered",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "0/1 Southern Sentinel Stone empowered",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7844,19 +7846,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 37,
+        "activeExpected": 36,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 964,
+        "completedNamed": 968,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796490659,
-        "completedCapturedAt": 1796490659,
+        "activeCapturedAt": 1796497589,
+        "completedCapturedAt": 1796497589,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796490659,
+        "gearCapturedAt": 1796497589,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796490659
+        "talentsCapturedAt": 1796497589
       },
       "client": {
         "addonVersion": "1.0.6",
