@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-05T15:57:15+00:00",
+      "updatedAt": "2026-12-05T17:11:04+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -180,7 +180,7 @@
               "left": " "
             },
             {
-              "left": "Durability 67 / 70"
+              "left": "Durability 65 / 70"
             },
             {
               "left": "Requires Level 52"
@@ -240,7 +240,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 80 / 85"
+              "left": "Durability 77 / 85"
             }
           ]
         },
@@ -275,7 +275,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 28 / 30"
+              "left": "Durability 27 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -360,7 +360,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 37 / 40"
+              "left": "Durability 36 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -401,7 +401,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 33 / 35"
+              "left": "Durability 32 / 35"
             }
           ]
         },
@@ -651,7 +651,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (14 min)"
+              "left": "Windfury 3 (44 min)"
             },
             {
               "left": "Durability 94 / 100"
@@ -1387,7 +1387,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 556 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 550 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2111,7 +2111,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 556 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 550 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -4002,6 +4002,21 @@
             "titleSource": "client"
           },
           {
+            "id": 5156,
+            "title": "Verifying the Corruption",
+            "titleSource": "client"
+          },
+          {
+            "id": 5157,
+            "title": "Collection of the Corrupt Water",
+            "titleSource": "client"
+          },
+          {
+            "id": 5158,
+            "title": "Seeking Spiritual Aid",
+            "titleSource": "client"
+          },
+          {
             "id": 5361,
             "title": "Family Tree",
             "titleSource": "client"
@@ -4635,6 +4650,11 @@
             "titleSource": "client"
           },
           {
+            "id": 86577,
+            "title": "A Sampling of Putrescence",
+            "titleSource": "client"
+          },
+          {
             "id": 86611,
             "title": "Stag Lord's Bauble",
             "titleSource": "client"
@@ -5189,6 +5209,11 @@
             "id": 93175
           },
           {
+            "id": 93197,
+            "title": "Mending Communications",
+            "titleSource": "client"
+          },
+          {
             "id": 93224,
             "title": "Carved Centaur Totems",
             "titleSource": "client"
@@ -5206,6 +5231,11 @@
           {
             "id": 93227,
             "title": "Buying Friendship: Gelkis",
+            "titleSource": "client"
+          },
+          {
+            "id": 93269,
+            "title": "Top of the Post",
             "titleSource": "client"
           },
           {
@@ -5236,6 +5266,11 @@
           {
             "id": 93394,
             "title": "Meeting the Magister",
+            "titleSource": "client"
+          },
+          {
+            "id": 93406,
+            "title": "Unfrozen Deliveries",
             "titleSource": "client"
           },
           {
@@ -7084,9 +7119,9 @@
               {
                 "type": "item",
                 "numRequired": 4,
-                "text": "4/4 Gromsblood",
-                "finished": true,
-                "numFulfilled": 4
+                "text": "0/4 Gromsblood",
+                "finished": false,
+                "numFulfilled": 0
               },
               {
                 "type": "item",
@@ -7323,83 +7358,20 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Felwood",
-            "id": 5157,
+            "id": 5159,
             "objectivesStale": true,
-            "title": "Collection of the Corrupt Water",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Corrupt Moonwell Water",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 5156,
-            "objectivesStale": true,
-            "title": "Verifying the Corruption",
+            "title": "Cleansed Water Returns to Felwood",
             "level": 54,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
-                "numRequired": 2,
-                "text": "0/2 Entropic Beast slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 2,
-                "text": "0/2 Entropic Horror slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "event",
+                "type": "log",
                 "numRequired": 1,
-                "text": "Explore the craters in Shatter Scar Vale",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 86577,
-            "objectivesStale": true,
-            "title": "A Sampling of Putrescence",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Putrescent Bear Organs",
+                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
                 "finished": true,
-                "numFulfilled": 8
-              },
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "8/10 Putrescent Wolf Organs",
-                "finished": false,
-                "numFulfilled": 8
+                "numFulfilled": 1
               }
             ]
           },
@@ -7580,6 +7552,55 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
+            "id": 92017,
+            "objectivesStale": true,
+            "title": "Cleansing Winds",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Grand Hippogryph Feather",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Oily Chimaera Hair",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 93407,
+            "objectivesStale": true,
+            "title": "A Thorn in the Paw",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 18,
+                "text": "0/18 Thorn Seed",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
             "id": 93584,
             "objectivesStale": true,
             "title": "Cult Closure",
@@ -7599,6 +7620,34 @@
                 "type": "monster",
                 "numRequired": 10,
                 "text": "0/10 Blackthorne Adept slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 92533,
+            "objectivesStale": true,
+            "title": "Twisted Tools",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Wicked Ritualist's Kris",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Recoiling Gnarlybark Staff",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7795,19 +7844,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 37,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 957,
+        "completedNamed": 964,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796486233,
-        "completedCapturedAt": 1796486233,
+        "activeCapturedAt": 1796490659,
+        "completedCapturedAt": 1796490659,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796486233,
+        "gearCapturedAt": 1796490659,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796486233
+        "talentsCapturedAt": 1796490659
       },
       "client": {
         "addonVersion": "1.0.6",
