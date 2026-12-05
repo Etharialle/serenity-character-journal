@@ -7,7 +7,7 @@
       "name": "Ethariana",
       "faction": "Horde",
       "sex": 3,
-      "level": 58,
+      "level": 59,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-05T22:15:28+00:00",
+      "updatedAt": "2026-12-05T23:46:13+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -33,7 +33,7 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::58:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::59:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644,
           "tooltip": [
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 57 / 70"
+              "left": "Durability 54 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -77,7 +77,7 @@
           "name": "Courier's Clasp",
           "icon": 133302,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:279833::::::::58:1489::11:::::::|h[Courier's Clasp]|h|r",
+          "link": "|cnIQ3:|Hitem:279833::::::::59:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
           "itemId": 279833,
           "tooltip": [
@@ -111,7 +111,7 @@
           "name": "Savage Gladiator Shoulders",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:277117::::::::58:1489::1::1:28:5238:::::|h[Savage Gladiator Shoulders]|h|r",
+          "link": "|cnIQ3:|Hitem:277117::::::::59:1489::1::1:28:5238:::::|h[Savage Gladiator Shoulders]|h|r",
           "slotId": 3,
           "itemId": 277117,
           "tooltip": [
@@ -180,7 +180,7 @@
               "left": " "
             },
             {
-              "left": "Durability 53 / 70"
+              "left": "Durability 51 / 70"
             },
             {
               "left": "Requires Level 52"
@@ -194,7 +194,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::58:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::59:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815,
           "tooltip": [
@@ -213,7 +213,7 @@
           "name": "Crowfeather Tunic",
           "icon": 132721,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:275832::::::::58:1489::11:::::::|h[Crowfeather Tunic]|h|r",
+          "link": "|cnIQ2:|Hitem:275832::::::::59:1489::11:::::::|h[Crowfeather Tunic]|h|r",
           "slotId": 5,
           "itemId": 275832,
           "tooltip": [
@@ -251,7 +251,7 @@
           "name": "Dawnspire Cord",
           "icon": 132500,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:12466::::::::58:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
+          "link": "|cnIQ3:|Hitem:12466::::::::59:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
           "slotId": 6,
           "itemId": 12466,
           "tooltip": [
@@ -289,7 +289,7 @@
           "name": "Luminary Kilt",
           "icon": 134593,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:11823::::::::58:1489::1:::::::|h[Luminary Kilt]|h|r",
+          "link": "|cnIQ3:|Hitem:11823::::::::59:1489::1:::::::|h[Luminary Kilt]|h|r",
           "slotId": 7,
           "itemId": 11823,
           "tooltip": [
@@ -333,7 +333,7 @@
           "name": "Greaves of Withering Despair",
           "icon": 132547,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:22240::::::::58:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
+          "link": "|cnIQ3:|Hitem:22240::::::::59:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
           "slotId": 8,
           "itemId": 22240,
           "tooltip": [
@@ -377,7 +377,7 @@
           "name": "Gripsteel Wristguards",
           "icon": 132606,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:16794::::::::58:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
+          "link": "|cnIQ2:|Hitem:16794::::::::59:1489::11:::::::|h[Gripsteel Wristguards]|h|r",
           "slotId": 9,
           "itemId": 16794,
           "tooltip": [
@@ -415,7 +415,7 @@
           "name": "Azurite Fists",
           "icon": 132964,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:20369::::::::58:1489::11:::::::|h[Azurite Fists]|h|r",
+          "link": "|cnIQ3:|Hitem:20369::::::::59:1489::11:::::::|h[Azurite Fists]|h|r",
           "slotId": 10,
           "itemId": 20369,
           "tooltip": [
@@ -459,7 +459,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::58:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::59:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043,
           "tooltip": [
@@ -490,7 +490,7 @@
           "name": "Eye of Orgrimmar",
           "icon": 133347,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:12545::::::::58:1489::11:::::::|h[Eye of Orgrimmar]|h|r",
+          "link": "|cnIQ3:|Hitem:12545::::::::59:1489::11:::::::|h[Eye of Orgrimmar]|h|r",
           "slotId": 12,
           "itemId": 12545,
           "tooltip": [
@@ -521,7 +521,7 @@
           "name": "Jewel of the Guard Captain",
           "icon": 134891,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:270225::::::::58:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
+          "link": "|cnIQ2:|Hitem:270225::::::::59:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 13,
           "itemId": 270225,
           "tooltip": [
@@ -552,7 +552,7 @@
           "name": "Enamored Water Spirit",
           "icon": 135463,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:20503::::::::58:1489::11:::::::|h[Enamored Water Spirit]|h|r",
+          "link": "|cnIQ3:|Hitem:20503::::::::59:1489::11:::::::|h[Enamored Water Spirit]|h|r",
           "slotId": 14,
           "itemId": 20503,
           "tooltip": [
@@ -589,7 +589,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::58:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::59:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613,
           "tooltip": [
@@ -626,7 +626,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::58:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::59:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413,
           "tooltip": [
@@ -654,10 +654,10 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (23 min)"
+              "left": "Windfury 3 (26 min)"
             },
             {
-              "left": "Durability 84 / 100"
+              "left": "Durability 82 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -671,7 +671,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::58:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::59:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412,
           "tooltip": [
@@ -734,7 +734,7 @@
           "column": 1,
           "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
           "icon": 135791,
-          "rank": 2,
+          "rank": 3,
           "tab": "Elemental Combat"
         },
         {
@@ -1390,7 +1390,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 548 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 537 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -1400,7 +1400,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 7,
+          "points": 8,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1442,7 +1442,7 @@
               "column": 1,
               "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
               "icon": 135791,
-              "rank": 2,
+              "rank": 3,
               "tab": "Elemental Combat"
             },
             {
@@ -2114,7 +2114,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 548 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 537 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -4816,6 +4816,11 @@
             "titleSource": "client"
           },
           {
+            "id": 91883,
+            "title": "Spear of the Skylord",
+            "titleSource": "client"
+          },
+          {
             "id": 91920,
             "title": "Wild Eyes",
             "titleSource": "client"
@@ -4851,8 +4856,18 @@
             "titleSource": "client"
           },
           {
+            "id": 92102,
+            "title": "Praise",
+            "titleSource": "previous"
+          },
+          {
             "id": 92111,
             "title": "Of Friend and Fur",
+            "titleSource": "client"
+          },
+          {
+            "id": 92147,
+            "title": "Highfeather Helper",
             "titleSource": "client"
           },
           {
@@ -5302,6 +5317,11 @@
             "titleSource": "client"
           },
           {
+            "id": 93422,
+            "title": "Blackthorne Blackout",
+            "titleSource": "client"
+          },
+          {
             "id": 93443,
             "title": "Lost Shipping Crate",
             "titleSource": "client"
@@ -5320,6 +5340,11 @@
           {
             "id": 93552,
             "title": "Harvesting Windstones",
+            "titleSource": "client"
+          },
+          {
+            "id": 93567,
+            "title": "Ends Meet",
             "titleSource": "client"
           },
           {
@@ -6346,6 +6371,11 @@
             "titleSource": "client"
           },
           {
+            "id": 96252,
+            "title": "Tarnished Treasures",
+            "titleSource": "client"
+          },
+          {
             "id": 96255,
             "title": "Amalgamated Marrow",
             "titleSource": "client"
@@ -6431,6 +6461,11 @@
           {
             "id": 96550,
             "title": "Battle Recall",
+            "titleSource": "client"
+          },
+          {
+            "id": 96558,
+            "title": "Soldier's Solace",
             "titleSource": "client"
           },
           {
@@ -7156,27 +7191,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Mount Hyjal",
-            "id": 92102,
-            "objectivesStale": true,
-            "title": "Praise",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Veteran of the Third War met in Mount Hyjal",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
             "id": 96999,
             "objectivesStale": true,
             "title": "Wrap Return",
@@ -7191,34 +7205,6 @@
                 "text": "Take the War Paint Wrap to someone in Sen'jin Village.",
                 "finished": true,
                 "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93422,
-            "objectivesStale": true,
-            "title": "Blackthorne Blackout",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Blackthorne Courier slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blackthorne Intelligence",
-                "finished": false,
-                "numFulfilled": 0
               }
             ]
           },
@@ -7815,19 +7801,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 34,
+        "activeExpected": 32,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 973,
+        "completedNamed": 980,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796508898,
-        "completedCapturedAt": 1796508898,
+        "activeCapturedAt": 1796514370,
+        "completedCapturedAt": 1796514370,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796508898,
+        "gearCapturedAt": 1796514370,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796508898
+        "talentsCapturedAt": 1796514370
       },
       "client": {
         "addonVersion": "1.0.6",
