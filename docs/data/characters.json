@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-05T19:06:40+00:00",
+      "updatedAt": "2026-12-05T22:15:28+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -180,7 +180,7 @@
               "left": " "
             },
             {
-              "left": "Durability 54 / 70"
+              "left": "Durability 53 / 70"
             },
             {
               "left": "Requires Level 52"
@@ -275,7 +275,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 23 / 30"
+              "left": "Durability 21 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -363,7 +363,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 56 / 60"
+              "left": "Durability 54 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -404,7 +404,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 27 / 35"
+              "left": "Durability 26 / 35"
             }
           ]
         },
@@ -448,7 +448,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 32 / 40"
+              "left": "Durability 30 / 40"
             }
           ]
         },
@@ -654,7 +654,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (33 min)"
+              "left": "Windfury 3 (23 min)"
             },
             {
               "left": "Durability 84 / 100"
@@ -4831,6 +4831,16 @@
             "titleSource": "client"
           },
           {
+            "id": 92016,
+            "title": "Rootwork",
+            "titleSource": "client"
+          },
+          {
+            "id": 92017,
+            "title": "Cleansing Winds",
+            "titleSource": "client"
+          },
+          {
             "id": 92100,
             "title": "Anywhere But Here",
             "titleSource": "client"
@@ -5191,6 +5201,11 @@
           {
             "id": 93090,
             "title": "What Comes Next",
+            "titleSource": "client"
+          },
+          {
+            "id": 93127,
+            "title": "Summit Sentries",
             "titleSource": "client"
           },
           {
@@ -6361,6 +6376,16 @@
             "titleSource": "client"
           },
           {
+            "id": 96302,
+            "title": "Arch Absolution",
+            "titleSource": "client"
+          },
+          {
+            "id": 96303,
+            "title": "Memory Mist",
+            "titleSource": "client"
+          },
+          {
             "id": 96321,
             "title": "The Dying God",
             "titleSource": "client"
@@ -6999,6 +7024,207 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Felwood",
+            "id": 5159,
+            "objectivesStale": true,
+            "title": "Cleansed Water Returns to Felwood",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 4102,
+            "objectivesStale": true,
+            "title": "Cleansing Felwood",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 15,
+                "text": "0/15 Blood Amber",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 91952,
+            "title": "The Source of the Corruption",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 4521,
+            "objectivesStale": true,
+            "title": "Wild Guardians",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Raging Owlbeast slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Ragged Owlbeast slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 94504,
+            "objectivesStale": true,
+            "title": "Barkskin Beginnings",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "reputation",
+                "numRequired": 1,
+                "text": "Unfriendly / Neutral Barkskin Burrow",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 93826,
+            "objectivesStale": true,
+            "title": "Deal Dread to Deadwood",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "2/8 Deadwood Totemic slain",
+                "finished": false,
+                "numFulfilled": 2
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Deadwood Fel-Tender slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 92102,
+            "objectivesStale": true,
+            "title": "Praise",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Veteran of the Third War met in Mount Hyjal",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 96999,
+            "objectivesStale": true,
+            "title": "Wrap Return",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take the War Paint Wrap to someone in Sen'jin Village.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 93422,
+            "objectivesStale": true,
+            "title": "Blackthorne Blackout",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Blackthorne Courier slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Blackthorne Intelligence",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
             "objectivesStale": true,
@@ -7380,88 +7606,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Felwood",
-            "id": 5159,
-            "objectivesStale": true,
-            "title": "Cleansed Water Returns to Felwood",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 4102,
-            "objectivesStale": true,
-            "title": "Cleansing Felwood",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 15,
-                "text": "0/15 Blood Amber",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 91952,
-            "title": "The Source of the Corruption",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 4521,
-            "objectivesStale": true,
-            "title": "Wild Guardians",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Raging Owlbeast slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "0/15 Ragged Owlbeast slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Moonglade",
             "id": 92612,
             "objectivesStale": true,
@@ -7477,181 +7621,6 @@
                 "text": "Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.",
                 "finished": true,
                 "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 94504,
-            "objectivesStale": true,
-            "title": "Barkskin Beginnings",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "reputation",
-                "numRequired": 1,
-                "text": "Unfriendly / Neutral Barkskin Burrow",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93826,
-            "objectivesStale": true,
-            "title": "Deal Dread to Deadwood",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "2/8 Deadwood Totemic slain",
-                "finished": false,
-                "numFulfilled": 2
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Deadwood Fel-Tender slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 92102,
-            "objectivesStale": true,
-            "title": "Praise",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Veteran of the Third War met in Mount Hyjal",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 96999,
-            "objectivesStale": true,
-            "title": "Wrap Return",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Take the War Paint Wrap to someone in Sen'jin Village.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 92017,
-            "objectivesStale": true,
-            "title": "Cleansing Winds",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "3/5 Grand Hippogryph Feather",
-                "finished": false,
-                "numFulfilled": 3
-              },
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "1/3 Oily Chimaera Hair",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 96303,
-            "objectivesStale": true,
-            "title": "Memory Mist",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "0/5 Wisp released",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93127,
-            "objectivesStale": true,
-            "title": "Summit Sentries",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "0/1 Northern Sentinel Stone empowered",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "0/1 Western Sentinel Stone empowered",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "0/1 Southern Sentinel Stone empowered",
-                "finished": false,
-                "numFulfilled": 0
               }
             ]
           },
@@ -7846,19 +7815,19 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 36,
+        "activeExpected": 34,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 968,
+        "completedNamed": 973,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796497589,
-        "completedCapturedAt": 1796497589,
+        "activeCapturedAt": 1796508898,
+        "completedCapturedAt": 1796508898,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796497589,
+        "gearCapturedAt": 1796508898,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796497589
+        "talentsCapturedAt": 1796508898
       },
       "client": {
         "addonVersion": "1.0.6",
