@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-05T04:28:53+00:00",
+      "updatedAt": "2026-12-05T05:07:33+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -1342,7 +1342,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 538 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 535 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2066,7 +2066,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 538 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 535 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -7305,9 +7305,9 @@
               {
                 "type": "item",
                 "numRequired": 12,
-                "text": "1/12 Hyjal Silphium",
+                "text": "4/12 Hyjal Silphium",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 4
               }
             ]
           },
@@ -7326,9 +7326,9 @@
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 Solstice found",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Solstice found",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "monster",
@@ -7699,14 +7699,14 @@
         "equippedCount": 17,
         "completedNamed": 928,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796443849,
-        "completedCapturedAt": 1796443849,
+        "activeCapturedAt": 1796446774,
+        "completedCapturedAt": 1796446774,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796443849,
+        "gearCapturedAt": 1796446774,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796443849
+        "talentsCapturedAt": 1796446774
       },
       "client": {
         "addonVersion": "1.0.6",
