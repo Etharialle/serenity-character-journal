@@ -1,6 +1,6 @@
 import pathlib, tempfile, unittest, sys
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]))
-from sync import Parser,sanitize,collect,write_json
+from sync import Parser,sanitize,collect,write_json,merge_previous
 SAMPLE=r'''SerenityCharacterJournalDB = {
  ["schemaVersion"]=1, ["exportedAt"]=1795900000,
  ["character"]={["name"]="Example", ["realm"]="Sample", ["class"]="Shaman", ["level"]=45, ["xp"]=1000, ["xpMax"]=12000, ["restedXP"]=500, ["secret"]="omit"},
@@ -21,6 +21,20 @@ class SyncTests(unittest.TestCase):
     self.assertEqual(c['quests']['completed'],[{'id':15},{'id':42,'title':'A quest'}])
     self.assertEqual(c['quests']['active'][0]['objectives'][0]['text'],'Collect 2/3')
     self.assertTrue(c['quests']['completedAvailable'])
+ def test_stats(self):
+    raw=Parser(SAMPLE).parse()
+    raw["stats"]={"healingPower":365,"maxMana":4900,"intellect":250,"spirit":150,"mp5WhileCasting":23.5,"mp5OutOfCasting":90,"private":99}
+    raw["coverage"].update(stats="ok",statsCapturedAt=1795900000)
+    current=sanitize(raw)
+    self.assertEqual(current["stats"]["healingPower"],365)
+    self.assertEqual(current["stats"]["mp5WhileCasting"],23.5)
+    self.assertNotIn("private",current["stats"])
+    raw["stats"]={"maxMana":0,"healingPower":True,"spirit":-1,"intellect":float("inf")}
+    missing=sanitize(raw)
+    self.assertNotIn("stats",missing)
+    merged=merge_previous({"characters":[missing]},{"characters":[current]})
+    self.assertEqual(missing["stats"],current["stats"])
+    self.assertEqual(missing["coverage"]["stats"],"stale")
  def test_refuses_code(self):
     for s in ('SerenityCharacterJournalDB = os.execute("oops")', SAMPLE+' print("oops")'):
       with self.assertRaises(ValueError): Parser(s).parse()

@@ -1,5 +1,5 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
-local ADDON_VERSION = "1.0.6"
+local ADDON_VERSION = "1.0.7"
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
 local lastDiagnostic = "No capture attempted"
@@ -38,6 +38,24 @@ local function accessItems()
         if count and count>=0 then result[id]=count end
     end
     return result
+end
+-- Read effective character-sheet stats, not item-tooltip estimates.
+local function characterStats()
+    local stats={}
+    local function put(key,v,scale)
+        v=num(v)
+        if v and v>=0 then stats[key]=v*(scale or 1) end
+    end
+    local _,intellect=safe(UnitStat,"player",4)
+    local _,spirit=safe(UnitStat,"player",5)
+    put("intellect",intellect); put("spirit",spirit)
+    put("healingPower",safe(GetSpellBonusHealing))
+    local maxMana=num(safe(UnitPowerMax,"player",0))
+    if maxMana and maxMana>0 then put("maxMana",maxMana) end
+    local normal,casting=safe(GetManaRegen)
+    put("mp5OutOfCasting",normal,5); put("mp5WhileCasting",casting,5)
+    if not next(stats) then return nil end
+    return stats
 end
 local function character()
     local fullName,fullRealm=safe(UnitFullName,"player")
@@ -423,6 +441,10 @@ local function snapshot(reason)
     local completedIds,completed,completedCoverage,named,completedSource=section("completed quests",completedQuests,{},{},"unavailable",0,"none")
     lastDiagnostic=#diagnostics>0 and table.concat(diagnostics,"; ") or "Capture successful"
     local stamp=now()
+    local stats=reason~="logout" and characterStats() or nil
+    local statsAt=stats and stamp or nil
+    local statsCoverage=stats and "partial" or "unavailable"
+    if stats and stats.healingPower and stats.maxMana and stats.intellect and stats.spirit and stats.mp5OutOfCasting and stats.mp5WhileCasting then statsCoverage="ok" end
     local gearAt=gearCoverage~="unavailable" and stamp or nil
     local talentAt=talentCoverage~="unavailable" and stamp or nil
     local completedAt=completedCoverage~="unavailable" and stamp or nil
@@ -435,6 +457,10 @@ local function snapshot(reason)
     local prevQ=prev and tbl(prev.quests)
     if prevChar and prevCov and prevChar.name==char.name and prevChar.realm==char.realm then
         local function known(status) return status=="ok" or status=="partial" or status=="stale" end
+        -- Logout tears down stat and power APIs, sometimes returning zeros.
+        if not stats and tbl(prev.stats) then
+            stats=prev.stats; statsAt=prevCov.statsCapturedAt or prev.exportedAt; statsCoverage="stale"
+        end
         -- During PLAYER_LOGOUT and early world entry, some APIs return a
         -- successful but empty result rather than reporting unavailable.
         -- Preserve real prior snapshots instead of interpreting teardown as
@@ -486,9 +512,9 @@ local function snapshot(reason)
     end
     return {schemaVersion=1,addonVersion=ADDON_VERSION,exportedAt=stamp,reason=reason,localDiagnostic=lastDiagnostic,
         clientVersion=str(version),clientBuild=str(build) or num(build),interfaceVersion=num(interface),
-        locale=str(safe(GetLocale)),character=char,gear=items,talents=trees,
+        locale=str(safe(GetLocale)),character=char,gear=items,talents=trees,stats=stats,
         quests={completedIds=completedIds,completed=completed,active=active},
-        coverage={gear=gearCoverage,equippedCount=equippedCount,talents=talentCoverage,
+        coverage={stats=statsCoverage,statsCapturedAt=statsAt,gear=gearCoverage,equippedCount=equippedCount,talents=talentCoverage,
             talentSource=talentSource,completedQuests=completedCoverage,completedSource=completedSource,
             completedNamed=named,activeQuests=activeCoverage,activeExpected=expected,
             gearCapturedAt=gearAt,talentsCapturedAt=talentAt,completedCapturedAt=completedAt,activeCapturedAt=activeAt}}
@@ -528,7 +554,7 @@ for _,event in ipairs({
     "PLAYER_LOGIN","PLAYER_ENTERING_WORLD","PLAYER_LOGOUT","PLAYER_EQUIPMENT_CHANGED","GET_ITEM_INFO_RECEIVED",
     "PLAYER_TALENT_UPDATE","TRAIT_CONFIG_UPDATED","ACTIVE_TALENT_GROUP_CHANGED","CHARACTER_POINTS_CHANGED",
     "BAG_UPDATE_DELAYED","SPELLS_CHANGED","PLAYER_LEVEL_UP","PLAYER_XP_UPDATE","UPDATE_EXHAUSTION","QUEST_LOG_UPDATE","QUEST_ACCEPTED","QUEST_REMOVED","QUEST_TURNED_IN",
-    "QUEST_QUERY_COMPLETE","QUEST_DATA_LOAD_RESULT","PLAYER_REGEN_ENABLED"
+    "QUEST_QUERY_COMPLETE","QUEST_DATA_LOAD_RESULT","PLAYER_REGEN_ENABLED","UNIT_STATS","UNIT_MAXPOWER","UNIT_AURA","COMBAT_RATING_UPDATE","UNIT_SPELL_HASTE"
 }) do pcall(frame.RegisterEvent,frame,event) end
 frame:SetScript("OnEvent",function(_,event,...)
     if event=="PLAYER_LOGIN" then restoreTitles()
@@ -545,6 +571,8 @@ frame:SetScript("OnEvent",function(_,event,...)
         local id=num(...)
         if id then cachedTitle(id) end
         schedule("quest-change")
+    elseif event=="UNIT_STATS" or event=="UNIT_MAXPOWER" or event=="UNIT_AURA" or event=="UNIT_SPELL_HASTE" then
+        if ...=="player" then schedule(event:lower()) end
     else schedule(event:lower()) end
 end)
 SLASH_SERENITYCHARACTERJOURNAL1="/scj"

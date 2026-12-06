@@ -24,6 +24,10 @@ function GetServerTime() return now end
 function UnitName() return "Testshaman" end
 function GetRealmName() return "Forever Mock" end
 function UnitLevel() return 45 end
+function UnitStat(unit,index) if index==4 then return 100,250 elseif index==5 then return 80,160 end end
+function UnitPowerMax(unit,power) assert(power==0); return 4800 end
+function GetSpellBonusHealing() return 521 end
+function GetManaRegen() return 18.2,4.6 end
 function UnitXP() return 12500 end
 function UnitXPMax() return 50000 end
 function GetXPExhaustion() return 2200 end
@@ -104,7 +108,10 @@ def run():
         local s=SerenityCharacterJournalDB
         assert(s.schemaVersion==1 and s.character.name=="Testshaman" and s.character.classToken=="SHAMAN")
         assert(s.character.xp==12500 and s.character.xpMax==50000 and s.character.restedXP==2200)
-        assert(s.addonVersion=="1.0.6")
+        assert(s.addonVersion=="1.0.7")
+        assert(s.stats.healingPower==521 and s.stats.maxMana==4800 and s.stats.intellect==250 and s.stats.spirit==160)
+        assert(math.abs(s.stats.mp5OutOfCasting-91)<0.001 and math.abs(s.stats.mp5WhileCasting-23)<0.001)
+        assert(s.coverage.stats=="ok" and s.coverage.statsCapturedAt==10000)
         assert(s.character.attunementItems[17191]==1 and s.character.attunementItems[16309]==0)
         assert(s.interfaceVersion==16001 and s.clientBuild=="70959" and s.exportedAt==10000)
         assert(#s.gear==2 and s.gear[1].itemId==9470 and s.gear[1].itemLevel==49)
@@ -141,7 +148,7 @@ def run():
         fire("PLAYER_LOGOUT")
         local s=SerenityCharacterJournalDB
         assert(s.reason=="logout" and s.exportedAt==10123 and #s.quests.completedIds==4)
-        assert(s.coverage.completedCapturedAt==10123)
+        assert(s.coverage.completedCapturedAt==10123 and s.coverage.stats=="stale" and s.coverage.statsCapturedAt==10000)
         flush()
         assert(SerenityCharacterJournalDB.reason=="logout")
     ''')

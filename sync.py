@@ -113,7 +113,12 @@ def sanitize(raw):
         a["objectives"]=[pick(o,"text finished type numFulfilled numRequired".split()) for o in rows(obj(entry).get("objectives"))]
         active.append(a)
     c["quests"]={"completed":[completed[k] for k in sorted(completed)],"active":active,"completedAvailable":covered.get("completedQuests") in (True,"ok","partial","stale")}
-    c["coverage"]=pick(covered,"gear talents completedQuests activeQuests gearDetails completeQuestTitles talentDetails equippedCount talentSource completedSource completedNamed activeExpected gearCapturedAt talentsCapturedAt completedCapturedAt activeCapturedAt".split())
+    c["coverage"]=pick(covered,"gear talents completedQuests activeQuests gearDetails completeQuestTitles talentDetails equippedCount talentSource completedSource completedNamed activeExpected gearCapturedAt talentsCapturedAt completedCapturedAt activeCapturedAt stats statsCapturedAt".split())
+    stats=obj(raw.get("stats"))
+    valid_stats={k:v for k,v in stats.items()
+                 if k in ("healingPower","maxMana","intellect","spirit","mp5OutOfCasting","mp5WhileCasting")
+                 and type(v) in (int,float) and 0<=v<=2**53-1 and (k!="maxMana" or v>0)}
+    if valid_stats: c["stats"]=valid_stats
     c["client"]=pick(raw,"addonVersion clientVersion clientBuild interfaceVersion locale reason".split())
     return c
 
@@ -144,6 +149,9 @@ def merge_previous(data, previous):
         old=older.get((char.get("name"),char.get("realm")))
         if not old: continue
         cov=char.setdefault("coverage",{}); old_cov=old.get("coverage",{})
+        if not char.get("stats") and old.get("stats"):
+            char["stats"]=old["stats"]
+            cov["stats"]="stale"; cov["statsCapturedAt"]=old_cov.get("statsCapturedAt")
         q=char["quests"]; oq=old["quests"]
         if not char["gear"] and old.get("gear"):
             char["gear"]=old["gear"]

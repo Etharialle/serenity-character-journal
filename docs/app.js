@@ -375,6 +375,22 @@ function renderAttunements(c){
   }
   target.replaceChildren(...out,sources);
 }
+function renderCharacterStats(c){
+  const s=c.stats||{}, fields=[["Healing power","healingPower"],["Maximum mana","maxMana"],["Intellect","intellect"],["Spirit","spirit"],["MP5 (casting)","mp5WhileCasting"],["MP5 (outside casting)","mp5OutOfCasting"]];
+  const fmt=v=>typeof v==="number"&&Number.isFinite(v)&&v>=0?Number(v.toFixed(1)).toLocaleString():"Not captured";
+  byId("character-stats").replaceChildren(...fields.map(([label,k])=>metric(label,fmt(s[k]))));
+  const when=c.coverage?.statsCapturedAt, state=c.coverage?.stats;
+  byId("stat-capture").textContent=state==="stale"?"Last known"+(when?" · "+timestamp(when):""):when?"Captured "+timestamp(when)+(state==="partial"?" · Partial":""):"Awaiting stat export";
+  const gear=array(c.gear), complete=gear.length>0&&gear.every(g=>array(g.tooltip).length>0)&&c.client?.locale==="enUS";
+  const b={healingPower:0,intellect:0,spirit:0,mp5:0};
+  const patterns={intellect:/^\+(\d+) Intellect$/,spirit:/^\+(\d+) Spirit$/,healingPower:/Increases (?:healing done by up to (\d+)|damage and healing done by magical spells and effects by up to (\d+))/i,mp5:/Restores (\d+) Mana per 5 sec\./i};
+  if(complete)for(const item of gear)for(const line of array(item.tooltip)){
+    const text=plain(line.left);
+    for(const [k,re] of Object.entries(patterns)){const m=text.match(re);if(m)b[k]+=Number(m[1]??m[2]);}
+  }
+  byId("gear-bonuses").replaceChildren(...[["Healing power","healingPower"],["Intellect","intellect"],["Spirit","spirit"],["MP5 (gear)","mp5"]].map(([label,k])=>metric(label,complete?"+"+count(b[k]):"Not captured")));
+  byId("gear-bonus-capture").textContent=complete?(coverage(c,"gear")==="stale"?"Last known gear":"Equipped items"):"Incomplete or non-English tooltips";
+}
 function renderXP(c){
   const xp=num(c.xp),max=num(c.xpMax),rested=num(c.restedXP),level=num(c.level);
   const track=byId("xp-track"),fill=byId("xp-fill"),rest=byId("xp-rested");
@@ -403,7 +419,7 @@ function select(c) {
   const gear=normalizedGear(c).filter(equipped),tl=talents(c),cq=completedQuests(c),aq=activeQuests(c);
   byId("stats").replaceChildren(metric(coverage(c,"gear")==="stale"?"Equipment (older)":"Equipped items",gear.length||(!array(c.gear).length?null:0)),metric(coverage(c,"talents")==="stale"?"Talent points (older)":"Talent points",tl.length?spentPoints(c):null),metric(coverage(c,"activeQuests")==="stale"?"Active quests (older)":"Active quests",c.quests?.activeAvailable===false||coverage(c,"activeQuests")==="unavailable"?null:aq.length),metric(coverage(c,"completedQuests")==="stale"?"Completions (older)":c.quests?.completedAvailable===false||coverage(c,"completedQuests")==="partial"?"Locally captured quests":"Completed captured",cq.length||((c.quests?.completedAvailable===false||c.quests?.completed===undefined)?null:0)));
   byId("snapshot-time").textContent="Snapshot: "+timestamp(c.updatedAt??c.exportedAt??c.timestamp);
-  renderXP(c);renderGear(c);renderTalents(c);renderAttunements(c);renderActive(c);renderCompleted(c);
+  renderCharacterStats(c);renderXP(c);renderGear(c);renderTalents(c);renderAttunements(c);renderActive(c);renderCompleted(c);
   // Keep selection bookmarkable across refreshes without leaking data in a query string.
   try { localStorage.setItem("serenity.character",key(c)); } catch(_) {}
 }
