@@ -8217,7 +8217,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-01T20:10:28+00:00",
+      "updatedAt": "2026-12-06T18:55:04+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -8226,7 +8226,7 @@
           "name": "Thendal Warrior's Shirt",
           "icon": 7813752,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:271669::::::::7:1491::75:::::::|h[Thendal Warrior's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:271669::::::::8:1491::75:::::::|h[Thendal Warrior's Shirt]|h|r",
           "slotId": 4,
           "itemId": 271669,
           "tooltip": [
@@ -8245,7 +8245,7 @@
           "name": "Watcher's Mail Chest",
           "icon": 132624,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:263410::::::::7:1491::11:::::::|h[Watcher's Mail Chest]|h|r",
+          "link": "|cnIQ1:|Hitem:263410::::::::8:1491::11:::::::|h[Watcher's Mail Chest]|h|r",
           "slotId": 5,
           "itemId": 263410,
           "tooltip": [
@@ -8263,7 +8263,7 @@
               "left": "67 Armor"
             },
             {
-              "left": "Durability 41 / 55"
+              "left": "Durability 39 / 55"
             }
           ]
         },
@@ -8274,7 +8274,7 @@
           "name": "Skychain Belt",
           "icon": 7737711,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:257272::::::::7:1491::11:::::::|h[Skychain Belt]|h|r",
+          "link": "|cnIQ1:|Hitem:257272::::::::8:1491::11:::::::|h[Skychain Belt]|h|r",
           "slotId": 6,
           "itemId": 257272,
           "tooltip": [
@@ -8292,33 +8292,36 @@
               "left": "38 Armor"
             },
             {
-              "left": "Durability 17 / 18"
+              "left": "Durability 15 / 18"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 2,
+          "itemLevel": 7,
           "slot": "Legs",
-          "name": "Flimsy Chain Pants",
-          "icon": 134583,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:2654::::::::7:1491:::::::::|h[Flimsy Chain Pants]|h|r",
+          "name": "Highlands Mail Legguards",
+          "icon": 7737718,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:263423::::::::8:1491::11:::::::|h[Highlands Mail Legguards]|h|r",
           "slotId": 7,
-          "itemId": 2654,
+          "itemId": 263423,
           "tooltip": [
             {
-              "left": "Flimsy Chain Pants"
+              "left": "Highlands Mail Legguards"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Legs",
               "right": "Mail"
             },
             {
-              "left": "37 Armor"
+              "left": "71 Armor"
             },
             {
-              "left": "Durability 28 / 35"
+              "left": "Durability 45 / 45"
             }
           ]
         },
@@ -8329,7 +8332,7 @@
           "name": "Thendal Ranger's Shoes",
           "icon": 7734169,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:257257::::::::7:1491::11:::::::|h[Thendal Ranger's Shoes]|h|r",
+          "link": "|cnIQ1:|Hitem:257257::::::::8:1491::11:::::::|h[Thendal Ranger's Shoes]|h|r",
           "slotId": 8,
           "itemId": 257257,
           "tooltip": [
@@ -8347,7 +8350,7 @@
               "left": "46 Armor"
             },
             {
-              "left": "Durability 17 / 25"
+              "left": "Durability 16 / 25"
             }
           ]
         },
@@ -8358,7 +8361,7 @@
           "name": "Flimsy Chain Bracers",
           "icon": 132602,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2651::::::::7:1491:::::::::|h[Flimsy Chain Bracers]|h|r",
+          "link": "|cnIQ0:|Hitem:2651::::::::8:1491:::::::::|h[Flimsy Chain Bracers]|h|r",
           "slotId": 9,
           "itemId": 2651,
           "tooltip": [
@@ -8373,7 +8376,7 @@
               "left": "25 Armor"
             },
             {
-              "left": "Durability 16 / 18"
+              "left": "Durability 15 / 18"
             }
           ]
         },
@@ -8384,7 +8387,7 @@
           "name": "Flimsy Chain Gloves",
           "icon": 132938,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2653::::::::7:1491:::::::::|h[Flimsy Chain Gloves]|h|r",
+          "link": "|cnIQ0:|Hitem:2653::::::::8:1491:::::::::|h[Flimsy Chain Gloves]|h|r",
           "slotId": 10,
           "itemId": 2653,
           "tooltip": [
@@ -8410,7 +8413,7 @@
           "name": "Ancient Heirloom",
           "icon": 629694,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:264908::::::::7:1491::11:::::::|h[Ancient Heirloom]|h|r",
+          "link": "|cnIQ1:|Hitem:264908::::::::8:1491::11:::::::|h[Ancient Heirloom]|h|r",
           "slotId": 11,
           "itemId": 264908,
           "tooltip": [
@@ -8435,7 +8438,7 @@
           "name": "Flimsy Chain Cloak",
           "icon": 133754,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2652::::::::7:1491:::::::::|h[Flimsy Chain Cloak]|h|r",
+          "link": "|cnIQ0:|Hitem:2652::::::::8:1491:::::::::|h[Flimsy Chain Cloak]|h|r",
           "slotId": 15,
           "itemId": 2652,
           "tooltip": [
@@ -8457,7 +8460,7 @@
           "name": "Peacekeeper's Pickhammer",
           "icon": 133057,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:257276::::::::7:1491::11:::::::|h[Peacekeeper's Pickhammer]|h|r",
+          "link": "|cnIQ1:|Hitem:257276::::::::8:1491::11:::::::|h[Peacekeeper's Pickhammer]|h|r",
           "slotId": 16,
           "itemId": 257276,
           "tooltip": [
@@ -8479,7 +8482,7 @@
               "left": "(2.0 damage per second)"
             },
             {
-              "left": "Durability 24 / 30"
+              "left": "Durability 20 / 30"
             }
           ]
         },
@@ -8490,7 +8493,7 @@
           "name": "Bent Large Shield",
           "icon": 134955,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2211::::::::7:1491:::::::::|h[Bent Large Shield]|h|r",
+          "link": "|cnIQ0:|Hitem:2211::::::::8:1491:::::::::|h[Bent Large Shield]|h|r",
           "slotId": 17,
           "itemId": 2211,
           "tooltip": [
@@ -10098,13 +10101,26 @@
             "titleSource": "client"
           },
           {
+            "id": 92517,
+            "title": "The Criminal Element",
+            "titleSource": "client"
+          },
+          {
             "id": 92532,
             "title": "The Warrior's Path",
             "titleSource": "client"
           },
           {
+            "id": 92542
+          },
+          {
             "id": 92544,
             "title": "Al'Aketh Thugs",
+            "titleSource": "client"
+          },
+          {
+            "id": 92553,
+            "title": "Restocking the Larders",
             "titleSource": "client"
           },
           {
@@ -10115,6 +10131,16 @@
           {
             "id": 92598,
             "title": "The Gift of Skysight",
+            "titleSource": "client"
+          },
+          {
+            "id": 93036,
+            "title": "Infiltrating the Cult",
+            "titleSource": "client"
+          },
+          {
+            "id": 93319,
+            "title": "Pilfered Windstones",
             "titleSource": "client"
           },
           {
@@ -10287,34 +10313,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 92553,
-            "objectivesStale": true,
-            "title": "Restocking the Larders",
-            "level": 6,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "2/3 Small Egg",
-                "finished": false,
-                "numFulfilled": 2
-              },
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Strider Meat",
-                "finished": true,
-                "numFulfilled": 8
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
             "id": 93951,
             "objectivesStale": true,
             "title": "A Little Beauty",
@@ -10371,50 +10369,13 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 93319,
-            "objectivesStale": true,
-            "title": "Pilfered Windstones",
-            "level": 7,
+            "id": 92529,
+            "title": "Falaath Village",
+            "level": 8,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "2/10 Pilfered Windstone",
-                "finished": false,
-                "numFulfilled": 2
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 92517,
-            "objectivesStale": true,
-            "title": "The Criminal Element",
-            "level": 7,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "3/10 Highlands Bandit slain",
-                "finished": false,
-                "numFulfilled": 3
-              },
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 \"Badwind\" Bennic slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -10441,23 +10402,23 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 6,
+        "activeExpected": 4,
         "talents": "stale",
         "equippedCount": 11,
-        "completedNamed": 49,
+        "completedNamed": 53,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796155813,
-        "completedCapturedAt": 1796155813,
+        "activeCapturedAt": 1796583292,
+        "completedCapturedAt": 1796583292,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796155813,
+        "gearCapturedAt": 1796583292,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796155813
+        "talentsCapturedAt": 1796583292
       },
       "client": {
         "addonVersion": "1.0.6",
-        "clientBuild": "71139",
+        "clientBuild": "71309",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
