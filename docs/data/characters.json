@@ -3,9 +3,6 @@
   "characters": [
     {
       "classToken": "SHAMAN",
-      "xp": 0,
-      "restedXP": 0,
-      "xpMax": 217400,
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
       "faction": "Horde",
@@ -16,18 +13,18 @@
       "className": "Shaman",
       "attunementItems": {
         "16309": 0,
-        "277507": 1,
+        "277507": 0,
         "17191": 0,
         "12344": 0,
         "11140": 0,
-        "11000": 1,
+        "11000": 0,
         "12382": 0,
-        "13704": 1,
+        "13704": 0,
         "18249": 0,
         "6893": 0,
-        "7146": 1
+        "7146": 0
       },
-      "updatedAt": "2026-12-06T18:18:59+00:00",
+      "updatedAt": "2026-12-06T18:19:08+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -7258,247 +7255,9 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 7241,
-            "title": "In Defense of Frostwolf",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 8369,
-            "title": "Invaders of Alterac Valley",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "0/3 Alterac Valley Mark of Honor",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Arathi Highlands",
-            "id": 656,
-            "title": "Summoning the Princess",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Eldritch Shackles",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Badlands",
-            "id": 3821,
-            "title": "Dreadmaul Rock",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 92343,
-            "title": "Get to the Roots of It",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Nordrassil Root Cap",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97198,
-            "title": "Blackmaw Magic",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blackmaw Ritual Totem",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97327,
-            "title": "Blackmaw Pouches",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Blackmaw Pouch",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 4082,
-            "title": "KILL ON SIGHT: High Ranking Dark Iron Officials",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Anvilrage Medic slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Anvilrage Soldier slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Anvilrage Officer slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 4201,
-            "title": "The Love Potion",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 4,
-                "text": "0/4 Gromsblood",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "4/10 Giant Silver Vein",
-                "finished": false,
-                "numFulfilled": 4
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Nagmara's Filled Vial",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 4123,
-            "title": "The Heart of the Mountain",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 The Heart of the Mountain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 3907,
-            "title": "Disharmony of Fire",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "1/1 Lord Incendius slain",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Tablet of Kurniya",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4862,
+            "objectivesStale": true,
             "title": "En-Ay-Es-Tee-Why",
             "level": 59,
             "isFailed": false,
@@ -7519,6 +7278,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4729,
+            "objectivesStale": true,
             "title": "Kibler's Exotic Pets",
             "level": 59,
             "isFailed": false,
@@ -7543,7 +7303,7 @@
             "level": 59,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7551,6 +7311,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4724,
+            "objectivesStale": true,
             "title": "The Pack Mistress",
             "level": 59,
             "isFailed": false,
@@ -7571,6 +7332,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4866,
+            "objectivesStale": true,
             "title": "Mother's Milk",
             "level": 60,
             "isFailed": false,
@@ -7591,6 +7353,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4768,
+            "objectivesStale": true,
             "title": "The Darkstone Tablet",
             "level": 60,
             "isFailed": false,
@@ -7611,6 +7374,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4903,
+            "objectivesStale": true,
             "title": "Warlord's Command",
             "level": 60,
             "isFailed": false,
@@ -7650,8 +7414,257 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 7241,
+            "title": "In Defense of Frostwolf",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 8369,
+            "objectivesStale": true,
+            "title": "Invaders of Alterac Valley",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Alterac Valley Mark of Honor",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Arathi Highlands",
+            "id": 656,
+            "objectivesStale": true,
+            "title": "Summoning the Princess",
+            "level": 50,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Eldritch Shackles",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 92343,
+            "objectivesStale": true,
+            "title": "Get to the Roots of It",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Nordrassil Root Cap",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97198,
+            "objectivesStale": true,
+            "title": "Blackmaw Magic",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Blackmaw Ritual Totem",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97327,
+            "objectivesStale": true,
+            "title": "Blackmaw Pouches",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Blackmaw Pouch",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4082,
+            "objectivesStale": true,
+            "title": "KILL ON SIGHT: High Ranking Dark Iron Officials",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Medic slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Soldier slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Officer slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4201,
+            "objectivesStale": true,
+            "title": "The Love Potion",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Gromsblood",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "4/10 Giant Silver Vein",
+                "finished": false,
+                "numFulfilled": 4
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Nagmara's Filled Vial",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4123,
+            "objectivesStale": true,
+            "title": "The Heart of the Mountain",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 The Heart of the Mountain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 3907,
+            "objectivesStale": true,
+            "title": "Disharmony of Fire",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "1/1 Lord Incendius slain",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Tablet of Kurniya",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Burning Steppes",
             "id": 4061,
+            "objectivesStale": true,
             "title": "The Rise of the Machines",
             "level": 54,
             "isFailed": false,
@@ -7676,7 +7689,7 @@
             "level": 56,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7684,6 +7697,7 @@
             "isWeekly": false,
             "zone": "Eastern Plaguelands",
             "id": 5065,
+            "objectivesStale": true,
             "title": "The Lost Tablets of Mosh'aru",
             "level": 58,
             "isFailed": false,
@@ -7711,6 +7725,7 @@
             "isWeekly": false,
             "zone": "Eastern Plaguelands",
             "id": 6024,
+            "objectivesStale": true,
             "title": "Hameya's Plea",
             "level": 60,
             "isFailed": false,
@@ -7731,11 +7746,12 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 5159,
+            "objectivesStale": true,
             "title": "Cleansed Water Returns to Felwood",
             "level": 54,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -7751,6 +7767,7 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 4102,
+            "objectivesStale": true,
             "title": "Cleansing Felwood",
             "level": 55,
             "isFailed": false,
@@ -7775,7 +7792,7 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7783,6 +7800,7 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 4521,
+            "objectivesStale": true,
             "title": "Wild Guardians",
             "level": 56,
             "isFailed": false,
@@ -7810,11 +7828,12 @@
             "isWeekly": false,
             "zone": "Moonglade",
             "id": 92612,
+            "objectivesStale": true,
             "title": "Aid from Moonglade",
             "level": 58,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -7830,6 +7849,7 @@
             "isWeekly": false,
             "zone": "Mount Hyjal",
             "id": 94504,
+            "objectivesStale": true,
             "title": "Barkskin Beginnings",
             "level": 57,
             "isFailed": false,
@@ -7850,6 +7870,7 @@
             "isWeekly": false,
             "zone": "Mount Hyjal",
             "id": 93826,
+            "objectivesStale": true,
             "title": "Deal Dread to Deadwood",
             "level": 57,
             "isFailed": false,
@@ -7877,6 +7898,7 @@
             "isWeekly": false,
             "zone": "Scholomance",
             "id": 5341,
+            "objectivesStale": true,
             "title": "Barov Family Fortune",
             "level": 60,
             "isFailed": false,
@@ -7922,7 +7944,7 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7930,6 +7952,7 @@
             "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
+            "objectivesStale": true,
             "title": "Winterfall Activity",
             "level": 58,
             "isFailed": false,
@@ -7964,6 +7987,7 @@
             "isWeekly": false,
             "zone": "Tirisfal Glades",
             "id": 5901,
+            "objectivesStale": true,
             "title": "A Plague Upon Thee",
             "level": 55,
             "isFailed": false,
@@ -7984,6 +8008,7 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4289,
+            "objectivesStale": true,
             "title": "The Apes of Un'Goro",
             "level": 55,
             "isFailed": false,
@@ -8018,6 +8043,7 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 87492,
+            "objectivesStale": true,
             "title": "Uncanny Crystal",
             "level": 55,
             "isFailed": false,
@@ -8038,6 +8064,7 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 3568,
+            "objectivesStale": true,
             "title": "Seeping Corruption",
             "level": 52,
             "isFailed": false,
@@ -8083,7 +8110,7 @@
             "level": 56,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -8091,6 +8118,7 @@
             "isWeekly": false,
             "zone": "Western Plaguelands",
             "id": 4984,
+            "objectivesStale": true,
             "title": "The Wildlife Suffers Too",
             "level": 54,
             "isFailed": false,
@@ -8115,7 +8143,7 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -8123,6 +8151,7 @@
             "isWeekly": false,
             "zone": "Shaman",
             "id": 8258,
+            "objectivesStale": true,
             "title": "The Darkreaver Menace",
             "level": 60,
             "isFailed": false,
@@ -8143,18 +8172,18 @@
       },
       "coverage": {
         "activeExpected": 40,
-        "talents": "ok",
+        "talents": "stale",
         "equippedCount": 17,
         "completedNamed": 1018,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796581139,
-        "completedCapturedAt": 1796581139,
+        "activeCapturedAt": 1796581146,
+        "completedCapturedAt": 1796581146,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796581139,
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796581139
+        "gearCapturedAt": 1796581146,
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796581146
       },
       "client": {
         "addonVersion": "1.0.6",
