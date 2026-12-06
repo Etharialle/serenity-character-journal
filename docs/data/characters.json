@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-06T18:19:08+00:00",
+      "updatedAt": "2026-12-06T19:25:57+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -7255,165 +7255,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4862,
-            "objectivesStale": true,
-            "title": "En-Ay-Es-Tee-Why",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 15,
-                "text": "0/15 Spire Spider Egg",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4729,
-            "objectivesStale": true,
-            "title": "Kibler's Exotic Pets",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Caged Worg Pup",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4981,
-            "title": "Operative Bijou",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4724,
-            "objectivesStale": true,
-            "title": "The Pack Mistress",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Halycon slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4866,
-            "objectivesStale": true,
-            "title": "Mother's Milk",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Milked",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4768,
-            "objectivesStale": true,
-            "title": "The Darkstone Tablet",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Darkstone Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4903,
-            "objectivesStale": true,
-            "title": "Warlord's Command",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Overlord Wyrmthalak slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Highlord Omokk slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 War Master Voone slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Important Blackrock Documents",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Alterac Valley",
             "id": 7241,
             "title": "In Defense of Frostwolf",
@@ -7654,6 +7495,165 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "0/1 Tablet of Kurniya",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4862,
+            "objectivesStale": true,
+            "title": "En-Ay-Es-Tee-Why",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 15,
+                "text": "0/15 Spire Spider Egg",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4729,
+            "objectivesStale": true,
+            "title": "Kibler's Exotic Pets",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Caged Worg Pup",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4981,
+            "title": "Operative Bijou",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4724,
+            "objectivesStale": true,
+            "title": "The Pack Mistress",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Halycon slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4866,
+            "objectivesStale": true,
+            "title": "Mother's Milk",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Milked",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4768,
+            "objectivesStale": true,
+            "title": "The Darkstone Tablet",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Darkstone Tablet",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4903,
+            "objectivesStale": true,
+            "title": "Warlord's Command",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Overlord Wyrmthalak slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Highlord Omokk slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 War Master Voone slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Important Blackrock Documents",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -8176,14 +8176,14 @@
         "equippedCount": 17,
         "completedNamed": 1018,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796581146,
-        "completedCapturedAt": 1796581146,
+        "activeCapturedAt": 1796584595,
+        "completedCapturedAt": 1796584595,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796581146,
+        "gearCapturedAt": 1796584595,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796581146
+        "talentsCapturedAt": 1796584595
       },
       "client": {
         "addonVersion": "1.0.6",
