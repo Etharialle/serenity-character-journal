@@ -8200,7 +8200,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 7,
+      "level": 8,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -8217,7 +8217,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-06T18:55:04+00:00",
+      "updatedAt": "2026-12-06T20:53:00+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -10407,14 +10407,14 @@
         "equippedCount": 11,
         "completedNamed": 53,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796583292,
-        "completedCapturedAt": 1796583292,
+        "activeCapturedAt": 1796590374,
+        "completedCapturedAt": 1796590374,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796583292,
+        "gearCapturedAt": 1796590374,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796583292
+        "talentsCapturedAt": 1796590374
       },
       "client": {
         "addonVersion": "1.0.6",
