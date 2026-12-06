@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-06T06:45:06+00:00",
+      "updatedAt": "2026-12-06T08:28:26+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -63,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 42 / 70"
+              "left": "Durability 23 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -180,7 +180,7 @@
               "left": " "
             },
             {
-              "left": "Durability 41 / 70"
+              "left": "Durability 23 / 70"
             },
             {
               "left": "Requires Level 52"
@@ -240,7 +240,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 55 / 85"
+              "left": "Durability 33 / 85"
             }
           ]
         },
@@ -275,7 +275,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 17 / 30"
+              "left": "Durability 9 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -319,7 +319,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 41 / 75"
+              "left": "Durability 24 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -363,7 +363,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 48 / 60"
+              "left": "Durability 30 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -401,7 +401,7 @@
               "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
             },
             {
-              "left": "Durability 32 / 35"
+              "left": "Durability 25 / 35"
             },
             {
               "left": "Requires Level 52"
@@ -448,7 +448,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 1.0%."
             },
             {
-              "left": "Durability 24 / 40"
+              "left": "Durability 16 / 40"
             }
           ]
         },
@@ -548,9 +548,6 @@
             },
             {
               "left": "Classes: Shaman"
-            },
-            {
-              "left": "Cooldown remaining: 2 |4Min:Min; 41 |4Sec:Sec;"
             }
           ]
         },
@@ -654,10 +651,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (41 min)"
-            },
-            {
-              "left": "Durability 70 / 100"
+              "left": "Durability 46 / 100"
             },
             {
               "left": "Requires Level 44"
@@ -1390,7 +1384,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 551 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 553 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -2114,7 +2108,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 551 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 553 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -2152,6 +2146,11 @@
           {
             "id": 100,
             "title": "Call of Water",
+            "titleSource": "client"
+          },
+          {
+            "id": 105,
+            "title": "Alas, Andorhal",
             "titleSource": "client"
           },
           {
@@ -3105,6 +3104,11 @@
             "titleSource": "client"
           },
           {
+            "id": 964,
+            "title": "Skeletal Fragments",
+            "titleSource": "client"
+          },
+          {
             "id": 1000,
             "title": "The New Frontier",
             "titleSource": "client"
@@ -3955,13 +3959,33 @@
             "titleSource": "client"
           },
           {
+            "id": 4971,
+            "title": "A Matter of Time",
+            "titleSource": "client"
+          },
+          {
+            "id": 4972,
+            "title": "Counting Out Time",
+            "titleSource": "client"
+          },
+          {
             "id": 5021,
+            "title": "Better Late Than Never",
+            "titleSource": "client"
+          },
+          {
+            "id": 5023,
             "title": "Better Late Than Never",
             "titleSource": "client"
           },
           {
             "id": 5041,
             "title": "Supplies for the Crossroads",
+            "titleSource": "client"
+          },
+          {
+            "id": 5049,
+            "title": "The Jeremiah Blues",
             "titleSource": "client"
           },
           {
@@ -4015,8 +4039,18 @@
             "titleSource": "client"
           },
           {
+            "id": 5142,
+            "title": "Little Pamela",
+            "titleSource": "client"
+          },
+          {
             "id": 5147,
             "title": "WANTED: Arnak Grimtotem",
+            "titleSource": "client"
+          },
+          {
+            "id": 5149,
+            "title": "Pamela's Doll",
             "titleSource": "client"
           },
           {
@@ -4060,6 +4094,26 @@
             "titleSource": "client"
           },
           {
+            "id": 5231,
+            "title": "Target: Dalson's Tears",
+            "titleSource": "client"
+          },
+          {
+            "id": 5232,
+            "title": "Return to the Bulwark",
+            "titleSource": "client"
+          },
+          {
+            "id": 5233,
+            "title": "Target: Writhing Haunt",
+            "titleSource": "client"
+          },
+          {
+            "id": 5241,
+            "title": "Uncle Carlin",
+            "titleSource": "client"
+          },
+          {
             "id": 5361,
             "title": "Family Tree",
             "titleSource": "client"
@@ -4097,6 +4151,11 @@
           {
             "id": 5581,
             "title": "Portals of the Legion",
+            "titleSource": "client"
+          },
+          {
+            "id": 5601,
+            "title": "Sister Pamela",
             "titleSource": "client"
           },
           {
@@ -4716,8 +4775,18 @@
             "id": 83983
           },
           {
+            "id": 84395,
+            "title": "Undead Potatoes",
+            "titleSource": "client"
+          },
+          {
             "id": 84396,
             "title": "Magma or Lava?",
+            "titleSource": "client"
+          },
+          {
+            "id": 84398,
+            "title": "A Study of the Light",
             "titleSource": "client"
           },
           {
@@ -7137,247 +7206,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Eastern Plaguelands",
-            "id": 5142,
-            "title": "Little Pamela",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Eastern Plaguelands",
-            "id": 5065,
-            "objectivesStale": true,
-            "title": "The Lost Tablets of Mosh'aru",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Third Mosh'aru Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Fourth Mosh'aru Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tirisfal Glades",
-            "id": 5901,
-            "objectivesStale": true,
-            "title": "A Plague Upon Thee",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 100,
-                "text": "0/100 Plagueland Termites",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 4293,
-            "objectivesStale": true,
-            "title": "A Sample of Slime...",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Corrupted Felwood Sample",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 3568,
-            "objectivesStale": true,
-            "title": "Seeping Corruption",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #1",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #2",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #3",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #4",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 5023,
-            "objectivesStale": true,
-            "title": "Better Late Than Never",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Check with the Royal Overseers of the Undercity to learn the whereabouts of a Jeremiah Felstone.  There is usually a census officer located near guild and tabard registration.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 5231,
-            "objectivesStale": true,
-            "title": "Target: Dalson's Tears",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Dalson's Tears Cauldron Key",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4971,
-            "objectivesStale": true,
-            "title": "A Matter of Time",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "5/15 Temporal Parasite slain",
-                "finished": false,
-                "numFulfilled": 5
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 964,
-            "objectivesStale": true,
-            "title": "Skeletal Fragments",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 15,
-                "text": "0/15 Skeletal Fragments",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 105,
-            "objectivesStale": true,
-            "title": "Alas, Andorhal",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Araj's Phylactery Shard",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
             "objectivesStale": true,
@@ -7731,6 +7559,67 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 5152,
+            "title": "Auntie Marlene",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 5065,
+            "objectivesStale": true,
+            "title": "The Lost Tablets of Mosh'aru",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Third Mosh'aru Tablet",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Fourth Mosh'aru Tablet",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 6024,
+            "objectivesStale": true,
+            "title": "Hameya's Plea",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Hameya's Key",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Felwood",
             "id": 5159,
             "objectivesStale": true,
@@ -7972,6 +7861,27 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Tirisfal Glades",
+            "id": 5901,
+            "objectivesStale": true,
+            "title": "A Plague Upon Thee",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 100,
+                "text": "0/100 Plagueland Termites",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4289,
             "objectivesStale": true,
@@ -8024,6 +7934,165 @@
                 "numFulfilled": 0
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 4293,
+            "objectivesStale": true,
+            "title": "A Sample of Slime...",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "3/5 Corrupted Felwood Sample",
+                "finished": false,
+                "numFulfilled": 3
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 3568,
+            "objectivesStale": true,
+            "title": "Seeping Corruption",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #1",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #2",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #3",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #4",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5050,
+            "objectivesStale": true,
+            "title": "Good Luck Charm",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Return to Janice Felstone in Western Plaguelands her Good Luck Half-Charm.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 4984,
+            "objectivesStale": true,
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5234,
+            "objectivesStale": true,
+            "title": "Return to the Bulwark",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Filled Writhing Haunt Bottle to Shadow Priestess Vandis at The Bulwark, Western Plaguelands.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5514,
+            "objectivesStale": true,
+            "title": "Mold Rhymes With...",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Imbued Skeletal Fragments and 15 gold coins to Krinkle Goodsteel in Gadgetzan.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           }
         ],
         "completedAvailable": true
@@ -8032,16 +8101,16 @@
         "activeExpected": 39,
         "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 989,
+        "completedNamed": 1004,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796539473,
-        "completedCapturedAt": 1796539473,
+        "activeCapturedAt": 1796545704,
+        "completedCapturedAt": 1796545704,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796539473,
+        "gearCapturedAt": 1796545704,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796539473
+        "talentsCapturedAt": 1796545704
       },
       "client": {
         "addonVersion": "1.0.6",
