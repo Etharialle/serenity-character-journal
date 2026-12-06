@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-06T20:18:49+00:00",
+      "updatedAt": "2026-12-06T21:21:54+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -60,7 +60,7 @@
               "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Durability 45 / 50"
+              "left": "Durability 32 / 50"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 63 / 70"
+              "left": "Durability 48 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -207,7 +207,7 @@
               "left": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects."
             },
             {
-              "left": "Durability 72 / 80"
+              "left": "Durability 55 / 80"
             },
             {
               "left": "Requires Level 26"
@@ -248,7 +248,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 22 / 30"
+              "left": "Durability 16 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -295,7 +295,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 56 / 75"
+              "left": "Durability 40 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -339,7 +339,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 36 / 40"
+              "left": "Durability 28 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -380,7 +380,7 @@
               "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
             },
             {
-              "left": "Durability 27 / 35"
+              "left": "Durability 19 / 35"
             },
             {
               "left": "Requires Level 52"
@@ -427,7 +427,7 @@
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Durability 26 / 30"
+              "left": "Durability 20 / 30"
             },
             {
               "left": "Requires Level 43"
@@ -541,38 +541,41 @@
               "left": "Classes: Shaman"
             },
             {
+              "left": "Cooldown remaining: 45 |4Sec:Sec;"
+            },
+            {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 1,
+          "itemLevel": 51,
           "slot": "Trinket 2",
-          "name": "Argent Dawn Commission",
-          "icon": 133440,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:12846::::::::60:1489::11:::::::|h[Argent Dawn Commission]|h|r",
+          "name": "Jewel of the Guard Captain",
+          "icon": 134891,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:270225::::::::60:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 14,
-          "itemId": 12846,
+          "itemId": 270225,
           "tooltip": [
             {
-              "left": "Argent Dawn Commission"
+              "left": "Jewel of the Guard Captain"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Unique"
+              "left": "Unique-Equipped"
             },
             {
               "left": "Trinket"
             },
             {
-              "left": "\"Equipping this badge is an indication of service to the Argent Dawn.\""
+              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
             }
           ]
         },
@@ -657,7 +660,10 @@
               "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
             },
             {
-              "left": "Durability 90 / 100"
+              "left": "Windfury 4 (57 min)"
+            },
+            {
+              "left": "Durability 70 / 100"
             },
             {
               "left": "Requires Level 57"
@@ -1396,7 +1402,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 685 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 690 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 1,
           "tab": "Restoration"
@@ -2120,7 +2126,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 685 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 690 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 1,
               "tab": "Restoration"
@@ -4814,6 +4820,15 @@
             "titleSource": "client"
           },
           {
+            "id": 83947
+          },
+          {
+            "id": 83948
+          },
+          {
+            "id": 83949
+          },
+          {
             "id": 84395,
             "title": "Undead Potatoes",
             "titleSource": "client"
@@ -7321,69 +7336,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 92343,
-            "objectivesStale": true,
-            "title": "Get to the Roots of It",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Nordrassil Root Cap",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97198,
-            "objectivesStale": true,
-            "title": "Blackmaw Magic",
-            "level": 59,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Blackmaw Ritual Totem",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackmaw Hold",
-            "id": 97327,
-            "objectivesStale": true,
-            "title": "Blackmaw Pouches",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Blackmaw Pouch",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4082,
             "objectivesStale": true,
@@ -7639,16 +7591,16 @@
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 Highlord Omokk slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Highlord Omokk slain",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 War Master Voone slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 War Master Voone slain",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
@@ -7736,6 +7688,177 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "0/1 Hameya's Key",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tirisfal Glades",
+            "id": 5901,
+            "objectivesStale": true,
+            "title": "A Plague Upon Thee",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 100,
+                "text": "0/100 Plagueland Termites",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 3568,
+            "objectivesStale": true,
+            "title": "Seeping Corruption",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #1",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #2",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #3",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Filled Vial Labeled #4",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Undercity",
+            "id": 5961,
+            "title": "The Champion of the Banshee Queen",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 4984,
+            "objectivesStale": true,
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 92343,
+            "objectivesStale": true,
+            "title": "Get to the Roots of It",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Nordrassil Root Cap",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97198,
+            "objectivesStale": true,
+            "title": "Blackmaw Magic",
+            "level": 59,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Blackmaw Ritual Totem",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackmaw Hold",
+            "id": 97327,
+            "objectivesStale": true,
+            "title": "Blackmaw Pouches",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Blackmaw Pouch",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7985,27 +8108,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Tirisfal Glades",
-            "id": 5901,
-            "objectivesStale": true,
-            "title": "A Plague Upon Thee",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 100,
-                "text": "0/100 Plagueland Termites",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4289,
             "objectivesStale": true,
@@ -8062,93 +8164,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Undercity",
-            "id": 3568,
-            "objectivesStale": true,
-            "title": "Seeping Corruption",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #1",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #2",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #3",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #4",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 5961,
-            "title": "The Champion of the Banshee Queen",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4984,
-            "objectivesStale": true,
-            "title": "The Wildlife Suffers Too",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Diseased Wolf slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Shaman",
             "id": 8258,
             "objectivesStale": true,
@@ -8176,14 +8191,14 @@
         "equippedCount": 17,
         "completedNamed": 1018,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796587938,
-        "completedCapturedAt": 1796587938,
+        "activeCapturedAt": 1796591865,
+        "completedCapturedAt": 1796591865,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796587938,
+        "gearCapturedAt": 1796591865,
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796587938
+        "talentsCapturedAt": 1796591865
       },
       "client": {
         "addonVersion": "1.0.6",
