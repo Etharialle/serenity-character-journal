@@ -3,31 +3,28 @@
   "characters": [
     {
       "classToken": "SHAMAN",
-      "xp": 201917,
-      "restedXP": 4970,
-      "xpMax": 209800,
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
       "faction": "Horde",
       "sex": 3,
-      "level": 59,
+      "level": 60,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Shaman",
       "attunementItems": {
         "16309": 0,
-        "277507": 1,
+        "277507": 0,
         "17191": 0,
         "12344": 0,
         "11140": 0,
-        "11000": 1,
+        "11000": 0,
         "12382": 0,
         "13704": 0,
         "18249": 0,
         "6893": 0,
-        "7146": 1
+        "7146": 0
       },
-      "updatedAt": "2026-12-06T14:59:33+00:00",
+      "updatedAt": "2026-12-06T16:19:56+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -36,7 +33,7 @@
           "name": "Undying Headdress",
           "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274644::::::::59:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::60:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
           "itemId": 274644,
           "tooltip": [
@@ -66,7 +63,7 @@
               "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Durability 69 / 70"
+              "left": "Durability 68 / 70"
             },
             {
               "left": "Requires Level 43"
@@ -80,7 +77,7 @@
           "name": "Courier's Clasp",
           "icon": 133302,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:279833::::::::59:1489::11:::::::|h[Courier's Clasp]|h|r",
+          "link": "|cnIQ3:|Hitem:279833::::::::60:1489::11:::::::|h[Courier's Clasp]|h|r",
           "slotId": 2,
           "itemId": 279833,
           "tooltip": [
@@ -114,7 +111,7 @@
           "name": "Savage Gladiator Shoulders",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:277117::::::::59:1489::1::1:28:5238:::::|h[Savage Gladiator Shoulders]|h|r",
+          "link": "|cnIQ3:|Hitem:277117::::::::60:1489::1::1:28:5238:::::|h[Savage Gladiator Shoulders]|h|r",
           "slotId": 3,
           "itemId": 277117,
           "tooltip": [
@@ -183,7 +180,7 @@
               "left": " "
             },
             {
-              "left": "Durability 69 / 70"
+              "left": "Durability 68 / 70"
             },
             {
               "left": "Requires Level 52"
@@ -197,7 +194,7 @@
           "name": "Airy Windseeker's Shirt",
           "icon": 7813757,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:273815::::::::59:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:273815::::::::60:1489:::::::::|h[Airy Windseeker's Shirt]|h|r",
           "slotId": 4,
           "itemId": 273815,
           "tooltip": [
@@ -216,7 +213,7 @@
           "name": "Crowfeather Tunic",
           "icon": 132721,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:275832::::::::59:1489::11:::::::|h[Crowfeather Tunic]|h|r",
+          "link": "|cnIQ2:|Hitem:275832::::::::60:1489::11:::::::|h[Crowfeather Tunic]|h|r",
           "slotId": 5,
           "itemId": 275832,
           "tooltip": [
@@ -254,7 +251,7 @@
           "name": "Dawnspire Cord",
           "icon": 132500,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:12466::::::::59:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
+          "link": "|cnIQ3:|Hitem:12466::::::::60:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
           "slotId": 6,
           "itemId": 12466,
           "tooltip": [
@@ -292,7 +289,7 @@
           "name": "Luminary Kilt",
           "icon": 134593,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:11823::::::::59:1489::1:::::::|h[Luminary Kilt]|h|r",
+          "link": "|cnIQ3:|Hitem:11823::::::::60:1489::1:::::::|h[Luminary Kilt]|h|r",
           "slotId": 7,
           "itemId": 11823,
           "tooltip": [
@@ -322,7 +319,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 72 / 75"
+              "left": "Durability 71 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -336,7 +333,7 @@
           "name": "Greaves of Withering Despair",
           "icon": 132547,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:22240::::::::59:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
+          "link": "|cnIQ3:|Hitem:22240::::::::60:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
           "slotId": 8,
           "itemId": 22240,
           "tooltip": [
@@ -380,7 +377,7 @@
           "name": "Cinderhide Armsplints of Healing",
           "icon": 132601,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:11764::::::::59:1489::1:1:12962:1:28:5238:::::|h[Cinderhide Armsplints of Healing]|h|r",
+          "link": "|cnIQ3:|Hitem:11764::::::::60:1489::1:1:12962:1:28:5238:::::|h[Cinderhide Armsplints of Healing]|h|r",
           "slotId": 9,
           "itemId": 11764,
           "tooltip": [
@@ -404,7 +401,7 @@
               "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "Durability 34 / 35"
             },
             {
               "left": "Requires Level 52"
@@ -418,7 +415,7 @@
           "name": "Azurite Fists",
           "icon": 132964,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:20369::::::::59:1489::11:::::::|h[Azurite Fists]|h|r",
+          "link": "|cnIQ3:|Hitem:20369::::::::60:1489::11:::::::|h[Azurite Fists]|h|r",
           "slotId": 10,
           "itemId": 20369,
           "tooltip": [
@@ -462,7 +459,7 @@
           "name": "Bloodmaster's Ring",
           "icon": 133367,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:275043::::::::59:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
+          "link": "|cnIQ3:|Hitem:275043::::::::60:1489::11:::::::|h[Bloodmaster's Ring]|h|r",
           "slotId": 11,
           "itemId": 275043,
           "tooltip": [
@@ -493,7 +490,7 @@
           "name": "Eye of Orgrimmar",
           "icon": 133347,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:12545::::::::59:1489::11:::::::|h[Eye of Orgrimmar]|h|r",
+          "link": "|cnIQ3:|Hitem:12545::::::::60:1489::11:::::::|h[Eye of Orgrimmar]|h|r",
           "slotId": 12,
           "itemId": 12545,
           "tooltip": [
@@ -524,7 +521,7 @@
           "name": "Enamored Water Spirit",
           "icon": 135463,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:20503::::::::59:1489::11:::::::|h[Enamored Water Spirit]|h|r",
+          "link": "|cnIQ3:|Hitem:20503::::::::60:1489::11:::::::|h[Enamored Water Spirit]|h|r",
           "slotId": 13,
           "itemId": 20503,
           "tooltip": [
@@ -556,29 +553,32 @@
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 1,
+          "itemLevel": 51,
           "slot": "Trinket 2",
-          "name": "Argent Dawn Commission",
-          "icon": 133440,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:12846::::::::59:1489::11:::::::|h[Argent Dawn Commission]|h|r",
+          "name": "Jewel of the Guard Captain",
+          "icon": 134891,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:270225::::::::60:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
           "slotId": 14,
-          "itemId": 12846,
+          "itemId": 270225,
           "tooltip": [
             {
-              "left": "Argent Dawn Commission"
+              "left": "Jewel of the Guard Captain"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Unique"
+              "left": "Unique-Equipped"
             },
             {
               "left": "Trinket"
             },
             {
-              "left": "\"Equipping this badge is an indication of service to the Argent Dawn.\""
+              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
             }
           ]
         },
@@ -589,7 +589,7 @@
           "name": "Priestess Cloak",
           "icon": 133767,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:274613::::::::59:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
+          "link": "|cnIQ3:|Hitem:274613::::::::60:1489::1::1:28:4522:::::|h[Priestess Cloak]|h|r",
           "slotId": 15,
           "itemId": 274613,
           "tooltip": [
@@ -626,7 +626,7 @@
           "name": "The Rockpounder",
           "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9413::::::::59:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::60:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
           "itemId": 9413,
           "tooltip": [
@@ -654,7 +654,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 3 (53 min)"
+              "left": "Windfury 3 (52 min)"
             },
             {
               "left": "Durability 100 / 100"
@@ -671,7 +671,7 @@
           "name": "Totem of Charged Flames",
           "icon": 134919,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263412::::::::59:1489::11:::::::|h[Totem of Charged Flames]|h|r",
+          "link": "|cnIQ2:|Hitem:263412::::::::60:1489::11:::::::|h[Totem of Charged Flames]|h|r",
           "slotId": 18,
           "itemId": 263412,
           "tooltip": [
@@ -776,7 +776,7 @@
           "column": 4,
           "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
           "icon": 135817,
-          "rank": 0,
+          "rank": 1,
           "tab": "Elemental Combat"
         },
         {
@@ -1390,7 +1390,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 548 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 552 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -1400,7 +1400,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 8,
+          "points": 9,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -1484,7 +1484,7 @@
               "column": 4,
               "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
               "icon": 135817,
-              "rank": 0,
+              "rank": 1,
               "tab": "Elemental Combat"
             },
             {
@@ -2114,7 +2114,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 548 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 552 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -4135,6 +4135,21 @@
             "titleSource": "previous"
           },
           {
+            "id": 5235,
+            "title": "Target: Gahrron's Withering",
+            "titleSource": "previous"
+          },
+          {
+            "id": 5236,
+            "title": "Return to the Bulwark",
+            "titleSource": "client"
+          },
+          {
+            "id": 5238,
+            "title": "Mission Accomplished!",
+            "titleSource": "client"
+          },
+          {
             "id": 5241,
             "title": "Uncle Carlin",
             "titleSource": "client"
@@ -4437,6 +4452,11 @@
           {
             "id": 7492,
             "title": "Camp Mojache",
+            "titleSource": "client"
+          },
+          {
+            "id": 7667,
+            "title": "Material Assistance",
             "titleSource": "client"
           },
           {
@@ -4766,39 +4786,6 @@
             "id": 81955,
             "title": "A Mind of Metal",
             "titleSource": "client"
-          },
-          {
-            "id": 83972
-          },
-          {
-            "id": 83973
-          },
-          {
-            "id": 83974
-          },
-          {
-            "id": 83975
-          },
-          {
-            "id": 83977
-          },
-          {
-            "id": 83978
-          },
-          {
-            "id": 83979
-          },
-          {
-            "id": 83980
-          },
-          {
-            "id": 83981
-          },
-          {
-            "id": 83982
-          },
-          {
-            "id": 83983
           },
           {
             "id": 84395,
@@ -6882,6 +6869,11 @@
             "titleSource": "client"
           },
           {
+            "id": 97168,
+            "title": "Material Assistance",
+            "titleSource": "client"
+          },
+          {
             "id": 97170,
             "title": "Learning to Ride",
             "titleSource": "client"
@@ -7232,159 +7224,9 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Eastern Plaguelands",
-            "id": 5152,
-            "title": "Auntie Marlene",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Eastern Plaguelands",
-            "id": 5065,
-            "title": "The Lost Tablets of Mosh'aru",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Third Mosh'aru Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Fourth Mosh'aru Tablet",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Eastern Plaguelands",
-            "id": 6024,
-            "title": "Hameya's Plea",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Hameya's Key",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tirisfal Glades",
-            "id": 5901,
-            "title": "A Plague Upon Thee",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 100,
-                "text": "0/100 Plagueland Termites",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4984,
-            "title": "The Wildlife Suffers Too",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Diseased Wolf slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 5514,
-            "title": "Mold Rhymes With...",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Imbued Skeletal Fragments and 15 gold coins to Krinkle Goodsteel in Gadgetzan.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 5235,
-            "title": "Target: Gahrron's Withering",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Gahrron's Withering Cauldron Key",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Arathi Highlands",
             "id": 656,
+            "objectivesStale": true,
             "title": "Summoning the Princess",
             "level": 50,
             "isFailed": false,
@@ -7409,7 +7251,7 @@
             "level": 52,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7417,6 +7259,7 @@
             "isWeekly": false,
             "zone": "Blackmaw Hold",
             "id": 92343,
+            "objectivesStale": true,
             "title": "Get to the Roots of It",
             "level": 55,
             "isFailed": false,
@@ -7437,6 +7280,7 @@
             "isWeekly": false,
             "zone": "Blackmaw Hold",
             "id": 97198,
+            "objectivesStale": true,
             "title": "Blackmaw Magic",
             "level": 59,
             "isFailed": false,
@@ -7457,6 +7301,7 @@
             "isWeekly": false,
             "zone": "Blackmaw Hold",
             "id": 97327,
+            "objectivesStale": true,
             "title": "Blackmaw Pouches",
             "level": 60,
             "isFailed": false,
@@ -7477,6 +7322,7 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4082,
+            "objectivesStale": true,
             "title": "KILL ON SIGHT: High Ranking Dark Iron Officials",
             "level": 54,
             "isFailed": false,
@@ -7511,6 +7357,7 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4201,
+            "objectivesStale": true,
             "title": "The Love Potion",
             "level": 54,
             "isFailed": false,
@@ -7545,6 +7392,7 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4123,
+            "objectivesStale": true,
             "title": "The Heart of the Mountain",
             "level": 55,
             "isFailed": false,
@@ -7565,6 +7413,7 @@
             "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 3907,
+            "objectivesStale": true,
             "title": "Disharmony of Fire",
             "level": 56,
             "isFailed": false,
@@ -7592,6 +7441,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4862,
+            "objectivesStale": true,
             "title": "En-Ay-Es-Tee-Why",
             "level": 59,
             "isFailed": false,
@@ -7612,6 +7462,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4729,
+            "objectivesStale": true,
             "title": "Kibler's Exotic Pets",
             "level": 59,
             "isFailed": false,
@@ -7636,7 +7487,7 @@
             "level": 59,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7644,6 +7495,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4724,
+            "objectivesStale": true,
             "title": "The Pack Mistress",
             "level": 59,
             "isFailed": false,
@@ -7664,6 +7516,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 98325,
+            "objectivesStale": true,
             "title": "Blood and Thunder",
             "level": 60,
             "isFailed": false,
@@ -7684,6 +7537,7 @@
             "isWeekly": false,
             "zone": "Blackrock Spire",
             "id": 4866,
+            "objectivesStale": true,
             "title": "Mother's Milk",
             "level": 60,
             "isFailed": false,
@@ -7704,6 +7558,7 @@
             "isWeekly": false,
             "zone": "Burning Steppes",
             "id": 4061,
+            "objectivesStale": true,
             "title": "The Rise of the Machines",
             "level": 54,
             "isFailed": false,
@@ -7722,13 +7577,75 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 5152,
+            "title": "Auntie Marlene",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 5065,
+            "objectivesStale": true,
+            "title": "The Lost Tablets of Mosh'aru",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Third Mosh'aru Tablet",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Fourth Mosh'aru Tablet",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 6024,
+            "objectivesStale": true,
+            "title": "Hameya's Plea",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Hameya's Key",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Felwood",
             "id": 5159,
+            "objectivesStale": true,
             "title": "Cleansed Water Returns to Felwood",
             "level": 54,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -7744,6 +7661,7 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 4102,
+            "objectivesStale": true,
             "title": "Cleansing Felwood",
             "level": 55,
             "isFailed": false,
@@ -7768,7 +7686,7 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7776,6 +7694,7 @@
             "isWeekly": false,
             "zone": "Felwood",
             "id": 4521,
+            "objectivesStale": true,
             "title": "Wild Guardians",
             "level": 56,
             "isFailed": false,
@@ -7803,11 +7722,12 @@
             "isWeekly": false,
             "zone": "Moonglade",
             "id": 92612,
+            "objectivesStale": true,
             "title": "Aid from Moonglade",
             "level": 58,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -7823,6 +7743,7 @@
             "isWeekly": false,
             "zone": "Mount Hyjal",
             "id": 94504,
+            "objectivesStale": true,
             "title": "Barkskin Beginnings",
             "level": 57,
             "isFailed": false,
@@ -7843,6 +7764,7 @@
             "isWeekly": false,
             "zone": "Mount Hyjal",
             "id": 93826,
+            "objectivesStale": true,
             "title": "Deal Dread to Deadwood",
             "level": 57,
             "isFailed": false,
@@ -7870,6 +7792,7 @@
             "isWeekly": false,
             "zone": "Scholomance",
             "id": 5341,
+            "objectivesStale": true,
             "title": "Barov Family Fortune",
             "level": 60,
             "isFailed": false,
@@ -7915,7 +7838,7 @@
             "level": 55,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -7923,6 +7846,7 @@
             "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
+            "objectivesStale": true,
             "title": "Winterfall Activity",
             "level": 58,
             "isFailed": false,
@@ -7955,8 +7879,30 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Tirisfal Glades",
+            "id": 5901,
+            "objectivesStale": true,
+            "title": "A Plague Upon Thee",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 100,
+                "text": "0/100 Plagueland Termites",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 4289,
+            "objectivesStale": true,
             "title": "The Apes of Un'Goro",
             "level": 55,
             "isFailed": false,
@@ -7991,6 +7937,7 @@
             "isWeekly": false,
             "zone": "Un'Goro Crater",
             "id": 87492,
+            "objectivesStale": true,
             "title": "Uncanny Crystal",
             "level": 55,
             "isFailed": false,
@@ -8011,6 +7958,7 @@
             "isWeekly": false,
             "zone": "Undercity",
             "id": 3568,
+            "objectivesStale": true,
             "title": "Seeping Corruption",
             "level": 52,
             "isFailed": false,
@@ -8046,24 +7994,99 @@
                 "numFulfilled": 0
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 4984,
+            "objectivesStale": true,
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5514,
+            "objectivesStale": true,
+            "title": "Mold Rhymes With...",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Imbued Skeletal Fragments and 15 gold coins to Krinkle Goodsteel in Gadgetzan.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Shaman",
+            "id": 8258,
+            "objectivesStale": true,
+            "title": "The Darkreaver Menace",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Darkreaver's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
         "activeExpected": 37,
-        "talents": "ok",
+        "talents": "stale",
         "equippedCount": 17,
-        "completedNamed": 1008,
+        "completedNamed": 1013,
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796569173,
-        "completedCapturedAt": 1796569173,
+        "activeCapturedAt": 1796571615,
+        "completedCapturedAt": 1796571615,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796569173,
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796569173
+        "gearCapturedAt": 1796571615,
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796571615
       },
       "client": {
         "addonVersion": "1.0.6",
