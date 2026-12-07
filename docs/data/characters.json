@@ -8239,7 +8239,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-06T20:53:00+00:00",
+      "updatedAt": "2026-12-06T23:59:08+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -8510,30 +8510,39 @@
         },
         {
           "equipLoc": "INVTYPE_SHIELD",
-          "itemLevel": 4,
+          "itemLevel": 13,
           "slot": "Off Hand",
-          "name": "Bent Large Shield",
-          "icon": 134955,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:2211::::::::8:1491:::::::::|h[Bent Large Shield]|h|r",
+          "name": "Grizzly Buckler of Stamina",
+          "icon": 134956,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:15298::::::::8:1491::1:1:12731:1:28:5244:::::|h[Grizzly Buckler of Stamina]|h|r",
           "slotId": 17,
-          "itemId": 2211,
+          "itemId": 15298,
           "tooltip": [
             {
-              "left": "Bent Large Shield"
+              "left": "Grizzly Buckler of Stamina"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Off Hand",
               "right": "Shield"
             },
             {
-              "left": "32 Armor"
+              "left": "274 Armor"
             },
             {
-              "left": "1 Block"
+              "left": "5 Block"
             },
             {
-              "left": "Durability 25 / 30"
+              "left": "+1 Stamina"
+            },
+            {
+              "left": "Durability 50 / 50"
+            },
+            {
+              "left": "Requires Level 8"
             }
           ]
         }
@@ -10425,21 +10434,30 @@
       },
       "coverage": {
         "activeExpected": 4,
-        "talents": "stale",
+        "stats": "stale",
         "equippedCount": 11,
+        "activeCapturedAt": 1796601543,
+        "completedCapturedAt": 1796601543,
         "completedNamed": 53,
-        "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "activeCapturedAt": 1796590374,
-        "completedCapturedAt": 1796590374,
+        "statsCapturedAt": 1796601543,
+        "talents": "stale",
+        "gearCapturedAt": 1796601543,
         "talentSource": "C_Traits",
-        "gearCapturedAt": 1796590374,
+        "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796590374
+        "talentsCapturedAt": 1796601543
+      },
+      "stats": {
+        "mp5OutOfCasting": 0,
+        "healingPower": 0,
+        "mp5WhileCasting": 0,
+        "spirit": 28,
+        "intellect": 20
       },
       "client": {
-        "addonVersion": "1.0.6",
+        "addonVersion": "1.0.7",
         "clientBuild": "71309",
         "interfaceVersion": 16001,
         "locale": "enUS",
