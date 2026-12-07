@@ -375,20 +375,38 @@ function renderAttunements(c){
   }
   target.replaceChildren(...out,sources);
 }
+const statProfileOverrides=new Map();
+function autoStatProfile(c){
+  const cls=String(c.classToken||c.className||c.class||"").toUpperCase();
+  const trees=array(c.talentTrees).map(t=>({name:String(t.name||"").toLowerCase(),points:Number(t.points)||0}));
+  const protection=trees.find(t=>t.name==="protection")?.points||0;
+  if (["WARRIOR","PALADIN"].includes(cls)&&protection>0&&trees.every(t=>t.points<=protection))return "tank";
+  if(cls==="WARRIOR"&&!trees.some(t=>t.points>0))return "tank";
+  return "healer";
+}
 function renderCharacterStats(c){
-  const s=c.stats||{}, fields=[["Healing power","healingPower"],["Maximum mana","maxMana"],["Intellect","intellect"],["Spirit","spirit"],["MP5 (casting)","mp5WhileCasting"],["MP5 (outside casting)","mp5OutOfCasting"]];
-  const fmt=v=>typeof v==="number"&&Number.isFinite(v)&&v>=0?Number(v.toFixed(1)).toLocaleString():"Not captured";
-  byId("character-stats").replaceChildren(...fields.map(([label,k])=>metric(label,fmt(s[k]))));
-  const when=c.coverage?.statsCapturedAt, state=c.coverage?.stats;
-  byId("stat-capture").textContent=state==="stale"?"Last known"+(when?" · "+timestamp(when):""):when?"Captured "+timestamp(when)+(state==="partial"?" · Partial":""):"Awaiting stat export";
+  const selector=byId("stat-profile"), storageKey="serenity.stats."+key(c);
+  let mode=statProfileOverrides.get(storageKey)||"auto";
+  try{const stored=localStorage.getItem(storageKey);if(["auto","healer","tank"].includes(stored)&&!statProfileOverrides.has(storageKey))mode=stored;}catch(_){}
+  selector.value=mode;
+  selector.onchange=()=>{statProfileOverrides.set(storageKey,selector.value);try{localStorage.setItem(storageKey,selector.value);}catch(_){}renderCharacterStats(c);};
+  const tank=(mode==="auto"?autoStatProfile(c):mode)==="tank";
+  byId("stat-profile-heading").textContent=tank?"Character sheet — Tank":"Character sheet — Healing";
+  byId("stat-caveat").textContent=tank?"Effective stats at capture, including talents and active buffs. Avoidance is shown as percentages; defense is skill, not rating.":"Effective stats at capture, including talents and any active buffs. MP5 is mana regeneration per five seconds.";
+  const s=c.stats||{}, fields=tank?[["Maximum health","maxHealth"],["Armor","armor"],["Stamina","stamina"],["Defense skill","defense"],["Dodge","dodgeChance","%"],["Parry","parryChance","%"],["Block chance","blockChance","%"],["Block value","blockValue"],["Strength","strength"],["Agility","agility"],["Attack power","attackPower"]]:[["Healing power","healingPower"],["Maximum mana","maxMana"],["Intellect","intellect"],["Spirit","spirit"],["MP5 (casting)","mp5WhileCasting"],["MP5 (outside casting)","mp5OutOfCasting"]];
+  const fmt=(v,suffix="")=>typeof v==="number"&&Number.isFinite(v)&&v>=0?Number(v.toFixed(1)).toLocaleString()+suffix:"Not captured";
+  byId("character-stats").replaceChildren(...fields.map(([label,k,suffix])=>metric(label,fmt(s[k],suffix))));
+  const when=c.coverage?.statsCapturedAt, state=c.coverage?.stats, partial=fields.some(([,k])=>typeof s[k]!=="number");
+  byId("stat-capture").textContent=state==="stale"?"Last known"+(when?" — "+timestamp(when):"")+(partial?" · Partial":""):when?"Captured "+timestamp(when)+(partial?" · Partial":""):"Awaiting stat export";
   const gear=array(c.gear), complete=gear.length>0&&gear.every(g=>array(g.tooltip).length>0)&&c.client?.locale==="enUS";
-  const b={healingPower:0,intellect:0,spirit:0,mp5:0};
-  const patterns={intellect:/^\+(\d+) Intellect$/,spirit:/^\+(\d+) Spirit$/,healingPower:/Increases (?:healing done by up to (\d+)|damage and healing done by magical spells and effects by up to (\d+))/i,mp5:/Restores (\d+) Mana per 5 sec\./i};
+  const patterns=tank?{armor:/^(\d+) Armor$/,stamina:/^\+(\d+) Stamina$/,strength:/^\+(\d+) Strength$/,agility:/^\+(\d+) Agility$/,defense:/^(?:Equip: )?(?:Increases defense(?: skill)? by (\d+)|\+(\d+) Defense(?: Skill)?)\.?$/i,blockValue:/^(\d+) Block$/i}:{intellect:/^\+(\d+) Intellect$/,spirit:/^\+(\d+) Spirit$/,healingPower:/Increases (?:healing done by up to (\d+)|damage and healing done by magical spells and effects by up to (\d+))/i,mp5:/Restores (\d+) Mana per 5 sec\./i};
+  const b=Object.fromEntries(Object.keys(patterns).map(k=>[k,0]));
   if(complete)for(const item of gear)for(const line of array(item.tooltip)){
     const text=plain(line.left);
     for(const [k,re] of Object.entries(patterns)){const m=text.match(re);if(m)b[k]+=Number(m[1]??m[2]);}
   }
-  byId("gear-bonuses").replaceChildren(...[["Healing power","healingPower"],["Intellect","intellect"],["Spirit","spirit"],["MP5 (gear)","mp5"]].map(([label,k])=>metric(label,complete?"+"+count(b[k]):"Not captured")));
+  const bonuses=tank?[["Armor (gear)","armor"],["Stamina","stamina"],["Strength","strength"],["Agility","agility"],["Defense skill","defense"],["Block value","blockValue"]]:[["Healing power","healingPower"],["Intellect","intellect"],["Spirit","spirit"],["MP5 (gear)","mp5"]];
+  byId("gear-bonuses").replaceChildren(...bonuses.map(([label,k])=>metric(label,complete?"+"+count(b[k]):"Not captured")));
   byId("gear-bonus-capture").textContent=complete?(coverage(c,"gear")==="stale"?"Last known gear":"Equipped items"):"Incomplete or non-English tooltips";
 }
 function renderXP(c){

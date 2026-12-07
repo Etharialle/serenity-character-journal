@@ -149,3 +149,5 @@ tbody tr:hover{background:var(--surface2)}
 .stat-grid .metric{background:var(--surface);border:0!important;padding:12px}
 .stat-grid .metric strong{font-size:clamp(16px,2vw,23px);overflow-wrap:anywhere}
 .stat-caveat{margin:8px 0 16px}
+
+.stat-profile{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:11px}.stat-profile select{background:var(--surface);color:var(--text);border:1px solid var(--stroke);padding:4px 6px;border-radius:3px}

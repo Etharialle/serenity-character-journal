@@ -23,12 +23,16 @@ class SyncTests(unittest.TestCase):
     self.assertTrue(c['quests']['completedAvailable'])
  def test_stats(self):
     raw=Parser(SAMPLE).parse()
-    raw["stats"]={"healingPower":365,"maxMana":4900,"intellect":250,"spirit":150,"mp5WhileCasting":23.5,"mp5OutOfCasting":90,"private":99}
+    raw["stats"]={"healingPower":365,"maxMana":4900,"intellect":250,"spirit":150,"mp5WhileCasting":23.5,"mp5OutOfCasting":90,"maxHealth":3000,"armor":1550,"defense":235,"blockChance":7.25,"dodgeChance":101,"private":99}
     raw["coverage"].update(stats="ok",statsCapturedAt=1795900000)
     current=sanitize(raw)
     self.assertEqual(current["stats"]["healingPower"],365)
     self.assertEqual(current["stats"]["mp5WhileCasting"],23.5)
     self.assertNotIn("private",current["stats"])
+    self.assertEqual(current["stats"]["defense"],235)
+    self.assertEqual(current["stats"]["maxHealth"],3000)
+    self.assertEqual(current["stats"]["blockChance"],7.25)
+    self.assertNotIn("dodgeChance",current["stats"])
     raw["stats"]={"maxMana":0,"healingPower":True,"spirit":-1,"intellect":float("inf")}
     missing=sanitize(raw)
     self.assertNotIn("stats",missing)

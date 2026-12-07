@@ -1,5 +1,5 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
-local ADDON_VERSION = "1.0.7"
+local ADDON_VERSION = "1.0.8"
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
 local lastDiagnostic = "No capture attempted"
@@ -46,6 +46,20 @@ local function characterStats()
         v=num(v)
         if v and v>=0 then stats[key]=v*(scale or 1) end
     end
+    local _,strength=safe(UnitStat,"player",1)
+    local _,agility=safe(UnitStat,"player",2)
+    local _,stamina=safe(UnitStat,"player",3)
+    put("strength",strength); put("agility",agility); put("stamina",stamina)
+    local maxHealth=num(safe(UnitHealthMax,"player"))
+    if maxHealth and maxHealth>0 then put("maxHealth",maxHealth) end
+    local _,armor=safe(UnitArmor,"player")
+    put("armor",armor)
+    local defenseBase,defenseBonus=safe(UnitDefense,"player")
+    if num(defenseBase) and num(defenseBonus) then put("defense",defenseBase+defenseBonus) end
+    put("dodgeChance",safe(GetDodgeChance)); put("parryChance",safe(GetParryChance))
+    put("blockChance",safe(GetBlockChance)); put("blockValue",safe(GetShieldBlock))
+    local ap,positive,negative=safe(UnitAttackPower,"player")
+    if num(ap) and num(positive) and num(negative) then put("attackPower",ap+positive+negative) end
     local _,intellect=safe(UnitStat,"player",4)
     local _,spirit=safe(UnitStat,"player",5)
     put("intellect",intellect); put("spirit",spirit)
@@ -444,7 +458,11 @@ local function snapshot(reason)
     local stats=reason~="logout" and characterStats() or nil
     local statsAt=stats and stamp or nil
     local statsCoverage=stats and "partial" or "unavailable"
-    if stats and stats.healingPower and stats.maxMana and stats.intellect and stats.spirit and stats.mp5OutOfCasting and stats.mp5WhileCasting then statsCoverage="ok" end
+    if stats then
+        local healer=stats.healingPower and stats.maxMana and stats.intellect and stats.spirit and stats.mp5OutOfCasting and stats.mp5WhileCasting
+        local tank=stats.maxHealth and stats.armor and stats.stamina and stats.dodgeChance and stats.parryChance and stats.blockChance and stats.blockValue and stats.defense
+        if healer or tank then statsCoverage="ok" end
+    end
     local gearAt=gearCoverage~="unavailable" and stamp or nil
     local talentAt=talentCoverage~="unavailable" and stamp or nil
     local completedAt=completedCoverage~="unavailable" and stamp or nil
@@ -554,7 +572,7 @@ for _,event in ipairs({
     "PLAYER_LOGIN","PLAYER_ENTERING_WORLD","PLAYER_LOGOUT","PLAYER_EQUIPMENT_CHANGED","GET_ITEM_INFO_RECEIVED",
     "PLAYER_TALENT_UPDATE","TRAIT_CONFIG_UPDATED","ACTIVE_TALENT_GROUP_CHANGED","CHARACTER_POINTS_CHANGED",
     "BAG_UPDATE_DELAYED","SPELLS_CHANGED","PLAYER_LEVEL_UP","PLAYER_XP_UPDATE","UPDATE_EXHAUSTION","QUEST_LOG_UPDATE","QUEST_ACCEPTED","QUEST_REMOVED","QUEST_TURNED_IN",
-    "QUEST_QUERY_COMPLETE","QUEST_DATA_LOAD_RESULT","PLAYER_REGEN_ENABLED","UNIT_STATS","UNIT_MAXPOWER","UNIT_AURA","COMBAT_RATING_UPDATE","UNIT_SPELL_HASTE"
+    "QUEST_QUERY_COMPLETE","QUEST_DATA_LOAD_RESULT","PLAYER_REGEN_ENABLED","UNIT_STATS","UNIT_MAXHEALTH","UNIT_RESISTANCES","UNIT_ATTACK_POWER","UNIT_MAXPOWER","UNIT_AURA","COMBAT_RATING_UPDATE","UNIT_SPELL_HASTE"
 }) do pcall(frame.RegisterEvent,frame,event) end
 frame:SetScript("OnEvent",function(_,event,...)
     if event=="PLAYER_LOGIN" then restoreTitles()
@@ -571,7 +589,7 @@ frame:SetScript("OnEvent",function(_,event,...)
         local id=num(...)
         if id then cachedTitle(id) end
         schedule("quest-change")
-    elseif event=="UNIT_STATS" or event=="UNIT_MAXPOWER" or event=="UNIT_AURA" or event=="UNIT_SPELL_HASTE" then
+    elseif event=="UNIT_STATS" or event=="UNIT_MAXHEALTH" or event=="UNIT_RESISTANCES" or event=="UNIT_ATTACK_POWER" or event=="UNIT_MAXPOWER" or event=="UNIT_AURA" or event=="UNIT_SPELL_HASTE" then
         if ...=="player" then schedule(event:lower()) end
     else schedule(event:lower()) end
 end)

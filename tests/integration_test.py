@@ -21,9 +21,10 @@ with tempfile.TemporaryDirectory() as temp:
     char=result["characters"][0]
     assert char["name"]=="Testshaman" and char["className"]=="Shaman"
     assert (char["xp"],char["xpMax"],char["restedXP"])==(12500,50000,2200)
-    assert char["client"]["addonVersion"]=="1.0.7"
+    assert char["client"]["addonVersion"]=="1.0.8"
     assert char["stats"]["healingPower"]==521 and char["stats"]["maxMana"]==4800
     assert abs(char["stats"]["mp5WhileCasting"]-23)<0.001
+    assert char["stats"]["maxHealth"]==3050 and char["stats"]["armor"]==1750 and char["stats"]["defense"]==235
     assert char["coverage"]["stats"]=="stale" and char["coverage"]["statsCapturedAt"]==10000
     assert char["attunementItems"]["17191"]==1 and char["attunementItems"]["16309"]==0
     assert len(char["gear"])==2 and len(char["talents"])==3

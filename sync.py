@@ -116,8 +116,8 @@ def sanitize(raw):
     c["coverage"]=pick(covered,"gear talents completedQuests activeQuests gearDetails completeQuestTitles talentDetails equippedCount talentSource completedSource completedNamed activeExpected gearCapturedAt talentsCapturedAt completedCapturedAt activeCapturedAt stats statsCapturedAt".split())
     stats=obj(raw.get("stats"))
     valid_stats={k:v for k,v in stats.items()
-                 if k in ("healingPower","maxMana","intellect","spirit","mp5OutOfCasting","mp5WhileCasting")
-                 and type(v) in (int,float) and 0<=v<=2**53-1 and (k!="maxMana" or v>0)}
+                 if k in ("healingPower","maxMana","intellect","spirit","mp5OutOfCasting","mp5WhileCasting","maxHealth","armor","stamina","strength","agility","defense","dodgeChance","parryChance","blockChance","blockValue","attackPower")
+                 and type(v) in (int,float) and 0<=v<=2**53-1 and (k not in ("maxMana","maxHealth") or v>0) and (not k.endswith("Chance") or v<=100)}
     if valid_stats: c["stats"]=valid_stats
     c["client"]=pick(raw,"addonVersion clientVersion clientBuild interfaceVersion locale reason".split())
     return c
