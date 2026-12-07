@@ -8140,7 +8140,7 @@
     },
     {
       "classToken": "WARRIOR",
-      "xp": 2499,
+      "xp": 3174,
       "restedXP": 8,
       "xpMax": 10100,
       "race": "Windshaper Skyborne",
@@ -8164,7 +8164,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T21:34:20+00:00",
+      "updatedAt": "2026-12-07T21:35:36+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -10236,6 +10236,11 @@
             "titleSource": "client"
           },
           {
+            "id": 93160,
+            "title": "The Forest's Bounty",
+            "titleSource": "client"
+          },
+          {
             "id": 93175
           },
           {
@@ -10730,26 +10735,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 93160,
-            "title": "The Forest's Bounty",
-            "level": 13,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Zephyrseed",
-                "finished": true,
-                "numFulfilled": 8
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Camping",
             "id": 97967,
             "title": "Camping 101: Fishing",
@@ -10771,21 +10756,21 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 11,
+        "activeExpected": 10,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1796679260,
-        "completedCapturedAt": 1796679260,
-        "completedNamed": 97,
-        "statsCapturedAt": 1796679258,
+        "activeCapturedAt": 1796679336,
+        "completedCapturedAt": 1796679336,
+        "completedNamed": 98,
+        "statsCapturedAt": 1796679331,
         "talents": "ok",
-        "gearCapturedAt": 1796679260,
+        "gearCapturedAt": 1796679336,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "ok",
         "completedQuests": "ok",
         "activeQuests": "ok",
-        "talentsCapturedAt": 1796679260
+        "talentsCapturedAt": 1796679336
       },
       "stats": {
         "attackPower": 106,
