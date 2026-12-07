@@ -8144,7 +8144,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 11,
+      "level": 12,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -8161,7 +8161,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T20:49:33+00:00",
+      "updatedAt": "2026-12-07T21:00:23+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -8191,7 +8191,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 50 / 65"
+              "left": "Durability 49 / 65"
             },
             {
               "left": "Requires Level 2"
@@ -8311,7 +8311,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 31 / 40"
+              "left": "Durability 30 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -8343,7 +8343,7 @@
               "left": "35 Armor"
             },
             {
-              "left": "Durability 14 / 20"
+              "left": "Durability 13 / 20"
             },
             {
               "left": "Requires Level 2"
@@ -8479,7 +8479,7 @@
               "left": "Equip: Increased Defense +1."
             },
             {
-              "left": "Durability 34 / 45"
+              "left": "Durability 33 / 45"
             },
             {
               "left": "Requires Level 9"
@@ -10622,9 +10622,9 @@
               {
                 "type": "item",
                 "numRequired": 20,
-                "text": "15/20 Pristine Shriekling Feathers",
-                "finished": false,
-                "numFulfilled": 15
+                "text": "20/20 Pristine Shriekling Feathers",
+                "finished": true,
+                "numFulfilled": 20
               }
             ]
           },
@@ -10748,9 +10748,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "0/8 Zephyrseed",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "8/8 Zephyrseed",
+                "finished": true,
+                "numFulfilled": 8
               }
             ]
           },
@@ -10782,18 +10782,18 @@
         "activeExpected": 11,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1796676561,
-        "completedCapturedAt": 1796676561,
+        "activeCapturedAt": 1796677207,
+        "completedCapturedAt": 1796677207,
         "completedNamed": 97,
-        "statsCapturedAt": 1796676561,
+        "statsCapturedAt": 1796677207,
         "talents": "stale",
-        "gearCapturedAt": 1796676561,
+        "gearCapturedAt": 1796677207,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796676561
+        "talentsCapturedAt": 1796677207
       },
       "stats": {
         "mp5OutOfCasting": 0,
