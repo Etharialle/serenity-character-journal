@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T07:20:37+00:00",
+      "updatedAt": "2026-12-07T14:58:10+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -8108,18 +8108,18 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 17,
-        "activeCapturedAt": 1796628030,
-        "completedCapturedAt": 1796628030,
+        "activeCapturedAt": 1796655468,
+        "completedCapturedAt": 1796655468,
         "completedNamed": 1021,
-        "statsCapturedAt": 1796628030,
+        "statsCapturedAt": 1796655468,
         "talents": "stale",
-        "gearCapturedAt": 1796628030,
+        "gearCapturedAt": 1796655468,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796628030
+        "talentsCapturedAt": 1796655468
       },
       "stats": {
         "maxMana": 4900,
