@@ -8140,9 +8140,6 @@
     },
     {
       "classToken": "WARRIOR",
-      "xp": 3174,
-      "restedXP": 8,
-      "xpMax": 10100,
       "race": "Windshaper Skyborne",
       "name": "Ethy",
       "faction": "Horde",
@@ -8164,7 +8161,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T21:36:25+00:00",
+      "updatedAt": "2026-12-07T21:40:39+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -8346,7 +8343,7 @@
               "left": "35 Armor"
             },
             {
-              "left": "Durability 13 / 20"
+              "left": "Durability 12 / 20"
             },
             {
               "left": "Requires Level 2"
@@ -10330,6 +10327,16 @@
             "titleSource": "client"
           },
           {
+            "id": 94485,
+            "title": "Tears of the Lady",
+            "titleSource": "client"
+          },
+          {
+            "id": 94486,
+            "title": "Feathers for Binding",
+            "titleSource": "client"
+          },
+          {
             "id": 95998,
             "title": "The Great Outdoors",
             "titleSource": "client"
@@ -10557,11 +10564,12 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 93746,
+            "objectivesStale": true,
             "title": "A Firm Response",
             "level": 9,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "monster",
@@ -10577,6 +10585,7 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 93736,
+            "objectivesStale": true,
             "title": "Unwelcome Spirits",
             "level": 9,
             "isFailed": false,
@@ -10597,6 +10606,7 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 94896,
+            "objectivesStale": true,
             "title": "Aid For The Refugees",
             "level": 11,
             "isFailed": false,
@@ -10616,27 +10626,8 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 94486,
-            "title": "Feathers for Binding",
-            "level": 11,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "20/20 Pristine Shriekling Feathers",
-                "finished": true,
-                "numFulfilled": 20
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
             "id": 94897,
+            "objectivesStale": true,
             "title": "The Fate of a Loved One",
             "level": 11,
             "isFailed": false,
@@ -10657,6 +10648,7 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 94487,
+            "objectivesStale": true,
             "title": "Unwanted and Unworthy",
             "level": 11,
             "isFailed": false,
@@ -10666,29 +10658,9 @@
               {
                 "type": "item",
                 "numRequired": 10,
-                "text": "4/10 Bloody Heirloom",
+                "text": "6/10 Bloody Heirloom",
                 "finished": false,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 94485,
-            "title": "Tears of the Lady",
-            "level": 12,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": true,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Lady's Tear Moss",
-                "finished": true,
-                "numFulfilled": 8
+                "numFulfilled": 6
               }
             ]
           },
@@ -10697,6 +10669,7 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 93172,
+            "objectivesStale": true,
             "title": "Free the Hollows",
             "level": 13,
             "isFailed": false,
@@ -10717,6 +10690,7 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 93165,
+            "objectivesStale": true,
             "title": "Mercy Falls on Deaf Ears",
             "level": 13,
             "isFailed": false,
@@ -10737,6 +10711,7 @@
             "isWeekly": false,
             "zone": "Camping",
             "id": 97967,
+            "objectivesStale": true,
             "title": "Camping 101: Fishing",
             "level": 6,
             "isFailed": false,
@@ -10756,21 +10731,21 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 10,
+        "activeExpected": 8,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1796679385,
-        "completedCapturedAt": 1796679385,
-        "completedNamed": 98,
-        "statsCapturedAt": 1796679381,
-        "talents": "ok",
-        "gearCapturedAt": 1796679385,
+        "activeCapturedAt": 1796679633,
+        "completedCapturedAt": 1796679633,
+        "completedNamed": 100,
+        "statsCapturedAt": 1796679633,
+        "talents": "stale",
+        "gearCapturedAt": 1796679633,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796679385
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796679633
       },
       "stats": {
         "attackPower": 106,
