@@ -8140,6 +8140,8 @@
     },
     {
       "classToken": "WARRIOR",
+      "xp": 8798,
+      "xpMax": 8800,
       "race": "Windshaper Skyborne",
       "name": "Ethy",
       "faction": "Horde",
@@ -8161,7 +8163,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T19:28:29+00:00",
+      "updatedAt": "2026-12-07T20:17:55+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -8270,7 +8272,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 46 / 50"
+              "left": "Durability 44 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -8311,7 +8313,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 32 / 40"
+              "left": "Durability 31 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -8343,7 +8345,7 @@
               "left": "35 Armor"
             },
             {
-              "left": "Durability 15 / 20"
+              "left": "Durability 14 / 20"
             },
             {
               "left": "Requires Level 2"
@@ -8477,9 +8479,6 @@
             },
             {
               "left": "Equip: Increased Defense +1."
-            },
-            {
-              "left": "Weighted +2 (16 min)"
             },
             {
               "left": "Durability 34 / 45"
@@ -10216,6 +10215,11 @@
             "titleSource": "client"
           },
           {
+            "id": 92703,
+            "title": "Deliver the News",
+            "titleSource": "client"
+          },
+          {
             "id": 92708,
             "title": "A Grand Adventure",
             "titleSource": "client"
@@ -10227,6 +10231,11 @@
           },
           {
             "id": 93175
+          },
+          {
+            "id": 93317,
+            "title": "Crab Season",
+            "titleSource": "client"
           },
           {
             "id": 93318,
@@ -10248,6 +10257,16 @@
           },
           {
             "id": 93735,
+            "title": "The Broken Construct",
+            "titleSource": "client"
+          },
+          {
+            "id": 93737,
+            "title": "The Broken Construct",
+            "titleSource": "client"
+          },
+          {
+            "id": 93738,
             "title": "The Broken Construct",
             "titleSource": "client"
           },
@@ -10274,6 +10293,11 @@
           {
             "id": 93951,
             "title": "A Little Beauty",
+            "titleSource": "client"
+          },
+          {
+            "id": 94003,
+            "title": "The Skybreaker Bulwark",
             "titleSource": "client"
           },
           {
@@ -10513,42 +10537,8 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 93317,
-            "objectivesStale": true,
-            "title": "Crab Season",
-            "level": 9,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 6,
-                "text": "0/6 Windsong Crawler Meat",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 92703,
-            "title": "Deliver the News",
-            "level": 9,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 93737,
-            "objectivesStale": true,
-            "title": "The Broken Construct",
+            "id": 93746,
+            "title": "A Firm Response",
             "level": 9,
             "isFailed": false,
             "isDaily": false,
@@ -10557,30 +10547,9 @@
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "1/1 Listen to what Riaani Nightwind has to say",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Obtain Crystallized lightning from the Shriekling Cave",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Obtain Enchanted Gyrozephyr from Windsong Lake",
+                "text": "0/1 Confront Belathaan Brightwish",
                 "finished": false,
                 "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Obtain Air Construct Core from the Bandit Camp",
-                "finished": true,
-                "numFulfilled": 1
               }
             ]
           },
@@ -10589,7 +10558,6 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 93736,
-            "objectivesStale": true,
             "title": "Unwelcome Spirits",
             "level": 9,
             "isFailed": false,
@@ -10610,7 +10578,6 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 94896,
-            "objectivesStale": true,
             "title": "Aid For The Refugees",
             "level": 11,
             "isFailed": false,
@@ -10631,7 +10598,6 @@
             "isWeekly": false,
             "zone": "Zephras Isle",
             "id": 94897,
-            "objectivesStale": true,
             "title": "The Fate of a Loved One",
             "level": 11,
             "isFailed": false,
@@ -10656,7 +10622,7 @@
             "level": 11,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
           },
           {
@@ -10664,7 +10630,6 @@
             "isWeekly": false,
             "zone": "Camping",
             "id": 97967,
-            "objectivesStale": true,
             "title": "Camping 101: Fishing",
             "level": 6,
             "isFailed": false,
@@ -10679,47 +10644,26 @@
                 "numFulfilled": 1
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Warrior",
-            "id": 94003,
-            "objectivesStale": true,
-            "title": "The Skybreaker Bulwark",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Skybreaker Bulwark",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 9,
+        "activeExpected": 6,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1796671701,
-        "completedCapturedAt": 1796671701,
-        "completedNamed": 90,
-        "statsCapturedAt": 1796671701,
-        "talents": "stale",
-        "gearCapturedAt": 1796671701,
+        "activeCapturedAt": 1796674675,
+        "completedCapturedAt": 1796674675,
+        "completedNamed": 95,
+        "statsCapturedAt": 1796674603,
+        "talents": "ok",
+        "gearCapturedAt": 1796674675,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "stale",
-        "completedQuests": "stale",
-        "activeQuests": "stale",
-        "talentsCapturedAt": 1796671701
+        "gear": "ok",
+        "completedQuests": "ok",
+        "activeQuests": "ok",
+        "talentsCapturedAt": 1796674675
       },
       "stats": {
         "mp5OutOfCasting": 0,
