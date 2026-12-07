@@ -8144,7 +8144,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 10,
+      "level": 11,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -8161,7 +8161,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T18:30:15+00:00",
+      "updatedAt": "2026-12-07T19:28:29+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -8191,7 +8191,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 54 / 65"
+              "left": "Durability 51 / 65"
             },
             {
               "left": "Requires Level 2"
@@ -8229,7 +8229,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 20 / 20"
+              "left": "Durability 18 / 20"
             },
             {
               "left": "Requires Level 6"
@@ -8270,7 +8270,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 48 / 50"
+              "left": "Durability 46 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -8384,7 +8384,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 18 / 20"
+              "left": "Durability 17 / 20"
             },
             {
               "left": "Requires Level 7"
@@ -8479,7 +8479,10 @@
               "left": "Equip: Increased Defense +1."
             },
             {
-              "left": "Durability 35 / 45"
+              "left": "Weighted +2 (16 min)"
+            },
+            {
+              "left": "Durability 34 / 45"
             },
             {
               "left": "Requires Level 9"
@@ -8517,7 +8520,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 49 / 50"
+              "left": "Durability 47 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -10193,6 +10196,16 @@
             "titleSource": "client"
           },
           {
+            "id": 92685,
+            "title": "The Hills Have Eyes",
+            "titleSource": "client"
+          },
+          {
+            "id": 92693,
+            "title": "Standing Our Ground",
+            "titleSource": "client"
+          },
+          {
             "id": 92698,
             "title": "What Is My Purpose?",
             "titleSource": "client"
@@ -10521,6 +10534,18 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
+            "id": 92703,
+            "title": "Deliver the News",
+            "level": 9,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
             "id": 93737,
             "objectivesStale": true,
             "title": "The Broken Construct",
@@ -10539,9 +10564,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Obtain Crystallized lightning from the Shriekling Cave",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Obtain Crystallized lightning from the Shriekling Cave",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
@@ -10556,27 +10581,6 @@
                 "text": "1/1 Obtain Air Construct Core from the Bandit Camp",
                 "finished": true,
                 "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 92685,
-            "objectivesStale": true,
-            "title": "The Hills Have Eyes",
-            "level": 9,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 7,
-                "text": "4/7 Blood-Stained Bandit Mask",
-                "finished": false,
-                "numFulfilled": 4
               }
             ]
           },
@@ -10704,18 +10708,18 @@
         "activeExpected": 9,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1796668192,
-        "completedCapturedAt": 1796668192,
-        "completedNamed": 88,
-        "statsCapturedAt": 1796668192,
+        "activeCapturedAt": 1796671701,
+        "completedCapturedAt": 1796671701,
+        "completedNamed": 90,
+        "statsCapturedAt": 1796671701,
         "talents": "stale",
-        "gearCapturedAt": 1796668192,
+        "gearCapturedAt": 1796671701,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796668192
+        "talentsCapturedAt": 1796671701
       },
       "stats": {
         "mp5OutOfCasting": 0,
