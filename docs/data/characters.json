@@ -8161,7 +8161,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T14:57:25+00:00",
+      "updatedAt": "2026-12-07T15:13:38+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -8184,17 +8184,17 @@
         },
         {
           "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 5,
+          "itemLevel": 10,
           "slot": "Chest",
-          "name": "Watcher's Mail Chest",
+          "name": "Rough Copper Vest",
           "icon": 132624,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:263410::::::::8:1491::11:::::::|h[Watcher's Mail Chest]|h|r",
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:10421::::::::8:1491::::::::Player-6924-0415C7F8:|h[Rough Copper Vest]|h|r",
           "slotId": 5,
-          "itemId": 263410,
+          "itemId": 10421,
           "tooltip": [
             {
-              "left": "Watcher's Mail Chest"
+              "left": "Rough Copper Vest"
             },
             {
               "left": "Soulbound"
@@ -8204,10 +8204,19 @@
               "right": "Mail"
             },
             {
-              "left": "67 Armor"
+              "left": "108 Armor"
             },
             {
-              "left": "Durability 39 / 55"
+              "left": "+1 Stamina"
+            },
+            {
+              "left": "Durability 65 / 65"
+            },
+            {
+              "left": "Requires Level 2"
+            },
+            {
+              "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
             }
           ]
         },
@@ -8242,17 +8251,17 @@
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 7,
+          "itemLevel": 10,
           "slot": "Legs",
-          "name": "Highlands Mail Legguards",
-          "icon": 7737718,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:263423::::::::8:1491::11:::::::|h[Highlands Mail Legguards]|h|r",
+          "name": "Copper Chain Pants",
+          "icon": 134583,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:2852::::::::8:1491::::::::Player-6924-0415C7F8:|h[Copper Chain Pants]|h|r",
           "slotId": 7,
-          "itemId": 263423,
+          "itemId": 2852,
           "tooltip": [
             {
-              "left": "Highlands Mail Legguards"
+              "left": "Copper Chain Pants"
             },
             {
               "left": "Soulbound"
@@ -8262,26 +8271,35 @@
               "right": "Mail"
             },
             {
-              "left": "71 Armor"
+              "left": "94 Armor"
             },
             {
-              "left": "Durability 45 / 45"
+              "left": "+1 Stamina"
+            },
+            {
+              "left": "Durability 50 / 50"
+            },
+            {
+              "left": "Requires Level 4"
+            },
+            {
+              "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 5,
+          "itemLevel": 10,
           "slot": "Feet",
-          "name": "Thendal Ranger's Shoes",
-          "icon": 7734169,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:257257::::::::8:1491::11:::::::|h[Thendal Ranger's Shoes]|h|r",
+          "name": "Copper Chain Boots",
+          "icon": 132535,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:3469::::::::8:1491::::::::Player-6924-0415C7F8:|h[Copper Chain Boots]|h|r",
           "slotId": 8,
-          "itemId": 257257,
+          "itemId": 3469,
           "tooltip": [
             {
-              "left": "Thendal Ranger's Shoes"
+              "left": "Copper Chain Boots"
             },
             {
               "left": "Soulbound"
@@ -8291,36 +8309,51 @@
               "right": "Mail"
             },
             {
-              "left": "46 Armor"
+              "left": "74 Armor"
             },
             {
-              "left": "Durability 16 / 25"
+              "left": "+1 Stamina"
+            },
+            {
+              "left": "Durability 30 / 30"
+            },
+            {
+              "left": "Requires Level 4"
+            },
+            {
+              "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_WRIST",
-          "itemLevel": 4,
+          "itemLevel": 7,
           "slot": "Wrists",
-          "name": "Flimsy Chain Bracers",
+          "name": "Copper Bracers",
           "icon": 132602,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:2651::::::::8:1491:::::::::|h[Flimsy Chain Bracers]|h|r",
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:2853::::::::8:1491::::::::Player-6924-0415C7F8:|h[Copper Bracers]|h|r",
           "slotId": 9,
-          "itemId": 2651,
+          "itemId": 2853,
           "tooltip": [
             {
-              "left": "Flimsy Chain Bracers"
+              "left": "Copper Bracers"
             },
             {
               "left": "Wrist",
               "right": "Mail"
             },
             {
-              "left": "25 Armor"
+              "left": "35 Armor"
             },
             {
-              "left": "Durability 15 / 18"
+              "left": "Durability 20 / 20"
+            },
+            {
+              "left": "Requires Level 2"
+            },
+            {
+              "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
             }
           ]
         },
@@ -8424,6 +8457,9 @@
             },
             {
               "left": "(2.0 damage per second)"
+            },
+            {
+              "left": "Weighted +2 (20 min)"
             },
             {
               "left": "Durability 20 / 30"
@@ -10059,6 +10095,16 @@
             "titleSource": "client"
           },
           {
+            "id": 92528,
+            "title": "Among the Faithful",
+            "titleSource": "client"
+          },
+          {
+            "id": 92529,
+            "title": "Falaath Village",
+            "titleSource": "client"
+          },
+          {
             "id": 92532,
             "title": "The Warrior's Path",
             "titleSource": "client"
@@ -10357,13 +10403,78 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 92529,
-            "title": "Falaath Village",
+            "id": 92550,
+            "objectivesStale": true,
+            "title": "Havoc in the Highlands",
             "level": 8,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Al'Aketh Stormcaller slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 4,
+                "text": "0/4 Living Lightning slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Commander Cyclas's Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 92551,
+            "objectivesStale": true,
+            "title": "Stolen Supplies",
+            "level": 8,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Stolen Shen'dar Supplies",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 93926,
+            "objectivesStale": true,
+            "title": "The Western Watch",
+            "level": 8,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Check in on the Western Watchtower in the Shen'dar Highlands",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -10406,32 +10517,53 @@
                 "numFulfilled": 1
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Camping",
+            "id": 97967,
+            "objectivesStale": true,
+            "title": "Camping 101: Fishing",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "Raise your fishing skill to 20",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 5,
+        "activeExpected": 8,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796655422,
-        "completedCapturedAt": 1796655422,
-        "completedNamed": 60,
-        "statsCapturedAt": 1796655422,
+        "activeCapturedAt": 1796656410,
+        "completedCapturedAt": 1796656410,
+        "completedNamed": 62,
+        "statsCapturedAt": 1796656410,
         "talents": "stale",
-        "gearCapturedAt": 1796655422,
+        "gearCapturedAt": 1796656410,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796655422
+        "talentsCapturedAt": 1796656410
       },
       "stats": {
         "mp5OutOfCasting": 0,
         "healingPower": 0,
         "mp5WhileCasting": 0,
-        "spirit": 28,
+        "spirit": 25,
         "intellect": 20
       },
       "client": {
