@@ -1,5 +1,5 @@
 -- Read-only client API collection. WoW flushes SavedVariables on logout/reload.
-local ADDON_VERSION = "1.0.8"
+local ADDON_VERSION = "1.0.9"
 local frame = CreateFrame("Frame")
 local pending, entered, loggingOut = false, false, false
 local lastDiagnostic = "No capture attempted"
@@ -56,6 +56,8 @@ local function characterStats()
     put("armor",armor)
     local defenseBase,defenseBonus=safe(UnitDefense,"player")
     if num(defenseBase) and num(defenseBonus) then put("defense",defenseBase+defenseBonus) end
+    -- Forever exposes the trained base skill separately; do not label it effective defense.
+    put("defenseBase",safe(UnitDefenseSkill,"player"))
     put("dodgeChance",safe(GetDodgeChance)); put("parryChance",safe(GetParryChance))
     put("blockChance",safe(GetBlockChance)); put("blockValue",safe(GetShieldBlock))
     local ap,positive,negative=safe(UnitAttackPower,"player")

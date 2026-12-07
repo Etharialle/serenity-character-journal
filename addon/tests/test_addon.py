@@ -29,6 +29,7 @@ function UnitPowerMax(unit,power) assert(power==0); return 4800 end
 function UnitHealthMax() return 3050 end
 function UnitArmor() return 1000,1750 end
 function UnitDefense() return 225,10 end
+function UnitDefenseSkill() return 225 end
 function GetDodgeChance() return 7.5 end
 function GetParryChance() return 5 end
 function GetBlockChance() return 8 end
@@ -116,8 +117,8 @@ def run():
         local s=SerenityCharacterJournalDB
         assert(s.schemaVersion==1 and s.character.name=="Testshaman" and s.character.classToken=="SHAMAN")
         assert(s.character.xp==12500 and s.character.xpMax==50000 and s.character.restedXP==2200)
-        assert(s.addonVersion=="1.0.8")
-        assert(s.stats.maxHealth==3050 and s.stats.armor==1750 and s.stats.defense==235 and s.stats.dodgeChance==7.5 and s.stats.parryChance==5 and s.stats.blockChance==8 and s.stats.blockValue==42 and s.stats.attackPower==210)
+        assert(s.addonVersion=="1.0.9")
+        assert(s.stats.maxHealth==3050 and s.stats.armor==1750 and s.stats.defense==235 and s.stats.defenseBase==225 and s.stats.dodgeChance==7.5 and s.stats.parryChance==5 and s.stats.blockChance==8 and s.stats.blockValue==42 and s.stats.attackPower==210)
         assert(s.stats.healingPower==521 and s.stats.maxMana==4800 and s.stats.intellect==250 and s.stats.spirit==160)
         assert(math.abs(s.stats.mp5OutOfCasting-91)<0.001 and math.abs(s.stats.mp5WhileCasting-23)<0.001)
         assert(s.coverage.stats=="ok" and s.coverage.statsCapturedAt==10000)
