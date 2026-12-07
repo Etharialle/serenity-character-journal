@@ -8161,7 +8161,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T07:23:57+00:00",
+      "updatedAt": "2026-12-07T14:57:25+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -10120,6 +10120,11 @@
             "titleSource": "client"
           },
           {
+            "id": 96044,
+            "title": "Camping 101: Blacksmithing",
+            "titleSource": "client"
+          },
+          {
             "id": 96046,
             "title": "Camping 101: Mining",
             "titleSource": "client"
@@ -10225,8 +10230,18 @@
             "titleSource": "client"
           },
           {
+            "id": 97900,
+            "title": "Camping 101: Blacksmithing",
+            "titleSource": "client"
+          },
+          {
             "id": 97907,
             "title": "Camping 101: Mining",
+            "titleSource": "client"
+          },
+          {
+            "id": 97916,
+            "title": "Camping 101: Blacksmithing",
             "titleSource": "client"
           },
           {
@@ -10235,8 +10250,18 @@
             "titleSource": "client"
           },
           {
+            "id": 97928,
+            "title": "Camping 101: Blacksmithing",
+            "titleSource": "client"
+          },
+          {
             "id": 97935,
             "title": "Camping 101: Mining",
+            "titleSource": "client"
+          },
+          {
+            "id": 97939,
+            "title": "Camping 101: Blacksmithing",
             "titleSource": "client"
           },
           {
@@ -10245,8 +10270,18 @@
             "titleSource": "client"
           },
           {
+            "id": 97952,
+            "title": "Camping 101: Blacksmithing",
+            "titleSource": "client"
+          },
+          {
             "id": 97959,
             "title": "Camping 101: Mining",
+            "titleSource": "client"
+          },
+          {
+            "id": 97964,
+            "title": "Camping 101: Blacksmithing",
             "titleSource": "client"
           },
           {
@@ -10350,26 +10385,47 @@
                 "numFulfilled": 0
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Camping",
+            "id": 97965,
+            "objectivesStale": true,
+            "title": "Camping 101: First Aid",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "Raise your first aid skill to 20",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 4,
+        "activeExpected": 5,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796628211,
-        "completedCapturedAt": 1796628211,
-        "completedNamed": 53,
-        "statsCapturedAt": 1796628211,
+        "activeCapturedAt": 1796655422,
+        "completedCapturedAt": 1796655422,
+        "completedNamed": 60,
+        "statsCapturedAt": 1796655422,
         "talents": "stale",
-        "gearCapturedAt": 1796628211,
+        "gearCapturedAt": 1796655422,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796628211
+        "talentsCapturedAt": 1796655422
       },
       "stats": {
         "mp5OutOfCasting": 0,
