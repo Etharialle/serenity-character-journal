@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T14:59:02+00:00",
+      "updatedAt": "2026-12-08T17:12:01+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -3997,6 +3997,11 @@
             "titleSource": "client"
           },
           {
+            "id": 4974,
+            "title": "For The Horde!",
+            "titleSource": "client"
+          },
+          {
             "id": 5021,
             "title": "Better Late Than Never",
             "titleSource": "client"
@@ -4379,6 +4384,16 @@
           {
             "id": 6565,
             "title": "Allegiance to the Old Gods",
+            "titleSource": "client"
+          },
+          {
+            "id": 6566,
+            "title": "What the Wind Carries",
+            "titleSource": "client"
+          },
+          {
+            "id": 6567,
+            "title": "The Champion of the Horde",
             "titleSource": "client"
           },
           {
@@ -4823,36 +4838,6 @@
             "id": 81955,
             "title": "A Mind of Metal",
             "titleSource": "client"
-          },
-          {
-            "id": 83955
-          },
-          {
-            "id": 83956
-          },
-          {
-            "id": 83957
-          },
-          {
-            "id": 83958
-          },
-          {
-            "id": 83984
-          },
-          {
-            "id": 83987
-          },
-          {
-            "id": 83988
-          },
-          {
-            "id": 83990
-          },
-          {
-            "id": 83991
-          },
-          {
-            "id": 83992
           },
           {
             "id": 84395,
@@ -7578,27 +7563,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Blackrock Spire",
-            "id": 4974,
-            "objectivesStale": true,
-            "title": "For The Horde!",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Head of Rend Blackhand",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
             "id": 4866,
             "objectivesStale": true,
             "title": "Mother's Milk",
@@ -7655,6 +7619,27 @@
                 "text": "2/10 Fractured Elemental Shard",
                 "finished": false,
                 "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Desolace",
+            "id": 6568,
+            "objectivesStale": true,
+            "title": "The Testament of Rexxar",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver Rexxar's Testament to Myranda the Hag in the Western Plaguelands.",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -8138,36 +8123,36 @@
         "activeExpected": 39,
         "stats": "stale",
         "equippedCount": 17,
-        "activeCapturedAt": 1796741241,
-        "completedCapturedAt": 1796741241,
-        "completedNamed": 1022,
-        "statsCapturedAt": 1796741241,
+        "activeCapturedAt": 1796749916,
+        "completedCapturedAt": 1796749916,
+        "completedNamed": 1025,
+        "statsCapturedAt": 1796749916,
         "talents": "stale",
-        "gearCapturedAt": 1796741241,
+        "gearCapturedAt": 1796749916,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796741241
+        "talentsCapturedAt": 1796749916
       },
       "stats": {
-        "intellect": 242,
+        "intellect": 250,
         "blockChance": 4.680000305175781,
-        "mp5OutOfCasting": 146.3799953460693,
-        "agility": 69,
-        "armor": 1469,
-        "spirit": 165,
-        "blockValue": 4,
-        "maxMana": 4870,
-        "strength": 101,
-        "mp5WhileCasting": 79.19250011444092,
-        "attackPower": 302,
-        "dodgeChance": 8.885200500488281,
+        "mp5OutOfCasting": 147.6299953460693,
+        "agility": 55,
+        "armor": 1117,
+        "spirit": 151,
+        "blockValue": 3,
+        "maxMana": 4990,
+        "strength": 87,
+        "mp5WhileCasting": 84.81749534606934,
+        "attackPower": 274,
+        "dodgeChance": 8.17400074005127,
         "healingPower": 421,
-        "stamina": 167,
+        "stamina": 152,
         "parryChance": 0,
-        "maxHealth": 3505,
+        "maxHealth": 3580,
         "defenseBase": 0
       },
       "client": {
