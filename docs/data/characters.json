@@ -8170,7 +8170,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 12,
+      "level": 13,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -8187,7 +8187,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T23:32:53+00:00",
+      "updatedAt": "2026-12-08T18:00:40+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -10306,6 +10306,16 @@
             "titleSource": "client"
           },
           {
+            "id": 92880,
+            "title": "Return to Valanaar",
+            "titleSource": "client"
+          },
+          {
+            "id": 92881,
+            "title": "The High Elder's Request",
+            "titleSource": "client"
+          },
+          {
             "id": 93036,
             "title": "Infiltrating the Cult",
             "titleSource": "client"
@@ -10727,13 +10737,22 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 92880,
-            "title": "Return to Valanaar",
+            "id": 92643,
+            "objectivesStale": true,
+            "title": "The Turncoat",
             "level": 11,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Find the secluded house in Shen'dar Highlands",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -10763,35 +10782,35 @@
         "activeExpected": 3,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796686369,
-        "completedCapturedAt": 1796686369,
-        "completedNamed": 115,
-        "statsCapturedAt": 1796686369,
+        "activeCapturedAt": 1796752819,
+        "completedCapturedAt": 1796752819,
+        "completedNamed": 117,
+        "statsCapturedAt": 1796752819,
         "talents": "stale",
-        "gearCapturedAt": 1796686369,
+        "gearCapturedAt": 1796752819,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796686369
+        "talentsCapturedAt": 1796752819
       },
       "stats": {
-        "attackPower": 134,
+        "attackPower": 107,
         "mp5WhileCasting": 0,
         "blockValue": 6,
-        "dodgeChance": 5.627799987792969,
+        "dodgeChance": 5.294400215148926,
         "blockChance": 8.960000038146973,
-        "spirit": 29,
-        "strength": 47,
-        "intellect": 21,
+        "spirit": 27,
+        "strength": 44,
+        "intellect": 20,
         "mp5OutOfCasting": 0,
-        "agility": 34,
+        "agility": 32,
         "parryChance": 4.960000038146973,
         "healingPower": 0,
-        "armor": 920,
-        "stamina": 50,
-        "maxHealth": 588,
+        "armor": 950,
+        "stamina": 47,
+        "maxHealth": 543,
         "defenseBase": 63
       },
       "client": {
