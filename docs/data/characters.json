@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-07T14:58:10+00:00",
+      "updatedAt": "2026-12-08T06:57:04+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -60,7 +60,7 @@
               "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Durability 50 / 50"
+              "left": "Durability 36 / 50"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -141,7 +141,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 70 / 70"
+              "left": "Durability 48 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -174,46 +174,37 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_ROBE",
-          "itemLevel": 31,
+          "equipLoc": "INVTYPE_CHEST",
+          "itemLevel": 64,
           "slot": "Chest",
-          "name": "Death Speaker Robes",
-          "icon": 132661,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:6682::::::::60:1489::1::1:28:5246:::::|h[Death Speaker Robes]|h|r",
+          "name": "Mercurial Breastplate of Healing",
+          "icon": 132629,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:10157::::::::60:1489::1:1:12735::::::|h[Mercurial Breastplate of Healing]|h|r",
           "slotId": 5,
-          "itemId": 6682,
+          "itemId": 10157,
           "tooltip": [
             {
-              "left": "Death Speaker Robes"
+              "left": "Mercurial Breastplate of Healing"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Chest",
-              "right": "Cloth"
+              "right": "Mail"
             },
             {
-              "left": "48 Armor"
+              "left": "342 Armor"
             },
             {
-              "left": "+4 Stamina"
+              "left": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects."
             },
             {
-              "left": "+11 Intellect"
+              "left": "Durability 100 / 100"
             },
             {
-              "left": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects."
-            },
-            {
-              "left": "Durability 80 / 80"
-            },
-            {
-              "left": "Requires Level 26"
-            },
-            {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Requires Level 59"
             }
           ]
         },
@@ -248,13 +239,13 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 30 / 30"
+              "left": "Durability 18 / 30"
             },
             {
               "left": "Requires Level 48"
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto, Enhance|r"
+              "left": "Equipment Sets: |cFFFFFFFFResto|r"
             }
           ]
         },
@@ -295,7 +286,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 75 / 75"
+              "left": "Durability 51 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -339,7 +330,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 40 / 40"
+              "left": "Durability 25 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -380,7 +371,7 @@
               "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "Durability 24 / 35"
             },
             {
               "left": "Requires Level 52"
@@ -427,7 +418,7 @@
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Durability 30 / 30"
+              "left": "Durability 19 / 30"
             },
             {
               "left": "Requires Level 43"
@@ -541,7 +532,7 @@
               "left": "Classes: Shaman"
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto, Enhance|r"
+              "left": "Equipment Sets: |cFFFFFFFFResto|r"
             }
           ]
         },
@@ -620,53 +611,50 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_2HWEAPON",
-          "itemLevel": 62,
+          "equipLoc": "INVTYPE_WEAPONMAINHAND",
+          "itemLevel": 63,
           "slot": "Main Hand",
-          "name": "Staff of Metanoia",
-          "icon": 135166,
+          "name": "Gift of the Elven Magi",
+          "icon": 135651,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:22394::::::::60:1489::1:::::::|h[Staff of Metanoia]|h|r",
+          "link": "|cnIQ3:|Hitem:13360::::::::60:1489::1:::::::|h[Gift of the Elven Magi]|h|r",
           "slotId": 16,
-          "itemId": 22394,
+          "itemId": 13360,
           "tooltip": [
             {
-              "left": "Staff of Metanoia"
+              "left": "Gift of the Elven Magi"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Two-Hand",
-              "right": "Staff"
+              "left": "Main Hand",
+              "right": "Dagger"
             },
             {
-              "left": "66 - 99 Damage",
-              "right": "Speed 2.10"
+              "left": "29 - 54 Damage",
+              "right": "Speed 1.50"
             },
             {
-              "left": "(39.3 damage per second)"
+              "left": "(27.7 damage per second)"
             },
             {
-              "left": "+15 Stamina"
+              "left": "+6 Stamina"
             },
             {
-              "left": "+15 Intellect"
+              "left": "+10 Intellect"
             },
             {
-              "left": "+22 Spirit"
+              "left": "+7 Spirit"
             },
             {
               "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
             },
             {
-              "left": "Durability 100 / 100"
+              "left": "Durability 65 / 65"
             },
             {
-              "left": "Requires Level 57"
-            },
-            {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Requires Level 58"
             }
           ]
         },
@@ -1161,7 +1149,7 @@
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 7% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
+          "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 5% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
           "rank": 0,
           "tab": "Enhancement"
@@ -1399,7 +1387,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 697 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 729 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 1,
           "tab": "Restoration"
@@ -1877,7 +1865,7 @@
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 7% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
+              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 5% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
               "rank": 0,
               "tab": "Enhancement"
@@ -2123,7 +2111,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 697 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 729 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 1,
               "tab": "Restoration"
@@ -3939,6 +3927,11 @@
             "titleSource": "client"
           },
           {
+            "id": 4768,
+            "title": "The Darkstone Tablet",
+            "titleSource": "client"
+          },
+          {
             "id": 4770,
             "title": "Homeward Bound",
             "titleSource": "client"
@@ -4832,25 +4825,34 @@
             "titleSource": "client"
           },
           {
-            "id": 83947
+            "id": 83955
           },
           {
-            "id": 83948
+            "id": 83956
           },
           {
-            "id": 83949
+            "id": 83957
           },
           {
-            "id": 83950
+            "id": 83958
           },
           {
-            "id": 83952
+            "id": 83984
           },
           {
-            "id": 83953
+            "id": 83987
           },
           {
-            "id": 83954
+            "id": 83988
+          },
+          {
+            "id": 83990
+          },
+          {
+            "id": 83991
+          },
+          {
+            "id": 83992
           },
           {
             "id": 84395,
@@ -7327,27 +7329,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Arathi Highlands",
-            "id": 656,
-            "objectivesStale": true,
-            "title": "Summoning the Princess",
-            "level": 50,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Eldritch Shackles",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Badlands",
             "id": 3821,
             "title": "Dreadmaul Rock",
@@ -7608,9 +7589,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Head of Rend Blackhand",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Head of Rend Blackhand",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -7630,27 +7611,6 @@
                 "type": "event",
                 "numRequired": 1,
                 "text": "Milked",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4768,
-            "objectivesStale": true,
-            "title": "The Darkstone Tablet",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Darkstone Tablet",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -7695,6 +7655,27 @@
                 "text": "2/10 Fractured Elemental Shard",
                 "finished": false,
                 "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Eastern Plaguelands",
+            "id": 5211,
+            "objectivesStale": true,
+            "title": "Defenders of Darrowshire",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Darrowshire Spirits Freed",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -7866,6 +7847,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Scholomance",
+            "id": 5529,
+            "objectivesStale": true,
+            "title": "Plagued Hatchlings",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 20,
+                "text": "0/20 Plagued Hatchling slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Scholomance",
             "id": 5341,
             "objectivesStale": true,
             "title": "Barov Family Fortune",
@@ -7899,6 +7901,97 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "1/1 The Deed to Tarren Mill",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5243,
+            "objectivesStale": true,
+            "title": "Houses of the Holy",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "1/5 Stratholme Holy Water",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5251,
+            "objectivesStale": true,
+            "title": "The Archivist",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "1/1 Archivist Galford slain",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "1/1 Archive Burned",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5212,
+            "objectivesStale": true,
+            "title": "The Flesh Does Not Lie",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "6/20 Plagued Flesh Sample",
+                "finished": false,
+                "numFulfilled": 6
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5214,
+            "objectivesStale": true,
+            "title": "The Great Ezra Grimm",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Grimm's Premium Tobacco",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -7966,72 +8059,9 @@
               {
                 "type": "item",
                 "numRequired": 100,
-                "text": "0/100 Plagueland Termites",
+                "text": "18/100 Plagueland Termites",
                 "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Un'Goro Crater",
-            "id": 87492,
-            "objectivesStale": true,
-            "title": "Uncanny Crystal",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Damaged Blue Crystal",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Undercity",
-            "id": 3568,
-            "objectivesStale": true,
-            "title": "Seeping Corruption",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #1",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #2",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #3",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Filled Vial Labeled #4",
-                "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 18
               }
             ]
           },
@@ -8105,32 +8135,43 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 37,
+        "activeExpected": 39,
         "stats": "stale",
         "equippedCount": 17,
-        "activeCapturedAt": 1796655468,
-        "completedCapturedAt": 1796655468,
-        "completedNamed": 1021,
-        "statsCapturedAt": 1796655468,
+        "activeCapturedAt": 1796713013,
+        "completedCapturedAt": 1796713013,
+        "completedNamed": 1022,
+        "statsCapturedAt": 1796713013,
         "talents": "stale",
-        "gearCapturedAt": 1796655468,
+        "gearCapturedAt": 1796713013,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796655468
+        "talentsCapturedAt": 1796713013
       },
       "stats": {
-        "maxMana": 4900,
-        "healingPower": 379,
-        "mp5WhileCasting": 79.50500011444092,
-        "mp5OutOfCasting": 147.0049953460693,
-        "spirit": 166,
-        "intellect": 244
+        "intellect": 242,
+        "blockChance": 4.680000305175781,
+        "mp5OutOfCasting": 146.3799953460693,
+        "agility": 69,
+        "armor": 1469,
+        "spirit": 165,
+        "blockValue": 4,
+        "maxMana": 4870,
+        "strength": 101,
+        "mp5WhileCasting": 79.19250011444092,
+        "attackPower": 302,
+        "dodgeChance": 8.885200500488281,
+        "healingPower": 437,
+        "stamina": 167,
+        "parryChance": 0,
+        "maxHealth": 3505,
+        "defenseBase": 0
       },
       "client": {
-        "addonVersion": "1.0.7",
+        "addonVersion": "1.0.9",
         "clientBuild": "71309",
         "interfaceVersion": 16001,
         "locale": "enUS",
