@@ -9902,21 +9902,21 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T18:00:40+00:00",
+      "updatedAt": "2026-12-08T19:54:08+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 10,
+          "itemLevel": 13,
           "slot": "Chest",
-          "name": "Rough Copper Vest",
-          "icon": 132624,
+          "name": "Peacekeeper's Mail",
+          "icon": 7737715,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:10421::::::::13:1491::::::::Player-6924-0415C7F8:|h[Rough Copper Vest]|h|r",
+          "link": "|cnIQ2:|Hitem:263333::::::::14:1491::11:::::::|h[Peacekeeper's Mail]|h|r",
           "slotId": 5,
-          "itemId": 10421,
+          "itemId": 263333,
           "tooltip": [
             {
-              "left": "Rough Copper Vest"
+              "left": "Peacekeeper's Mail"
             },
             {
               "left": "Soulbound"
@@ -9926,19 +9926,13 @@
               "right": "Mail"
             },
             {
-              "left": "108 Armor"
+              "left": "129 Armor"
             },
             {
-              "left": "+1 Stamina"
+              "left": "+3 Stamina"
             },
             {
-              "left": "Durability 40 / 65"
-            },
-            {
-              "left": "Requires Level 2"
-            },
-            {
-              "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
+              "left": "Durability 69 / 70"
             }
           ]
         },
@@ -9949,7 +9943,7 @@
           "name": "Runed Copper Belt",
           "icon": 132492,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:2857::::::::13:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Belt]|h|r",
+          "link": "|cnIQ2:|Hitem:2857::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Belt]|h|r",
           "slotId": 6,
           "itemId": 2857,
           "tooltip": [
@@ -9973,7 +9967,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 24 / 25"
+              "left": "Durability 23 / 25"
             },
             {
               "left": "Requires Level 13"
@@ -9990,7 +9984,7 @@
           "name": "Runed Copper Pants",
           "icon": 134583,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3473::::::::13:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Pants]|h|r",
+          "link": "|cnIQ2:|Hitem:3473::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Pants]|h|r",
           "slotId": 7,
           "itemId": 3473,
           "tooltip": [
@@ -10014,7 +10008,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 36 / 50"
+              "left": "Durability 33 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -10031,7 +10025,7 @@
           "name": "Gemmed Copper Boots",
           "icon": 132554,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:250620::::::::13:1491::::::::Player-6924-0415C7F8:|h[Gemmed Copper Boots]|h|r",
+          "link": "|cnIQ3:|Hitem:250620::::::::14:1491::::::::Player-6924-0415C7F8:|h[Gemmed Copper Boots]|h|r",
           "slotId": 8,
           "itemId": 250620,
           "tooltip": [
@@ -10055,7 +10049,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 27 / 40"
+              "left": "Durability 26 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -10067,30 +10061,39 @@
         },
         {
           "equipLoc": "INVTYPE_WRIST",
-          "itemLevel": 7,
+          "itemLevel": 19,
           "slot": "Wrists",
-          "name": "Copper Bracers",
+          "name": "Runed Copper Bracers",
           "icon": 132602,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:2853::::::::13:1491::::::::Player-6924-0415C7F8:|h[Copper Bracers]|h|r",
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:2854::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Bracers]|h|r",
           "slotId": 9,
-          "itemId": 2853,
+          "itemId": 2854,
           "tooltip": [
             {
-              "left": "Copper Bracers"
+              "left": "Runed Copper Bracers"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Wrist",
               "right": "Mail"
             },
             {
-              "left": "35 Armor"
+              "left": "72 Armor"
             },
             {
-              "left": "Durability 11 / 20"
+              "left": "+2 Strength"
             },
             {
-              "left": "Requires Level 2"
+              "left": "+2 Stamina"
+            },
+            {
+              "left": "Durability 29 / 30"
+            },
+            {
+              "left": "Requires Level 14"
             },
             {
               "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
@@ -10104,7 +10107,7 @@
           "name": "Runed Copper Gauntlets",
           "icon": 132938,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3472::::::::13:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Gauntlets]|h|r",
+          "link": "|cnIQ2:|Hitem:3472::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Gauntlets]|h|r",
           "slotId": 10,
           "itemId": 3472,
           "tooltip": [
@@ -10145,7 +10148,7 @@
           "name": "Ancient Heirloom",
           "icon": 629694,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:264908::::::::13:1491::11:::::::|h[Ancient Heirloom]|h|r",
+          "link": "|cnIQ1:|Hitem:264908::::::::14:1491::11:::::::|h[Ancient Heirloom]|h|r",
           "slotId": 11,
           "itemId": 264908,
           "tooltip": [
@@ -10170,7 +10173,7 @@
           "name": "Hunter's Simple Cloak",
           "icon": 7731373,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:257943::::::::13:1491::11:::::::|h[Hunter's Simple Cloak]|h|r",
+          "link": "|cnIQ2:|Hitem:257943::::::::14:1491::11:::::::|h[Hunter's Simple Cloak]|h|r",
           "slotId": 15,
           "itemId": 257943,
           "tooltip": [
@@ -10198,7 +10201,7 @@
           "name": "Staunch Hammer of Defense",
           "icon": 133045,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:4569::::::::13:1491:::1:12736::::::|h[Staunch Hammer of Defense]|h|r",
+          "link": "|cnIQ2:|Hitem:4569::::::::14:1491:::1:12736::::::|h[Staunch Hammer of Defense]|h|r",
           "slotId": 16,
           "itemId": 4569,
           "tooltip": [
@@ -10223,7 +10226,7 @@
               "left": "Equip: Increased Defense +1."
             },
             {
-              "left": "Durability 30 / 45"
+              "left": "Durability 28 / 45"
             },
             {
               "left": "Requires Level 9"
@@ -10237,7 +10240,7 @@
           "name": "Stormforged Protector",
           "icon": 7793188,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:275290::::::::13:1491::11:::::::|h[Stormforged Protector]|h|r",
+          "link": "|cnIQ2:|Hitem:275290:43:::::::14:1491::11:::::::|h[Stormforged Protector]|h|r",
           "slotId": 17,
           "itemId": 275290,
           "tooltip": [
@@ -10264,6 +10267,9 @@
               "left": "+1 Stamina"
             },
             {
+              "left": "Enchanted: Iron Spike (8-12)"
+            },
+            {
               "left": "Durability 49 / 50"
             }
           ]
@@ -10275,7 +10281,7 @@
           "name": "Hunting Bow",
           "icon": 135491,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:8180::::::::13:1491:::::::::|h[Hunting Bow]|h|r",
+          "link": "|cnIQ2:|Hitem:8180::::::::14:1491:::::::::|h[Hunting Bow]|h|r",
           "slotId": 18,
           "itemId": 8180,
           "tooltip": [
@@ -10824,7 +10830,7 @@
           "column": 2,
           "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
           "icon": 134952,
-          "rank": 4,
+          "rank": 5,
           "tab": "Protection"
         },
         {
@@ -11562,7 +11568,7 @@
         {
           "treeId": 1117,
           "groupId": 11670,
-          "points": 4,
+          "points": 5,
           "name": "Protection",
           "nodes": [
             {
@@ -11590,7 +11596,7 @@
               "column": 2,
               "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
               "icon": 134952,
-              "rank": 4,
+              "rank": 5,
               "tab": "Protection"
             },
             {
@@ -11956,13 +11962,33 @@
             "titleSource": "client"
           },
           {
+            "id": 92640,
+            "title": "Desperate Times",
+            "titleSource": "client"
+          },
+          {
             "id": 92642,
             "title": "Disrupting Logistics",
             "titleSource": "client"
           },
           {
+            "id": 92643,
+            "title": "The Turncoat",
+            "titleSource": "client"
+          },
+          {
+            "id": 92644,
+            "title": "Unfortunate News",
+            "titleSource": "client"
+          },
+          {
             "id": 92645,
             "title": "Breaking the Breaker",
+            "titleSource": "client"
+          },
+          {
+            "id": 92646,
+            "title": "Confront Lorthuna",
             "titleSource": "client"
           },
           {
@@ -12031,8 +12057,23 @@
             "titleSource": "client"
           },
           {
+            "id": 92947,
+            "title": "Making Our Move",
+            "titleSource": "client"
+          },
+          {
             "id": 93036,
             "title": "Infiltrating the Cult",
+            "titleSource": "client"
+          },
+          {
+            "id": 93065,
+            "title": "Prepare for Battle",
+            "titleSource": "client"
+          },
+          {
+            "id": 93090,
+            "title": "What Comes Next",
             "titleSource": "client"
           },
           {
@@ -12110,8 +12151,23 @@
             "titleSource": "client"
           },
           {
+            "id": 93740,
+            "title": "Blood for Blood",
+            "titleSource": "client"
+          },
+          {
             "id": 93746,
             "title": "A Firm Response",
+            "titleSource": "client"
+          },
+          {
+            "id": 93835,
+            "title": "Confront Lorthuna",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 93836,
+            "title": "The Fate of Zephras",
             "titleSource": "client"
           },
           {
@@ -12137,6 +12193,11 @@
           {
             "id": 93951,
             "title": "A Little Beauty",
+            "titleSource": "client"
+          },
+          {
+            "id": 93958,
+            "title": "The Inner Sanctum",
             "titleSource": "client"
           },
           {
@@ -12195,6 +12256,11 @@
             "titleSource": "client"
           },
           {
+            "id": 94568,
+            "title": "The Cult's True Plans",
+            "titleSource": "client"
+          },
+          {
             "id": 94896,
             "title": "Aid For The Refugees",
             "titleSource": "client"
@@ -12202,6 +12268,11 @@
           {
             "id": 94897,
             "title": "The Fate of a Loved One",
+            "titleSource": "client"
+          },
+          {
+            "id": 95349,
+            "title": "The Earthen Ring",
             "titleSource": "client"
           },
           {
@@ -12430,44 +12501,14 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 93740,
-            "objectivesStale": true,
-            "title": "Blood for Blood",
-            "level": 11,
+            "zone": "Orgrimmar",
+            "id": 95350,
+            "title": "Welcome to Azeroth",
+            "level": 13,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "2/10 Al'Aketh Windstone Charm",
-                "finished": false,
-                "numFulfilled": 2
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Zephras Isle",
-            "id": 92643,
-            "objectivesStale": true,
-            "title": "The Turncoat",
-            "level": 11,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "0/1 Find the secluded house in Shen'dar Highlands",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -12494,39 +12535,39 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 3,
+        "activeExpected": 2,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796752819,
-        "completedCapturedAt": 1796752819,
-        "completedNamed": 117,
-        "statsCapturedAt": 1796752819,
+        "activeCapturedAt": 1796759630,
+        "completedCapturedAt": 1796759630,
+        "completedNamed": 130,
+        "statsCapturedAt": 1796759630,
         "talents": "stale",
-        "gearCapturedAt": 1796752819,
+        "gearCapturedAt": 1796759630,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796752819
+        "talentsCapturedAt": 1796759630
       },
       "stats": {
-        "attackPower": 107,
+        "attackPower": 124,
         "mp5WhileCasting": 0,
         "blockValue": 6,
-        "dodgeChance": 5.294400215148926,
-        "blockChance": 8.960000038146973,
-        "spirit": 27,
-        "strength": 44,
-        "intellect": 20,
+        "dodgeChance": 5.525499820709229,
+        "blockChance": 9.879999160766602,
+        "spirit": 32,
+        "strength": 51,
+        "intellect": 22,
         "mp5OutOfCasting": 0,
-        "agility": 32,
-        "parryChance": 4.960000038146973,
+        "agility": 35,
+        "parryChance": 4.880000114440918,
         "healingPower": 0,
-        "armor": 950,
-        "stamina": 47,
-        "maxHealth": 543,
-        "defenseBase": 63
+        "armor": 1040,
+        "stamina": 64,
+        "maxHealth": 808,
+        "defenseBase": 66
       },
       "client": {
         "addonVersion": "1.0.9",
