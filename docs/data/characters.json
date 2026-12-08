@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T06:57:04+00:00",
+      "updatedAt": "2026-12-08T14:59:02+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -1387,7 +1387,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 729 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 721 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 1,
           "tab": "Restoration"
@@ -2111,7 +2111,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 729 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 721 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 1,
               "tab": "Restoration"
@@ -8138,18 +8138,18 @@
         "activeExpected": 39,
         "stats": "stale",
         "equippedCount": 17,
-        "activeCapturedAt": 1796713013,
-        "completedCapturedAt": 1796713013,
+        "activeCapturedAt": 1796741241,
+        "completedCapturedAt": 1796741241,
         "completedNamed": 1022,
-        "statsCapturedAt": 1796713013,
+        "statsCapturedAt": 1796741241,
         "talents": "stale",
-        "gearCapturedAt": 1796713013,
+        "gearCapturedAt": 1796741241,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796713013
+        "talentsCapturedAt": 1796741241
       },
       "stats": {
         "intellect": 242,
@@ -8164,7 +8164,7 @@
         "mp5WhileCasting": 79.19250011444092,
         "attackPower": 302,
         "dodgeChance": 8.885200500488281,
-        "healingPower": 437,
+        "healingPower": 421,
         "stamina": 167,
         "parryChance": 0,
         "maxHealth": 3505,
