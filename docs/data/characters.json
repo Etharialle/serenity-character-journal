@@ -9885,7 +9885,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 13,
+      "level": 14,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -9902,7 +9902,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T19:54:08+00:00",
+      "updatedAt": "2026-12-08T21:25:18+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -9911,7 +9911,7 @@
           "name": "Peacekeeper's Mail",
           "icon": 7737715,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263333::::::::14:1491::11:::::::|h[Peacekeeper's Mail]|h|r",
+          "link": "|cnIQ2:|Hitem:263333::::::::15:1491::11:::::::|h[Peacekeeper's Mail]|h|r",
           "slotId": 5,
           "itemId": 263333,
           "tooltip": [
@@ -9932,7 +9932,7 @@
               "left": "+3 Stamina"
             },
             {
-              "left": "Durability 69 / 70"
+              "left": "Durability 65 / 70"
             }
           ]
         },
@@ -9943,7 +9943,7 @@
           "name": "Runed Copper Belt",
           "icon": 132492,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:2857::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Belt]|h|r",
+          "link": "|cnIQ2:|Hitem:2857::::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Belt]|h|r",
           "slotId": 6,
           "itemId": 2857,
           "tooltip": [
@@ -9967,7 +9967,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 23 / 25"
+              "left": "Durability 22 / 25"
             },
             {
               "left": "Requires Level 13"
@@ -9984,7 +9984,7 @@
           "name": "Runed Copper Pants",
           "icon": 134583,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3473::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Pants]|h|r",
+          "link": "|cnIQ2:|Hitem:3473::::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Pants]|h|r",
           "slotId": 7,
           "itemId": 3473,
           "tooltip": [
@@ -10008,7 +10008,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 33 / 50"
+              "left": "Durability 31 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -10025,7 +10025,7 @@
           "name": "Gemmed Copper Boots",
           "icon": 132554,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:250620::::::::14:1491::::::::Player-6924-0415C7F8:|h[Gemmed Copper Boots]|h|r",
+          "link": "|cnIQ3:|Hitem:250620::::::::15:1491::::::::Player-6924-0415C7F8:|h[Gemmed Copper Boots]|h|r",
           "slotId": 8,
           "itemId": 250620,
           "tooltip": [
@@ -10049,7 +10049,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 26 / 40"
+              "left": "Durability 25 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -10066,7 +10066,7 @@
           "name": "Runed Copper Bracers",
           "icon": 132602,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:2854::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Bracers]|h|r",
+          "link": "|cnIQ2:|Hitem:2854:856:::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Bracers]|h|r",
           "slotId": 9,
           "itemId": 2854,
           "tooltip": [
@@ -10090,7 +10090,10 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 29 / 30"
+              "left": "Enchanted: Strength +5"
+            },
+            {
+              "left": "Durability 28 / 30"
             },
             {
               "left": "Requires Level 14"
@@ -10107,7 +10110,7 @@
           "name": "Runed Copper Gauntlets",
           "icon": 132938,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3472::::::::14:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Gauntlets]|h|r",
+          "link": "|cnIQ2:|Hitem:3472::::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Gauntlets]|h|r",
           "slotId": 10,
           "itemId": 3472,
           "tooltip": [
@@ -10131,7 +10134,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 17 / 20"
+              "left": "Durability 16 / 20"
             },
             {
               "left": "Requires Level 7"
@@ -10148,7 +10151,7 @@
           "name": "Ancient Heirloom",
           "icon": 629694,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:264908::::::::14:1491::11:::::::|h[Ancient Heirloom]|h|r",
+          "link": "|cnIQ1:|Hitem:264908::::::::15:1491::11:::::::|h[Ancient Heirloom]|h|r",
           "slotId": 11,
           "itemId": 264908,
           "tooltip": [
@@ -10173,7 +10176,7 @@
           "name": "Hunter's Simple Cloak",
           "icon": 7731373,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:257943::::::::14:1491::11:::::::|h[Hunter's Simple Cloak]|h|r",
+          "link": "|cnIQ2:|Hitem:257943::::::::15:1491::11:::::::|h[Hunter's Simple Cloak]|h|r",
           "slotId": 15,
           "itemId": 257943,
           "tooltip": [
@@ -10195,41 +10198,41 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_WEAPONMAINHAND",
-          "itemLevel": 14,
+          "equipLoc": "INVTYPE_WEAPON",
+          "itemLevel": 18,
           "slot": "Main Hand",
-          "name": "Staunch Hammer of Defense",
-          "icon": 133045,
+          "name": "Northern Shortsword of Stamina",
+          "icon": 135321,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:4569::::::::14:1491:::1:12736::::::|h[Staunch Hammer of Defense]|h|r",
+          "link": "|cnIQ2:|Hitem:2078::::::::15:1491:::1:12731::::::|h[Northern Shortsword of Stamina]|h|r",
           "slotId": 16,
-          "itemId": 4569,
+          "itemId": 2078,
           "tooltip": [
             {
-              "left": "Staunch Hammer of Defense"
+              "left": "Northern Shortsword of Stamina"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Main Hand",
-              "right": "Mace"
+              "left": "One-Hand",
+              "right": "Sword"
             },
             {
-              "left": "11 - 21 Damage",
+              "left": "14 - 26 Damage",
               "right": "Speed 2.20"
             },
             {
-              "left": "(7.3 damage per second)"
+              "left": "(9.1 damage per second)"
             },
             {
-              "left": "Equip: Increased Defense +1."
+              "left": "+2 Stamina"
             },
             {
-              "left": "Durability 28 / 45"
+              "left": "Durability 55 / 55"
             },
             {
-              "left": "Requires Level 9"
+              "left": "Requires Level 13"
             }
           ]
         },
@@ -10240,7 +10243,7 @@
           "name": "Stormforged Protector",
           "icon": 7793188,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:275290:43:::::::14:1491::11:::::::|h[Stormforged Protector]|h|r",
+          "link": "|cnIQ2:|Hitem:275290:43:::::::15:1491::11:::::::|h[Stormforged Protector]|h|r",
           "slotId": 17,
           "itemId": 275290,
           "tooltip": [
@@ -10281,7 +10284,7 @@
           "name": "Hunting Bow",
           "icon": 135491,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:8180::::::::14:1491:::::::::|h[Hunting Bow]|h|r",
+          "link": "|cnIQ2:|Hitem:8180::::::::15:1491:::::::::|h[Hunting Bow]|h|r",
           "slotId": 18,
           "itemId": 8180,
           "tooltip": [
@@ -10872,7 +10875,7 @@
           "column": 3,
           "description": "Increases damage dealt by your Revenge ability by 60%.",
           "icon": 132353,
-          "rank": 0,
+          "rank": 1,
           "tab": "Protection"
         },
         {
@@ -11568,7 +11571,7 @@
         {
           "treeId": 1117,
           "groupId": 11670,
-          "points": 5,
+          "points": 6,
           "name": "Protection",
           "nodes": [
             {
@@ -11638,7 +11641,7 @@
               "column": 3,
               "description": "Increases damage dealt by your Revenge ability by 60%.",
               "icon": 132353,
-              "rank": 0,
+              "rank": 1,
               "tab": "Protection"
             },
             {
@@ -11828,6 +11831,21 @@
       ],
       "quests": {
         "completed": [
+          {
+            "id": 840,
+            "title": "Conscript of the Horde",
+            "titleSource": "client"
+          },
+          {
+            "id": 842,
+            "title": "Crossroads Conscription",
+            "titleSource": "client"
+          },
+          {
+            "id": 886,
+            "title": "The Barrens Oases",
+            "titleSource": "client"
+          },
           {
             "id": 92460,
             "title": "Coming of Age",
@@ -12276,6 +12294,11 @@
             "titleSource": "client"
           },
           {
+            "id": 95350,
+            "title": "Welcome to Azeroth",
+            "titleSource": "client"
+          },
+          {
             "id": 95998,
             "title": "The Great Outdoors",
             "titleSource": "client"
@@ -12486,6 +12509,11 @@
             "titleSource": "client"
           },
           {
+            "id": 98024,
+            "title": "Journey to the Crossroads",
+            "titleSource": "client"
+          },
+          {
             "id": 98289
           },
           {
@@ -12501,14 +12529,383 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Durotar",
+            "id": 832,
+            "objectivesStale": true,
+            "title": "Burning Shadows",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take this eye to Neeru Fireblade.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Orgrimmar",
-            "id": 95350,
-            "title": "Welcome to Azeroth",
+            "id": 5726,
+            "objectivesStale": true,
+            "title": "Hidden Enemies",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Lieutenant's Insignia",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 93739,
+            "objectivesStale": true,
+            "title": "Exploring the Horde",
             "level": 13,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "1/1 Obtain Instructions from Nazgrel",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "1/1 Speak with Vol'jin",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Speak with Cairne Bloodhoof",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Speak with Lady Sylvanas Windrunner",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Orgrimmar",
+            "id": 7926,
+            "objectivesStale": true,
+            "title": "The Darkmoon Faire",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the Free Ticket Voucher to Gelvas Grimgate, located inside the Darkmoon Faire carnival.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Ragefire Chasm",
+            "id": 5723,
+            "objectivesStale": true,
+            "title": "Testing an Enemy's Strength",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Ragefire Trogg slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Ragefire Shaman slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Ragefire Chasm",
+            "id": 5722,
+            "title": "Searching for the Lost Satchel",
+            "level": 16,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
             "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stonetalon Mountains",
+            "id": 1061,
+            "title": "The Spirits of Stonetalon",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 1492,
+            "objectivesStale": true,
+            "title": "Wharfmaster Dizzywig",
+            "level": 11,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring the Secure Crate to Wharfmaster Dizzywig in Ratchet.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 871,
+            "objectivesStale": true,
+            "title": "Disrupt the Attacks",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Razormane Water Seeker slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Razormane Thornweaver slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 3,
+                "text": "0/3 Razormane Hunter slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 844,
+            "objectivesStale": true,
+            "title": "Plainstrider Menace",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 7,
+                "text": "0/7 Plainstrider Beak",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 869,
+            "objectivesStale": true,
+            "title": "Raptor Thieves",
+            "level": 13,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 12,
+                "text": "0/12 Raptor Head",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 870,
+            "objectivesStale": true,
+            "title": "The Forgotten Pools",
+            "level": 13,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Explore the waters of the Forgotten Pools",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 5041,
+            "objectivesStale": true,
+            "title": "Supplies for the Crossroads",
+            "level": 14,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Crossroads' Supply Crates",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 848,
+            "objectivesStale": true,
+            "title": "Fungal Spores",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Fungal Spores",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 867,
+            "objectivesStale": true,
+            "title": "Harpy Raiders",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Witchwing Talon",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 899,
+            "objectivesStale": true,
+            "title": "Consumed by Hatred",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 60,
+                "text": "0/60 Bristleback Quilboar Tusk",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 4921,
+            "objectivesStale": true,
+            "title": "Lost in Battle",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Find Mankrik's Wife",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -12535,39 +12932,39 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 2,
+        "activeExpected": 18,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796759630,
-        "completedCapturedAt": 1796759630,
-        "completedNamed": 130,
-        "statsCapturedAt": 1796759630,
+        "activeCapturedAt": 1796765111,
+        "completedCapturedAt": 1796765111,
+        "completedNamed": 135,
+        "statsCapturedAt": 1796765111,
         "talents": "stale",
-        "gearCapturedAt": 1796759630,
+        "gearCapturedAt": 1796765111,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796759630
+        "talentsCapturedAt": 1796765111
       },
       "stats": {
-        "attackPower": 124,
+        "attackPower": 133,
         "mp5WhileCasting": 0,
         "blockValue": 6,
-        "dodgeChance": 5.525499820709229,
-        "blockChance": 9.879999160766602,
-        "spirit": 32,
-        "strength": 51,
-        "intellect": 22,
+        "dodgeChance": 4.917900085449219,
+        "blockChance": 9.760000228881836,
+        "spirit": 27,
+        "strength": 54,
+        "intellect": 21,
         "mp5OutOfCasting": 0,
-        "agility": 35,
-        "parryChance": 4.880000114440918,
+        "agility": 33,
+        "parryChance": 4.760000228881836,
         "healingPower": 0,
-        "armor": 1040,
-        "stamina": 64,
-        "maxHealth": 808,
-        "defenseBase": 66
+        "armor": 976,
+        "stamina": 55,
+        "maxHealth": 984,
+        "defenseBase": 0
       },
       "client": {
         "addonVersion": "1.0.9",
