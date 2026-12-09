@@ -3,9 +3,6 @@
   "characters": [
     {
       "classToken": "PALADIN",
-      "xp": 9,
-      "restedXP": 8030,
-      "xpMax": 7600,
       "race": "Human",
       "name": "Etharialle",
       "faction": "Alliance",
@@ -27,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-09T02:09:15+00:00",
+      "updatedAt": "2026-12-09T02:27:00+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -189,7 +186,7 @@
               "left": "25 Armor"
             },
             {
-              "left": "Durability 15 / 18"
+              "left": "Durability 14 / 18"
             }
           ]
         },
@@ -1741,6 +1738,11 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 35,
+            "title": "Further Concerns",
+            "titleSource": "client"
+          },
+          {
             "id": 40,
             "title": "A Fishy Peril",
             "titleSource": "QuestieDB"
@@ -2152,7 +2154,7 @@
             "level": 6,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -2160,6 +2162,7 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 99130,
+            "objectivesStale": true,
             "title": "An Enticing Offer",
             "level": 7,
             "isFailed": false,
@@ -2186,7 +2189,29 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Elwynn Forest",
+            "id": 91732,
+            "objectivesStale": true,
+            "title": "Good Steel",
+            "level": 7,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Mining Tools",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
             "id": 91723,
+            "objectivesStale": true,
             "title": "Delicate Instruments",
             "level": 8,
             "isFailed": false,
@@ -2206,13 +2231,118 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Elwynn Forest",
-            "id": 35,
-            "title": "Further Concerns",
+            "id": 5545,
+            "objectivesStale": true,
+            "title": "A Bundle of Trouble",
+            "level": 9,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "4/8 Bundle of Wood",
+                "finished": false,
+                "numFulfilled": 4
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 83,
+            "objectivesStale": true,
+            "title": "Red Linen Goods",
+            "level": 9,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 6,
+                "text": "0/6 Red Linen Bandana",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 91733,
+            "objectivesStale": true,
+            "title": "Downstream",
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Waterlogged Axe",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Waterlogged Saw",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Waterlogged Toolbox",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 37,
+            "title": "Find the Lost Guards",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
             "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 52,
+            "objectivesStale": true,
+            "title": "Protect the Frontier",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Prowler slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "1/5 Young Forest Bear slain",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -2223,7 +2353,7 @@
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -2231,6 +2361,7 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 11,
+            "objectivesStale": true,
             "title": "Riverpaw Gnoll Bounty",
             "level": 10,
             "isFailed": false,
@@ -2251,6 +2382,7 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 91725,
+            "objectivesStale": true,
             "title": "Stolen Enchanting Supplies",
             "level": 10,
             "isFailed": false,
@@ -2271,6 +2403,7 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 176,
+            "objectivesStale": true,
             "title": "WANTED: \"Hogger\"",
             "level": 11,
             "isFailed": false,
@@ -2295,32 +2428,32 @@
             "level": 15,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 9,
+        "activeExpected": 14,
         "stats": "stale",
         "equippedCount": 8,
-        "activeCapturedAt": 1796782155,
-        "completedCapturedAt": 1796782155,
-        "completedNamed": 85,
-        "statsCapturedAt": 1796782150,
-        "talents": "ok",
-        "gearCapturedAt": 1796782155,
+        "activeCapturedAt": 1796783211,
+        "completedCapturedAt": 1796783211,
+        "completedNamed": 86,
+        "statsCapturedAt": 1796783211,
+        "talents": "stale",
+        "gearCapturedAt": 1796783211,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796782155
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796783211
       },
       "stats": {
         "intellect": 25,
-        "blockChance": 4.760000228881836,
+        "blockChance": 4.800000190734863,
         "mp5OutOfCasting": 46.25500202178955,
         "agility": 25,
         "armor": 276,
@@ -2330,11 +2463,11 @@
         "strength": 33,
         "mp5WhileCasting": 10.00499963760376,
         "attackPower": 90,
-        "dodgeChance": 4.760000228881836,
+        "dodgeChance": 4.800000190734863,
         "healingPower": 0,
-        "stamina": 31,
-        "parryChance": 4.760000228881836,
-        "maxHealth": 585,
+        "stamina": 41,
+        "parryChance": 4.800000190734863,
+        "maxHealth": 735,
         "defenseBase": 0
       },
       "client": {
