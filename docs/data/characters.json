@@ -9885,7 +9885,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 14,
+      "level": 15,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -9902,7 +9902,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T21:25:18+00:00",
+      "updatedAt": "2026-12-09T00:27:14+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -9911,7 +9911,7 @@
           "name": "Peacekeeper's Mail",
           "icon": 7737715,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:263333::::::::15:1491::11:::::::|h[Peacekeeper's Mail]|h|r",
+          "link": "|cnIQ2:|Hitem:263333::::::::17:1491::11:::::::|h[Peacekeeper's Mail]|h|r",
           "slotId": 5,
           "itemId": 263333,
           "tooltip": [
@@ -9932,23 +9932,23 @@
               "left": "+3 Stamina"
             },
             {
-              "left": "Durability 65 / 70"
+              "left": "Durability 53 / 70"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 18,
+          "itemLevel": 17,
           "slot": "Waist",
-          "name": "Runed Copper Belt",
-          "icon": 132492,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:2857::::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Belt]|h|r",
+          "name": "Guard's Chain Belt",
+          "icon": 132504,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:250514::::::::17:1491::::::::Player-6924-0415C7F8:|h[Guard's Chain Belt]|h|r",
           "slotId": 6,
-          "itemId": 2857,
+          "itemId": 250514,
           "tooltip": [
             {
-              "left": "Runed Copper Belt"
+              "left": "Guard's Chain Belt"
             },
             {
               "left": "Soulbound"
@@ -9958,19 +9958,22 @@
               "right": "Mail"
             },
             {
-              "left": "91 Armor"
+              "left": "98 Armor"
             },
             {
-              "left": "+3 Strength"
+              "left": "+4 Strength"
             },
             {
-              "left": "+2 Stamina"
+              "left": "+4 Stamina"
             },
             {
-              "left": "Durability 22 / 25"
+              "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Requires Level 13"
+              "left": "Durability 26 / 30"
+            },
+            {
+              "left": "Requires Level 12"
             },
             {
               "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
@@ -9984,7 +9987,7 @@
           "name": "Runed Copper Pants",
           "icon": 134583,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3473::::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Pants]|h|r",
+          "link": "|cnIQ2:|Hitem:3473::::::::17:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Pants]|h|r",
           "slotId": 7,
           "itemId": 3473,
           "tooltip": [
@@ -10008,7 +10011,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 31 / 50"
+              "left": "Durability 18 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -10025,7 +10028,7 @@
           "name": "Gemmed Copper Boots",
           "icon": 132554,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:250620::::::::15:1491::::::::Player-6924-0415C7F8:|h[Gemmed Copper Boots]|h|r",
+          "link": "|cnIQ3:|Hitem:250620::::::::17:1491::::::::Player-6924-0415C7F8:|h[Gemmed Copper Boots]|h|r",
           "slotId": 8,
           "itemId": 250620,
           "tooltip": [
@@ -10049,7 +10052,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 25 / 40"
+              "left": "Durability 16 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -10066,7 +10069,7 @@
           "name": "Runed Copper Bracers",
           "icon": 132602,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:2854:856:::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Bracers]|h|r",
+          "link": "|cnIQ2:|Hitem:2854:856:::::::17:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Bracers]|h|r",
           "slotId": 9,
           "itemId": 2854,
           "tooltip": [
@@ -10093,7 +10096,7 @@
               "left": "Enchanted: Strength +5"
             },
             {
-              "left": "Durability 28 / 30"
+              "left": "Durability 20 / 30"
             },
             {
               "left": "Requires Level 14"
@@ -10105,17 +10108,17 @@
         },
         {
           "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 12,
+          "itemLevel": 20,
           "slot": "Hands",
-          "name": "Runed Copper Gauntlets",
-          "icon": 132938,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:3472::::::::15:1491::::::::Player-6924-0415C7F8:|h[Runed Copper Gauntlets]|h|r",
+          "name": "Guard's Gloves",
+          "icon": 132949,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:250509::::::::17:1491::::::::Player-6924-0415C7F8:|h[Guard's Gloves]|h|r",
           "slotId": 10,
-          "itemId": 3472,
+          "itemId": 250509,
           "tooltip": [
             {
-              "left": "Runed Copper Gauntlets"
+              "left": "Guard's Gloves"
             },
             {
               "left": "Soulbound"
@@ -10125,19 +10128,22 @@
               "right": "Mail"
             },
             {
-              "left": "77 Armor"
+              "left": "115 Armor"
             },
             {
-              "left": "+1 Strength"
+              "left": "+5 Strength"
             },
             {
-              "left": "+1 Stamina"
+              "left": "+5 Stamina"
             },
             {
-              "left": "Durability 16 / 20"
+              "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Requires Level 7"
+              "left": "Durability 30 / 35"
+            },
+            {
+              "left": "Requires Level 15"
             },
             {
               "left": "|cff00ff00<Made by Ethy Cloudcast>|r"
@@ -10151,7 +10157,7 @@
           "name": "Ancient Heirloom",
           "icon": 629694,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:264908::::::::15:1491::11:::::::|h[Ancient Heirloom]|h|r",
+          "link": "|cnIQ1:|Hitem:264908::::::::17:1491::11:::::::|h[Ancient Heirloom]|h|r",
           "slotId": 11,
           "itemId": 264908,
           "tooltip": [
@@ -10171,17 +10177,17 @@
         },
         {
           "equipLoc": "INVTYPE_CLOAK",
-          "itemLevel": 8,
+          "itemLevel": 16,
           "slot": "Back",
-          "name": "Hunter's Simple Cloak",
-          "icon": 7731373,
+          "name": "War Paint Cloak",
+          "icon": 133770,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:257943::::::::15:1491::11:::::::|h[Hunter's Simple Cloak]|h|r",
+          "link": "|cnIQ2:|Hitem:14724::::::::17:1491:::::::::|h[War Paint Cloak]|h|r",
           "slotId": 15,
-          "itemId": 257943,
+          "itemId": 14724,
           "tooltip": [
             {
-              "left": "Hunter's Simple Cloak"
+              "left": "War Paint Cloak"
             },
             {
               "left": "Soulbound"
@@ -10190,46 +10196,55 @@
               "left": "Back"
             },
             {
-              "left": "8 Armor"
+              "left": "15 Armor"
+            },
+            {
+              "left": "+1 Strength"
+            },
+            {
+              "left": "+1 Agility"
             },
             {
               "left": "+1 Stamina"
+            },
+            {
+              "left": "Requires Level 11"
             }
           ]
         },
         {
-          "equipLoc": "INVTYPE_WEAPON",
+          "equipLoc": "INVTYPE_WEAPONMAINHAND",
           "itemLevel": 18,
           "slot": "Main Hand",
-          "name": "Northern Shortsword of Stamina",
-          "icon": 135321,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:2078::::::::15:1491:::1:12731::::::|h[Northern Shortsword of Stamina]|h|r",
+          "name": "Cursed Felblade",
+          "icon": 135648,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:14145::::::::17:1491::1::1:28:5244:::::|h[Cursed Felblade]|h|r",
           "slotId": 16,
-          "itemId": 2078,
+          "itemId": 14145,
           "tooltip": [
             {
-              "left": "Northern Shortsword of Stamina"
+              "left": "Cursed Felblade"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "One-Hand",
+              "left": "Main Hand",
               "right": "Sword"
             },
             {
-              "left": "14 - 26 Damage",
-              "right": "Speed 2.20"
+              "left": "19 - 37 Damage",
+              "right": "Speed 2.30"
             },
             {
-              "left": "(9.1 damage per second)"
+              "left": "(12.2 damage per second)"
             },
             {
-              "left": "+2 Stamina"
+              "left": "Chance on hit: Reduces target enemy's attack power by 24 for 30 sec."
             },
             {
-              "left": "Durability 55 / 55"
+              "left": "Durability 58 / 65"
             },
             {
               "left": "Requires Level 13"
@@ -10243,7 +10258,7 @@
           "name": "Stormforged Protector",
           "icon": 7793188,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:275290:43:::::::15:1491::11:::::::|h[Stormforged Protector]|h|r",
+          "link": "|cnIQ2:|Hitem:275290:43:::::::17:1491::11:::::::|h[Stormforged Protector]|h|r",
           "slotId": 17,
           "itemId": 275290,
           "tooltip": [
@@ -10273,46 +10288,40 @@
               "left": "Enchanted: Iron Spike (8-12)"
             },
             {
-              "left": "Durability 49 / 50"
+              "left": "Durability 41 / 50"
             }
           ]
         },
         {
-          "equipLoc": "INVTYPE_RANGED",
-          "itemLevel": 11,
+          "equipLoc": "INVTYPE_THROWN",
+          "itemLevel": 8,
           "slot": "Ranged",
-          "name": "Hunting Bow",
-          "icon": 135491,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:8180::::::::15:1491:::::::::|h[Hunting Bow]|h|r",
+          "name": "Balanced Throwing Dagger",
+          "icon": 135641,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:2946::::::::17:1491::14:::::::|h[Balanced Throwing Dagger]|h|r",
           "slotId": 18,
-          "itemId": 8180,
+          "itemId": 2946,
           "tooltip": [
             {
-              "left": "Hunting Bow"
+              "left": "Balanced Throwing Dagger"
             },
             {
-              "left": "Soulbound"
+              "left": "Thrown",
+              "right": "Thrown"
             },
             {
-              "left": "Ranged",
-              "right": "Bow"
+              "left": "4 - 9 Damage",
+              "right": "Speed 2.20"
             },
             {
-              "left": "8 - 16 Damage",
-              "right": "Speed 2.60"
+              "left": "(3.0 damage per second)"
             },
             {
-              "left": "(4.6 damage per second)"
+              "left": "Durability 179 / 200"
             },
             {
-              "left": "Equip: +3 Attack Power against Beasts."
-            },
-            {
-              "left": "Durability 35 / 35"
-            },
-            {
-              "left": "Requires Level 6"
+              "left": "Requires Level 3"
             }
           ]
         }
@@ -10551,7 +10560,7 @@
           "nodeId": 105941,
           "name": "Mortal Strike",
           "column": 2,
-          "description": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+          "description": "A vicious strike that deals weapon damage plus 76 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
           "icon": 132355,
           "rank": 0,
           "tab": "Arms"
@@ -10803,7 +10812,7 @@
           "nodeId": 105930,
           "name": "Bloodthirst",
           "column": 2,
-          "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
+          "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 27 and increasing your movement speed by 10% for 10 sec.",
           "icon": 136012,
           "rank": 0,
           "tab": "Fury"
@@ -10875,7 +10884,7 @@
           "column": 3,
           "description": "Increases damage dealt by your Revenge ability by 60%.",
           "icon": 132353,
-          "rank": 1,
+          "rank": 3,
           "tab": "Protection"
         },
         {
@@ -11055,7 +11064,7 @@
           "nodeId": 105959,
           "name": "Shield Slam",
           "column": 2,
-          "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
+          "description": "Slam the target with your shield, causing 378 to 396 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
           "icon": 134951,
           "rank": 0,
           "tab": "Protection"
@@ -11301,7 +11310,7 @@
               "nodeId": 105941,
               "name": "Mortal Strike",
               "column": 2,
-              "description": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+              "description": "A vicious strike that deals weapon damage plus 76 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
               "icon": 132355,
               "rank": 0,
               "tab": "Arms"
@@ -11561,7 +11570,7 @@
               "nodeId": 105930,
               "name": "Bloodthirst",
               "column": 2,
-              "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
+              "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 27 and increasing your movement speed by 10% for 10 sec.",
               "icon": 136012,
               "rank": 0,
               "tab": "Fury"
@@ -11571,7 +11580,7 @@
         {
           "treeId": 1117,
           "groupId": 11670,
-          "points": 6,
+          "points": 8,
           "name": "Protection",
           "nodes": [
             {
@@ -11641,7 +11650,7 @@
               "column": 3,
               "description": "Increases damage dealt by your Revenge ability by 60%.",
               "icon": 132353,
-              "rank": 1,
+              "rank": 3,
               "tab": "Protection"
             },
             {
@@ -11821,7 +11830,7 @@
               "nodeId": 105959,
               "name": "Shield Slam",
               "column": 2,
-              "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
+              "description": "Slam the target with your shield, causing 378 to 396 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
               "icon": 134951,
               "rank": 0,
               "tab": "Protection"
@@ -11831,6 +11840,11 @@
       ],
       "quests": {
         "completed": [
+          {
+            "id": 832,
+            "title": "Burning Shadows",
+            "titleSource": "client"
+          },
           {
             "id": 840,
             "title": "Conscript of the Horde",
@@ -11844,6 +11858,81 @@
           {
             "id": 886,
             "title": "The Barrens Oases",
+            "titleSource": "client"
+          },
+          {
+            "id": 887,
+            "title": "Southsea Freebooters",
+            "titleSource": "client"
+          },
+          {
+            "id": 890,
+            "title": "The Missing Shipment",
+            "titleSource": "client"
+          },
+          {
+            "id": 892,
+            "title": "The Missing Shipment",
+            "titleSource": "client"
+          },
+          {
+            "id": 895,
+            "title": "WANTED: Baron Longshore",
+            "titleSource": "client"
+          },
+          {
+            "id": 898,
+            "title": "Free From the Hold",
+            "titleSource": "client"
+          },
+          {
+            "id": 1492,
+            "title": "Wharfmaster Dizzywig",
+            "titleSource": "client"
+          },
+          {
+            "id": 5722,
+            "title": "Searching for the Lost Satchel",
+            "titleSource": "client"
+          },
+          {
+            "id": 5723,
+            "title": "Testing an Enemy's Strength",
+            "titleSource": "client"
+          },
+          {
+            "id": 5724,
+            "title": "Returning the Lost Satchel",
+            "titleSource": "client"
+          },
+          {
+            "id": 5726,
+            "title": "Hidden Enemies",
+            "titleSource": "client"
+          },
+          {
+            "id": 5727,
+            "title": "Hidden Enemies",
+            "titleSource": "client"
+          },
+          {
+            "id": 5728,
+            "title": "Hidden Enemies",
+            "titleSource": "client"
+          },
+          {
+            "id": 5729,
+            "title": "Hidden Enemies",
+            "titleSource": "client"
+          },
+          {
+            "id": 5730,
+            "title": "Hidden Enemies",
+            "titleSource": "client"
+          },
+          {
+            "id": 5761,
+            "title": "Slaying the Beast",
             "titleSource": "client"
           },
           {
@@ -12514,6 +12603,16 @@
             "titleSource": "client"
           },
           {
+            "id": 98247,
+            "title": "Shipping Label",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 98248,
+            "title": "Shipping Label",
+            "titleSource": "client"
+          },
+          {
             "id": 98289
           },
           {
@@ -12529,42 +12628,56 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Durotar",
-            "id": 832,
+            "zone": "Crafting",
+            "id": 94221,
             "objectivesStale": true,
-            "title": "Burning Shadows",
-            "level": 12,
+            "title": "Craftsman's Writ: Golden Rod",
+            "level": 60,
             "isFailed": false,
-            "isDaily": false,
+            "isDaily": true,
             "complete": false,
             "objectives": [
               {
-                "type": "log",
+                "type": "item",
                 "numRequired": 1,
-                "text": "Take this eye to Neeru Fireblade.",
+                "text": "1/1 Craftsman's Writ: Golden Rod",
                 "finished": true,
                 "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Golden Rod",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Orgrimmar",
-            "id": 5726,
+            "zone": "Durotar",
+            "id": 96874,
             "objectivesStale": true,
-            "title": "Hidden Enemies",
-            "level": 12,
+            "title": "This Is Spinal Axe",
+            "level": 10,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Lieutenant's Insignia",
-                "finished": true,
-                "numFulfilled": 1
+                "numRequired": 5,
+                "text": "0/5 Weathered Spine",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Rough Grinding Stone",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -12635,41 +12748,29 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Ragefire Chasm",
-            "id": 5723,
+            "id": 5725,
             "objectivesStale": true,
-            "title": "Testing an Enemy's Strength",
-            "level": 15,
+            "title": "The Power to Destroy...",
+            "level": 16,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Ragefire Trogg slain",
-                "finished": false,
-                "numFulfilled": 0
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Spells of Shadow",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Ragefire Shaman slain",
-                "finished": false,
-                "numFulfilled": 0
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Incantations from the Nether",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Ragefire Chasm",
-            "id": 5722,
-            "title": "Searching for the Lost Satchel",
-            "level": 16,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -12682,27 +12783,6 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Barrens",
-            "id": 1492,
-            "objectivesStale": true,
-            "title": "Wharfmaster Dizzywig",
-            "level": 11,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring the Secure Crate to Wharfmaster Dizzywig in Ratchet.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
           },
           {
             "isHidden": false,
@@ -12754,9 +12834,9 @@
               {
                 "type": "item",
                 "numRequired": 7,
-                "text": "0/7 Plainstrider Beak",
+                "text": "2/7 Plainstrider Beak",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               }
             ]
           },
@@ -12775,9 +12855,9 @@
               {
                 "type": "item",
                 "numRequired": 12,
-                "text": "0/12 Raptor Head",
+                "text": "1/12 Raptor Head",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
@@ -12869,6 +12949,97 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Barrens",
+            "id": 97253,
+            "objectivesStale": true,
+            "title": "Parts and Pieces",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Handful of Complicated Parts",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 888,
+            "objectivesStale": true,
+            "title": "Stolen Booty",
+            "level": 16,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Shipment of Boots",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Telescopic Lens",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 896,
+            "objectivesStale": true,
+            "title": "Miner's Fortune",
+            "level": 18,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Cats Eye Emerald",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 865,
+            "objectivesStale": true,
+            "title": "Raptor Horns",
+            "level": 18,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Intact Raptor Horn",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
             "id": 899,
             "objectivesStale": true,
             "title": "Consumed by Hatred",
@@ -12890,6 +13061,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Barrens",
+            "id": 1069,
+            "objectivesStale": true,
+            "title": "Deepmoss Spider Eggs",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 15,
+                "text": "0/15 Deepmoss Egg",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
             "id": 4921,
             "objectivesStale": true,
             "title": "Lost in Battle",
@@ -12902,6 +13094,90 @@
                 "type": "monster",
                 "numRequired": 1,
                 "text": "0/1 Find Mankrik's Wife",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 891,
+            "objectivesStale": true,
+            "title": "The Guns of Northwatch",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Captain Fairmount slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Cannoneer Whessan slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "0/1 Cannoneer Smythe slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "10/10 Theramore Medal",
+                "finished": true,
+                "numFulfilled": 10
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
+            "id": 92706,
+            "objectivesStale": true,
+            "title": "WANTED: Bruuz",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Bruuz's Dorsal Fin",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Wailing Caverns",
+            "id": 959,
+            "objectivesStale": true,
+            "title": "Trouble at the Docks",
+            "level": 18,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 99-Year-Old Port",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -12932,39 +13208,39 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 18,
+        "activeExpected": 24,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796765111,
-        "completedCapturedAt": 1796765111,
-        "completedNamed": 135,
-        "statsCapturedAt": 1796765111,
+        "activeCapturedAt": 1796776031,
+        "completedCapturedAt": 1796776031,
+        "completedNamed": 153,
+        "statsCapturedAt": 1796776031,
         "talents": "stale",
-        "gearCapturedAt": 1796765111,
+        "gearCapturedAt": 1796776031,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796765111
+        "talentsCapturedAt": 1796776031
       },
       "stats": {
-        "attackPower": 133,
+        "attackPower": 165,
         "mp5WhileCasting": 0,
-        "blockValue": 6,
-        "dodgeChance": 4.917900085449219,
-        "blockChance": 9.760000228881836,
-        "spirit": 27,
-        "strength": 54,
-        "intellect": 21,
+        "blockValue": 7,
+        "dodgeChance": 6.031099796295166,
+        "blockChance": 9.999999046325684,
+        "spirit": 33,
+        "strength": 67,
+        "intellect": 26,
         "mp5OutOfCasting": 0,
-        "agility": 33,
-        "parryChance": 4.760000228881836,
+        "agility": 41,
+        "parryChance": 5,
         "healingPower": 0,
-        "armor": 976,
-        "stamina": 55,
-        "maxHealth": 984,
-        "defenseBase": 0
+        "armor": 1186,
+        "stamina": 67,
+        "maxHealth": 1179,
+        "defenseBase": 474
       },
       "client": {
         "addonVersion": "1.0.9",
