@@ -2,6 +2,2351 @@
   "schemaVersion": 1,
   "characters": [
     {
+      "classToken": "PALADIN",
+      "xp": 9,
+      "restedXP": 8030,
+      "xpMax": 7600,
+      "race": "Human",
+      "name": "Etharialle",
+      "faction": "Alliance",
+      "sex": 3,
+      "level": 10,
+      "raceToken": "Human",
+      "realm": "Cloudcast",
+      "className": "Paladin",
+      "attunementItems": {
+        "16309": 0,
+        "277507": 0,
+        "17191": 0,
+        "12344": 0,
+        "11140": 0,
+        "11000": 0,
+        "12382": 0,
+        "13704": 0,
+        "18249": 0,
+        "6893": 0,
+        "7146": 0
+      },
+      "updatedAt": "2026-12-09T02:09:15+00:00",
+      "gear": [
+        {
+          "equipLoc": "INVTYPE_BODY",
+          "itemLevel": 1,
+          "slot": "Shirt",
+          "name": "Squire's Shirt",
+          "icon": 135005,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:45::::::::10:1486::75:::::::|h[Squire's Shirt]|h|r",
+          "slotId": 4,
+          "itemId": 45,
+          "tooltip": [
+            {
+              "left": "Squire's Shirt"
+            },
+            {
+              "left": "Shirt"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_CHEST",
+          "itemLevel": 10,
+          "slot": "Chest",
+          "name": "Brood Mother Carapace",
+          "icon": 132724,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:3000::::::::10:1486:::::::::|h[Brood Mother Carapace]|h|r",
+          "slotId": 5,
+          "itemId": 3000,
+          "tooltip": [
+            {
+              "left": "Brood Mother Carapace"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Chest",
+              "right": "Leather"
+            },
+            {
+              "left": "55 Armor"
+            },
+            {
+              "left": "+1 Stamina"
+            },
+            {
+              "left": "Durability 48 / 55"
+            },
+            {
+              "left": "Requires Level 5"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_WAIST",
+          "itemLevel": 5,
+          "slot": "Waist",
+          "name": "Latched Belt",
+          "icon": 132495,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:2690::::::::10:1486::11:::::::|h[Latched Belt]|h|r",
+          "slotId": 6,
+          "itemId": 2690,
+          "tooltip": [
+            {
+              "left": "Latched Belt"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Waist",
+              "right": "Mail"
+            },
+            {
+              "left": "38 Armor"
+            },
+            {
+              "left": "Durability 9 / 18"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_LEGS",
+          "itemLevel": 1,
+          "slot": "Legs",
+          "name": "Squire's Pants",
+          "icon": 134582,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:44::::::::10:1486::75:::::::|h[Squire's Pants]|h|r",
+          "slotId": 7,
+          "itemId": 44,
+          "tooltip": [
+            {
+              "left": "Squire's Pants"
+            },
+            {
+              "left": "Legs",
+              "right": "Cloth"
+            },
+            {
+              "left": "2 Armor"
+            },
+            {
+              "left": "Durability 6 / 25"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_FEET",
+          "itemLevel": 5,
+          "slot": "Feet",
+          "name": "Outfitter Boots",
+          "icon": 132535,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:2691::::::::10:1486::11:::::::|h[Outfitter Boots]|h|r",
+          "slotId": 8,
+          "itemId": 2691,
+          "tooltip": [
+            {
+              "left": "Outfitter Boots"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Feet",
+              "right": "Mail"
+            },
+            {
+              "left": "46 Armor"
+            },
+            {
+              "left": "Durability 12 / 25"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_WRIST",
+          "itemLevel": 4,
+          "slot": "Wrists",
+          "name": "Flimsy Chain Bracers",
+          "icon": 132602,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2651::::::::10:1486:::::::::|h[Flimsy Chain Bracers]|h|r",
+          "slotId": 9,
+          "itemId": 2651,
+          "tooltip": [
+            {
+              "left": "Flimsy Chain Bracers"
+            },
+            {
+              "left": "Wrist",
+              "right": "Mail"
+            },
+            {
+              "left": "25 Armor"
+            },
+            {
+              "left": "Durability 15 / 18"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_CLOAK",
+          "itemLevel": 5,
+          "slot": "Back",
+          "name": "Frayed Cloak",
+          "icon": 133762,
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:1376::::::::10:1486:::::::::|h[Frayed Cloak]|h|r",
+          "slotId": 15,
+          "itemId": 1376,
+          "tooltip": [
+            {
+              "left": "Frayed Cloak"
+            },
+            {
+              "left": "Back"
+            },
+            {
+              "left": "5 Armor"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_2HWEAPON",
+          "itemLevel": 12,
+          "slot": "Main Hand",
+          "name": "Northshire Hammer",
+          "icon": 133053,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:248005::::::::10:1486::11:::::::|h[Northshire Hammer]|h|r",
+          "slotId": 16,
+          "itemId": 248005,
+          "tooltip": [
+            {
+              "left": "Northshire Hammer"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Two-Hand",
+              "right": "Mace"
+            },
+            {
+              "left": "18 - 27 Damage",
+              "right": "Speed 2.70"
+            },
+            {
+              "left": "(8.3 damage per second)"
+            },
+            {
+              "left": "+2 Strength"
+            },
+            {
+              "left": "Durability 45 / 50"
+            }
+          ]
+        }
+      ],
+      "talents": [
+        {
+          "spellId": 20205,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 1620,
+          "posY": 2130,
+          "nodeId": 105335,
+          "name": "Spiritual Focus",
+          "column": 2,
+          "description": "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 14% chance to not lose casting time when you take damage.",
+          "icon": 135736,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 20262,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 2220,
+          "posY": 2130,
+          "nodeId": 113630,
+          "name": "Divine Strength",
+          "column": 3,
+          "description": "Increases your Strength by 2%.",
+          "icon": 132154,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 20237,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 1020,
+          "posY": 2730,
+          "nodeId": 105333,
+          "name": "Healing Light",
+          "column": 1,
+          "description": "Increases the amount healed by your Holy Light, Flash of Light, and Holy Shock spells by 4%.",
+          "icon": 135920,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1310899,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 1620,
+          "posY": 2730,
+          "nodeId": 110871,
+          "name": "Reverence",
+          "column": 2,
+          "description": "Allows 30% of your Mana regeneration to continue while casting.",
+          "icon": 135895,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 20224,
+          "tier": 2,
+          "maxRank": 5,
+          "posX": 2220,
+          "posY": 2730,
+          "nodeId": 105334,
+          "name": "Improved Seals",
+          "column": 3,
+          "description": "Increases the damage done by your Seals and Judgements by 0%.",
+          "icon": 132325,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 429144,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 2820,
+          "posY": 2730,
+          "nodeId": 105327,
+          "name": "Purifying Power",
+          "column": 4,
+          "description": "Reduces the mana cost of your Cleanse and Purify spells by 20% and reduces the cooldown of your Exorcism and Holy Wrath spells by 50%.",
+          "icon": 135950,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 20216,
+          "tier": 3,
+          "maxRank": 1,
+          "posX": 1020,
+          "posY": 3330,
+          "nodeId": 105325,
+          "name": "Divine Favor",
+          "column": 1,
+          "description": "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.",
+          "icon": 135915,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 20210,
+          "tier": 3,
+          "maxRank": 5,
+          "posX": 1620,
+          "posY": 3330,
+          "nodeId": 105329,
+          "name": "Illumination",
+          "column": 2,
+          "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 0% chance to gain Mana equal to 50% of the base cost of the spell.",
+          "icon": 135913,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1237268,
+          "tier": 3,
+          "maxRank": 2,
+          "posX": 2220,
+          "posY": 3330,
+          "nodeId": 105704,
+          "name": "Holy Conduit",
+          "column": 3,
+          "description": "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 40%.",
+          "icon": 237539,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1310904,
+          "tier": 4,
+          "maxRank": 2,
+          "posX": 1020,
+          "posY": 3930,
+          "nodeId": 105324,
+          "name": "Divine Precision",
+          "column": 1,
+          "description": "Improves your chance to hit with Holy spells by 8%, and reduces the duration of Silence effects on you by 20%.",
+          "icon": 135933,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 426065,
+          "tier": 4,
+          "maxRank": 2,
+          "posX": 1620,
+          "posY": 3930,
+          "nodeId": 110873,
+          "name": "Infusion of Light",
+          "column": 2,
+          "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+          "icon": 236254,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1328548,
+          "tier": 4,
+          "maxRank": 1,
+          "posX": 2220,
+          "posY": 3930,
+          "nodeId": 105330,
+          "name": "Oath of Light",
+          "column": 3,
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 100, your Flash of Light by up to 29, and your Holy Shock by up to 57. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "icon": 135909,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1310905,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 1020,
+          "posY": 4530,
+          "nodeId": 110872,
+          "name": "Consecrated Ground",
+          "column": 1,
+          "description": "Gives your Holy spells 10% increased damage against the first 4 enemies that enter your Consecration.",
+          "icon": 135926,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1311606,
+          "tier": 5,
+          "maxRank": 1,
+          "posX": 1620,
+          "posY": 4530,
+          "nodeId": 105323,
+          "name": "Holy Shock",
+          "column": 2,
+          "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+          "icon": 135972,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1328550,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 2220,
+          "posY": 4530,
+          "nodeId": 113631,
+          "name": "Boundless Light",
+          "column": 3,
+          "description": "Increases the critical strike chance of your Holy Shock spell by 0% when cast on allies not affected by your Oath of Light.",
+          "icon": 236261,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 5923,
+          "tier": 6,
+          "maxRank": 5,
+          "posX": 2220,
+          "posY": 5130,
+          "nodeId": 105321,
+          "name": "Holy Power",
+          "column": 3,
+          "description": "Increases the critical strike healing bonus of your Holy spells by 0%.",
+          "icon": 135938,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 1310911,
+          "tier": 7,
+          "maxRank": 1,
+          "posX": 1620,
+          "posY": 5730,
+          "nodeId": 105320,
+          "name": "Light's Vigil",
+          "column": 2,
+          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 333. Only one Vigil per Paladin may be active in each party.",
+          "icon": 236256,
+          "rank": 0,
+          "tab": "Holy"
+        },
+        {
+          "spellId": 20257,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 5620,
+          "posY": 2130,
+          "nodeId": 105332,
+          "name": "Divine Intellect",
+          "column": 2,
+          "description": "Increases your total Intellect by 2%.",
+          "icon": 136090,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20127,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 6220,
+          "posY": 2130,
+          "nodeId": 105626,
+          "name": "Redoubt",
+          "column": 3,
+          "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 0%.  Lasts 10 sec or 5 blocks.",
+          "icon": 132110,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20189,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 5020,
+          "posY": 2730,
+          "nodeId": 105638,
+          "name": "Precision",
+          "column": 1,
+          "description": "Improves your chance to hit by 1%.",
+          "icon": 132282,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20174,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 5620,
+          "posY": 2730,
+          "nodeId": 105637,
+          "name": "Guardian's Favor",
+          "column": 2,
+          "description": "Reduces the cooldown of your Blessing of Protection by 1 min and increases the duration of your Blessing of Freedom by 3 sec.",
+          "icon": 135964,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1224697,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 6820,
+          "posY": 2730,
+          "nodeId": 105632,
+          "name": "Sacred Duty",
+          "column": 4,
+          "description": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec.",
+          "icon": 135896,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1311015,
+          "tier": 3,
+          "maxRank": 1,
+          "posX": 5020,
+          "posY": 3330,
+          "nodeId": 105625,
+          "name": "Templar's Bulwark",
+          "column": 1,
+          "description": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 1 min. Cannot be cast while Forbearance is active.",
+          "icon": 236264,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20487,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 5620,
+          "posY": 3330,
+          "nodeId": 105633,
+          "name": "Improved Hammer of Justice",
+          "column": 2,
+          "description": "Decreases the cooldown of your Hammer of Justice spell by 5 sec.",
+          "icon": 135963,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20150,
+          "tier": 3,
+          "maxRank": 2,
+          "posX": 6220,
+          "posY": 3330,
+          "nodeId": 110874,
+          "name": "Shield Specialization",
+          "column": 3,
+          "description": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec.",
+          "icon": 134952,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20143,
+          "tier": 3,
+          "maxRank": 5,
+          "posX": 6820,
+          "posY": 3330,
+          "nodeId": 105630,
+          "name": "Toughness",
+          "column": 4,
+          "description": "Increases your armor value from items by 2%.",
+          "icon": 135892,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1310994,
+          "tier": 4,
+          "maxRank": 1,
+          "posX": 5020,
+          "posY": 3930,
+          "nodeId": 110878,
+          "name": "Swift Judgement",
+          "column": 1,
+          "description": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability.",
+          "icon": 236258,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20468,
+          "tier": 4,
+          "maxRank": 3,
+          "posX": 5620,
+          "posY": 3930,
+          "nodeId": 105634,
+          "name": "Improved Righteous Fury",
+          "column": 2,
+          "description": "While Righteous Fury is active, all damage taken is reduced by 6%.",
+          "icon": 135962,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20096,
+          "tier": 4,
+          "maxRank": 5,
+          "posX": 6220,
+          "posY": 3930,
+          "nodeId": 105636,
+          "name": "Anticipation",
+          "column": 3,
+          "description": "Increases your Defense Skill by 20.",
+          "icon": 135994,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1328546,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 5020,
+          "posY": 4530,
+          "nodeId": 105639,
+          "name": "Stoicism",
+          "column": 1,
+          "description": "Reduces the duration of Stun and Charm effects on you by 20%.",
+          "icon": 135978,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20925,
+          "tier": 5,
+          "maxRank": 1,
+          "posX": 5620,
+          "posY": 4530,
+          "nodeId": 105628,
+          "name": "Holy Shield",
+          "column": 2,
+          "description": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+          "icon": 135880,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20177,
+          "tier": 5,
+          "maxRank": 5,
+          "posX": 6220,
+          "posY": 4530,
+          "nodeId": 105627,
+          "name": "Reckoning",
+          "column": 3,
+          "description": "Gives you a 0% chance after Blocking and a 0% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+          "icon": 135882,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1311034,
+          "tier": 6,
+          "maxRank": 3,
+          "posX": 6220,
+          "posY": 5130,
+          "nodeId": 110879,
+          "name": "Iron Creed",
+          "column": 3,
+          "description": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 15% for 6 sec.",
+          "icon": 135925,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 1328544,
+          "tier": 7,
+          "maxRank": 1,
+          "posX": 5620,
+          "posY": 5730,
+          "nodeId": 110875,
+          "name": "Shieldsworn",
+          "column": 2,
+          "description": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec.",
+          "icon": 135911,
+          "rank": 0,
+          "tab": "Protection"
+        },
+        {
+          "spellId": 20060,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 9680,
+          "posY": 2130,
+          "nodeId": 105707,
+          "name": "Deflection",
+          "column": 2,
+          "description": "Increases your Parry chance by 1%.",
+          "icon": 132269,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 20101,
+          "tier": 1,
+          "maxRank": 5,
+          "posX": 10280,
+          "posY": 2130,
+          "nodeId": 105706,
+          "name": "Benediction",
+          "column": 3,
+          "description": "Reduces the Mana cost of all instant cast spells and abilities by 10%.",
+          "icon": 135863,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 25956,
+          "tier": 2,
+          "maxRank": 2,
+          "posX": 9080,
+          "posY": 2730,
+          "nodeId": 105705,
+          "name": "Improved Judgement",
+          "column": 1,
+          "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
+          "icon": 135959,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 20117,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 9680,
+          "posY": 2730,
+          "nodeId": 105703,
+          "name": "Conviction",
+          "column": 2,
+          "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
+          "icon": 135957,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 1311074,
+          "tier": 2,
+          "maxRank": 3,
+          "posX": 10280,
+          "posY": 2730,
+          "nodeId": 105701,
+          "name": "Sanctified Judgement",
+          "column": 3,
+          "description": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal.",
+          "icon": 236255,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 9452,
+          "tier": 3,
+          "maxRank": 3,
+          "posX": 9080,
+          "posY": 3330,
+          "nodeId": 105702,
+          "name": "Vindication",
+          "column": 1,
+          "description": "Gives your damaging melee attacks a chance to reduce the target's Attack Power by 0 for 30 sec.",
+          "icon": 135985,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 9453,
+          "tier": 3,
+          "maxRank": 2,
+          "posX": 9680,
+          "posY": 3330,
+          "nodeId": 105331,
+          "name": "Unyielding Faith",
+          "column": 2,
+          "description": "Reduces the duration of Fear and Disorient effects on you by 30%.",
+          "icon": 135984,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 20375,
+          "tier": 3,
+          "maxRank": 1,
+          "posX": 10280,
+          "posY": 3330,
+          "nodeId": 105696,
+          "name": "Seal of Command",
+          "column": 3,
+          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 46 to 51 Holy damage, 93 to 101 if the target is stunned or incapacitated.",
+          "icon": 132347,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 26022,
+          "tier": 3,
+          "maxRank": 2,
+          "posX": 10880,
+          "posY": 3330,
+          "nodeId": 105699,
+          "name": "Pursuit of Justice",
+          "column": 4,
+          "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
+          "icon": 135937,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 9799,
+          "tier": 4,
+          "maxRank": 2,
+          "posX": 9080,
+          "posY": 3930,
+          "nodeId": 105698,
+          "name": "Eye for an Eye",
+          "column": 1,
+          "description": "All critical strikes against you cause 15% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.",
+          "icon": 135904,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 1311087,
+          "tier": 4,
+          "maxRank": 1,
+          "posX": 9680,
+          "posY": 3930,
+          "nodeId": 105700,
+          "name": "Sacred Arbiter",
+          "column": 2,
+          "description": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target.",
+          "icon": 135278,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 20111,
+          "tier": 4,
+          "maxRank": 3,
+          "posX": 10880,
+          "posY": 3930,
+          "nodeId": 105697,
+          "name": "Two-Handed Weapon Specialization",
+          "column": 4,
+          "description": "Increases the Physical and Holy damage you deal by 2%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped.",
+          "icon": 133041,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 1328370,
+          "tier": 5,
+          "maxRank": 2,
+          "posX": 9080,
+          "posY": 4530,
+          "nodeId": 113629,
+          "name": "Turn Evil",
+          "column": 1,
+          "description": "Reduces the cast time of your Turn Undead spell by 1.5 sec, its cooldown by 2 sec, and allows it to affect Demons.",
+          "icon": 135983,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 20066,
+          "tier": 5,
+          "maxRank": 1,
+          "posX": 9680,
+          "posY": 4530,
+          "nodeId": 105694,
+          "name": "Repentance",
+          "column": 2,
+          "description": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
+          "icon": 135942,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 20049,
+          "tier": 5,
+          "maxRank": 3,
+          "posX": 10280,
+          "posY": 4530,
+          "nodeId": 105693,
+          "name": "Vengeance",
+          "column": 3,
+          "description": "Increases your Physical and Holy damage dealt by 5% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
+          "icon": 132275,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 1311084,
+          "tier": 6,
+          "maxRank": 5,
+          "posX": 10280,
+          "posY": 5130,
+          "nodeId": 110882,
+          "name": "Champion of the Light",
+          "column": 3,
+          "description": "Increases your spell damage by up to 100% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
+          "icon": 236251,
+          "rank": 0,
+          "tab": "Retribution"
+        },
+        {
+          "spellId": 1310735,
+          "tier": 7,
+          "maxRank": 1,
+          "posX": 9680,
+          "posY": 5730,
+          "nodeId": 105692,
+          "name": "Unsealed Wrath",
+          "column": 2,
+          "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
+          "icon": 135878,
+          "rank": 0,
+          "tab": "Retribution"
+        }
+      ],
+      "talentTrees": [
+        {
+          "treeId": 1100,
+          "groupId": 11486,
+          "points": 0,
+          "name": "Holy",
+          "nodes": [
+            {
+              "spellId": 20205,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 1620,
+              "posY": 2130,
+              "nodeId": 105335,
+              "name": "Spiritual Focus",
+              "column": 2,
+              "description": "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 14% chance to not lose casting time when you take damage.",
+              "icon": 135736,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 20262,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 2220,
+              "posY": 2130,
+              "nodeId": 113630,
+              "name": "Divine Strength",
+              "column": 3,
+              "description": "Increases your Strength by 2%.",
+              "icon": 132154,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 20237,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 1020,
+              "posY": 2730,
+              "nodeId": 105333,
+              "name": "Healing Light",
+              "column": 1,
+              "description": "Increases the amount healed by your Holy Light, Flash of Light, and Holy Shock spells by 4%.",
+              "icon": 135920,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1310899,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 1620,
+              "posY": 2730,
+              "nodeId": 110871,
+              "name": "Reverence",
+              "column": 2,
+              "description": "Allows 30% of your Mana regeneration to continue while casting.",
+              "icon": 135895,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 20224,
+              "tier": 2,
+              "maxRank": 5,
+              "posX": 2220,
+              "posY": 2730,
+              "nodeId": 105334,
+              "name": "Improved Seals",
+              "column": 3,
+              "description": "Increases the damage done by your Seals and Judgements by 0%.",
+              "icon": 132325,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 429144,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 2820,
+              "posY": 2730,
+              "nodeId": 105327,
+              "name": "Purifying Power",
+              "column": 4,
+              "description": "Reduces the mana cost of your Cleanse and Purify spells by 20% and reduces the cooldown of your Exorcism and Holy Wrath spells by 50%.",
+              "icon": 135950,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 20216,
+              "tier": 3,
+              "maxRank": 1,
+              "posX": 1020,
+              "posY": 3330,
+              "nodeId": 105325,
+              "name": "Divine Favor",
+              "column": 1,
+              "description": "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.",
+              "icon": 135915,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 20210,
+              "tier": 3,
+              "maxRank": 5,
+              "posX": 1620,
+              "posY": 3330,
+              "nodeId": 105329,
+              "name": "Illumination",
+              "column": 2,
+              "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 0% chance to gain Mana equal to 50% of the base cost of the spell.",
+              "icon": 135913,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1237268,
+              "tier": 3,
+              "maxRank": 2,
+              "posX": 2220,
+              "posY": 3330,
+              "nodeId": 105704,
+              "name": "Holy Conduit",
+              "column": 3,
+              "description": "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 40%.",
+              "icon": 237539,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1310904,
+              "tier": 4,
+              "maxRank": 2,
+              "posX": 1020,
+              "posY": 3930,
+              "nodeId": 105324,
+              "name": "Divine Precision",
+              "column": 1,
+              "description": "Improves your chance to hit with Holy spells by 8%, and reduces the duration of Silence effects on you by 20%.",
+              "icon": 135933,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 426065,
+              "tier": 4,
+              "maxRank": 2,
+              "posX": 1620,
+              "posY": 3930,
+              "nodeId": 110873,
+              "name": "Infusion of Light",
+              "column": 2,
+              "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+              "icon": 236254,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1328548,
+              "tier": 4,
+              "maxRank": 1,
+              "posX": 2220,
+              "posY": 3930,
+              "nodeId": 105330,
+              "name": "Oath of Light",
+              "column": 3,
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 100, your Flash of Light by up to 29, and your Holy Shock by up to 57. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "icon": 135909,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1310905,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 1020,
+              "posY": 4530,
+              "nodeId": 110872,
+              "name": "Consecrated Ground",
+              "column": 1,
+              "description": "Gives your Holy spells 10% increased damage against the first 4 enemies that enter your Consecration.",
+              "icon": 135926,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1311606,
+              "tier": 5,
+              "maxRank": 1,
+              "posX": 1620,
+              "posY": 4530,
+              "nodeId": 105323,
+              "name": "Holy Shock",
+              "column": 2,
+              "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+              "icon": 135972,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1328550,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 2220,
+              "posY": 4530,
+              "nodeId": 113631,
+              "name": "Boundless Light",
+              "column": 3,
+              "description": "Increases the critical strike chance of your Holy Shock spell by 0% when cast on allies not affected by your Oath of Light.",
+              "icon": 236261,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 5923,
+              "tier": 6,
+              "maxRank": 5,
+              "posX": 2220,
+              "posY": 5130,
+              "nodeId": 105321,
+              "name": "Holy Power",
+              "column": 3,
+              "description": "Increases the critical strike healing bonus of your Holy spells by 0%.",
+              "icon": 135938,
+              "rank": 0,
+              "tab": "Holy"
+            },
+            {
+              "spellId": 1310911,
+              "tier": 7,
+              "maxRank": 1,
+              "posX": 1620,
+              "posY": 5730,
+              "nodeId": 105320,
+              "name": "Light's Vigil",
+              "column": 2,
+              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 333. Only one Vigil per Paladin may be active in each party.",
+              "icon": 236256,
+              "rank": 0,
+              "tab": "Holy"
+            }
+          ]
+        },
+        {
+          "treeId": 1100,
+          "groupId": 11541,
+          "points": 0,
+          "name": "Protection",
+          "nodes": [
+            {
+              "spellId": 20257,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 5620,
+              "posY": 2130,
+              "nodeId": 105332,
+              "name": "Divine Intellect",
+              "column": 2,
+              "description": "Increases your total Intellect by 2%.",
+              "icon": 136090,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20127,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 6220,
+              "posY": 2130,
+              "nodeId": 105626,
+              "name": "Redoubt",
+              "column": 3,
+              "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 0%.  Lasts 10 sec or 5 blocks.",
+              "icon": 132110,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20189,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 5020,
+              "posY": 2730,
+              "nodeId": 105638,
+              "name": "Precision",
+              "column": 1,
+              "description": "Improves your chance to hit by 1%.",
+              "icon": 132282,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20174,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 5620,
+              "posY": 2730,
+              "nodeId": 105637,
+              "name": "Guardian's Favor",
+              "column": 2,
+              "description": "Reduces the cooldown of your Blessing of Protection by 1 min and increases the duration of your Blessing of Freedom by 3 sec.",
+              "icon": 135964,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1224697,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 6820,
+              "posY": 2730,
+              "nodeId": 105632,
+              "name": "Sacred Duty",
+              "column": 4,
+              "description": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec.",
+              "icon": 135896,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1311015,
+              "tier": 3,
+              "maxRank": 1,
+              "posX": 5020,
+              "posY": 3330,
+              "nodeId": 105625,
+              "name": "Templar's Bulwark",
+              "column": 1,
+              "description": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 1 min. Cannot be cast while Forbearance is active.",
+              "icon": 236264,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20487,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 5620,
+              "posY": 3330,
+              "nodeId": 105633,
+              "name": "Improved Hammer of Justice",
+              "column": 2,
+              "description": "Decreases the cooldown of your Hammer of Justice spell by 5 sec.",
+              "icon": 135963,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20150,
+              "tier": 3,
+              "maxRank": 2,
+              "posX": 6220,
+              "posY": 3330,
+              "nodeId": 110874,
+              "name": "Shield Specialization",
+              "column": 3,
+              "description": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec.",
+              "icon": 134952,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20143,
+              "tier": 3,
+              "maxRank": 5,
+              "posX": 6820,
+              "posY": 3330,
+              "nodeId": 105630,
+              "name": "Toughness",
+              "column": 4,
+              "description": "Increases your armor value from items by 2%.",
+              "icon": 135892,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1310994,
+              "tier": 4,
+              "maxRank": 1,
+              "posX": 5020,
+              "posY": 3930,
+              "nodeId": 110878,
+              "name": "Swift Judgement",
+              "column": 1,
+              "description": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability.",
+              "icon": 236258,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20468,
+              "tier": 4,
+              "maxRank": 3,
+              "posX": 5620,
+              "posY": 3930,
+              "nodeId": 105634,
+              "name": "Improved Righteous Fury",
+              "column": 2,
+              "description": "While Righteous Fury is active, all damage taken is reduced by 6%.",
+              "icon": 135962,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20096,
+              "tier": 4,
+              "maxRank": 5,
+              "posX": 6220,
+              "posY": 3930,
+              "nodeId": 105636,
+              "name": "Anticipation",
+              "column": 3,
+              "description": "Increases your Defense Skill by 20.",
+              "icon": 135994,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1328546,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 5020,
+              "posY": 4530,
+              "nodeId": 105639,
+              "name": "Stoicism",
+              "column": 1,
+              "description": "Reduces the duration of Stun and Charm effects on you by 20%.",
+              "icon": 135978,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20925,
+              "tier": 5,
+              "maxRank": 1,
+              "posX": 5620,
+              "posY": 4530,
+              "nodeId": 105628,
+              "name": "Holy Shield",
+              "column": 2,
+              "description": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+              "icon": 135880,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 20177,
+              "tier": 5,
+              "maxRank": 5,
+              "posX": 6220,
+              "posY": 4530,
+              "nodeId": 105627,
+              "name": "Reckoning",
+              "column": 3,
+              "description": "Gives you a 0% chance after Blocking and a 0% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+              "icon": 135882,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1311034,
+              "tier": 6,
+              "maxRank": 3,
+              "posX": 6220,
+              "posY": 5130,
+              "nodeId": 110879,
+              "name": "Iron Creed",
+              "column": 3,
+              "description": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 15% for 6 sec.",
+              "icon": 135925,
+              "rank": 0,
+              "tab": "Protection"
+            },
+            {
+              "spellId": 1328544,
+              "tier": 7,
+              "maxRank": 1,
+              "posX": 5620,
+              "posY": 5730,
+              "nodeId": 110875,
+              "name": "Shieldsworn",
+              "column": 2,
+              "description": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec.",
+              "icon": 135911,
+              "rank": 0,
+              "tab": "Protection"
+            }
+          ]
+        },
+        {
+          "treeId": 1100,
+          "groupId": 11559,
+          "points": 0,
+          "name": "Retribution",
+          "nodes": [
+            {
+              "spellId": 20060,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 9680,
+              "posY": 2130,
+              "nodeId": 105707,
+              "name": "Deflection",
+              "column": 2,
+              "description": "Increases your Parry chance by 1%.",
+              "icon": 132269,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 20101,
+              "tier": 1,
+              "maxRank": 5,
+              "posX": 10280,
+              "posY": 2130,
+              "nodeId": 105706,
+              "name": "Benediction",
+              "column": 3,
+              "description": "Reduces the Mana cost of all instant cast spells and abilities by 10%.",
+              "icon": 135863,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 25956,
+              "tier": 2,
+              "maxRank": 2,
+              "posX": 9080,
+              "posY": 2730,
+              "nodeId": 105705,
+              "name": "Improved Judgement",
+              "column": 1,
+              "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
+              "icon": 135959,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 20117,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 9680,
+              "posY": 2730,
+              "nodeId": 105703,
+              "name": "Conviction",
+              "column": 2,
+              "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
+              "icon": 135957,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 1311074,
+              "tier": 2,
+              "maxRank": 3,
+              "posX": 10280,
+              "posY": 2730,
+              "nodeId": 105701,
+              "name": "Sanctified Judgement",
+              "column": 3,
+              "description": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal.",
+              "icon": 236255,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 9452,
+              "tier": 3,
+              "maxRank": 3,
+              "posX": 9080,
+              "posY": 3330,
+              "nodeId": 105702,
+              "name": "Vindication",
+              "column": 1,
+              "description": "Gives your damaging melee attacks a chance to reduce the target's Attack Power by 0 for 30 sec.",
+              "icon": 135985,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 9453,
+              "tier": 3,
+              "maxRank": 2,
+              "posX": 9680,
+              "posY": 3330,
+              "nodeId": 105331,
+              "name": "Unyielding Faith",
+              "column": 2,
+              "description": "Reduces the duration of Fear and Disorient effects on you by 30%.",
+              "icon": 135984,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 20375,
+              "tier": 3,
+              "maxRank": 1,
+              "posX": 10280,
+              "posY": 3330,
+              "nodeId": 105696,
+              "name": "Seal of Command",
+              "column": 3,
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 46 to 51 Holy damage, 93 to 101 if the target is stunned or incapacitated.",
+              "icon": 132347,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 26022,
+              "tier": 3,
+              "maxRank": 2,
+              "posX": 10880,
+              "posY": 3330,
+              "nodeId": 105699,
+              "name": "Pursuit of Justice",
+              "column": 4,
+              "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
+              "icon": 135937,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 9799,
+              "tier": 4,
+              "maxRank": 2,
+              "posX": 9080,
+              "posY": 3930,
+              "nodeId": 105698,
+              "name": "Eye for an Eye",
+              "column": 1,
+              "description": "All critical strikes against you cause 15% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.",
+              "icon": 135904,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 1311087,
+              "tier": 4,
+              "maxRank": 1,
+              "posX": 9680,
+              "posY": 3930,
+              "nodeId": 105700,
+              "name": "Sacred Arbiter",
+              "column": 2,
+              "description": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target.",
+              "icon": 135278,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 20111,
+              "tier": 4,
+              "maxRank": 3,
+              "posX": 10880,
+              "posY": 3930,
+              "nodeId": 105697,
+              "name": "Two-Handed Weapon Specialization",
+              "column": 4,
+              "description": "Increases the Physical and Holy damage you deal by 2%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped.",
+              "icon": 133041,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 1328370,
+              "tier": 5,
+              "maxRank": 2,
+              "posX": 9080,
+              "posY": 4530,
+              "nodeId": 113629,
+              "name": "Turn Evil",
+              "column": 1,
+              "description": "Reduces the cast time of your Turn Undead spell by 1.5 sec, its cooldown by 2 sec, and allows it to affect Demons.",
+              "icon": 135983,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 20066,
+              "tier": 5,
+              "maxRank": 1,
+              "posX": 9680,
+              "posY": 4530,
+              "nodeId": 105694,
+              "name": "Repentance",
+              "column": 2,
+              "description": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
+              "icon": 135942,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 20049,
+              "tier": 5,
+              "maxRank": 3,
+              "posX": 10280,
+              "posY": 4530,
+              "nodeId": 105693,
+              "name": "Vengeance",
+              "column": 3,
+              "description": "Increases your Physical and Holy damage dealt by 5% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
+              "icon": 132275,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 1311084,
+              "tier": 6,
+              "maxRank": 5,
+              "posX": 10280,
+              "posY": 5130,
+              "nodeId": 110882,
+              "name": "Champion of the Light",
+              "column": 3,
+              "description": "Increases your spell damage by up to 100% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
+              "icon": 236251,
+              "rank": 0,
+              "tab": "Retribution"
+            },
+            {
+              "spellId": 1310735,
+              "tier": 7,
+              "maxRank": 1,
+              "posX": 9680,
+              "posY": 5730,
+              "nodeId": 105692,
+              "name": "Unsealed Wrath",
+              "column": 2,
+              "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
+              "icon": 135878,
+              "rank": 0,
+              "tab": "Retribution"
+            }
+          ]
+        }
+      ],
+      "quests": {
+        "completed": [
+          {
+            "id": 6,
+            "title": "Bounty on Garrick Padfoot",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 7,
+            "title": "Kobold Camp Cleanup",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 15,
+            "title": "Investigate Echo Ridge",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 18,
+            "title": "Brotherhood of Thieves",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 21,
+            "title": "Skirmish at Echo Ridge",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 33,
+            "title": "Wolves Across the Border",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 40,
+            "title": "A Fishy Peril",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 47,
+            "title": "Gold Dust Exchange",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 54,
+            "title": "Report to Goldshire",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 60,
+            "title": "Kobold Candles",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 61,
+            "title": "Shipment to Stormwind",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 62,
+            "title": "The Fargodeep Mine",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 76,
+            "title": "The Jasperlode Mine",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 106,
+            "title": "Young Lovers",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 239,
+            "title": "Westbrook Garrison Needs Help!",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 783,
+            "title": "A Threat Within",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 2158,
+            "title": "Rest and Relaxation",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 3101,
+            "title": "Consecrated Letter",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 3903,
+            "title": "Milly Osworth",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 3904,
+            "title": "Milly's Harvest",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 3905,
+            "title": "Grape Manifest",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 5261,
+            "title": "Eagan Peltskinner",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91741,
+            "title": "Nibbled-On Book",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91743,
+            "title": "Rascally Rodents",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91745,
+            "title": "Mining Consultant",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91751,
+            "title": "Rough Wolf Pelts",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91752,
+            "title": "The Big Picture",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91758,
+            "title": "Follow That Kobold!",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91772,
+            "title": "Shhh! We're Hunting Kobolds",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91775,
+            "title": "Book Return",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91777,
+            "title": "Rare Books",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 92124,
+            "title": "Book Inventory",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 95998,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96047,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96050,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96055,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96056,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96101,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96604,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96605,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96606,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96607,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96608,
+            "title": "The Great Outdoors",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96626,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96627,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96628,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96629,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96630,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96634,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96638,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96646,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96652,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96655,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96656,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96658,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96659,
+            "title": "The Adventurer",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96661,
+            "title": "Camping 101: Cooking",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97903,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97904,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97905,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97908,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97919,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97920,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97921,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97924,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97931,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97932,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97933,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97936,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97942,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97943,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97944,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97949,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97955,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97956,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97957,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97960,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97965,
+            "title": "Camping 101: First Aid",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97967,
+            "title": "Camping 101: Fishing",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97968,
+            "title": "Camping 101: Herbalism",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 97971,
+            "title": "Camping 101: Skinning",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 98289
+          },
+          {
+            "id": 99127,
+            "title": "A Net Disaster",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 99128,
+            "title": "Slimy Menace",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 99129,
+            "title": "A Man About a Murloc",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 99143,
+            "title": "Bottles and Baubles",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 99582
+          }
+        ],
+        "active": [
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 111,
+            "title": "Speak with Gramma",
+            "level": 6,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 99130,
+            "title": "An Enticing Offer",
+            "level": 7,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 6,
+                "text": "6/6 Vial of Animal Blood",
+                "finished": true,
+                "numFulfilled": 6
+              },
+              {
+                "type": "item",
+                "numRequired": 18,
+                "text": "0/18 Duskweed Petal",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 91723,
+            "title": "Delicate Instruments",
+            "level": 8,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Kobold Geomancer slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 35,
+            "title": "Further Concerns",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 109,
+            "title": "Report to Gryan Stoutmantle",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 11,
+            "title": "Riverpaw Gnoll Bounty",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Painted Gnoll Armband",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 91725,
+            "title": "Stolen Enchanting Supplies",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Stolen Enchanting Supplies",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 176,
+            "title": "WANTED: \"Hogger\"",
+            "level": 11,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Huge Gnoll Claw",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stormwind City",
+            "id": 1097,
+            "title": "Elmore's Task",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": []
+          }
+        ],
+        "completedAvailable": true
+      },
+      "coverage": {
+        "activeExpected": 9,
+        "stats": "stale",
+        "equippedCount": 8,
+        "activeCapturedAt": 1796782155,
+        "completedCapturedAt": 1796782155,
+        "completedNamed": 85,
+        "statsCapturedAt": 1796782150,
+        "talents": "ok",
+        "gearCapturedAt": 1796782155,
+        "talentSource": "C_Traits",
+        "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
+        "gear": "ok",
+        "completedQuests": "ok",
+        "activeQuests": "ok",
+        "talentsCapturedAt": 1796782155
+      },
+      "stats": {
+        "intellect": 25,
+        "blockChance": 4.760000228881836,
+        "mp5OutOfCasting": 46.25500202178955,
+        "agility": 25,
+        "armor": 276,
+        "spirit": 29,
+        "blockValue": 1,
+        "maxMana": 287,
+        "strength": 33,
+        "mp5WhileCasting": 10.00499963760376,
+        "attackPower": 90,
+        "dodgeChance": 4.760000228881836,
+        "healingPower": 0,
+        "stamina": 31,
+        "parryChance": 4.760000228881836,
+        "maxHealth": 585,
+        "defenseBase": 0
+      },
+      "client": {
+        "addonVersion": "1.0.9",
+        "clientBuild": "71346",
+        "interfaceVersion": 16001,
+        "locale": "enUS",
+        "clientVersion": "1.60.1",
+        "reason": "logout"
+      }
+    },
+    {
       "classToken": "SHAMAN",
       "race": "Windshaper Skyborne",
       "name": "Ethariana",
