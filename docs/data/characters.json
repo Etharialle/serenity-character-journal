@@ -2502,7 +2502,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-09T09:21:16+00:00",
+      "updatedAt": "2026-12-09T15:25:20+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -6971,6 +6971,21 @@
             "titleSource": "client"
           },
           {
+            "id": 6582,
+            "title": "The Test of Skulls, Scryer",
+            "titleSource": "client"
+          },
+          {
+            "id": 6583,
+            "title": "The Test of Skulls, Somnus",
+            "titleSource": "client"
+          },
+          {
+            "id": 6584,
+            "title": "The Test of Skulls, Chronalis",
+            "titleSource": "client"
+          },
+          {
             "id": 6610,
             "title": "Clamlette Surprise",
             "titleSource": "client"
@@ -7422,15 +7437,6 @@
             "id": 81955,
             "title": "A Mind of Metal",
             "titleSource": "client"
-          },
-          {
-            "id": 83956
-          },
-          {
-            "id": 83957
-          },
-          {
-            "id": 83958
           },
           {
             "id": 84395,
@@ -9874,69 +9880,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 6584,
-            "objectivesStale": true,
-            "title": "The Test of Skulls, Chronalis",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Skull of Chronalis",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 6582,
-            "objectivesStale": true,
-            "title": "The Test of Skulls, Scryer",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Skull of Scryer",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 6583,
-            "objectivesStale": true,
-            "title": "The Test of Skulls, Somnus",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Skull of Somnus",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Alterac Valley",
             "id": 7161,
             "objectivesStale": true,
@@ -10181,6 +10124,27 @@
                 "text": "2/10 Fractured Elemental Shard",
                 "finished": false,
                 "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Dustwallow Marsh",
+            "id": 6585,
+            "objectivesStale": true,
+            "title": "The Test of Skulls, Axtroz",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 The Skull of Axtroz",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -10787,21 +10751,21 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 39,
+        "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796808068,
-        "completedCapturedAt": 1796808068,
-        "completedNamed": 1038,
-        "statsCapturedAt": 1796808068,
+        "activeCapturedAt": 1796829912,
+        "completedCapturedAt": 1796829912,
+        "completedNamed": 1041,
+        "statsCapturedAt": 1796829912,
         "talents": "stale",
-        "gearCapturedAt": 1796808068,
+        "gearCapturedAt": 1796829912,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796808068
+        "talentsCapturedAt": 1796829912
       },
       "stats": {
         "intellect": 225,
