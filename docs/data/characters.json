@@ -2502,46 +2502,52 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T21:37:42+00:00",
+      "updatedAt": "2026-12-09T04:44:11+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
-          "itemLevel": 56,
+          "itemLevel": 48,
           "slot": "Head",
-          "name": "Bad Hat",
-          "icon": 133152,
+          "name": "Undying Headdress",
+          "icon": 133119,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:260212::::::::60:1489::11:::::::|h[Bad Hat]|h|r",
+          "link": "|cnIQ3:|Hitem:274644::::::::60:1489::1::1:28:5255:::::|h[Undying Headdress]|h|r",
           "slotId": 1,
-          "itemId": 260212,
+          "itemId": 274644,
           "tooltip": [
             {
-              "left": "Bad Hat"
+              "left": "Undying Headdress"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Head",
-              "right": "Cloth"
+              "right": "Mail"
             },
             {
-              "left": "65 Armor"
+              "left": "235 Armor"
             },
             {
-              "left": "+17 Intellect"
+              "left": "+17 Stamina"
             },
             {
-              "left": "+17 Spirit"
+              "left": "+8 Intellect"
             },
             {
-              "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
+              "left": "Equip: +26 Attack Power."
             },
             {
-              "left": "Durability 36 / 50"
+              "left": "Equip: Restores 8 Health per 5 sec."
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Durability 69 / 70"
+            },
+            {
+              "left": "Requires Level 43"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
@@ -2584,17 +2590,17 @@
         },
         {
           "equipLoc": "INVTYPE_SHOULDER",
-          "itemLevel": 46,
+          "itemLevel": 57,
           "slot": "Shoulders",
-          "name": "Rockshard Pauldrons",
+          "name": "Savage Gladiator Shoulders",
           "icon": 135033,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:9411::::::::60:1489::1::1:28:5253:::::|h[Rockshard Pauldrons]|h|r",
+          "link": "|cnIQ3:|Hitem:277117::::::::60:1489::1::1:28:5238:::::|h[Savage Gladiator Shoulders]|h|r",
           "slotId": 3,
-          "itemId": 9411,
+          "itemId": 277117,
           "tooltip": [
             {
-              "left": "Rockshard Pauldrons"
+              "left": "Savage Gladiator Shoulders"
             },
             {
               "left": "Soulbound"
@@ -2604,28 +2610,67 @@
               "right": "Mail"
             },
             {
-              "left": "209 Armor"
+              "left": "254 Armor"
             },
             {
-              "left": "+3 Strength"
+              "left": "+11 Strength"
             },
             {
-              "left": "+13 Intellect"
+              "left": "+16 Stamina"
             },
             {
-              "left": "+6 Spirit"
+              "left": "Equip: Improves your chance to hit by 1.0%."
             },
             {
-              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
+              "left": " "
             },
             {
-              "left": "Durability 48 / 70"
+              "left": "The Gladiator (1/6)"
             },
             {
-              "left": "Requires Level 41"
+              "left": "  Savage Gladiator Helm"
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "  Savage Gladiator Chain"
+            },
+            {
+              "left": "  Savage Gladiator Leggings"
+            },
+            {
+              "left": "  Savage Gladiator Greaves"
+            },
+            {
+              "left": "  Savage Gladiator Grips"
+            },
+            {
+              "left": "  Savage Gladiator Shoulders"
+            },
+            {
+              "left": " "
+            },
+            {
+              "left": "(2) Set: Reduces the hit chance of Fear effects against you by 8%."
+            },
+            {
+              "left": "(3) Set: +20 Attack Power."
+            },
+            {
+              "left": "(4) Set: Chance on hit to gain 5% attack speed for 10 sec. Attacks while no allies are within 20 yds are 2 times as likely to activate this effect."
+            },
+            {
+              "left": "(5) Set: Improves your chance to get a critical strike by 1.0%."
+            },
+            {
+              "left": " "
+            },
+            {
+              "left": "Durability 70 / 70"
+            },
+            {
+              "left": "Requires Level 52"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
@@ -2653,77 +2698,143 @@
         },
         {
           "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 64,
+          "itemLevel": 57,
           "slot": "Chest",
-          "name": "Mercurial Breastplate of Healing",
-          "icon": 132629,
+          "name": "Crowfeather Tunic",
+          "icon": 132721,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:10157::::::::60:1489::1:1:12735::::::|h[Mercurial Breastplate of Healing]|h|r",
+          "link": "|cnIQ2:|Hitem:275832::::::::60:1489::11:::::::|h[Crowfeather Tunic]|h|r",
           "slotId": 5,
-          "itemId": 10157,
+          "itemId": 275832,
           "tooltip": [
             {
-              "left": "Mercurial Breastplate of Healing"
+              "left": "Crowfeather Tunic"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Chest",
-              "right": "Mail"
+              "right": "Leather"
             },
             {
-              "left": "342 Armor"
+              "left": "148 Armor"
             },
             {
-              "left": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects."
+              "left": "+11 Agility"
             },
             {
-              "left": "Durability 100 / 100"
+              "left": "+10 Intellect"
             },
             {
-              "left": "Requires Level 59"
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
+            },
+            {
+              "left": "Durability 85 / 85"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 53,
+          "itemLevel": 58,
           "slot": "Waist",
-          "name": "Dawnspire Cord",
-          "icon": 132500,
+          "name": "Cord of Elements",
+          "icon": 132505,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:12466::::::::60:1489::1::1:28:5252:::::|h[Dawnspire Cord]|h|r",
+          "link": "|cnIQ3:|Hitem:16673::::::::60:1489::1::1:28:5239:::::|h[Cord of Elements]|h|r",
           "slotId": 6,
-          "itemId": 12466,
+          "itemId": 16673,
           "tooltip": [
             {
-              "left": "Dawnspire Cord"
+              "left": "Cord of Elements"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Waist",
-              "right": "Cloth"
+              "right": "Mail"
             },
             {
-              "left": "43 Armor"
+              "left": "193 Armor"
             },
             {
-              "left": "+19 Intellect"
+              "left": "+9 Strength"
             },
             {
-              "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
+              "left": "+6 Stamina"
             },
             {
-              "left": "Durability 18 / 30"
+              "left": "+17 Intellect"
             },
             {
-              "left": "Requires Level 48"
+              "left": "+7 Spirit"
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Equip: Your spells pierce 2 Magical Resistance."
+            },
+            {
+              "left": " "
+            },
+            {
+              "left": "The Elements (1/8)"
+            },
+            {
+              "left": "  Cord of Elements"
+            },
+            {
+              "left": "  Boots of Elements"
+            },
+            {
+              "left": "  Bindings of Elements"
+            },
+            {
+              "left": "  Coif of Elements"
+            },
+            {
+              "left": "  Gauntlets of Elements"
+            },
+            {
+              "left": "  Kilt of Elements"
+            },
+            {
+              "left": "  Pauldrons of Elements"
+            },
+            {
+              "left": "  Vest of Elements"
+            },
+            {
+              "left": " "
+            },
+            {
+              "left": "(2) Set: +8 All Resistances."
+            },
+            {
+              "left": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18."
+            },
+            {
+              "left": "(4) Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec."
+            },
+            {
+              "left": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec."
+            },
+            {
+              "left": "(6) Set: Restores 8 mana per 5 sec."
+            },
+            {
+              "left": " "
+            },
+            {
+              "left": "Durability 40 / 40"
+            },
+            {
+              "left": "Requires Level 53"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
@@ -2776,61 +2887,64 @@
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 59,
+          "itemLevel": 53,
           "slot": "Feet",
-          "name": "Omnicast Boots",
-          "icon": 132539,
+          "name": "Greaves of Withering Despair",
+          "icon": 132547,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:11822::::::::60:1489::1::1:28:5238:::::|h[Omnicast Boots]|h|r",
+          "link": "|cnIQ3:|Hitem:22240::::::::60:1489::1::1:28:5238:::::|h[Greaves of Withering Despair]|h|r",
           "slotId": 8,
-          "itemId": 11822,
+          "itemId": 22240,
           "tooltip": [
             {
-              "left": "Omnicast Boots"
+              "left": "Greaves of Withering Despair"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Feet",
-              "right": "Cloth"
+              "right": "Mail"
             },
             {
-              "left": "58 Armor"
+              "left": "218 Armor"
             },
             {
-              "left": "+8 Stamina"
+              "left": "+10 Stamina"
             },
             {
-              "left": "+12 Intellect"
+              "left": "+10 Intellect"
             },
             {
-              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
+              "left": "Equip: Improves your chance to hit by 1.0%."
             },
             {
-              "left": "Durability 25 / 40"
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Requires Level 54"
+              "left": "Durability 60 / 60"
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Requires Level 48"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_WRIST",
-          "itemLevel": 57,
+          "itemLevel": 61,
           "slot": "Wrists",
-          "name": "Cinderhide Armsplints of Healing",
-          "icon": 132601,
+          "name": "Bleak Howler Armguards",
+          "icon": 132606,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:11764::::::::60:1489::1:1:12962:1:28:5238:::::|h[Cinderhide Armsplints of Healing]|h|r",
+          "link": "|cnIQ3:|Hitem:13208::::::::60:1489::1::1:28:5239:::::|h[Bleak Howler Armguards]|h|r",
           "slotId": 9,
-          "itemId": 11764,
+          "itemId": 13208,
           "tooltip": [
             {
-              "left": "Cinderhide Armsplints of Healing"
+              "left": "Bleak Howler Armguards"
             },
             {
               "left": "Soulbound"
@@ -2840,69 +2954,66 @@
               "right": "Leather"
             },
             {
-              "left": "71 Armor"
+              "left": "75 Armor"
             },
             {
-              "left": "+10 Fire Resistance"
+              "left": "+9 Intellect"
             },
             {
-              "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
+              "left": "+14 Spirit"
             },
             {
-              "left": "Durability 24 / 35"
+              "left": "Equip: Increases healing done by up to 15 and damage done by up to 5 for all magical spells and effects."
             },
             {
-              "left": "Requires Level 52"
+              "left": "Durability 35 / 35"
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Requires Level 56"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 48,
+          "itemLevel": 60,
           "slot": "Hands",
-          "name": "Jumanza Grips",
-          "icon": 132943,
+          "name": "Voone's Vice Grips",
+          "icon": 132949,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:18083::::::::60:1489::1::1:28:5255:::::|h[Jumanza Grips]|h|r",
+          "link": "|cnIQ3:|Hitem:13963::::::::60:1489::11:::::::|h[Voone's Vice Grips]|h|r",
           "slotId": 10,
-          "itemId": 18083,
+          "itemId": 13963,
           "tooltip": [
             {
-              "left": "Jumanza Grips"
+              "left": "Voone's Vice Grips"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Hands",
-              "right": "Cloth"
+              "right": "Mail"
             },
             {
-              "left": "43 Armor"
+              "left": "221 Armor"
             },
             {
-              "left": "+10 Stamina"
+              "left": "+9 Agility"
             },
             {
-              "left": "+7 Intellect"
+              "left": "+15 Stamina"
             },
             {
-              "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
+              "left": "Equip: Improves your chance to hit by 1.5%."
             },
             {
-              "left": "Equip: Restores 4 Mana per 5 sec."
+              "left": "Durability 40 / 40"
             },
             {
-              "left": "Durability 19 / 30"
-            },
-            {
-              "left": "Requires Level 43"
-            },
-            {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
@@ -2976,57 +3087,17 @@
         },
         {
           "equipLoc": "INVTYPE_TRINKET",
-          "itemLevel": 52,
-          "slot": "Trinket 1",
-          "name": "Enamored Water Spirit",
-          "icon": 135463,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:20503::::::::60:1489::11:::::::|h[Enamored Water Spirit]|h|r",
-          "slotId": 13,
-          "itemId": 20503,
-          "tooltip": [
-            {
-              "left": "Enamored Water Spirit"
-            },
-            {
-              "left": "Soulbound"
-            },
-            {
-              "left": "Unique"
-            },
-            {
-              "left": "Trinket"
-            },
-            {
-              "left": "+15 Frost Resistance"
-            },
-            {
-              "left": "Equip: Restores 4 Mana per 5 sec."
-            },
-            {
-              "left": "Use: Summons a Mana Spring Totem for 24 sec, restoring 33 Mana every 2 sec to party members within 30 yards. (10 |4Min:Min; Cooldown)"
-            },
-            {
-              "left": "Classes: Shaman"
-            },
-            {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
-            }
-          ]
-        },
-        {
-          "equipLoc": "INVTYPE_TRINKET",
           "itemLevel": 51,
-          "slot": "Trinket 2",
-          "name": "Jewel of the Guard Captain",
-          "icon": 134891,
+          "slot": "Trinket 1",
+          "name": "Rune of the Guard Captain",
+          "icon": 134420,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:270225::::::::60:1489::11:::::::|h[Jewel of the Guard Captain]|h|r",
-          "slotId": 14,
-          "itemId": 270225,
+          "link": "|cnIQ2:|Hitem:19120::::::::60:1489::11:::::::|h[Rune of the Guard Captain]|h|r",
+          "slotId": 13,
+          "itemId": 19120,
           "tooltip": [
             {
-              "left": "Jewel of the Guard Captain"
+              "left": "Rune of the Guard Captain"
             },
             {
               "left": "Soulbound"
@@ -3038,13 +3109,47 @@
               "left": "Trinket"
             },
             {
-              "left": "Equip: Improves your chance to get a critical strike by 0.5%."
+              "left": "Equip: Improves your chance to hit by 0.7%."
             },
             {
-              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+              "left": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
             },
             {
-              "left": "Equipment Sets: |cFFFFFFFFResto, Enhance|r"
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_TRINKET",
+          "itemLevel": 63,
+          "slot": "Trinket 2",
+          "name": "Eye of the Beast",
+          "icon": 133441,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:13968::::::::60:1489::11:::::::|h[Eye of the Beast]|h|r",
+          "slotId": 14,
+          "itemId": 13968,
+          "tooltip": [
+            {
+              "left": "Eye of the Beast"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Unique-Equipped"
+            },
+            {
+              "left": "Trinket"
+            },
+            {
+              "left": "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%."
+            },
+            {
+              "left": "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 |4Min:Min; Cooldown)"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFResto|r"
             }
           ]
         },
@@ -3089,50 +3194,50 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_WEAPONMAINHAND",
-          "itemLevel": 63,
+          "equipLoc": "INVTYPE_2HWEAPON",
+          "itemLevel": 49,
           "slot": "Main Hand",
-          "name": "Gift of the Elven Magi",
-          "icon": 135651,
+          "name": "The Rockpounder",
+          "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:13360::::::::60:1489::1:::::::|h[Gift of the Elven Magi]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::60:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
-          "itemId": 13360,
+          "itemId": 9413,
           "tooltip": [
             {
-              "left": "Gift of the Elven Magi"
+              "left": "The Rockpounder"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Main Hand",
-              "right": "Dagger"
+              "left": "Two-Hand",
+              "right": "Mace"
             },
             {
-              "left": "29 - 54 Damage",
-              "right": "Speed 1.50"
+              "left": "126 - 190 Damage",
+              "right": "Speed 3.70"
             },
             {
-              "left": "(27.7 damage per second)"
+              "left": "(42.7 damage per second)"
             },
             {
-              "left": "+6 Stamina"
+              "left": "+5 Strength"
             },
             {
-              "left": "+10 Intellect"
+              "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "+7 Spirit"
+              "left": "Windfury 4 (57 min)"
             },
             {
-              "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
+              "left": "Durability 99 / 100"
             },
             {
-              "left": "Durability 65 / 65"
+              "left": "Requires Level 44"
             },
             {
-              "left": "Requires Level 58"
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
@@ -3195,7 +3300,7 @@
           "column": 3,
           "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
           "icon": 136026,
-          "rank": 0,
+          "rank": 5,
           "tab": "Elemental Combat"
         },
         {
@@ -3209,7 +3314,7 @@
           "column": 1,
           "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
           "icon": 135791,
-          "rank": 0,
+          "rank": 3,
           "tab": "Elemental Combat"
         },
         {
@@ -3251,7 +3356,7 @@
           "column": 4,
           "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
           "icon": 135817,
-          "rank": 0,
+          "rank": 1,
           "tab": "Elemental Combat"
         },
         {
@@ -3433,7 +3538,7 @@
           "column": 3,
           "description": "Increases your Intellect by 10%.",
           "icon": 136162,
-          "rank": 5,
+          "rank": 3,
           "tab": "Enhancement"
         },
         {
@@ -3447,7 +3552,7 @@
           "column": 1,
           "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
           "icon": 136098,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -3461,7 +3566,7 @@
           "column": 2,
           "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
           "icon": 136055,
-          "rank": 0,
+          "rank": 3,
           "tab": "Enhancement"
         },
         {
@@ -3489,7 +3594,7 @@
           "column": 1,
           "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
           "icon": 135814,
-          "rank": 0,
+          "rank": 3,
           "tab": "Enhancement"
         },
         {
@@ -3517,7 +3622,7 @@
           "column": 4,
           "description": "Increases your chance to dodge by an additional 1%.",
           "icon": 136056,
-          "rank": 2,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -3531,7 +3636,7 @@
           "column": 1,
           "description": "Increases your Stamina by 2%.",
           "icon": 135892,
-          "rank": 3,
+          "rank": 0,
           "tab": "Enhancement"
         },
         {
@@ -3545,7 +3650,7 @@
           "column": 2,
           "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
           "icon": 132152,
-          "rank": 0,
+          "rank": 5,
           "tab": "Enhancement"
         },
         {
@@ -3559,7 +3664,7 @@
           "column": 3,
           "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
           "icon": 132314,
-          "rank": 0,
+          "rank": 1,
           "tab": "Enhancement"
         },
         {
@@ -3587,7 +3692,7 @@
           "column": 1,
           "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
           "icon": 132269,
-          "rank": 0,
+          "rank": 1,
           "tab": "Enhancement"
         },
         {
@@ -3601,7 +3706,7 @@
           "column": 2,
           "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
           "icon": 136090,
-          "rank": 0,
+          "rank": 2,
           "tab": "Enhancement"
         },
         {
@@ -3615,7 +3720,7 @@
           "column": 3,
           "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
           "icon": 237581,
-          "rank": 0,
+          "rank": 2,
           "tab": "Enhancement"
         },
         {
@@ -3627,9 +3732,9 @@
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 5% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
+          "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
-          "rank": 0,
+          "rank": 5,
           "tab": "Enhancement"
         },
         {
@@ -3643,7 +3748,7 @@
           "column": 2,
           "description": "Increases your attack speed by 30% for 25 sec.",
           "icon": 136012,
-          "rank": 0,
+          "rank": 1,
           "tab": "Enhancement"
         },
         {
@@ -3657,7 +3762,7 @@
           "column": 2,
           "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
           "icon": 136052,
-          "rank": 5,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3741,7 +3846,7 @@
           "column": 1,
           "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
           "icon": 136109,
-          "rank": 3,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3755,7 +3860,7 @@
           "column": 2,
           "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
           "icon": 136043,
-          "rank": 3,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3769,7 +3874,7 @@
           "column": 3,
           "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
           "icon": 132315,
-          "rank": 1,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3811,7 +3916,7 @@
           "column": 3,
           "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
           "icon": 135861,
-          "rank": 1,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3825,7 +3930,7 @@
           "column": 2,
           "description": "Increases the amount healed by your Healing Wave spell by 33%.",
           "icon": 136044,
-          "rank": 3,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3839,7 +3944,7 @@
           "column": 3,
           "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
           "icon": 136076,
-          "rank": 1,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3853,7 +3958,7 @@
           "column": 3,
           "description": "Increases the effectiveness of your healing spells by 10%.",
           "icon": 135865,
-          "rank": 5,
+          "rank": 0,
           "tab": "Restoration"
         },
         {
@@ -3865,9 +3970,9 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 721 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 537 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
-          "rank": 1,
+          "rank": 0,
           "tab": "Restoration"
         }
       ],
@@ -3875,7 +3980,7 @@
         {
           "treeId": 1082,
           "groupId": 11326,
-          "points": 0,
+          "points": 9,
           "name": "Elemental Combat",
           "nodes": [
             {
@@ -3903,7 +4008,7 @@
               "column": 3,
               "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
               "icon": 136026,
-              "rank": 0,
+              "rank": 5,
               "tab": "Elemental Combat"
             },
             {
@@ -3917,7 +4022,7 @@
               "column": 1,
               "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 0% for 10 sec.",
               "icon": 135791,
-              "rank": 0,
+              "rank": 3,
               "tab": "Elemental Combat"
             },
             {
@@ -3959,7 +4064,7 @@
               "column": 4,
               "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
               "icon": 135817,
-              "rank": 0,
+              "rank": 1,
               "tab": "Elemental Combat"
             },
             {
@@ -4107,7 +4212,7 @@
         {
           "treeId": 1082,
           "groupId": 11363,
-          "points": 20,
+          "points": 34,
           "name": "Enhancement",
           "nodes": [
             {
@@ -4149,7 +4254,7 @@
               "column": 3,
               "description": "Increases your Intellect by 10%.",
               "icon": 136162,
-              "rank": 5,
+              "rank": 3,
               "tab": "Enhancement"
             },
             {
@@ -4163,7 +4268,7 @@
               "column": 1,
               "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
               "icon": 136098,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -4177,7 +4282,7 @@
               "column": 2,
               "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
               "icon": 136055,
-              "rank": 0,
+              "rank": 3,
               "tab": "Enhancement"
             },
             {
@@ -4205,7 +4310,7 @@
               "column": 1,
               "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
               "icon": 135814,
-              "rank": 0,
+              "rank": 3,
               "tab": "Enhancement"
             },
             {
@@ -4233,7 +4338,7 @@
               "column": 4,
               "description": "Increases your chance to dodge by an additional 1%.",
               "icon": 136056,
-              "rank": 2,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -4247,7 +4352,7 @@
               "column": 1,
               "description": "Increases your Stamina by 2%.",
               "icon": 135892,
-              "rank": 3,
+              "rank": 0,
               "tab": "Enhancement"
             },
             {
@@ -4261,7 +4366,7 @@
               "column": 2,
               "description": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
               "icon": 132152,
-              "rank": 0,
+              "rank": 5,
               "tab": "Enhancement"
             },
             {
@@ -4275,7 +4380,7 @@
               "column": 3,
               "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
               "icon": 132314,
-              "rank": 0,
+              "rank": 1,
               "tab": "Enhancement"
             },
             {
@@ -4303,7 +4408,7 @@
               "column": 1,
               "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
               "icon": 132269,
-              "rank": 0,
+              "rank": 1,
               "tab": "Enhancement"
             },
             {
@@ -4317,7 +4422,7 @@
               "column": 2,
               "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
               "icon": 136090,
-              "rank": 0,
+              "rank": 2,
               "tab": "Enhancement"
             },
             {
@@ -4331,7 +4436,7 @@
               "column": 3,
               "description": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
               "icon": 237581,
-              "rank": 0,
+              "rank": 2,
               "tab": "Enhancement"
             },
             {
@@ -4343,9 +4448,9 @@
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 5% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
+              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
-              "rank": 0,
+              "rank": 5,
               "tab": "Enhancement"
             },
             {
@@ -4359,7 +4464,7 @@
               "column": 2,
               "description": "Increases your attack speed by 30% for 25 sec.",
               "icon": 136012,
-              "rank": 0,
+              "rank": 1,
               "tab": "Enhancement"
             }
           ]
@@ -4367,7 +4472,7 @@
         {
           "treeId": 1082,
           "groupId": 11362,
-          "points": 31,
+          "points": 8,
           "name": "Restoration",
           "nodes": [
             {
@@ -4381,7 +4486,7 @@
               "column": 2,
               "description": "Reduces the casting time of your Healing Wave spell by 0.1 sec.",
               "icon": 136052,
-              "rank": 5,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4465,7 +4570,7 @@
               "column": 1,
               "description": "Increases your target's armor value by 0% for 15 sec after getting a critical effect from one of your healing spells.",
               "icon": 136109,
-              "rank": 3,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4479,7 +4584,7 @@
               "column": 2,
               "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
               "icon": 136043,
-              "rank": 3,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4493,7 +4598,7 @@
               "column": 3,
               "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
               "icon": 132315,
-              "rank": 1,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4535,7 +4640,7 @@
               "column": 3,
               "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
               "icon": 135861,
-              "rank": 1,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4549,7 +4654,7 @@
               "column": 2,
               "description": "Increases the amount healed by your Healing Wave spell by 33%.",
               "icon": 136044,
-              "rank": 3,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4563,7 +4668,7 @@
               "column": 3,
               "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
               "icon": 136076,
-              "rank": 1,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4577,7 +4682,7 @@
               "column": 3,
               "description": "Increases the effectiveness of your healing spells by 10%.",
               "icon": 135865,
-              "rank": 5,
+              "rank": 0,
               "tab": "Restoration"
             },
             {
@@ -4589,9 +4694,9 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 721 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 537 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
-              "rank": 1,
+              "rank": 0,
               "tab": "Restoration"
             }
           ]
@@ -6580,6 +6685,16 @@
             "titleSource": "client"
           },
           {
+            "id": 5152,
+            "title": "Auntie Marlene",
+            "titleSource": "client"
+          },
+          {
+            "id": 5153,
+            "title": "A Strange Historian",
+            "titleSource": "client"
+          },
+          {
             "id": 5155,
             "title": "Forces of Jaedenar",
             "titleSource": "client"
@@ -6872,6 +6987,11 @@
           {
             "id": 6567,
             "title": "The Champion of the Horde",
+            "titleSource": "client"
+          },
+          {
+            "id": 6568,
+            "title": "The Testament of Rexxar",
             "titleSource": "client"
           },
           {
@@ -10062,6 +10182,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Blackrock Spire",
+            "id": 6569,
+            "objectivesStale": true,
+            "title": "Oculus Illusions",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "0/20 Black Dragonspawn Eye",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Spire",
             "id": 4867,
             "objectivesStale": true,
             "title": "Urok Doomhowl",
@@ -10103,27 +10244,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Desolace",
-            "id": 6568,
-            "objectivesStale": true,
-            "title": "The Testament of Rexxar",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Deliver Rexxar's Testament to Myranda the Hag in the Western Plaguelands.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Eastern Plaguelands",
             "id": 5211,
             "objectivesStale": true,
@@ -10141,18 +10261,6 @@
                 "numFulfilled": 0
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Eastern Plaguelands",
-            "id": 5152,
-            "title": "Auntie Marlene",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -10555,9 +10663,9 @@
               {
                 "type": "monster",
                 "numRequired": 8,
-                "text": "0/8 Diseased Wolf slain",
+                "text": "1/8 Diseased Wolf slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
@@ -10572,6 +10680,27 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 5154,
+            "objectivesStale": true,
+            "title": "The Annals of Darrowshire",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Annals of Darrowshire",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -10601,41 +10730,41 @@
         "activeExpected": 39,
         "stats": "stale",
         "equippedCount": 17,
-        "activeCapturedAt": 1796765860,
-        "completedCapturedAt": 1796765860,
-        "completedNamed": 1025,
-        "statsCapturedAt": 1796765860,
+        "activeCapturedAt": 1796791445,
+        "completedCapturedAt": 1796791445,
+        "completedNamed": 1028,
+        "statsCapturedAt": 1796791445,
         "talents": "stale",
-        "gearCapturedAt": 1796765860,
+        "gearCapturedAt": 1796791445,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796765860
+        "talentsCapturedAt": 1796791445
       },
       "stats": {
-        "intellect": 250,
+        "intellect": 192,
         "blockChance": 4.680000305175781,
-        "mp5OutOfCasting": 147.6299953460693,
-        "agility": 55,
-        "armor": 1117,
-        "spirit": 151,
-        "blockValue": 3,
-        "maxMana": 4990,
-        "strength": 87,
-        "mp5WhileCasting": 84.81749534606934,
-        "attackPower": 274,
-        "dodgeChance": 8.17400074005127,
-        "healingPower": 421,
-        "stamina": 152,
-        "parryChance": 0,
-        "maxHealth": 3580,
+        "mp5OutOfCasting": 134.0049934387207,
+        "agility": 75,
+        "armor": 1670,
+        "spirit": 142,
+        "blockValue": 4,
+        "maxMana": 4120,
+        "strength": 109,
+        "mp5WhileCasting": 74.00500297546387,
+        "attackPower": 578,
+        "dodgeChance": 5.190000534057617,
+        "healingPower": 185,
+        "stamina": 188,
+        "parryChance": 4.680000305175781,
+        "maxHealth": 4120,
         "defenseBase": 0
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71309",
+        "clientBuild": "71346",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
