@@ -2502,7 +2502,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-09T15:25:20+00:00",
+      "updatedAt": "2026-12-09T18:50:16+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -2538,7 +2538,7 @@
               "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Durability 50 / 50"
+              "left": "Durability 41 / 50"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -2547,29 +2547,38 @@
         },
         {
           "equipLoc": "INVTYPE_NECK",
-          "itemLevel": 1,
+          "itemLevel": 61,
           "slot": "Neck",
-          "name": "Amulet of Draconic Subversion",
-          "icon": 133608,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:16787::::::::60:1489::11:::::::|h[Amulet of Draconic Subversion]|h|r",
+          "name": "Heart of the Fiend",
+          "icon": 134335,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:13960::::::::60:1489::1::1:28:5248:::::|h[Heart of the Fiend]|h|r",
           "slotId": 2,
-          "itemId": 16787,
+          "itemId": 13960,
           "tooltip": [
             {
-              "left": "Amulet of Draconic Subversion"
+              "left": "Heart of the Fiend"
             },
             {
-              "left": "Quest Item"
-            },
-            {
-              "left": "Unique"
+              "left": "Soulbound"
             },
             {
               "left": "Neck"
             },
             {
-              "left": "Use: Use to disguise yourself as a member of the Black Dragonflight."
+              "left": "+10 Stamina"
+            },
+            {
+              "left": "+10 Spirit"
+            },
+            {
+              "left": "Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects."
+            },
+            {
+              "left": "Requires Level 56"
+            },
+            {
+              "left": "Equipment Sets: |cFFFFFFFFResto, Enhance|r"
             }
           ]
         },
@@ -2610,7 +2619,7 @@
               "left": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects."
             },
             {
-              "left": "Durability 50 / 50"
+              "left": "Durability 41 / 50"
             },
             {
               "left": "Requires Level 56"
@@ -2670,7 +2679,7 @@
               "left": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects."
             },
             {
-              "left": "Durability 99 / 100"
+              "left": "Durability 83 / 100"
             },
             {
               "left": "Requires Level 59"
@@ -2711,7 +2720,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 30 / 30"
+              "left": "Durability 25 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -2758,7 +2767,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 74 / 75"
+              "left": "Durability 60 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -2802,7 +2811,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 38 / 40"
+              "left": "Durability 31 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -2843,7 +2852,7 @@
               "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "Durability 30 / 35"
             },
             {
               "left": "Requires Level 52"
@@ -2890,7 +2899,7 @@
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Durability 28 / 30"
+              "left": "Durability 21 / 30"
             },
             {
               "left": "Requires Level 43"
@@ -3123,7 +3132,7 @@
               "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
             },
             {
-              "left": "Durability 65 / 65"
+              "left": "Durability 59 / 65"
             },
             {
               "left": "Requires Level 58"
@@ -3170,7 +3179,7 @@
               "left": "Equip: Restores 3 Mana per 5 sec."
             },
             {
-              "left": "Durability 100 / 100"
+              "left": "Durability 90 / 100"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -3906,7 +3915,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 718 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 730 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 1,
           "tab": "Restoration"
@@ -4630,7 +4639,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 718 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 730 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 1,
               "tab": "Restoration"
@@ -6986,6 +6995,21 @@
             "titleSource": "client"
           },
           {
+            "id": 6585,
+            "title": "The Test of Skulls, Axtroz",
+            "titleSource": "client"
+          },
+          {
+            "id": 6601,
+            "title": "Ascension...",
+            "titleSource": "client"
+          },
+          {
+            "id": 6602,
+            "title": "Blood of the Black Dragon Champion",
+            "titleSource": "client"
+          },
+          {
             "id": 6610,
             "title": "Clamlette Surprise",
             "titleSource": "client"
@@ -7437,6 +7461,18 @@
             "id": 81955,
             "title": "A Mind of Metal",
             "titleSource": "client"
+          },
+          {
+            "id": 83955
+          },
+          {
+            "id": 83956
+          },
+          {
+            "id": 83957
+          },
+          {
+            "id": 83958
           },
           {
             "id": 84395,
@@ -10109,6 +10145,27 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Booty Bay",
+            "id": 83934,
+            "objectivesStale": true,
+            "title": "Show Me the Money!",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "0/1 Tarnished Undermine Real",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Burning Steppes",
             "id": 4061,
             "objectivesStale": true,
@@ -10124,27 +10181,6 @@
                 "text": "2/10 Fractured Elemental Shard",
                 "finished": false,
                 "numFulfilled": 2
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Dustwallow Marsh",
-            "id": 6585,
-            "objectivesStale": true,
-            "title": "The Test of Skulls, Axtroz",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 The Skull of Axtroz",
-                "finished": false,
-                "numFulfilled": 0
               }
             ]
           },
@@ -10754,36 +10790,36 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796829912,
-        "completedCapturedAt": 1796829912,
-        "completedNamed": 1041,
-        "statsCapturedAt": 1796829912,
+        "activeCapturedAt": 1796841719,
+        "completedCapturedAt": 1796841719,
+        "completedNamed": 1044,
+        "statsCapturedAt": 1796841719,
         "talents": "stale",
-        "gearCapturedAt": 1796829912,
+        "gearCapturedAt": 1796841719,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796829912
+        "talentsCapturedAt": 1796841719
       },
       "stats": {
-        "intellect": 225,
-        "blockChance": 4.720000267028809,
-        "mp5OutOfCasting": 148.129997253418,
-        "agility": 55,
-        "armor": 2871,
-        "spirit": 147,
+        "intellect": 248,
+        "blockChance": 4.760000228881836,
+        "mp5OutOfCasting": 163.754997253418,
+        "agility": 60,
+        "armor": 2881,
+        "spirit": 172,
         "blockValue": 37,
-        "maxMana": 4615,
-        "strength": 84,
-        "mp5WhileCasting": 86.56749725341797,
-        "attackPower": 268,
-        "dodgeChance": 8.21399974822998,
-        "healingPower": 417,
-        "stamina": 166,
+        "maxMana": 4960,
+        "strength": 92,
+        "mp5WhileCasting": 94.37999725341797,
+        "attackPower": 284,
+        "dodgeChance": 8.507999420166016,
+        "healingPower": 439,
+        "stamina": 194,
         "parryChance": 0,
-        "maxHealth": 3790,
+        "maxHealth": 4210,
         "defenseBase": 0
       },
       "client": {
