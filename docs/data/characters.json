@@ -10881,6 +10881,9 @@
     },
     {
       "classToken": "MAGE",
+      "xp": 0,
+      "restedXP": 32,
+      "xpMax": 400,
       "race": "Undead",
       "name": "Etharly",
       "faction": "Horde",
@@ -10902,7 +10905,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-08T18:05:40+00:00",
+      "updatedAt": "2026-12-10T22:36:16+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -12553,18 +12556,18 @@
         "activeExpected": 0,
         "stats": "stale",
         "equippedCount": 5,
-        "activeCapturedAt": 1796753140,
-        "completedCapturedAt": 1796753140,
+        "activeCapturedAt": 1796942176,
+        "completedCapturedAt": 1796942176,
         "completedNamed": 0,
-        "statsCapturedAt": 1796753140,
-        "talents": "stale",
-        "gearCapturedAt": 1796753140,
+        "statsCapturedAt": 1796942160,
+        "talents": "ok",
+        "gearCapturedAt": 1796942176,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "stale",
+        "gear": "ok",
         "completedQuests": "ok",
         "activeQuests": "ok",
-        "talentsCapturedAt": 1796753140
+        "talentsCapturedAt": 1796942176
       },
       "stats": {
         "intellect": 21,
@@ -12587,7 +12590,7 @@
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71309",
+        "clientBuild": "71346",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
