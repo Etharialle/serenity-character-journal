@@ -2502,7 +2502,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T22:35:34+00:00",
+      "updatedAt": "2026-12-10T22:51:50+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -3186,10 +3186,10 @@
               "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
             },
             {
-              "left": "Wizard Oil (6 min)"
+              "left": "Wizard Oil (3 min)"
             },
             {
-              "left": "Windfury 4 (16 min)"
+              "left": "Windfury 4 (13 min)"
             },
             {
               "left": "Durability 29 / 65"
@@ -10838,18 +10838,18 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796942122,
-        "completedCapturedAt": 1796942122,
+        "activeCapturedAt": 1796943099,
+        "completedCapturedAt": 1796943099,
         "completedNamed": 1044,
-        "statsCapturedAt": 1796942122,
+        "statsCapturedAt": 1796943099,
         "talents": "stale",
-        "gearCapturedAt": 1796942122,
+        "gearCapturedAt": 1796943099,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796942122
+        "talentsCapturedAt": 1796943099
       },
       "stats": {
         "intellect": 238,
