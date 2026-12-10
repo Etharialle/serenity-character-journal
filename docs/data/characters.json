@@ -2502,7 +2502,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-09T18:50:16+00:00",
+      "updatedAt": "2026-12-10T00:08:29+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -2538,7 +2538,7 @@
               "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Durability 41 / 50"
+              "left": "Durability 44 / 50"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -2619,7 +2619,7 @@
               "left": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects."
             },
             {
-              "left": "Durability 41 / 50"
+              "left": "Durability 46 / 50"
             },
             {
               "left": "Requires Level 56"
@@ -2679,7 +2679,7 @@
               "left": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects."
             },
             {
-              "left": "Durability 83 / 100"
+              "left": "Durability 100 / 100"
             },
             {
               "left": "Requires Level 59"
@@ -2720,7 +2720,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 25 / 30"
+              "left": "Durability 30 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -2767,7 +2767,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 60 / 75"
+              "left": "Durability 73 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -2811,7 +2811,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 31 / 40"
+              "left": "Durability 39 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -2852,7 +2852,7 @@
               "left": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects."
             },
             {
-              "left": "Durability 30 / 35"
+              "left": "Durability 34 / 35"
             },
             {
               "left": "Requires Level 52"
@@ -2899,7 +2899,7 @@
               "left": "Equip: Restores 4 Mana per 5 sec."
             },
             {
-              "left": "Durability 21 / 30"
+              "left": "Durability 29 / 30"
             },
             {
               "left": "Requires Level 43"
@@ -3132,7 +3132,7 @@
               "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
             },
             {
-              "left": "Durability 59 / 65"
+              "left": "Durability 65 / 65"
             },
             {
               "left": "Requires Level 58"
@@ -3179,7 +3179,7 @@
               "left": "Equip: Restores 3 Mana per 5 sec."
             },
             {
-              "left": "Durability 90 / 100"
+              "left": "Durability 100 / 100"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -9958,18 +9958,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Badlands",
-            "id": 3821,
-            "title": "Dreadmaul Rock",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4082,
             "objectivesStale": true,
@@ -10085,6 +10073,180 @@
                 "numFulfilled": 0
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 5159,
+            "objectivesStale": true,
+            "title": "Cleansed Water Returns to Felwood",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 91952,
+            "title": "The Source of the Corruption",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Moonglade",
+            "id": 92612,
+            "objectivesStale": true,
+            "title": "Aid from Moonglade",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 93826,
+            "objectivesStale": true,
+            "title": "Deal Dread to Deadwood",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "2/8 Deadwood Totemic slain",
+                "finished": false,
+                "numFulfilled": 2
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Deadwood Fel-Tender slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Thunder Bluff",
+            "id": 1123,
+            "title": "Rabine Saturna",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Timbermaw Hold",
+            "id": 8464,
+            "objectivesStale": true,
+            "title": "Winterfall Activity",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Shaman slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Den Watcher slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Ursa slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 4984,
+            "objectivesStale": true,
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "1/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -10477,88 +10639,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Felwood",
-            "id": 5159,
-            "objectivesStale": true,
-            "title": "Cleansed Water Returns to Felwood",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 91952,
-            "title": "The Source of the Corruption",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Moonglade",
-            "id": 92612,
-            "objectivesStale": true,
-            "title": "Aid from Moonglade",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93826,
-            "objectivesStale": true,
-            "title": "Deal Dread to Deadwood",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "2/8 Deadwood Totemic slain",
-                "finished": false,
-                "numFulfilled": 2
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Deadwood Fel-Tender slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Scholomance",
             "id": 5529,
             "objectivesStale": true,
@@ -10664,53 +10744,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Thunder Bluff",
-            "id": 1123,
-            "title": "Rabine Saturna",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Timbermaw Hold",
-            "id": 8464,
-            "objectivesStale": true,
-            "title": "Winterfall Activity",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Winterfall Shaman slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Winterfall Den Watcher slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Winterfall Ursa slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Tirisfal Glades",
             "id": 5901,
             "objectivesStale": true,
@@ -10728,39 +10761,6 @@
                 "numFulfilled": 18
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4984,
-            "objectivesStale": true,
-            "title": "The Wildlife Suffers Too",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "1/8 Diseased Wolf slain",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -10790,36 +10790,36 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796841719,
-        "completedCapturedAt": 1796841719,
+        "activeCapturedAt": 1796861267,
+        "completedCapturedAt": 1796861267,
         "completedNamed": 1044,
-        "statsCapturedAt": 1796841719,
+        "statsCapturedAt": 1796861267,
         "talents": "stale",
-        "gearCapturedAt": 1796841719,
+        "gearCapturedAt": 1796861267,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796841719
+        "talentsCapturedAt": 1796861267
       },
       "stats": {
-        "intellect": 248,
+        "intellect": 225,
         "blockChance": 4.760000228881836,
-        "mp5OutOfCasting": 163.754997253418,
-        "agility": 60,
-        "armor": 2881,
-        "spirit": 172,
+        "mp5OutOfCasting": 154.379997253418,
+        "agility": 55,
+        "armor": 2871,
+        "spirit": 157,
         "blockValue": 37,
-        "maxMana": 4960,
-        "strength": 92,
-        "mp5WhileCasting": 94.37999725341797,
-        "attackPower": 284,
-        "dodgeChance": 8.507999420166016,
+        "maxMana": 4615,
+        "strength": 84,
+        "mp5WhileCasting": 89.69249725341797,
+        "attackPower": 268,
+        "dodgeChance": 8.254000663757324,
         "healingPower": 439,
-        "stamina": 194,
+        "stamina": 177,
         "parryChance": 0,
-        "maxHealth": 4210,
+        "maxHealth": 3955,
         "defenseBase": 0
       },
       "client": {
