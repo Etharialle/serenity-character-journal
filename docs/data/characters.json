@@ -12552,7 +12552,7 @@
       "name": "Ethy",
       "faction": "Horde",
       "sex": 3,
-      "level": 15,
+      "level": 17,
       "raceToken": "Skyborne",
       "realm": "Cloudcast",
       "className": "Warrior",
@@ -12569,7 +12569,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-09T00:27:14+00:00",
+      "updatedAt": "2026-12-10T00:20:47+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -12599,7 +12599,7 @@
               "left": "+3 Stamina"
             },
             {
-              "left": "Durability 53 / 70"
+              "left": "Durability 41 / 70"
             }
           ]
         },
@@ -12637,7 +12637,7 @@
               "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Durability 26 / 30"
+              "left": "Durability 21 / 30"
             },
             {
               "left": "Requires Level 12"
@@ -12678,7 +12678,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 18 / 50"
+              "left": "Durability 11 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -12719,7 +12719,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 16 / 40"
+              "left": "Durability 11 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -12763,7 +12763,7 @@
               "left": "Enchanted: Strength +5"
             },
             {
-              "left": "Durability 20 / 30"
+              "left": "Durability 17 / 30"
             },
             {
               "left": "Requires Level 14"
@@ -12807,7 +12807,7 @@
               "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Durability 30 / 35"
+              "left": "Durability 25 / 35"
             },
             {
               "left": "Requires Level 15"
@@ -12911,7 +12911,7 @@
               "left": "Chance on hit: Reduces target enemy's attack power by 24 for 30 sec."
             },
             {
-              "left": "Durability 58 / 65"
+              "left": "Durability 51 / 65"
             },
             {
               "left": "Requires Level 13"
@@ -12955,7 +12955,7 @@
               "left": "Enchanted: Iron Spike (8-12)"
             },
             {
-              "left": "Durability 41 / 50"
+              "left": "Durability 35 / 50"
             }
           ]
         },
@@ -12985,7 +12985,7 @@
               "left": "(3.0 damage per second)"
             },
             {
-              "left": "Durability 179 / 200"
+              "left": "Durability 158 / 200"
             },
             {
               "left": "Requires Level 3"
@@ -15301,7 +15301,7 @@
             "title": "Craftsman's Writ: Golden Rod",
             "level": 60,
             "isFailed": false,
-            "isDaily": true,
+            "isDaily": false,
             "complete": false,
             "objectives": [
               {
@@ -15315,34 +15315,6 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "0/1 Golden Rod",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Durotar",
-            "id": 96874,
-            "objectivesStale": true,
-            "title": "This Is Spinal Axe",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Weathered Spine",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Rough Grinding Stone",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -15648,16 +15620,16 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Shipment of Boots",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Shipment of Boots",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Telescopic Lens",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Telescopic Lens",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -15875,43 +15847,43 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 24,
+        "activeExpected": 23,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796776031,
-        "completedCapturedAt": 1796776031,
+        "activeCapturedAt": 1796862043,
+        "completedCapturedAt": 1796862043,
         "completedNamed": 153,
-        "statsCapturedAt": 1796776031,
+        "statsCapturedAt": 1796862043,
         "talents": "stale",
-        "gearCapturedAt": 1796776031,
+        "gearCapturedAt": 1796862043,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796776031
+        "talentsCapturedAt": 1796862043
       },
       "stats": {
-        "attackPower": 165,
+        "attackPower": 155,
         "mp5WhileCasting": 0,
         "blockValue": 7,
-        "dodgeChance": 6.031099796295166,
-        "blockChance": 9.999999046325684,
-        "spirit": 33,
-        "strength": 67,
-        "intellect": 26,
+        "dodgeChance": 5.455599784851074,
+        "blockChance": 10.15999984741211,
+        "spirit": 28,
+        "strength": 62,
+        "intellect": 21,
         "mp5OutOfCasting": 0,
-        "agility": 41,
-        "parryChance": 5,
+        "agility": 36,
+        "parryChance": 5.160000324249268,
         "healingPower": 0,
-        "armor": 1186,
-        "stamina": 67,
-        "maxHealth": 1179,
-        "defenseBase": 474
+        "armor": 1034,
+        "stamina": 62,
+        "maxHealth": 804,
+        "defenseBase": 498
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71309",
+        "clientBuild": "71346",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
