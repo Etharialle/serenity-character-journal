@@ -2505,7 +2505,7 @@
         "6893": 0,
         "7146": 1
       },
-      "updatedAt": "2026-12-10T04:28:07+00:00",
+      "updatedAt": "2026-12-10T04:30:10+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -10762,18 +10762,18 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796876887,
-        "completedCapturedAt": 1796876887,
+        "activeCapturedAt": 1796877010,
+        "completedCapturedAt": 1796877010,
         "completedNamed": 1044,
-        "statsCapturedAt": 1796876882,
+        "statsCapturedAt": 1796877009,
         "talents": "ok",
-        "gearCapturedAt": 1796876887,
+        "gearCapturedAt": 1796877010,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "ok",
         "completedQuests": "ok",
         "activeQuests": "ok",
-        "talentsCapturedAt": 1796876887
+        "talentsCapturedAt": 1796877010
       },
       "stats": {
         "intellect": 225,
