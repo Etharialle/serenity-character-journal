@@ -2502,7 +2502,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T06:43:36+00:00",
+      "updatedAt": "2026-12-10T22:35:34+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -7523,18 +7523,6 @@
             "titleSource": "client"
           },
           {
-            "id": 83955
-          },
-          {
-            "id": 83956
-          },
-          {
-            "id": 83957
-          },
-          {
-            "id": 83958
-          },
-          {
             "id": 84395,
             "title": "Undead Potatoes",
             "titleSource": "client"
@@ -9976,6 +9964,60 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 7161,
+            "objectivesStale": true,
+            "title": "Proving Grounds",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Frostwolf Banner",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 7142,
+            "objectivesStale": true,
+            "title": "The Battle for Alterac",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Defeat Vanndar Stormpike.",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Blackrock Depths",
             "id": 4082,
             "objectivesStale": true,
@@ -10091,222 +10133,6 @@
                 "numFulfilled": 0
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 5159,
-            "objectivesStale": true,
-            "title": "Cleansed Water Returns to Felwood",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Felwood",
-            "id": 91952,
-            "title": "The Source of the Corruption",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Moonglade",
-            "id": 92612,
-            "objectivesStale": true,
-            "title": "Aid from Moonglade",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Mount Hyjal",
-            "id": 93826,
-            "objectivesStale": true,
-            "title": "Deal Dread to Deadwood",
-            "level": 57,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "2/8 Deadwood Totemic slain",
-                "finished": false,
-                "numFulfilled": 2
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Deadwood Fel-Tender slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Thunder Bluff",
-            "id": 1123,
-            "title": "Rabine Saturna",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Timbermaw Hold",
-            "id": 8464,
-            "objectivesStale": true,
-            "title": "Winterfall Activity",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Winterfall Shaman slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Winterfall Den Watcher slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Winterfall Ursa slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4984,
-            "objectivesStale": true,
-            "title": "The Wildlife Suffers Too",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "1/8 Diseased Wolf slain",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 7161,
-            "objectivesStale": true,
-            "title": "Proving Grounds",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Frostwolf Banner",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 7142,
-            "objectivesStale": true,
-            "title": "The Battle for Alterac",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Defeat Vanndar Stormpike.",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Badlands",
-            "id": 3821,
-            "title": "Dreadmaul Rock",
-            "level": 52,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -10699,6 +10525,88 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Felwood",
+            "id": 5159,
+            "objectivesStale": true,
+            "title": "Cleansed Water Returns to Felwood",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take the Purified Moon Well Water to Greta Mosshoof in Felwood.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Felwood",
+            "id": 91952,
+            "title": "The Source of the Corruption",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Moonglade",
+            "id": 92612,
+            "objectivesStale": true,
+            "title": "Aid from Moonglade",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Mount Hyjal",
+            "id": 93826,
+            "objectivesStale": true,
+            "title": "Deal Dread to Deadwood",
+            "level": 57,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "2/8 Deadwood Totemic slain",
+                "finished": false,
+                "numFulfilled": 2
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Deadwood Fel-Tender slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Scholomance",
             "id": 5529,
             "objectivesStale": true,
@@ -10804,6 +10712,53 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Thunder Bluff",
+            "id": 1123,
+            "title": "Rabine Saturna",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Timbermaw Hold",
+            "id": 8464,
+            "objectivesStale": true,
+            "title": "Winterfall Activity",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Shaman slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Den Watcher slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Winterfall Ursa slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Tirisfal Glades",
             "id": 5901,
             "objectivesStale": true,
@@ -10821,6 +10776,39 @@
                 "numFulfilled": 18
               }
             ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 4984,
+            "objectivesStale": true,
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "1/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -10850,18 +10838,18 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796885014,
-        "completedCapturedAt": 1796885014,
+        "activeCapturedAt": 1796942122,
+        "completedCapturedAt": 1796942122,
         "completedNamed": 1044,
-        "statsCapturedAt": 1796885014,
+        "statsCapturedAt": 1796942122,
         "talents": "stale",
-        "gearCapturedAt": 1796885014,
+        "gearCapturedAt": 1796942122,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796885014
+        "talentsCapturedAt": 1796942122
       },
       "stats": {
         "intellect": 238,
