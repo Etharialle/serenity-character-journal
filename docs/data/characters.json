@@ -12629,7 +12629,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T00:20:47+00:00",
+      "updatedAt": "2026-12-10T19:26:11+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -12659,7 +12659,7 @@
               "left": "+3 Stamina"
             },
             {
-              "left": "Durability 41 / 70"
+              "left": "Durability 35 / 70"
             }
           ]
         },
@@ -12697,7 +12697,7 @@
               "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Durability 21 / 30"
+              "left": "Durability 20 / 30"
             },
             {
               "left": "Requires Level 12"
@@ -12738,7 +12738,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 11 / 50"
+              "left": "Durability 8 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -12779,7 +12779,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 11 / 40"
+              "left": "Durability 8 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -12823,7 +12823,7 @@
               "left": "Enchanted: Strength +5"
             },
             {
-              "left": "Durability 17 / 30"
+              "left": "Durability 15 / 30"
             },
             {
               "left": "Requires Level 14"
@@ -12867,7 +12867,7 @@
               "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Durability 25 / 35"
+              "left": "Durability 23 / 35"
             },
             {
               "left": "Requires Level 15"
@@ -12971,7 +12971,10 @@
               "left": "Chance on hit: Reduces target enemy's attack power by 24 for 30 sec."
             },
             {
-              "left": "Durability 51 / 65"
+              "left": "Sharpened +2 (17 min)"
+            },
+            {
+              "left": "Durability 49 / 65"
             },
             {
               "left": "Requires Level 13"
@@ -13015,7 +13018,7 @@
               "left": "Enchanted: Iron Spike (8-12)"
             },
             {
-              "left": "Durability 35 / 50"
+              "left": "Durability 32 / 50"
             }
           ]
         },
@@ -15355,34 +15358,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Crafting",
-            "id": 94221,
-            "objectivesStale": true,
-            "title": "Craftsman's Writ: Golden Rod",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Craftsman's Writ: Golden Rod",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Golden Rod",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Orgrimmar",
             "id": 93739,
             "objectivesStale": true,
@@ -15438,34 +15413,6 @@
                 "type": "log",
                 "numRequired": 1,
                 "text": "Deliver the Free Ticket Voucher to Gelvas Grimgate, located inside the Darkmoon Faire carnival.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Ragefire Chasm",
-            "id": 5725,
-            "objectivesStale": true,
-            "title": "The Power to Destroy...",
-            "level": 16,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Spells of Shadow",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Incantations from the Nether",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -15820,16 +15767,16 @@
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 Cannoneer Whessan slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Cannoneer Whessan slain",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "monster",
                 "numRequired": 1,
-                "text": "0/1 Cannoneer Smythe slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Cannoneer Smythe slain",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
@@ -15885,6 +15832,62 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Crafting",
+            "id": 94221,
+            "objectivesStale": true,
+            "title": "Craftsman's Writ: Golden Rod",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Craftsman's Writ: Golden Rod",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Golden Rod",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Ragefire Chasm",
+            "id": 5725,
+            "objectivesStale": true,
+            "title": "The Power to Destroy...",
+            "level": 16,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Spells of Shadow",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Incantations from the Nether",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Camping",
             "id": 97967,
             "objectivesStale": true,
@@ -15910,36 +15913,36 @@
         "activeExpected": 23,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796862043,
-        "completedCapturedAt": 1796862043,
+        "activeCapturedAt": 1796930769,
+        "completedCapturedAt": 1796930769,
         "completedNamed": 153,
-        "statsCapturedAt": 1796862043,
+        "statsCapturedAt": 1796930769,
         "talents": "stale",
-        "gearCapturedAt": 1796862043,
+        "gearCapturedAt": 1796930769,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796862043
+        "talentsCapturedAt": 1796930769
       },
       "stats": {
         "attackPower": 155,
         "mp5WhileCasting": 0,
         "blockValue": 7,
-        "dodgeChance": 5.455599784851074,
-        "blockChance": 10.15999984741211,
+        "dodgeChance": 5.642699718475342,
+        "blockChance": 10.19999980926514,
         "spirit": 28,
         "strength": 62,
         "intellect": 21,
         "mp5OutOfCasting": 0,
-        "agility": 36,
-        "parryChance": 5.160000324249268,
+        "agility": 37,
+        "parryChance": 5.200000286102295,
         "healingPower": 0,
-        "armor": 1034,
+        "armor": 1036,
         "stamina": 62,
         "maxHealth": 804,
-        "defenseBase": 498
+        "defenseBase": 504
       },
       "client": {
         "addonVersion": "1.0.9",
