@@ -10881,9 +10881,6 @@
     },
     {
       "classToken": "MAGE",
-      "xp": 0,
-      "restedXP": 32,
-      "xpMax": 400,
       "race": "Undead",
       "name": "Etharly",
       "faction": "Horde",
@@ -10905,7 +10902,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T22:36:16+00:00",
+      "updatedAt": "2026-12-10T22:48:37+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -10914,7 +10911,7 @@
           "name": "Apprentice's Shirt",
           "icon": 135005,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:6096::::::::1:1482::75:::::::|h[Apprentice's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:6096::::::::2:1482::75:::::::|h[Apprentice's Shirt]|h|r",
           "slotId": 4,
           "itemId": 6096,
           "tooltip": [
@@ -10933,7 +10930,7 @@
           "name": "Apprentice's Robe",
           "icon": 132663,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:6140::::::::1:1482::75:::::::|h[Apprentice's Robe]|h|r",
+          "link": "|cnIQ0:|Hitem:6140::::::::2:1482::75:::::::|h[Apprentice's Robe]|h|r",
           "slotId": 5,
           "itemId": 6140,
           "tooltip": [
@@ -10959,7 +10956,7 @@
           "name": "Apprentice's Pants",
           "icon": 134581,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:1395::::::::1:1482::75:::::::|h[Apprentice's Pants]|h|r",
+          "link": "|cnIQ0:|Hitem:1395::::::::2:1482::75:::::::|h[Apprentice's Pants]|h|r",
           "slotId": 7,
           "itemId": 1395,
           "tooltip": [
@@ -10985,7 +10982,7 @@
           "name": "Apprentice's Boots",
           "icon": 132543,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:55::::::::1:1482::75:::::::|h[Apprentice's Boots]|h|r",
+          "link": "|cnIQ1:|Hitem:55::::::::2:1482::75:::::::|h[Apprentice's Boots]|h|r",
           "slotId": 8,
           "itemId": 55,
           "tooltip": [
@@ -11011,7 +11008,7 @@
           "name": "Bent Staff",
           "icon": 135145,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:35::::::::1:1482::75:::::::|h[Bent Staff]|h|r",
+          "link": "|cnIQ1:|Hitem:35::::::::2:1482::75:::::::|h[Bent Staff]|h|r",
           "slotId": 16,
           "itemId": 35,
           "tooltip": [
@@ -12548,44 +12545,84 @@
         }
       ],
       "quests": {
-        "completed": [],
-        "active": [],
+        "completed": [
+          {
+            "id": 8,
+            "title": "A Rogue's Deal",
+            "titleSource": "client"
+          },
+          {
+            "id": 363,
+            "title": "Rude Awakening",
+            "titleSource": "client"
+          }
+        ],
+        "active": [
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Deathknell",
+            "id": 364,
+            "objectivesStale": true,
+            "title": "The Mindless Ones",
+            "level": 2,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "3/8 Mindless Zombie slain",
+                "finished": false,
+                "numFulfilled": 3
+              },
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Wretched Zombie slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          }
+        ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 0,
+        "activeExpected": 1,
         "stats": "stale",
         "equippedCount": 5,
-        "activeCapturedAt": 1796942176,
-        "completedCapturedAt": 1796942176,
-        "completedNamed": 0,
-        "statsCapturedAt": 1796942160,
-        "talents": "ok",
-        "gearCapturedAt": 1796942176,
+        "activeCapturedAt": 1796942904,
+        "completedCapturedAt": 1796942904,
+        "completedNamed": 2,
+        "statsCapturedAt": 1796942904,
+        "talents": "stale",
+        "gearCapturedAt": 1796942904,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796942176
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796942904
       },
       "stats": {
-        "intellect": 21,
+        "intellect": 22,
         "blockChance": 0,
-        "mp5OutOfCasting": 33.75499963760376,
+        "mp5OutOfCasting": 45.00500202178955,
         "agility": 18,
-        "armor": 43,
-        "spirit": 27,
+        "armor": 73,
+        "spirit": 28,
         "blockValue": 1,
-        "maxMana": 135,
+        "maxMana": 160,
         "strength": 19,
-        "mp5WhileCasting": 0.005000000237487257,
-        "attackPower": 9,
-        "dodgeChance": 4.660000324249268,
+        "mp5WhileCasting": 10.00499963760376,
+        "attackPower": 34,
+        "dodgeChance": 4.540000438690186,
         "healingPower": 0,
-        "stamina": 21,
+        "stamina": 31,
         "parryChance": 0,
-        "maxHealth": 67,
+        "maxHealth": 532,
         "defenseBase": 0
       },
       "client": {
