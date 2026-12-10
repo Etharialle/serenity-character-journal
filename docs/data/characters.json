@@ -10885,7 +10885,7 @@
       "name": "Etharly",
       "faction": "Horde",
       "sex": 3,
-      "level": 1,
+      "level": 2,
       "raceToken": "Scourge",
       "realm": "Cloudcast",
       "className": "Mage",
@@ -10902,7 +10902,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T22:48:37+00:00",
+      "updatedAt": "2026-12-10T23:02:58+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -11168,7 +11168,7 @@
           "nodeId": 105806,
           "name": "Arcane Blast",
           "column": 4,
-          "description": "Blasts the target with energy, dealing 30 to 34 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+          "description": "Blasts the target with energy, dealing 64 to 69 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
           "icon": 135735,
           "rank": 0,
           "tab": "Arcane"
@@ -11224,7 +11224,7 @@
           "nodeId": 113627,
           "name": "Arcane Wrath",
           "column": 4,
-          "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 108 to 132 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+          "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 188 to 212 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
           "icon": 236222,
           "rank": 0,
           "tab": "Arcane"
@@ -11392,7 +11392,7 @@
           "nodeId": 105790,
           "name": "Pyroblast",
           "column": 3,
-          "description": "Hurls an immense fiery boulder that causes 95 to 125 Fire damage and an additional 44 Fire damage over 12 sec.",
+          "description": "Hurls an immense fiery boulder that causes 175 to 205 Fire damage and an additional 92 Fire damage over 12 sec.",
           "icon": 135808,
           "rank": 0,
           "tab": "Fire"
@@ -11490,7 +11490,7 @@
           "nodeId": 105783,
           "name": "Blast Wave",
           "column": 3,
-          "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 148 to 178 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+          "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 158 to 189 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
           "icon": 135903,
           "rank": 0,
           "tab": "Fire"
@@ -11770,7 +11770,7 @@
           "nodeId": 105762,
           "name": "Ice Barrier",
           "column": 2,
-          "description": "Shield yourself, absorbing 431 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 439 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "icon": 135988,
           "rank": 0,
           "tab": "Frost"
@@ -11918,7 +11918,7 @@
               "nodeId": 105806,
               "name": "Arcane Blast",
               "column": 4,
-              "description": "Blasts the target with energy, dealing 30 to 34 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+              "description": "Blasts the target with energy, dealing 64 to 69 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
               "icon": 135735,
               "rank": 0,
               "tab": "Arcane"
@@ -11974,7 +11974,7 @@
               "nodeId": 113627,
               "name": "Arcane Wrath",
               "column": 4,
-              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 108 to 132 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 188 to 212 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
               "icon": 236222,
               "rank": 0,
               "tab": "Arcane"
@@ -12150,7 +12150,7 @@
               "nodeId": 105790,
               "name": "Pyroblast",
               "column": 3,
-              "description": "Hurls an immense fiery boulder that causes 95 to 125 Fire damage and an additional 44 Fire damage over 12 sec.",
+              "description": "Hurls an immense fiery boulder that causes 175 to 205 Fire damage and an additional 92 Fire damage over 12 sec.",
               "icon": 135808,
               "rank": 0,
               "tab": "Fire"
@@ -12248,7 +12248,7 @@
               "nodeId": 105783,
               "name": "Blast Wave",
               "column": 3,
-              "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 148 to 178 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+              "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 158 to 189 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
               "icon": 135903,
               "rank": 0,
               "tab": "Fire"
@@ -12536,7 +12536,7 @@
               "nodeId": 105762,
               "name": "Ice Barrier",
               "column": 2,
-              "description": "Shield yourself, absorbing 431 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+              "description": "Shield yourself, absorbing 439 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
               "icon": 135988,
               "rank": 0,
               "tab": "Frost"
@@ -12593,18 +12593,18 @@
         "activeExpected": 1,
         "stats": "stale",
         "equippedCount": 5,
-        "activeCapturedAt": 1796942904,
-        "completedCapturedAt": 1796942904,
+        "activeCapturedAt": 1796943778,
+        "completedCapturedAt": 1796943778,
         "completedNamed": 2,
-        "statsCapturedAt": 1796942904,
+        "statsCapturedAt": 1796943778,
         "talents": "stale",
-        "gearCapturedAt": 1796942904,
+        "gearCapturedAt": 1796943778,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796942904
+        "talentsCapturedAt": 1796943778
       },
       "stats": {
         "intellect": 22,
@@ -12617,9 +12617,9 @@
         "maxMana": 160,
         "strength": 19,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 34,
+        "attackPower": 174,
         "dodgeChance": 4.540000438690186,
-        "healingPower": 0,
+        "healingPower": 80,
         "stamina": 31,
         "parryChance": 0,
         "maxHealth": 532,
