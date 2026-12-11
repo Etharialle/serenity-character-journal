@@ -3,14 +3,11 @@
   "characters": [
     {
       "classToken": "PALADIN",
-      "xp": 3141,
-      "restedXP": 526,
-      "xpMax": 10100,
       "race": "Human",
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 12,
+      "level": 10,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -27,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-11T06:20:16+00:00",
+      "updatedAt": "2026-12-11T06:21:00+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -2237,7 +2234,7 @@
             "level": 6,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -2245,6 +2242,7 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 99130,
+            "objectivesStale": true,
             "title": "An Enticing Offer",
             "level": 7,
             "isFailed": false,
@@ -2272,11 +2270,12 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 91732,
+            "objectivesStale": true,
             "title": "Good Steel",
             "level": 7,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "item",
@@ -2292,11 +2291,12 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 91723,
+            "objectivesStale": true,
             "title": "Delicate Instruments",
             "level": 8,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "monster",
@@ -2312,11 +2312,12 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 59,
+            "objectivesStale": true,
             "title": "Cloth and Leather Armor",
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -2336,7 +2337,7 @@
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": []
           },
           {
@@ -2344,11 +2345,12 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 11,
+            "objectivesStale": true,
             "title": "Riverpaw Gnoll Bounty",
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "item",
@@ -2364,11 +2366,12 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 91725,
+            "objectivesStale": true,
             "title": "Stolen Enchanting Supplies",
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "item",
@@ -2384,6 +2387,7 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 176,
+            "objectivesStale": true,
             "title": "WANTED: \"Hogger\"",
             "level": 11,
             "isFailed": false,
@@ -2404,6 +2408,7 @@
             "isWeekly": false,
             "zone": "Stormwind City",
             "id": 399,
+            "objectivesStale": true,
             "title": "Humble Beginnings",
             "level": 15,
             "isFailed": false,
@@ -2424,11 +2429,12 @@
             "isWeekly": false,
             "zone": "Stormwind City",
             "id": 353,
+            "objectivesStale": true,
             "title": "Stormpike's Delivery",
             "level": 15,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
+            "complete": false,
             "objectives": [
               {
                 "type": "log",
@@ -2444,6 +2450,7 @@
             "isWeekly": false,
             "zone": "Paladin",
             "id": 1644,
+            "objectivesStale": true,
             "title": "The Tome of Divinity",
             "level": 13,
             "isFailed": false,
@@ -2466,18 +2473,18 @@
         "activeExpected": 12,
         "stats": "stale",
         "equippedCount": 8,
-        "activeCapturedAt": 1796970016,
-        "completedCapturedAt": 1796970016,
+        "activeCapturedAt": 1796970036,
+        "completedCapturedAt": 1796970036,
         "completedNamed": 100,
-        "statsCapturedAt": 1796970013,
-        "talents": "ok",
-        "gearCapturedAt": 1796970016,
+        "statsCapturedAt": 1796970036,
+        "talents": "stale",
+        "gearCapturedAt": 1796970036,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1796970016
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1796970036
       },
       "stats": {
         "intellect": 27,
