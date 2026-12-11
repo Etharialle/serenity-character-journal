@@ -7,7 +7,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 12,
+      "level": 13,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-11T07:05:12+00:00",
+      "updatedAt": "2026-12-11T15:28:30+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -54,7 +54,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 33 / 55"
+              "left": "Durability 32 / 55"
             },
             {
               "left": "Requires Level 5"
@@ -263,7 +263,7 @@
               "left": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects."
             },
             {
-              "left": "Durability 38 / 40"
+              "left": "Durability 37 / 40"
             },
             {
               "left": "Requires Level 5"
@@ -1778,6 +1778,11 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 11,
+            "title": "Riverpaw Gnoll Bounty",
+            "titleSource": "client"
+          },
+          {
             "id": 15,
             "title": "Investigate Echo Ridge",
             "titleSource": "QuestieDB"
@@ -1875,6 +1880,11 @@
           {
             "id": 83,
             "title": "Red Linen Goods",
+            "titleSource": "client"
+          },
+          {
+            "id": 88,
+            "title": "Princess Must Die!",
             "titleSource": "client"
           },
           {
@@ -1998,6 +2008,11 @@
             "titleSource": "client"
           },
           {
+            "id": 91724,
+            "title": "Delicate Instruments",
+            "titleSource": "client"
+          },
+          {
             "id": 91725,
             "title": "Stolen Enchanting Supplies",
             "titleSource": "client"
@@ -2010,6 +2025,11 @@
           {
             "id": 91733,
             "title": "Downstream",
+            "titleSource": "client"
+          },
+          {
+            "id": 91740,
+            "title": "Croaky's Head",
             "titleSource": "client"
           },
           {
@@ -2354,48 +2374,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Elwynn Forest",
-            "id": 88,
-            "objectivesStale": true,
-            "title": "Princess Must Die!",
-            "level": 9,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Brass Collar",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 91724,
-            "objectivesStale": true,
-            "title": "Delicate Instruments",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "8/8 Defias Rogue Wizard slain",
-                "finished": true,
-                "numFulfilled": 8
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
             "id": 109,
             "title": "Report to Gryan Stoutmantle",
             "level": 10,
@@ -2403,27 +2381,6 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 11,
-            "objectivesStale": true,
-            "title": "Riverpaw Gnoll Bounty",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Painted Gnoll Armband",
-                "finished": true,
-                "numFulfilled": 8
-              }
-            ]
           },
           {
             "isHidden": false,
@@ -2440,9 +2397,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Huge Gnoll Claw",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Huge Gnoll Claw",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -2513,25 +2470,25 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 8,
+        "activeExpected": 5,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1796972707,
-        "completedCapturedAt": 1796972707,
-        "completedNamed": 115,
-        "statsCapturedAt": 1796972707,
+        "activeCapturedAt": 1797002903,
+        "completedCapturedAt": 1797002903,
+        "completedNamed": 119,
+        "statsCapturedAt": 1797002903,
         "talents": "stale",
-        "gearCapturedAt": 1796972707,
+        "gearCapturedAt": 1797002903,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796972707
+        "talentsCapturedAt": 1797002903
       },
       "stats": {
         "intellect": 28,
-        "blockChance": 4.800000190734863,
+        "blockChance": 4.840000152587891,
         "mp5OutOfCasting": 53.75500202178955,
         "agility": 27,
         "armor": 749,
@@ -2541,11 +2498,11 @@
         "strength": 34,
         "mp5WhileCasting": 10.00499963760376,
         "attackPower": 252,
-        "dodgeChance": 4.647200107574463,
+        "dodgeChance": 4.68720006942749,
         "healingPower": 93,
-        "stamina": 44,
-        "parryChance": 4.800000190734863,
-        "maxHealth": 804,
+        "stamina": 34,
+        "parryChance": 4.840000152587891,
+        "maxHealth": 654,
         "defenseBase": 0
       },
       "client": {
