@@ -2502,7 +2502,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T22:51:50+00:00",
+      "updatedAt": "2026-12-11T04:50:10+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -2538,7 +2538,7 @@
               "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Durability 1 / 50"
+              "left": "Durability 50 / 50"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -2619,7 +2619,7 @@
               "left": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects."
             },
             {
-              "left": "Durability 11 / 50"
+              "left": "Durability 50 / 50"
             },
             {
               "left": "Requires Level 56"
@@ -2679,7 +2679,7 @@
               "left": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects."
             },
             {
-              "left": "Durability 28 / 100"
+              "left": "Durability 100 / 100"
             },
             {
               "left": "Requires Level 59"
@@ -2720,7 +2720,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 10 / 30"
+              "left": "Durability 30 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -2767,7 +2767,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 22 / 75"
+              "left": "Durability 75 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -2811,7 +2811,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 34 / 40"
+              "left": "Durability 40 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -2855,7 +2855,7 @@
               "left": "Equip: Increases healing done by up to 15 and damage done by up to 5 for all magical spells and effects."
             },
             {
-              "left": "Durability 31 / 35"
+              "left": "Durability 35 / 35"
             },
             {
               "left": "Requires Level 56"
@@ -2956,7 +2956,7 @@
               "left": " "
             },
             {
-              "left": "Durability 34 / 40"
+              "left": "Durability 40 / 40"
             },
             {
               "left": "Requires Level 54"
@@ -3186,13 +3186,13 @@
               "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
             },
             {
-              "left": "Wizard Oil (3 min)"
+              "left": "Wizard Oil (65 sec)"
             },
             {
-              "left": "Windfury 4 (13 min)"
+              "left": "Windfury 4 (12 min)"
             },
             {
-              "left": "Durability 29 / 65"
+              "left": "Durability 65 / 65"
             },
             {
               "left": "Requires Level 58"
@@ -3239,7 +3239,7 @@
               "left": "Equip: Restores 3 Mana per 5 sec."
             },
             {
-              "left": "Durability 40 / 100"
+              "left": "Durability 100 / 100"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto|r"
@@ -10838,18 +10838,18 @@
         "activeExpected": 37,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1796943099,
-        "completedCapturedAt": 1796943099,
+        "activeCapturedAt": 1796964581,
+        "completedCapturedAt": 1796964581,
         "completedNamed": 1044,
-        "statsCapturedAt": 1796943099,
+        "statsCapturedAt": 1796964581,
         "talents": "stale",
-        "gearCapturedAt": 1796943099,
+        "gearCapturedAt": 1796964581,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796943099
+        "talentsCapturedAt": 1796964581
       },
       "stats": {
         "intellect": 238,
@@ -10859,7 +10859,7 @@
         "armor": 3050,
         "spirit": 177,
         "blockValue": 37,
-        "maxMana": 6810,
+        "maxMana": 4810,
         "strength": 84,
         "mp5WhileCasting": 91.94250106811523,
         "attackPower": 268,
