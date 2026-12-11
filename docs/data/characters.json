@@ -3,11 +3,14 @@
   "characters": [
     {
       "classToken": "PALADIN",
+      "xp": 3141,
+      "restedXP": 526,
+      "xpMax": 10100,
       "race": "Human",
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 10,
+      "level": 12,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -24,27 +27,8 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-09T02:27:00+00:00",
+      "updatedAt": "2026-12-11T06:20:16+00:00",
       "gear": [
-        {
-          "equipLoc": "INVTYPE_BODY",
-          "itemLevel": 1,
-          "slot": "Shirt",
-          "name": "Squire's Shirt",
-          "icon": 135005,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:45::::::::10:1486::75:::::::|h[Squire's Shirt]|h|r",
-          "slotId": 4,
-          "itemId": 45,
-          "tooltip": [
-            {
-              "left": "Squire's Shirt"
-            },
-            {
-              "left": "Shirt"
-            }
-          ]
-        },
         {
           "equipLoc": "INVTYPE_CHEST",
           "itemLevel": 10,
@@ -52,7 +36,7 @@
           "name": "Brood Mother Carapace",
           "icon": 132724,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3000::::::::10:1486:::::::::|h[Brood Mother Carapace]|h|r",
+          "link": "|cnIQ2:|Hitem:3000::::::::12:1486:::::::::|h[Brood Mother Carapace]|h|r",
           "slotId": 5,
           "itemId": 3000,
           "tooltip": [
@@ -73,7 +57,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 48 / 55"
+              "left": "Durability 38 / 55"
             },
             {
               "left": "Requires Level 5"
@@ -87,7 +71,7 @@
           "name": "Latched Belt",
           "icon": 132495,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2690::::::::10:1486::11:::::::|h[Latched Belt]|h|r",
+          "link": "|cnIQ1:|Hitem:2690::::::::12:1486::11:::::::|h[Latched Belt]|h|r",
           "slotId": 6,
           "itemId": 2690,
           "tooltip": [
@@ -105,7 +89,7 @@
               "left": "38 Armor"
             },
             {
-              "left": "Durability 9 / 18"
+              "left": "Durability 8 / 18"
             }
           ]
         },
@@ -116,7 +100,7 @@
           "name": "Squire's Pants",
           "icon": 134582,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:44::::::::10:1486::75:::::::|h[Squire's Pants]|h|r",
+          "link": "|cnIQ0:|Hitem:44::::::::12:1486::75:::::::|h[Squire's Pants]|h|r",
           "slotId": 7,
           "itemId": 44,
           "tooltip": [
@@ -131,36 +115,36 @@
               "left": "2 Armor"
             },
             {
-              "left": "Durability 6 / 25"
+              "left": "Durability 2 / 25"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 5,
+          "itemLevel": 9,
           "slot": "Feet",
-          "name": "Outfitter Boots",
+          "name": "Loose Chain Boots",
           "icon": 132535,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:2691::::::::10:1486::11:::::::|h[Outfitter Boots]|h|r",
+          "quality": 0,
+          "link": "|cnIQ0:|Hitem:2642::::::::12:1486:::::::::|h[Loose Chain Boots]|h|r",
           "slotId": 8,
-          "itemId": 2691,
+          "itemId": 2642,
           "tooltip": [
             {
-              "left": "Outfitter Boots"
-            },
-            {
-              "left": "Soulbound"
+              "left": "Loose Chain Boots"
             },
             {
               "left": "Feet",
               "right": "Mail"
             },
             {
-              "left": "46 Armor"
+              "left": "62 Armor"
             },
             {
-              "left": "Durability 12 / 25"
+              "left": "Durability 26 / 30"
+            },
+            {
+              "left": "Requires Level 4"
             }
           ]
         },
@@ -171,7 +155,7 @@
           "name": "Flimsy Chain Bracers",
           "icon": 132602,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2651::::::::10:1486:::::::::|h[Flimsy Chain Bracers]|h|r",
+          "link": "|cnIQ0:|Hitem:2651::::::::12:1486:::::::::|h[Flimsy Chain Bracers]|h|r",
           "slotId": 9,
           "itemId": 2651,
           "tooltip": [
@@ -186,7 +170,36 @@
               "left": "25 Armor"
             },
             {
-              "left": "Durability 14 / 18"
+              "left": "Durability 11 / 18"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_HAND",
+          "itemLevel": 9,
+          "slot": "Hands",
+          "name": "Warrior's Gloves",
+          "icon": 132962,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:2968::::::::12:1486:::::::::|h[Warrior's Gloves]|h|r",
+          "slotId": 10,
+          "itemId": 2968,
+          "tooltip": [
+            {
+              "left": "Warrior's Gloves"
+            },
+            {
+              "left": "Hands",
+              "right": "Mail"
+            },
+            {
+              "left": "59 Armor"
+            },
+            {
+              "left": "Durability 18 / 20"
+            },
+            {
+              "left": "Requires Level 4"
             }
           ]
         },
@@ -197,7 +210,7 @@
           "name": "Frayed Cloak",
           "icon": 133762,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:1376::::::::10:1486:::::::::|h[Frayed Cloak]|h|r",
+          "link": "|cnIQ0:|Hitem:1376::::::::12:1486:::::::::|h[Frayed Cloak]|h|r",
           "slotId": 15,
           "itemId": 1376,
           "tooltip": [
@@ -219,7 +232,7 @@
           "name": "Northshire Hammer",
           "icon": 133053,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:248005::::::::10:1486::11:::::::|h[Northshire Hammer]|h|r",
+          "link": "|cnIQ2:|Hitem:248005::::::::12:1486::11:::::::|h[Northshire Hammer]|h|r",
           "slotId": 16,
           "itemId": 248005,
           "tooltip": [
@@ -244,7 +257,7 @@
               "left": "+2 Strength"
             },
             {
-              "left": "Durability 45 / 50"
+              "left": "Durability 39 / 50"
             }
           ]
         }
@@ -413,7 +426,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 100, your Flash of Light by up to 29, and your Holy Shock by up to 57. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 120, your Flash of Light by up to 35, and your Holy Shock by up to 69. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -1135,7 +1148,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 100, your Flash of Light by up to 29, and your Holy Shock by up to 57. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 120, your Flash of Light by up to 35, and your Holy Shock by up to 69. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -1743,14 +1756,34 @@
             "titleSource": "client"
           },
           {
+            "id": 37,
+            "title": "Find the Lost Guards",
+            "titleSource": "client"
+          },
+          {
+            "id": 39,
+            "title": "Deliver Thomas' Report",
+            "titleSource": "client"
+          },
+          {
             "id": 40,
             "title": "A Fishy Peril",
             "titleSource": "QuestieDB"
           },
           {
+            "id": 45,
+            "title": "Discover Rolf's Fate",
+            "titleSource": "client"
+          },
+          {
             "id": 47,
             "title": "Gold Dust Exchange",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 52,
+            "title": "Protect the Frontier",
+            "titleSource": "client"
           },
           {
             "id": 54,
@@ -1773,9 +1806,19 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 71,
+            "title": "Report to Thomas",
+            "titleSource": "client"
+          },
+          {
             "id": 76,
             "title": "The Jasperlode Mine",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 83,
+            "title": "Red Linen Goods",
+            "titleSource": "client"
           },
           {
             "id": 106,
@@ -1793,13 +1836,38 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 1097,
+            "title": "Elmore's Task",
+            "titleSource": "client"
+          },
+          {
+            "id": 1642,
+            "title": "The Tome of Divinity",
+            "titleSource": "client"
+          },
+          {
+            "id": 1643,
+            "title": "The Tome of Divinity",
+            "titleSource": "client"
+          },
+          {
             "id": 2158,
             "title": "Rest and Relaxation",
             "titleSource": "QuestieDB"
           },
           {
+            "id": 2998,
+            "title": "Tome of Divinity",
+            "titleSource": "client"
+          },
+          {
             "id": 3101,
             "title": "Consecrated Letter",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 3681,
+            "title": "Tome of Divinity",
             "titleSource": "QuestieDB"
           },
           {
@@ -1823,6 +1891,16 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 5545,
+            "title": "A Bundle of Trouble",
+            "titleSource": "client"
+          },
+          {
+            "id": 91733,
+            "title": "Downstream",
+            "titleSource": "client"
+          },
+          {
             "id": 91741,
             "title": "Nibbled-On Book",
             "titleSource": "QuestieDB"
@@ -1836,6 +1914,11 @@
             "id": 91745,
             "title": "Mining Consultant",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 91746,
+            "title": "Elmpaw's Head",
+            "titleSource": "client"
           },
           {
             "id": 91751,
@@ -2154,7 +2237,7 @@
             "level": 6,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
           },
           {
@@ -2162,7 +2245,6 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 99130,
-            "objectivesStale": true,
             "title": "An Enticing Offer",
             "level": 7,
             "isFailed": false,
@@ -2190,60 +2272,17 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 91732,
-            "objectivesStale": true,
             "title": "Good Steel",
             "level": 7,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "item",
                 "numRequired": 4,
-                "text": "0/4 Mining Tools",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 91723,
-            "objectivesStale": true,
-            "title": "Delicate Instruments",
-            "level": 8,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "0/8 Kobold Geomancer slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 5545,
-            "objectivesStale": true,
-            "title": "A Bundle of Trouble",
-            "level": 9,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "4/8 Bundle of Wood",
-                "finished": false,
+                "text": "4/4 Mining Tools",
+                "finished": true,
                 "numFulfilled": 4
               }
             ]
@@ -2252,94 +2291,38 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Elwynn Forest",
-            "id": 83,
-            "objectivesStale": true,
-            "title": "Red Linen Goods",
-            "level": 9,
+            "id": 91723,
+            "title": "Delicate Instruments",
+            "level": 8,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 6,
-                "text": "0/6 Red Linen Bandana",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 91733,
-            "objectivesStale": true,
-            "title": "Downstream",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Waterlogged Axe",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Waterlogged Saw",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Waterlogged Toolbox",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 37,
-            "title": "Find the Lost Guards",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 52,
-            "objectivesStale": true,
-            "title": "Protect the Frontier",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "monster",
                 "numRequired": 8,
-                "text": "0/8 Prowler slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
+                "text": "8/8 Kobold Geomancer slain",
+                "finished": true,
+                "numFulfilled": 8
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Elwynn Forest",
+            "id": 59,
+            "title": "Cloth and Leather Armor",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
               {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "1/5 Young Forest Bear slain",
-                "finished": false,
+                "type": "log",
+                "numRequired": 1,
+                "text": "Give Sara Timberlain the Stormwind Armor Marker.",
+                "finished": true,
                 "numFulfilled": 1
               }
             ]
@@ -2353,7 +2336,7 @@
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": []
           },
           {
@@ -2361,19 +2344,18 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 11,
-            "objectivesStale": true,
             "title": "Riverpaw Gnoll Bounty",
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "0/8 Painted Gnoll Armband",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "8/8 Painted Gnoll Armband",
+                "finished": true,
+                "numFulfilled": 8
               }
             ]
           },
@@ -2382,19 +2364,18 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 91725,
-            "objectivesStale": true,
             "title": "Stolen Enchanting Supplies",
             "level": 10,
             "isFailed": false,
             "isDaily": false,
-            "complete": false,
+            "complete": true,
             "objectives": [
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Stolen Enchanting Supplies",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "5/5 Stolen Enchanting Supplies",
+                "finished": true,
+                "numFulfilled": 5
               }
             ]
           },
@@ -2403,7 +2384,6 @@
             "isWeekly": false,
             "zone": "Elwynn Forest",
             "id": 176,
-            "objectivesStale": true,
             "title": "WANTED: \"Hogger\"",
             "level": 11,
             "isFailed": false,
@@ -2423,51 +2403,99 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Stormwind City",
-            "id": 1097,
-            "title": "Elmore's Task",
+            "id": 399,
+            "title": "Humble Beginnings",
             "level": 15,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 A Simple Compass",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stormwind City",
+            "id": 353,
+            "title": "Stormpike's Delivery",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": true,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the Package for Stormpike to Mountaineer Stormpike in Loch Modan.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Paladin",
+            "id": 1644,
+            "title": "The Tome of Divinity",
+            "level": 13,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Linen Cloth",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 14,
+        "activeExpected": 12,
         "stats": "stale",
         "equippedCount": 8,
-        "activeCapturedAt": 1796783211,
-        "completedCapturedAt": 1796783211,
-        "completedNamed": 86,
-        "statsCapturedAt": 1796783211,
-        "talents": "stale",
-        "gearCapturedAt": 1796783211,
+        "activeCapturedAt": 1796970016,
+        "completedCapturedAt": 1796970016,
+        "completedNamed": 100,
+        "statsCapturedAt": 1796970013,
+        "talents": "ok",
+        "gearCapturedAt": 1796970016,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "stale",
-        "completedQuests": "stale",
-        "activeQuests": "stale",
-        "talentsCapturedAt": 1796783211
+        "gear": "ok",
+        "completedQuests": "ok",
+        "activeQuests": "ok",
+        "talentsCapturedAt": 1796970016
       },
       "stats": {
-        "intellect": 25,
+        "intellect": 27,
         "blockChance": 4.800000190734863,
-        "mp5OutOfCasting": 46.25500202178955,
-        "agility": 25,
-        "armor": 276,
-        "spirit": 29,
+        "mp5OutOfCasting": 47.50500202178955,
+        "agility": 26,
+        "armor": 298,
+        "spirit": 30,
         "blockValue": 1,
-        "maxMana": 287,
-        "strength": 33,
+        "maxMana": 344,
+        "strength": 35,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 90,
-        "dodgeChance": 4.800000190734863,
+        "attackPower": 100,
+        "dodgeChance": 4.800400257110596,
         "healingPower": 0,
-        "stamina": 41,
+        "stamina": 43,
         "parryChance": 4.800000190734863,
-        "maxHealth": 735,
+        "maxHealth": 781,
         "defenseBase": 0
       },
       "client": {
