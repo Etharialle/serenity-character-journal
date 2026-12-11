@@ -7,7 +7,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 13,
+      "level": 14,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-11T17:15:06+00:00",
+      "updatedAt": "2026-12-11T19:57:09+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -144,7 +144,7 @@
               "left": "62 Armor"
             },
             {
-              "left": "Durability 22 / 30"
+              "left": "Durability 21 / 30"
             },
             {
               "left": "Requires Level 4"
@@ -266,7 +266,7 @@
               "left": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects."
             },
             {
-              "left": "Durability 31 / 40"
+              "left": "Durability 30 / 40"
             },
             {
               "left": "Requires Level 5"
@@ -1876,6 +1876,11 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 64,
+            "title": "The Forgotten Heirloom",
+            "titleSource": "client"
+          },
+          {
             "id": 71,
             "title": "Report to Thomas",
             "titleSource": "client"
@@ -2464,9 +2469,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "0/8 Goretusk Liver",
+                "text": "1/8 Goretusk Liver",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
@@ -2506,37 +2511,16 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Jansen Stead Water Sample",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Jansen Stead Water Sample",
+                "finished": true,
+                "numFulfilled": 1
               },
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Molsen Farm Water Sample",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 64,
-            "objectivesStale": true,
-            "title": "The Forgotten Heirloom",
-            "level": 12,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Furlbrow's Pocket Watch",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Molsen Farm Water Sample",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           },
@@ -2562,9 +2546,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Defias Smuggler slain",
+                "text": "1/15 Defias Smuggler slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
@@ -2597,16 +2581,16 @@
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "0/3 Goretusk Snout",
+                "text": "2/3 Goretusk Snout",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               },
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "1/3 Okra",
-                "finished": false,
-                "numFulfilled": 1
+                "text": "3/3 Okra",
+                "finished": true,
+                "numFulfilled": 3
               }
             ]
           },
@@ -2628,6 +2612,34 @@
                 "text": "4/8 Gnoll Paw",
                 "finished": false,
                 "numFulfilled": 4
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 92909,
+            "objectivesStale": true,
+            "title": "Harvesting the Harvesters",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 14,
+                "text": "2/14 Golem Isospring",
+                "finished": false,
+                "numFulfilled": 2
+              },
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Harvester Gyrostabilizer",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -2667,9 +2679,9 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "1/20 Harvest Watcher slain",
+                "text": "5/20 Harvest Watcher slain",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 5
               }
             ]
           },
@@ -2692,22 +2704,22 @@
         "activeExpected": 11,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797009302,
-        "completedCapturedAt": 1797009302,
-        "completedNamed": 130,
-        "statsCapturedAt": 1797009302,
+        "activeCapturedAt": 1797019019,
+        "completedCapturedAt": 1797019019,
+        "completedNamed": 131,
+        "statsCapturedAt": 1797019019,
         "talents": "stale",
-        "gearCapturedAt": 1797009302,
+        "gearCapturedAt": 1797019019,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797009302
+        "talentsCapturedAt": 1797019019
       },
       "stats": {
         "intellect": 32,
-        "blockChance": 4.760000228881836,
+        "blockChance": 4.800000190734863,
         "mp5OutOfCasting": 55.00500202178955,
         "agility": 30,
         "armor": 1043,
@@ -2717,10 +2729,10 @@
         "strength": 41,
         "mp5WhileCasting": 10.00499963760376,
         "attackPower": 269,
-        "dodgeChance": 5.068000316619873,
+        "dodgeChance": 5.1080002784729,
         "healingPower": 93,
         "stamina": 38,
-        "parryChance": 4.760000228881836,
+        "parryChance": 4.800000190734863,
         "maxHealth": 722,
         "defenseBase": 0
       },
