@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-11T15:28:30+00:00",
+      "updatedAt": "2026-12-11T16:11:22+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -54,7 +54,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 32 / 55"
+              "left": "Durability 31 / 55"
             },
             {
               "left": "Requires Level 5"
@@ -1808,6 +1808,11 @@
             "titleSource": "client"
           },
           {
+            "id": 36,
+            "title": "Westfall Stew",
+            "titleSource": "client"
+          },
+          {
             "id": 37,
             "title": "Find the Lost Guards",
             "titleSource": "client"
@@ -1895,6 +1900,11 @@
           {
             "id": 107,
             "title": "Note to William",
+            "titleSource": "client"
+          },
+          {
+            "id": 109,
+            "title": "Report to Gryan Stoutmantle",
             "titleSource": "client"
           },
           {
@@ -2374,18 +2384,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Elwynn Forest",
-            "id": 109,
-            "title": "Report to Gryan Stoutmantle",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Elwynn Forest",
             "id": 176,
             "objectivesStale": true,
             "title": "WANTED: \"Hogger\"",
@@ -2448,6 +2446,263 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Westfall",
+            "id": 6181,
+            "objectivesStale": true,
+            "title": "A Swift Message",
+            "level": 10,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Bring Lewis' Note to Thor the gryphon master.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 22,
+            "objectivesStale": true,
+            "title": "Goretusk Liver Pie",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Goretusk Liver",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 92744,
+            "title": "Murloc Gills",
+            "level": 0,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 92742,
+            "objectivesStale": true,
+            "title": "Testing the Wells",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Jansen Stead Water Sample",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Molsen Farm Water Sample",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 64,
+            "objectivesStale": true,
+            "title": "The Forgotten Heirloom",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Furlbrow's Pocket Watch",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 12,
+            "objectivesStale": true,
+            "title": "The People's Militia",
+            "level": 12,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Defias Trapper slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Defias Smuggler slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 38,
+            "objectivesStale": true,
+            "title": "Westfall Stew",
+            "level": 13,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Stringy Vulture Meat",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Murloc Eye",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Goretusk Snout",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "1/3 Okra",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 102,
+            "objectivesStale": true,
+            "title": "Patrolling Westfall",
+            "level": 14,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Gnoll Paw",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 151,
+            "objectivesStale": true,
+            "title": "Poor Old Blanchy",
+            "level": 14,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "7/8 Handful of Oats",
+                "finished": false,
+                "numFulfilled": 7
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 153,
+            "objectivesStale": true,
+            "title": "Red Leather Bandanas",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 15,
+                "text": "0/15 Red Leather Bandana",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 9,
+            "objectivesStale": true,
+            "title": "The Killing Fields",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 20,
+                "text": "0/20 Harvest Watcher slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Paladin",
             "id": 1787,
             "objectivesStale": true,
@@ -2470,39 +2725,39 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 5,
+        "activeExpected": 15,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797002903,
-        "completedCapturedAt": 1797002903,
-        "completedNamed": 119,
-        "statsCapturedAt": 1797002903,
+        "activeCapturedAt": 1797005477,
+        "completedCapturedAt": 1797005477,
+        "completedNamed": 121,
+        "statsCapturedAt": 1797005477,
         "talents": "stale",
-        "gearCapturedAt": 1797002903,
+        "gearCapturedAt": 1797005477,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797002903
+        "talentsCapturedAt": 1797005477
       },
       "stats": {
         "intellect": 28,
-        "blockChance": 4.840000152587891,
-        "mp5OutOfCasting": 53.75500202178955,
+        "blockChance": 4.880000114440918,
+        "mp5OutOfCasting": 38.75499963760376,
         "agility": 27,
         "armor": 749,
-        "spirit": 35,
+        "spirit": 31,
         "blockValue": 6,
         "maxMana": 389,
         "strength": 34,
-        "mp5WhileCasting": 10.00499963760376,
+        "mp5WhileCasting": 0.005000000237487257,
         "attackPower": 252,
-        "dodgeChance": 4.68720006942749,
+        "dodgeChance": 4.727200031280518,
         "healingPower": 93,
         "stamina": 34,
-        "parryChance": 4.840000152587891,
-        "maxHealth": 654,
+        "parryChance": 4.880000114440918,
+        "maxHealth": 354,
         "defenseBase": 0
       },
       "client": {
