@@ -24,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-11T16:11:22+00:00",
+      "updatedAt": "2026-12-11T17:15:06+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -33,7 +33,7 @@
           "name": "Brood Mother Carapace",
           "icon": 132724,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3000::::::::13:1486:::::::::|h[Brood Mother Carapace]|h|r",
+          "link": "|cnIQ2:|Hitem:3000::::::::14:1486:::::::::|h[Brood Mother Carapace]|h|r",
           "slotId": 5,
           "itemId": 3000,
           "tooltip": [
@@ -54,7 +54,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 31 / 55"
+              "left": "Durability 25 / 55"
             },
             {
               "left": "Requires Level 5"
@@ -68,7 +68,7 @@
           "name": "Latched Belt",
           "icon": 132495,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2690::::::::13:1486::11:::::::|h[Latched Belt]|h|r",
+          "link": "|cnIQ1:|Hitem:2690::::::::14:1486::11:::::::|h[Latched Belt]|h|r",
           "slotId": 6,
           "itemId": 2690,
           "tooltip": [
@@ -86,36 +86,39 @@
               "left": "38 Armor"
             },
             {
-              "left": "Durability 7 / 18"
+              "left": "Durability 6 / 18"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 8,
+          "itemLevel": 13,
           "slot": "Legs",
-          "name": "Loose Chain Pants",
+          "name": "Stormwind Guard Leggings",
           "icon": 134583,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:2646::::::::13:1486:::::::::|h[Loose Chain Pants]|h|r",
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:6084::::::::14:1486::11:::::::|h[Stormwind Guard Leggings]|h|r",
           "slotId": 7,
-          "itemId": 2646,
+          "itemId": 6084,
           "tooltip": [
             {
-              "left": "Loose Chain Pants"
+              "left": "Stormwind Guard Leggings"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Legs",
               "right": "Mail"
             },
             {
-              "left": "73 Armor"
+              "left": "113 Armor"
             },
             {
-              "left": "Durability 45 / 45"
+              "left": "+3 Strength"
             },
             {
-              "left": "Requires Level 3"
+              "left": "Durability 48 / 50"
             }
           ]
         },
@@ -126,7 +129,7 @@
           "name": "Loose Chain Boots",
           "icon": 132535,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2642::::::::13:1486:::::::::|h[Loose Chain Boots]|h|r",
+          "link": "|cnIQ0:|Hitem:2642::::::::14:1486:::::::::|h[Loose Chain Boots]|h|r",
           "slotId": 8,
           "itemId": 2642,
           "tooltip": [
@@ -141,7 +144,7 @@
               "left": "62 Armor"
             },
             {
-              "left": "Durability 25 / 30"
+              "left": "Durability 22 / 30"
             },
             {
               "left": "Requires Level 4"
@@ -155,7 +158,7 @@
           "name": "Loose Chain Bracers",
           "icon": 132602,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2643::::::::13:1486:::::::::|h[Loose Chain Bracers]|h|r",
+          "link": "|cnIQ0:|Hitem:2643::::::::14:1486:::::::::|h[Loose Chain Bracers]|h|r",
           "slotId": 9,
           "itemId": 2643,
           "tooltip": [
@@ -170,7 +173,7 @@
               "left": "42 Armor"
             },
             {
-              "left": "Durability 20 / 20"
+              "left": "Durability 18 / 20"
             },
             {
               "left": "Requires Level 5"
@@ -184,7 +187,7 @@
           "name": "Warrior's Gloves",
           "icon": 132962,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2968::::::::13:1486:::::::::|h[Warrior's Gloves]|h|r",
+          "link": "|cnIQ1:|Hitem:2968::::::::14:1486:::::::::|h[Warrior's Gloves]|h|r",
           "slotId": 10,
           "itemId": 2968,
           "tooltip": [
@@ -199,7 +202,7 @@
               "left": "59 Armor"
             },
             {
-              "left": "Durability 18 / 20"
+              "left": "Durability 15 / 20"
             },
             {
               "left": "Requires Level 4"
@@ -213,7 +216,7 @@
           "name": "Frayed Cloak",
           "icon": 133762,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:1376::::::::13:1486:::::::::|h[Frayed Cloak]|h|r",
+          "link": "|cnIQ0:|Hitem:1376::::::::14:1486:::::::::|h[Frayed Cloak]|h|r",
           "slotId": 15,
           "itemId": 1376,
           "tooltip": [
@@ -235,7 +238,7 @@
           "name": "Notched Shortsword of Healing",
           "icon": 135274,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:727::::::::13:1486:::1:12920::::::|h[Notched Shortsword of Healing]|h|r",
+          "link": "|cnIQ2:|Hitem:727::::::::14:1486:::1:12920::::::|h[Notched Shortsword of Healing]|h|r",
           "slotId": 16,
           "itemId": 727,
           "tooltip": [
@@ -263,7 +266,7 @@
               "left": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects."
             },
             {
-              "left": "Durability 37 / 40"
+              "left": "Durability 31 / 40"
             },
             {
               "left": "Requires Level 5"
@@ -277,7 +280,7 @@
           "name": "Soldier's Shield of Magic",
           "icon": 134956,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6560::::::::13:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
+          "link": "|cnIQ2:|Hitem:6560::::::::14:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
           "slotId": 17,
           "itemId": 6560,
           "tooltip": [
@@ -301,7 +304,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 4."
             },
             {
-              "left": "Durability 59 / 60"
+              "left": "Durability 53 / 60"
             },
             {
               "left": "Requires Level 12"
@@ -473,7 +476,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 130, your Flash of Light by up to 37, and your Holy Shock by up to 74. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 140, your Flash of Light by up to 40, and your Holy Shock by up to 80. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -811,7 +814,7 @@
           "column": 3,
           "description": "Reduces the Mana cost of all instant cast spells and abilities by 10%.",
           "icon": 135863,
-          "rank": 0,
+          "rank": 5,
           "tab": "Retribution"
         },
         {
@@ -1195,7 +1198,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 130, your Flash of Light by up to 37, and your Holy Shock by up to 74. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 140, your Flash of Light by up to 40, and your Holy Shock by up to 80. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -1521,7 +1524,7 @@
         {
           "treeId": 1100,
           "groupId": 11559,
-          "points": 0,
+          "points": 5,
           "name": "Retribution",
           "nodes": [
             {
@@ -1549,7 +1552,7 @@
               "column": 3,
               "description": "Reduces the Mana cost of all instant cast spells and abilities by 10%.",
               "icon": 135863,
-              "rank": 0,
+              "rank": 5,
               "tab": "Retribution"
             },
             {
@@ -1923,9 +1926,24 @@
             "titleSource": "client"
           },
           {
+            "id": 151,
+            "title": "Poor Old Blanchy",
+            "titleSource": "client"
+          },
+          {
+            "id": 176,
+            "title": "WANTED: \"Hogger\"",
+            "titleSource": "client"
+          },
+          {
             "id": 239,
             "title": "Westbrook Garrison Needs Help!",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 399,
+            "title": "Humble Beginnings",
+            "titleSource": "client"
           },
           {
             "id": 783,
@@ -1964,6 +1982,16 @@
           },
           {
             "id": 1786,
+            "title": "The Tome of Divinity",
+            "titleSource": "client"
+          },
+          {
+            "id": 1787,
+            "title": "The Tome of Divinity",
+            "titleSource": "client"
+          },
+          {
+            "id": 1788,
             "title": "The Tome of Divinity",
             "titleSource": "client"
           },
@@ -2010,6 +2038,26 @@
           {
             "id": 5545,
             "title": "A Bundle of Trouble",
+            "titleSource": "client"
+          },
+          {
+            "id": 6181,
+            "title": "A Swift Message",
+            "titleSource": "client"
+          },
+          {
+            "id": 6261,
+            "title": "Dungar Longdrink",
+            "titleSource": "client"
+          },
+          {
+            "id": 6281,
+            "title": "Continue to Stormwind",
+            "titleSource": "client"
+          },
+          {
+            "id": 6285,
+            "title": "Return to Lewis",
             "titleSource": "client"
           },
           {
@@ -2383,48 +2431,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Elwynn Forest",
-            "id": 176,
-            "objectivesStale": true,
-            "title": "WANTED: \"Hogger\"",
-            "level": 11,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Huge Gnoll Claw",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stormwind City",
-            "id": 399,
-            "objectivesStale": true,
-            "title": "Humble Beginnings",
-            "level": 15,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 A Simple Compass",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Stormwind City",
             "id": 353,
             "objectivesStale": true,
@@ -2438,27 +2444,6 @@
                 "type": "log",
                 "numRequired": 1,
                 "text": "Deliver the Package for Stormpike to Mountaineer Stormpike in Loch Modan.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 6181,
-            "objectivesStale": true,
-            "title": "A Swift Message",
-            "level": 10,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Bring Lewis' Note to Thor the gryphon master.",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -2490,12 +2475,21 @@
             "isWeekly": false,
             "zone": "Westfall",
             "id": 92744,
+            "objectivesStale": true,
             "title": "Murloc Gills",
-            "level": 0,
+            "level": 12,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 7,
+                "text": "0/7 Longshore Murloc Gill",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -2589,9 +2583,9 @@
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "0/3 Stringy Vulture Meat",
+                "text": "2/3 Stringy Vulture Meat",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               },
               {
                 "type": "item",
@@ -2631,30 +2625,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "0/8 Gnoll Paw",
+                "text": "4/8 Gnoll Paw",
                 "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 151,
-            "objectivesStale": true,
-            "title": "Poor Old Blanchy",
-            "level": 14,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 8,
-                "text": "7/8 Handful of Oats",
-                "finished": false,
-                "numFulfilled": 7
+                "numFulfilled": 4
               }
             ]
           },
@@ -2694,70 +2667,61 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "0/20 Harvest Watcher slain",
+                "text": "1/20 Harvest Watcher slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 1
               }
             ]
           },
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Paladin",
-            "id": 1787,
-            "objectivesStale": true,
-            "title": "The Tome of Divinity",
-            "level": 13,
+            "zone": "Westfall",
+            "id": 65,
+            "title": "The Defias Brotherhood",
+            "level": 18,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Defias Script",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "objectives": []
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 15,
+        "activeExpected": 11,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797005477,
-        "completedCapturedAt": 1797005477,
-        "completedNamed": 121,
-        "statsCapturedAt": 1797005477,
+        "activeCapturedAt": 1797009302,
+        "completedCapturedAt": 1797009302,
+        "completedNamed": 130,
+        "statsCapturedAt": 1797009302,
         "talents": "stale",
-        "gearCapturedAt": 1797005477,
+        "gearCapturedAt": 1797009302,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797005477
+        "talentsCapturedAt": 1797009302
       },
       "stats": {
-        "intellect": 28,
-        "blockChance": 4.880000114440918,
-        "mp5OutOfCasting": 38.75499963760376,
-        "agility": 27,
-        "armor": 749,
-        "spirit": 31,
-        "blockValue": 6,
-        "maxMana": 389,
-        "strength": 34,
-        "mp5WhileCasting": 0.005000000237487257,
-        "attackPower": 252,
-        "dodgeChance": 4.727200031280518,
+        "intellect": 32,
+        "blockChance": 4.760000228881836,
+        "mp5OutOfCasting": 55.00500202178955,
+        "agility": 30,
+        "armor": 1043,
+        "spirit": 36,
+        "blockValue": 7,
+        "maxMana": 465,
+        "strength": 41,
+        "mp5WhileCasting": 10.00499963760376,
+        "attackPower": 269,
+        "dodgeChance": 5.068000316619873,
         "healingPower": 93,
-        "stamina": 34,
-        "parryChance": 4.880000114440918,
-        "maxHealth": 354,
+        "stamina": 38,
+        "parryChance": 4.760000228881836,
+        "maxHealth": 722,
         "defenseBase": 0
       },
       "client": {
