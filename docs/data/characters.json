@@ -11168,7 +11168,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T23:33:29+00:00",
+      "updatedAt": "2026-12-13T15:38:43+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -11186,6 +11186,9 @@
             },
             {
               "left": "Shirt"
+            },
+            {
+              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -11212,6 +11215,9 @@
             },
             {
               "left": "Durability 35 / 35"
+            },
+            {
+              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -11238,6 +11244,9 @@
             },
             {
               "left": "Durability 25 / 25"
+            },
+            {
+              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -11264,6 +11273,9 @@
             },
             {
               "left": "Durability 16 / 16"
+            },
+            {
+              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -11294,6 +11306,9 @@
             },
             {
               "left": "Durability 25 / 25"
+            },
+            {
+              "left": "Cannot be disenchanted"
             }
           ]
         }
@@ -12022,7 +12037,7 @@
           "nodeId": 105763,
           "name": "Winter's Chill",
           "column": 3,
-          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 0% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 0% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
           "icon": 135836,
           "rank": 0,
           "tab": "Frost"
@@ -12036,7 +12051,7 @@
           "nodeId": 105762,
           "name": "Ice Barrier",
           "column": 2,
-          "description": "Shield yourself, absorbing 439 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 525 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "icon": 135988,
           "rank": 0,
           "tab": "Frost"
@@ -12788,7 +12803,7 @@
               "nodeId": 105763,
               "name": "Winter's Chill",
               "column": 3,
-              "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 0% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+              "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 0% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
               "icon": 135836,
               "rank": 0,
               "tab": "Frost"
@@ -12802,7 +12817,7 @@
               "nodeId": 105762,
               "name": "Ice Barrier",
               "column": 2,
-              "description": "Shield yourself, absorbing 439 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+              "description": "Shield yourself, absorbing 525 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
               "icon": 135988,
               "rank": 0,
               "tab": "Frost"
@@ -12859,18 +12874,18 @@
         "activeExpected": 1,
         "stats": "stale",
         "equippedCount": 5,
-        "activeCapturedAt": 1796945597,
-        "completedCapturedAt": 1796945597,
+        "activeCapturedAt": 1797176296,
+        "completedCapturedAt": 1797176296,
         "completedNamed": 2,
-        "statsCapturedAt": 1796945597,
+        "statsCapturedAt": 1797176296,
         "talents": "stale",
-        "gearCapturedAt": 1796945597,
+        "gearCapturedAt": 1797176296,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796945597
+        "talentsCapturedAt": 1797176296
       },
       "stats": {
         "intellect": 22,
