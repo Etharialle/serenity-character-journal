@@ -3,8 +3,6 @@
   "characters": [
     {
       "classToken": "HUNTER",
-      "xp": 0,
-      "xpMax": 400,
       "race": "High Order Skyborne",
       "name": "Elowyn",
       "faction": "Alliance",
@@ -26,7 +24,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-13T19:18:14+00:00",
+      "updatedAt": "2026-12-13T19:23:31+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_AMMO",
@@ -57,7 +55,7 @@
           "name": "Thendal Survivalist's Shirt",
           "icon": 7813752,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:271668::::::::1:1485::75:::::::|h[Thendal Survivalist's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:271668::::::::2:1485::75:::::::|h[Thendal Survivalist's Shirt]|h|r",
           "slotId": 4,
           "itemId": 271668,
           "tooltip": [
@@ -76,7 +74,7 @@
           "name": "Thendal Survivalist's Pants",
           "icon": 7751150,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:271666::::::::1:1485::75:::::::|h[Thendal Survivalist's Pants]|h|r",
+          "link": "|cnIQ0:|Hitem:271666::::::::2:1485::75:::::::|h[Thendal Survivalist's Pants]|h|r",
           "slotId": 7,
           "itemId": 271666,
           "tooltip": [
@@ -91,7 +89,7 @@
               "left": "2 Armor"
             },
             {
-              "left": "Durability 25 / 25"
+              "left": "Durability 24 / 25"
             }
           ]
         },
@@ -102,7 +100,7 @@
           "name": "Thendal Survivalist's Boots",
           "icon": 132540,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:271665::::::::1:1485::75:::::::|h[Thendal Survivalist's Boots]|h|r",
+          "link": "|cnIQ1:|Hitem:271665::::::::2:1485::75:::::::|h[Thendal Survivalist's Boots]|h|r",
           "slotId": 8,
           "itemId": 271665,
           "tooltip": [
@@ -128,7 +126,7 @@
           "name": "Worn Dagger",
           "icon": 135641,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2092::::::::1:1485::75:::::::|h[Worn Dagger]|h|r",
+          "link": "|cnIQ1:|Hitem:2092::::::::2:1485::75:::::::|h[Worn Dagger]|h|r",
           "slotId": 16,
           "itemId": 2092,
           "tooltip": [
@@ -147,7 +145,7 @@
               "left": "(0.9 damage per second)"
             },
             {
-              "left": "Durability 16 / 16"
+              "left": "Durability 15 / 16"
             }
           ]
         },
@@ -158,7 +156,7 @@
           "name": "Worn Shortbow",
           "icon": 135493,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2504::::::::1:1485::75:::::::|h[Worn Shortbow]|h|r",
+          "link": "|cnIQ1:|Hitem:2504::::::::2:1485::75:::::::|h[Worn Shortbow]|h|r",
           "slotId": 18,
           "itemId": 2504,
           "tooltip": [
@@ -332,7 +330,7 @@
           "nodeId": 104966,
           "name": "Summon Hawk",
           "column": 4,
-          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 25 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 26 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
           "icon": 132158,
           "rank": 0,
           "tab": "Beast Mastery"
@@ -1040,7 +1038,7 @@
               "nodeId": 104966,
               "name": "Summon Hawk",
               "column": 4,
-              "description": "Command a hawk to dive-bomb your targeted enemy, dealing 25 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+              "description": "Command a hawk to dive-bomb your targeted enemy, dealing 26 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
               "icon": 132158,
               "rank": 0,
               "tab": "Beast Mastery"
@@ -1611,57 +1609,93 @@
         }
       ],
       "quests": {
-        "completed": [],
+        "completed": [
+          {
+            "id": 92460,
+            "title": "Coming of Age",
+            "titleSource": "client"
+          }
+        ],
         "active": [
           {
             "isHidden": false,
             "isWeekly": false,
             "zone": "Zephras Isle",
-            "id": 92460,
-            "title": "Coming of Age",
+            "id": 92461,
+            "objectivesStale": true,
+            "title": "Harmony in Balance",
             "level": 1,
             "isFailed": false,
             "isDaily": false,
-            "complete": true,
-            "objectives": []
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "8/8 Juvenile Vuldren slain",
+                "finished": true,
+                "numFulfilled": 8
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Zephras Isle",
+            "id": 92462,
+            "objectivesStale": true,
+            "title": "Infestation Investigation",
+            "level": 2,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "8/8 Pesky Cirrusfly slain",
+                "finished": true,
+                "numFulfilled": 8
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 1,
+        "activeExpected": 2,
         "stats": "stale",
         "equippedCount": 6,
-        "activeCapturedAt": 1797189494,
-        "completedCapturedAt": 1797189494,
-        "completedNamed": 0,
-        "statsCapturedAt": 1797189478,
-        "talents": "ok",
-        "gearCapturedAt": 1797189494,
+        "activeCapturedAt": 1797189779,
+        "completedCapturedAt": 1797189779,
+        "completedNamed": 1,
+        "statsCapturedAt": 1797189779,
+        "talents": "stale",
+        "gearCapturedAt": 1797189779,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
-        "gear": "ok",
-        "completedQuests": "ok",
-        "activeQuests": "ok",
-        "talentsCapturedAt": 1797189494
+        "gear": "stale",
+        "completedQuests": "stale",
+        "activeQuests": "stale",
+        "talentsCapturedAt": 1797189779
       },
       "stats": {
         "intellect": 24,
         "blockChance": 0,
-        "mp5OutOfCasting": 22.50499963760376,
-        "agility": 27,
-        "armor": 58,
-        "spirit": 18,
+        "mp5OutOfCasting": 23.75499963760376,
+        "agility": 28,
+        "armor": 60,
+        "spirit": 19,
         "blockValue": 1,
-        "maxMana": 145,
+        "maxMana": 150,
         "strength": 17,
         "mp5WhileCasting": 0.005000000237487257,
-        "attackPower": 26,
-        "dodgeChance": 11.57960033416748,
+        "attackPower": 29,
+        "dodgeChance": 11.50760078430176,
         "healingPower": 0,
-        "stamina": 20,
+        "stamina": 21,
         "parryChance": 0,
-        "maxHealth": 46,
+        "maxHealth": 68,
         "defenseBase": 0
       },
       "client": {
