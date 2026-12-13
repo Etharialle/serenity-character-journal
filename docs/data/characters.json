@@ -14667,7 +14667,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-10T23:19:48+00:00",
+      "updatedAt": "2026-12-13T22:11:15+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -14776,7 +14776,7 @@
               "left": "+2 Stamina"
             },
             {
-              "left": "Durability 6 / 50"
+              "left": "Durability 5 / 50"
             },
             {
               "left": "Requires Level 8"
@@ -14817,7 +14817,7 @@
               "left": "+4 Stamina"
             },
             {
-              "left": "Durability 8 / 40"
+              "left": "Durability 7 / 40"
             },
             {
               "left": "Requires Level 10"
@@ -17571,9 +17571,9 @@
               {
                 "type": "item",
                 "numRequired": 7,
-                "text": "2/7 Plainstrider Beak",
+                "text": "4/7 Plainstrider Beak",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 4
               }
             ]
           },
@@ -17948,21 +17948,21 @@
         "activeExpected": 23,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1796944785,
-        "completedCapturedAt": 1796944785,
+        "activeCapturedAt": 1797199865,
+        "completedCapturedAt": 1797199865,
         "completedNamed": 153,
-        "statsCapturedAt": 1796944785,
+        "statsCapturedAt": 1797199865,
         "talents": "stale",
-        "gearCapturedAt": 1796944785,
+        "gearCapturedAt": 1797199865,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1796944785
+        "talentsCapturedAt": 1797199865
       },
       "stats": {
-        "attackPower": 159,
+        "attackPower": 181,
         "mp5WhileCasting": 0,
         "blockValue": 7,
         "dodgeChance": 5.789799690246582,
