@@ -4474,7 +4474,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-13T22:07:14+00:00",
+      "updatedAt": "2026-12-14T05:19:44+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -12090,6 +12090,83 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4867,
+            "objectivesStale": true,
+            "title": "Urok Doomhowl",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Warosh's Mojo",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Booty Bay",
+            "id": 96075,
+            "objectivesStale": true,
+            "title": "In Demand - Blackrock Legal Records",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Nefarion's Remit",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Overseer's License",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Bronzebeard Wedding Contract",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Booty Bay",
+            "id": 83934,
+            "objectivesStale": true,
+            "title": "Show Me the Money!",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "0/1 Tarnished Undermine Real",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Burning Steppes",
             "id": 4061,
             "objectivesStale": true,
@@ -12103,6 +12180,27 @@
                 "type": "item",
                 "numRequired": 10,
                 "text": "2/10 Fractured Elemental Shard",
+                "finished": false,
+                "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Darkspear Islands",
+            "id": 98893,
+            "objectivesStale": true,
+            "title": "Conflict at Darkspear Islands",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "2/3 Darkspear Islands Mark of Honor",
                 "finished": false,
                 "numFulfilled": 2
               }
@@ -12401,200 +12499,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Stratholme",
-            "id": 5243,
-            "objectivesStale": true,
-            "title": "Houses of the Holy",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "1/5 Stratholme Holy Water",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stratholme",
-            "id": 5212,
-            "objectivesStale": true,
-            "title": "The Flesh Does Not Lie",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "6/20 Plagued Flesh Sample",
-                "finished": false,
-                "numFulfilled": 6
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tirisfal Glades",
-            "id": 5901,
-            "objectivesStale": true,
-            "title": "A Plague Upon Thee",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 100,
-                "text": "18/100 Plagueland Termites",
-                "finished": false,
-                "numFulfilled": 18
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4984,
-            "objectivesStale": true,
-            "title": "The Wildlife Suffers Too",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "1/8 Diseased Wolf slain",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4867,
-            "objectivesStale": true,
-            "title": "Urok Doomhowl",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Warosh's Mojo",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Booty Bay",
-            "id": 96075,
-            "objectivesStale": true,
-            "title": "In Demand - Blackrock Legal Records",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Nefarion's Remit",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Overseer's License",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Bronzebeard Wedding Contract",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Booty Bay",
-            "id": 83934,
-            "objectivesStale": true,
-            "title": "Show Me the Money!",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "0/1 Tarnished Undermine Real",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Darkspear Islands",
-            "id": 98893,
-            "objectivesStale": true,
-            "title": "Conflict at Darkspear Islands",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "2/3 Darkspear Islands Mark of Honor",
-                "finished": false,
-                "numFulfilled": 2
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Felwood",
             "id": 5159,
             "objectivesStale": true,
@@ -12773,6 +12677,48 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5243,
+            "objectivesStale": true,
+            "title": "Houses of the Holy",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "1/5 Stratholme Holy Water",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5212,
+            "objectivesStale": true,
+            "title": "The Flesh Does Not Lie",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "6/20 Plagued Flesh Sample",
+                "finished": false,
+                "numFulfilled": 6
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
             "objectivesStale": true,
@@ -12808,6 +12754,60 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Tirisfal Glades",
+            "id": 5901,
+            "objectivesStale": true,
+            "title": "A Plague Upon Thee",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 100,
+                "text": "18/100 Plagueland Termites",
+                "finished": false,
+                "numFulfilled": 18
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 4984,
+            "objectivesStale": true,
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "1/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Shaman",
             "id": 8258,
             "objectivesStale": true,
@@ -12833,36 +12833,36 @@
         "activeExpected": 40,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1797199631,
-        "completedCapturedAt": 1797199631,
+        "activeCapturedAt": 1797225564,
+        "completedCapturedAt": 1797225564,
         "completedNamed": 1048,
-        "statsCapturedAt": 1797199631,
+        "statsCapturedAt": 1797225564,
         "talents": "stale",
-        "gearCapturedAt": 1797199631,
+        "gearCapturedAt": 1797225564,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797199631
+        "talentsCapturedAt": 1797225564
       },
       "stats": {
         "intellect": 225,
         "blockChance": 4.760000228881836,
-        "mp5OutOfCasting": 144.379997253418,
+        "mp5OutOfCasting": 154.379997253418,
         "agility": 55,
         "armor": 2871,
         "spirit": 157,
         "blockValue": 37,
         "maxMana": 4615,
         "strength": 84,
-        "mp5WhileCasting": 79.69250202178955,
+        "mp5WhileCasting": 89.69249725341797,
         "attackPower": 268,
         "dodgeChance": 8.254000663757324,
         "healingPower": 439,
         "stamina": 177,
         "parryChance": 0,
-        "maxHealth": 3655,
+        "maxHealth": 3955,
         "defenseBase": 0
       },
       "client": {
