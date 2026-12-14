@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-11T19:57:09+00:00",
+      "updatedAt": "2026-12-14T23:06:18+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1739,7 +1739,7 @@
           "name": "Brood Mother Carapace",
           "icon": 132724,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3000::::::::14:1486:::::::::|h[Brood Mother Carapace]|h|r",
+          "link": "|cnIQ2:|Hitem:3000::::::::15:1486:::::::::|h[Brood Mother Carapace]|h|r",
           "slotId": 5,
           "itemId": 3000,
           "tooltip": [
@@ -1760,7 +1760,7 @@
               "left": "+1 Stamina"
             },
             {
-              "left": "Durability 25 / 55"
+              "left": "Durability 17 / 55"
             },
             {
               "left": "Requires Level 5"
@@ -1774,7 +1774,7 @@
           "name": "Latched Belt",
           "icon": 132495,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2690::::::::14:1486::11:::::::|h[Latched Belt]|h|r",
+          "link": "|cnIQ1:|Hitem:2690::::::::15:1486::11:::::::|h[Latched Belt]|h|r",
           "slotId": 6,
           "itemId": 2690,
           "tooltip": [
@@ -1803,7 +1803,7 @@
           "name": "Stormwind Guard Leggings",
           "icon": 134583,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6084::::::::14:1486::11:::::::|h[Stormwind Guard Leggings]|h|r",
+          "link": "|cnIQ2:|Hitem:6084::::::::15:1486::11:::::::|h[Stormwind Guard Leggings]|h|r",
           "slotId": 7,
           "itemId": 6084,
           "tooltip": [
@@ -1824,7 +1824,7 @@
               "left": "+3 Strength"
             },
             {
-              "left": "Durability 48 / 50"
+              "left": "Durability 46 / 50"
             }
           ]
         },
@@ -1835,7 +1835,7 @@
           "name": "Loose Chain Boots",
           "icon": 132535,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2642::::::::14:1486:::::::::|h[Loose Chain Boots]|h|r",
+          "link": "|cnIQ0:|Hitem:2642::::::::15:1486:::::::::|h[Loose Chain Boots]|h|r",
           "slotId": 8,
           "itemId": 2642,
           "tooltip": [
@@ -1850,7 +1850,7 @@
               "left": "62 Armor"
             },
             {
-              "left": "Durability 21 / 30"
+              "left": "Durability 20 / 30"
             },
             {
               "left": "Requires Level 4"
@@ -1864,7 +1864,7 @@
           "name": "Loose Chain Bracers",
           "icon": 132602,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:2643::::::::14:1486:::::::::|h[Loose Chain Bracers]|h|r",
+          "link": "|cnIQ0:|Hitem:2643::::::::15:1486:::::::::|h[Loose Chain Bracers]|h|r",
           "slotId": 9,
           "itemId": 2643,
           "tooltip": [
@@ -1893,7 +1893,7 @@
           "name": "Warrior's Gloves",
           "icon": 132962,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2968::::::::14:1486:::::::::|h[Warrior's Gloves]|h|r",
+          "link": "|cnIQ1:|Hitem:2968::::::::15:1486:::::::::|h[Warrior's Gloves]|h|r",
           "slotId": 10,
           "itemId": 2968,
           "tooltip": [
@@ -1908,7 +1908,7 @@
               "left": "59 Armor"
             },
             {
-              "left": "Durability 15 / 20"
+              "left": "Durability 14 / 20"
             },
             {
               "left": "Requires Level 4"
@@ -1922,7 +1922,7 @@
           "name": "Frayed Cloak",
           "icon": 133762,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:1376::::::::14:1486:::::::::|h[Frayed Cloak]|h|r",
+          "link": "|cnIQ0:|Hitem:1376::::::::15:1486:::::::::|h[Frayed Cloak]|h|r",
           "slotId": 15,
           "itemId": 1376,
           "tooltip": [
@@ -1944,7 +1944,7 @@
           "name": "Notched Shortsword of Healing",
           "icon": 135274,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:727::::::::14:1486:::1:12920::::::|h[Notched Shortsword of Healing]|h|r",
+          "link": "|cnIQ2:|Hitem:727::::::::15:1486:::1:12920::::::|h[Notched Shortsword of Healing]|h|r",
           "slotId": 16,
           "itemId": 727,
           "tooltip": [
@@ -1986,7 +1986,7 @@
           "name": "Soldier's Shield of Magic",
           "icon": 134956,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6560::::::::14:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
+          "link": "|cnIQ2:|Hitem:6560::::::::15:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
           "slotId": 17,
           "itemId": 6560,
           "tooltip": [
@@ -2182,7 +2182,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 140, your Flash of Light by up to 40, and your Holy Shock by up to 80. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 43, and your Holy Shock by up to 86. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -2534,7 +2534,7 @@
           "column": 1,
           "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
           "icon": 135959,
-          "rank": 0,
+          "rank": 1,
           "tab": "Retribution"
         },
         {
@@ -2904,7 +2904,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 140, your Flash of Light by up to 40, and your Holy Shock by up to 80. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 43, and your Holy Shock by up to 86. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -3230,7 +3230,7 @@
         {
           "treeId": 1100,
           "groupId": 11559,
-          "points": 5,
+          "points": 6,
           "name": "Retribution",
           "nodes": [
             {
@@ -3272,7 +3272,7 @@
               "column": 1,
               "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
               "icon": 135959,
-              "rank": 0,
+              "rank": 1,
               "tab": "Retribution"
             },
             {
@@ -4175,9 +4175,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "1/8 Goretusk Liver",
+                "text": "2/8 Goretusk Liver",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 2
               }
             ]
           },
@@ -4245,16 +4245,16 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Defias Trapper slain",
+                "text": "6/15 Defias Trapper slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 6
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "1/15 Defias Smuggler slain",
-                "finished": false,
-                "numFulfilled": 1
+                "text": "15/15 Defias Smuggler slain",
+                "finished": true,
+                "numFulfilled": 15
               }
             ]
           },
@@ -4273,9 +4273,9 @@
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "2/3 Stringy Vulture Meat",
-                "finished": false,
-                "numFulfilled": 2
+                "text": "3/3 Stringy Vulture Meat",
+                "finished": true,
+                "numFulfilled": 3
               },
               {
                 "type": "item",
@@ -4287,9 +4287,9 @@
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "2/3 Goretusk Snout",
-                "finished": false,
-                "numFulfilled": 2
+                "text": "3/3 Goretusk Snout",
+                "finished": true,
+                "numFulfilled": 3
               },
               {
                 "type": "item",
@@ -4315,9 +4315,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "4/8 Gnoll Paw",
-                "finished": false,
-                "numFulfilled": 4
+                "text": "8/8 Gnoll Paw",
+                "finished": true,
+                "numFulfilled": 8
               }
             ]
           },
@@ -4336,16 +4336,16 @@
               {
                 "type": "item",
                 "numRequired": 14,
-                "text": "2/14 Golem Isospring",
+                "text": "6/14 Golem Isospring",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 6
               },
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Harvester Gyrostabilizer",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "5/5 Harvester Gyrostabilizer",
+                "finished": true,
+                "numFulfilled": 5
               }
             ]
           },
@@ -4364,9 +4364,9 @@
               {
                 "type": "item",
                 "numRequired": 15,
-                "text": "0/15 Red Leather Bandana",
+                "text": "9/15 Red Leather Bandana",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 9
               }
             ]
           },
@@ -4385,9 +4385,9 @@
               {
                 "type": "monster",
                 "numRequired": 20,
-                "text": "5/20 Harvest Watcher slain",
-                "finished": false,
-                "numFulfilled": 5
+                "text": "20/20 Harvest Watcher slain",
+                "finished": true,
+                "numFulfilled": 20
               }
             ]
           },
@@ -4410,41 +4410,41 @@
         "activeExpected": 11,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797019019,
-        "completedCapturedAt": 1797019019,
+        "activeCapturedAt": 1797289574,
+        "completedCapturedAt": 1797289574,
         "completedNamed": 131,
-        "statsCapturedAt": 1797019019,
+        "statsCapturedAt": 1797289574,
         "talents": "stale",
-        "gearCapturedAt": 1797019019,
+        "gearCapturedAt": 1797289574,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797019019
+        "talentsCapturedAt": 1797289574
       },
       "stats": {
-        "intellect": 32,
-        "blockChance": 4.800000190734863,
+        "intellect": 33,
+        "blockChance": 4.840000152587891,
         "mp5OutOfCasting": 55.00500202178955,
-        "agility": 30,
-        "armor": 1043,
+        "agility": 31,
+        "armor": 1045,
         "spirit": 36,
         "blockValue": 7,
-        "maxMana": 465,
-        "strength": 41,
+        "maxMana": 497,
+        "strength": 42,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 269,
-        "dodgeChance": 5.1080002784729,
+        "attackPower": 274,
+        "dodgeChance": 4.9822998046875,
         "healingPower": 93,
-        "stamina": 38,
-        "parryChance": 4.800000190734863,
-        "maxHealth": 722,
+        "stamina": 50,
+        "parryChance": 4.840000152587891,
+        "maxHealth": 901,
         "defenseBase": 0
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71346",
+        "clientBuild": "71427",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
