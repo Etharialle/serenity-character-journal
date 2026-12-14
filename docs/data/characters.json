@@ -4474,7 +4474,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-14T08:18:36+00:00",
+      "updatedAt": "2026-12-14T20:52:41+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -4510,7 +4510,7 @@
               "left": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects."
             },
             {
-              "left": "Durability 19 / 50"
+              "left": "Durability 17 / 50"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFResto, Enhance|r"
@@ -4591,7 +4591,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 12."
             },
             {
-              "left": "Durability 69 / 70"
+              "left": "Durability 64 / 70"
             },
             {
               "left": "Requires Level 41"
@@ -4657,7 +4657,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
             },
             {
-              "left": "Durability 74 / 85"
+              "left": "Durability 71 / 85"
             },
             {
               "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
@@ -4695,7 +4695,7 @@
               "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
             },
             {
-              "left": "Durability 17 / 30"
+              "left": "Durability 14 / 30"
             },
             {
               "left": "Requires Level 48"
@@ -4742,7 +4742,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 22."
             },
             {
-              "left": "Durability 42 / 75"
+              "left": "Durability 41 / 75"
             },
             {
               "left": "Requires Level 54"
@@ -4789,7 +4789,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 11."
             },
             {
-              "left": "Durability 57 / 60"
+              "left": "Durability 55 / 60"
             },
             {
               "left": "Requires Level 48"
@@ -5095,7 +5095,7 @@
               "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "Windfury 4 (17 min)"
+              "left": "Windfury 4 (36 min)"
             },
             {
               "left": "Durability 97 / 100"
@@ -5837,7 +5837,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 577 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 575 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 0,
           "tab": "Restoration"
@@ -6561,7 +6561,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 577 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 575 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 0,
               "tab": "Restoration"
@@ -9390,27 +9390,6 @@
             "titleSource": "client"
           },
           {
-            "id": 83985
-          },
-          {
-            "id": 83993
-          },
-          {
-            "id": 83994
-          },
-          {
-            "id": 83995
-          },
-          {
-            "id": 83996
-          },
-          {
-            "id": 83997
-          },
-          {
-            "id": 83998
-          },
-          {
             "id": 84395,
             "title": "Undead Potatoes",
             "titleSource": "client"
@@ -11872,6 +11851,277 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 5893,
+            "objectivesStale": true,
+            "title": "Coldtooth Supplies",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Coldtooth Supplies",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 7161,
+            "objectivesStale": true,
+            "title": "Proving Grounds",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Frostwolf Banner",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Alterac Valley",
+            "id": 7142,
+            "objectivesStale": true,
+            "title": "The Battle for Alterac",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "event",
+                "numRequired": 1,
+                "text": "Defeat Vanndar Stormpike.",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Badlands",
+            "id": 3821,
+            "title": "Dreadmaul Rock",
+            "level": 52,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4082,
+            "objectivesStale": true,
+            "title": "KILL ON SIGHT: High Ranking Dark Iron Officials",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Medic slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Soldier slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Anvilrage Officer slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4201,
+            "objectivesStale": true,
+            "title": "The Love Potion",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Gromsblood",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "4/10 Giant Silver Vein",
+                "finished": false,
+                "numFulfilled": 4
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Nagmara's Filled Vial",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 4123,
+            "objectivesStale": true,
+            "title": "The Heart of the Mountain",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 The Heart of the Mountain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Blackrock Depths",
+            "id": 3907,
+            "objectivesStale": true,
+            "title": "Disharmony of Fire",
+            "level": 56,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 1,
+                "text": "1/1 Lord Incendius slain",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Tablet of Kurniya",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Booty Bay",
+            "id": 96075,
+            "objectivesStale": true,
+            "title": "In Demand - Blackrock Legal Records",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 Nefarion's Remit",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Overseer's License",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Bronzebeard Wedding Contract",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Booty Bay",
+            "id": 83934,
+            "objectivesStale": true,
+            "title": "Show Me the Money!",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "object",
+                "numRequired": 1,
+                "text": "1/1 Tarnished Undermine Real",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Burning Steppes",
+            "id": 4061,
+            "objectivesStale": true,
+            "title": "The Rise of the Machines",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "2/10 Fractured Elemental Shard",
+                "finished": false,
+                "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Eastern Plaguelands",
             "id": 5211,
             "objectivesStale": true,
@@ -11961,9 +12211,9 @@
               {
                 "type": "monster",
                 "numRequired": 5,
-                "text": "1/5 Frenzied Plaguehound slain",
+                "text": "2/5 Frenzied Plaguehound slain",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 2
               }
             ]
           },
@@ -12225,196 +12475,35 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 5893,
+            "zone": "Western Plaguelands",
+            "id": 4984,
             "objectivesStale": true,
-            "title": "Coldtooth Supplies",
+            "title": "The Wildlife Suffers Too",
+            "level": 54,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "1/8 Diseased Wolf slain",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Western Plaguelands",
+            "id": 97319,
+            "title": "A Cousin Abroad",
             "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "0/10 Coldtooth Supplies",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 7161,
-            "objectivesStale": true,
-            "title": "Proving Grounds",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Frostwolf Banner",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Alterac Valley",
-            "id": 7142,
-            "objectivesStale": true,
-            "title": "The Battle for Alterac",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
-                "numRequired": 1,
-                "text": "Defeat Vanndar Stormpike.",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Badlands",
-            "id": 3821,
-            "title": "Dreadmaul Rock",
-            "level": 52,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 4082,
-            "objectivesStale": true,
-            "title": "KILL ON SIGHT: High Ranking Dark Iron Officials",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Anvilrage Medic slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Anvilrage Soldier slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "0/10 Anvilrage Officer slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 4201,
-            "objectivesStale": true,
-            "title": "The Love Potion",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 4,
-                "text": "0/4 Gromsblood",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "4/10 Giant Silver Vein",
-                "finished": false,
-                "numFulfilled": 4
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Nagmara's Filled Vial",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 4123,
-            "objectivesStale": true,
-            "title": "The Heart of the Mountain",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 The Heart of the Mountain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Depths",
-            "id": 3907,
-            "objectivesStale": true,
-            "title": "Disharmony of Fire",
-            "level": 56,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 1,
-                "text": "1/1 Lord Incendius slain",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Tablet of Kurniya",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
           },
           {
             "isHidden": false,
@@ -12434,83 +12523,6 @@
                 "text": "0/1 Warosh's Mojo",
                 "finished": false,
                 "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Booty Bay",
-            "id": 96075,
-            "objectivesStale": true,
-            "title": "In Demand - Blackrock Legal Records",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Nefarion's Remit",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Overseer's License",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Bronzebeard Wedding Contract",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Booty Bay",
-            "id": 83934,
-            "objectivesStale": true,
-            "title": "Show Me the Money!",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "object",
-                "numRequired": 1,
-                "text": "1/1 Tarnished Undermine Real",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Burning Steppes",
-            "id": 4061,
-            "objectivesStale": true,
-            "title": "The Rise of the Machines",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "2/10 Fractured Elemental Shard",
-                "finished": false,
-                "numFulfilled": 2
               }
             ]
           },
@@ -12751,39 +12763,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 4984,
-            "objectivesStale": true,
-            "title": "The Wildlife Suffers Too",
-            "level": 54,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 8,
-                "text": "1/8 Diseased Wolf slain",
-                "finished": false,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Western Plaguelands",
-            "id": 97319,
-            "title": "A Cousin Abroad",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Shaman",
             "id": 8258,
             "objectivesStale": true,
@@ -12809,41 +12788,41 @@
         "activeExpected": 40,
         "stats": "stale",
         "equippedCount": 17,
-        "activeCapturedAt": 1797236305,
-        "completedCapturedAt": 1797236305,
+        "activeCapturedAt": 1797281555,
+        "completedCapturedAt": 1797281555,
         "completedNamed": 1049,
-        "statsCapturedAt": 1797236305,
+        "statsCapturedAt": 1797281555,
         "talents": "stale",
-        "gearCapturedAt": 1797236305,
+        "gearCapturedAt": 1797281555,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797236305
+        "talentsCapturedAt": 1797281555
       },
       "stats": {
-        "intellect": 235,
+        "intellect": 218,
         "blockChance": 4.800000190734863,
-        "mp5OutOfCasting": 144.0049934387207,
-        "agility": 91,
-        "armor": 1722,
-        "spirit": 174,
-        "blockValue": 4,
-        "maxMana": 4765,
-        "strength": 108,
-        "mp5WhileCasting": 74.00500297546387,
-        "attackPower": 593,
-        "dodgeChance": 6.122799396514893,
-        "healingPower": 265,
-        "stamina": 161,
+        "mp5OutOfCasting": 134.0049934387207,
+        "agility": 75,
+        "armor": 1305,
+        "spirit": 158,
+        "blockValue": 3,
+        "maxMana": 4510,
+        "strength": 92,
+        "mp5WhileCasting": 69.00500297546387,
+        "attackPower": 516,
+        "dodgeChance": 5.309999942779541,
+        "healingPower": 260,
+        "stamina": 145,
         "parryChance": 4.800000190734863,
-        "maxHealth": 3415,
+        "maxHealth": 3175,
         "defenseBase": 0
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71346",
+        "clientBuild": "71427",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
