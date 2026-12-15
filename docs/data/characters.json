@@ -4474,7 +4474,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-15T07:13:37+00:00",
+      "updatedAt": "2026-12-15T08:12:43+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -5058,97 +5058,47 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_WEAPONMAINHAND",
-          "itemLevel": 63,
+          "equipLoc": "INVTYPE_2HWEAPON",
+          "itemLevel": 49,
           "slot": "Main Hand",
-          "name": "Gift of the Elven Magi",
-          "icon": 135651,
+          "name": "The Rockpounder",
+          "icon": 133049,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:13360::::::::60:1489::1:::::::|h[Gift of the Elven Magi]|h|r",
+          "link": "|cnIQ3:|Hitem:9413::::::::60:1489::1::1:28:5253:::::|h[The Rockpounder]|h|r",
           "slotId": 16,
-          "itemId": 13360,
+          "itemId": 9413,
           "tooltip": [
             {
-              "left": "Gift of the Elven Magi"
+              "left": "The Rockpounder"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Main Hand",
-              "right": "Dagger"
+              "left": "Two-Hand",
+              "right": "Mace"
             },
             {
-              "left": "29 - 54 Damage",
-              "right": "Speed 1.50"
+              "left": "126 - 190 Damage",
+              "right": "Speed 3.70"
             },
             {
-              "left": "(27.7 damage per second)"
+              "left": "(42.7 damage per second)"
             },
             {
-              "left": "+6 Stamina"
+              "left": "+5 Strength"
             },
             {
-              "left": "+10 Intellect"
+              "left": "Equip: Improves your chance to get a critical strike by 2.0%."
             },
             {
-              "left": "+7 Spirit"
+              "left": "Durability 97 / 100"
             },
             {
-              "left": "Equip: Increases healing done by up to 135 and damage done by up to 45 for all magical spells and effects."
+              "left": "Requires Level 44"
             },
             {
-              "left": "Durability 53 / 65"
-            },
-            {
-              "left": "Requires Level 58"
-            },
-            {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
-            }
-          ]
-        },
-        {
-          "equipLoc": "INVTYPE_SHIELD",
-          "itemLevel": 55,
-          "slot": "Off Hand",
-          "name": "Sunderbark Vigil",
-          "icon": 134959,
-          "quality": 3,
-          "link": "|cnIQ3:|Hitem:276754::::::::60:1489::11:::::::|h[Sunderbark Vigil]|h|r",
-          "slotId": 17,
-          "itemId": 276754,
-          "tooltip": [
-            {
-              "left": "Sunderbark Vigil"
-            },
-            {
-              "left": "Soulbound"
-            },
-            {
-              "left": "Off Hand",
-              "right": "Shield"
-            },
-            {
-              "left": "1,898 Armor"
-            },
-            {
-              "left": "34 Block"
-            },
-            {
-              "left": "+12 Stamina"
-            },
-            {
-              "left": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects."
-            },
-            {
-              "left": "Equip: Restores 3 Mana per 5 sec."
-            },
-            {
-              "left": "Durability 79 / 100"
-            },
-            {
-              "left": "Equipment Sets: |cFFFFFFFFResto|r"
+              "left": "Equipment Sets: |cFFFFFFFFEnhance|r"
             }
           ]
         },
@@ -5643,7 +5593,7 @@
           "nodeId": 104741,
           "name": "Maelstrom Weapon",
           "column": 3,
-          "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 5% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
+          "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
           "icon": 237584,
           "rank": 0,
           "tab": "Enhancement"
@@ -5881,7 +5831,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 774 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+          "description": "Heals a friendly target for 690 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
           "icon": 252995,
           "rank": 1,
           "tab": "Restoration"
@@ -6359,7 +6309,7 @@
               "nodeId": 104741,
               "name": "Maelstrom Weapon",
               "column": 3,
-              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 5% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
+              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 12% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
               "icon": 237584,
               "rank": 0,
               "tab": "Enhancement"
@@ -6605,7 +6555,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 774 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+              "description": "Heals a friendly target for 690 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
               "icon": 252995,
               "rank": 1,
               "tab": "Restoration"
@@ -12128,6 +12078,27 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4867,
+            "objectivesStale": true,
+            "title": "Urok Doomhowl",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Warosh's Mojo",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Booty Bay",
             "id": 96075,
             "objectivesStale": true,
@@ -12199,6 +12170,27 @@
                 "text": "2/10 Fractured Elemental Shard",
                 "finished": false,
                 "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Darkspear Islands",
+            "id": 98893,
+            "objectivesStale": true,
+            "title": "Conflict at Darkspear Islands",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Darkspear Islands Mark of Honor",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -12495,111 +12487,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Stratholme",
-            "id": 5243,
-            "objectivesStale": true,
-            "title": "Houses of the Holy",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "4/5 Stratholme Holy Water",
-                "finished": false,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stratholme",
-            "id": 5212,
-            "objectivesStale": true,
-            "title": "The Flesh Does Not Lie",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "20/20 Plagued Flesh Sample",
-                "finished": true,
-                "numFulfilled": 20
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Tirisfal Glades",
-            "id": 5901,
-            "objectivesStale": true,
-            "title": "A Plague Upon Thee",
-            "level": 55,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 100,
-                "text": "18/100 Plagueland Termites",
-                "finished": false,
-                "numFulfilled": 18
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4867,
-            "objectivesStale": true,
-            "title": "Urok Doomhowl",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Warosh's Mojo",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Darkspear Islands",
-            "id": 98893,
-            "objectivesStale": true,
-            "title": "Conflict at Darkspear Islands",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "0/3 Darkspear Islands Mark of Honor",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Felwood",
             "id": 5159,
             "objectivesStale": true,
@@ -12778,6 +12665,48 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5243,
+            "objectivesStale": true,
+            "title": "Houses of the Holy",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "4/5 Stratholme Holy Water",
+                "finished": false,
+                "numFulfilled": 4
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5212,
+            "objectivesStale": true,
+            "title": "The Flesh Does Not Lie",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "20/20 Plagued Flesh Sample",
+                "finished": true,
+                "numFulfilled": 20
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
             "objectivesStale": true,
@@ -12807,6 +12736,27 @@
                 "text": "0/8 Winterfall Ursa slain",
                 "finished": false,
                 "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Tirisfal Glades",
+            "id": 5901,
+            "objectivesStale": true,
+            "title": "A Plague Upon Thee",
+            "level": 55,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 100,
+                "text": "18/100 Plagueland Termites",
+                "finished": false,
+                "numFulfilled": 18
               }
             ]
           },
@@ -12849,35 +12799,35 @@
       "coverage": {
         "activeExpected": 39,
         "stats": "stale",
-        "equippedCount": 18,
-        "activeCapturedAt": 1797318816,
-        "completedCapturedAt": 1797318816,
+        "equippedCount": 17,
+        "activeCapturedAt": 1797322309,
+        "completedCapturedAt": 1797322309,
         "completedNamed": 1049,
-        "statsCapturedAt": 1797318816,
+        "statsCapturedAt": 1797322309,
         "talents": "stale",
-        "gearCapturedAt": 1797318816,
+        "gearCapturedAt": 1797322309,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797318816
+        "talentsCapturedAt": 1797322309
       },
       "stats": {
-        "intellect": 259,
+        "intellect": 214,
         "blockChance": 4.840000152587891,
-        "mp5OutOfCasting": 144.379997253418,
+        "mp5OutOfCasting": 147.0049953460693,
         "agility": 55,
-        "armor": 2871,
-        "spirit": 157,
-        "blockValue": 37,
-        "maxMana": 5125,
-        "strength": 84,
-        "mp5WhileCasting": 79.69250202178955,
-        "attackPower": 523,
+        "armor": 973,
+        "spirit": 150,
+        "blockValue": 3,
+        "maxMana": 4450,
+        "strength": 89,
+        "mp5WhileCasting": 84.50499534606934,
+        "attackPower": 418,
         "dodgeChance": 8.334000587463379,
-        "healingPower": 519,
-        "stamina": 177,
+        "healingPower": 366,
+        "stamina": 157,
         "parryChance": 0,
         "maxHealth": 3655,
         "defenseBase": 0
