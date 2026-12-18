@@ -1730,56 +1730,59 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-18T05:21:02+00:00",
+      "updatedAt": "2026-12-18T07:39:17+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 10,
+          "itemLevel": 15,
           "slot": "Chest",
-          "name": "Brood Mother Carapace",
-          "icon": 132724,
+          "name": "Cadet Vest of the Whale",
+          "icon": 132627,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:3000::::::::15:1486:::::::::|h[Brood Mother Carapace]|h|r",
+          "link": "|cnIQ2:|Hitem:9765::::::::17:1486::1:1:12719:1:28:7000:::::|h[Cadet Vest of the Whale]|h|r",
           "slotId": 5,
-          "itemId": 3000,
+          "itemId": 9765,
           "tooltip": [
             {
-              "left": "Brood Mother Carapace"
+              "left": "Cadet Vest of the Whale"
             },
             {
               "left": "Soulbound"
             },
             {
               "left": "Chest",
-              "right": "Leather"
+              "right": "Mail"
             },
             {
-              "left": "55 Armor"
+              "left": "144 Armor"
             },
             {
-              "left": "+1 Stamina"
+              "left": "+3 Stamina"
             },
             {
-              "left": "Durability 17 / 55"
+              "left": "+3 Spirit"
             },
             {
-              "left": "Requires Level 5"
+              "left": "Durability 70 / 75"
+            },
+            {
+              "left": "Requires Level 10"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 14,
+          "itemLevel": 18,
           "slot": "Waist",
-          "name": "Belt of the People's Militia",
-          "icon": 132493,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:1154::::::::15:1486::11:::::::|h[Belt of the People's Militia]|h|r",
+          "name": "Kindlegem Girdle",
+          "icon": 132509,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:270230::::::::17:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
           "slotId": 6,
-          "itemId": 1154,
+          "itemId": 270230,
           "tooltip": [
             {
-              "left": "Belt of the People's Militia"
+              "left": "Kindlegem Girdle"
             },
             {
               "left": "Soulbound"
@@ -1789,10 +1792,16 @@
               "right": "Mail"
             },
             {
-              "left": "73 Armor"
+              "left": "100 Armor"
             },
             {
-              "left": "Durability 20 / 20"
+              "left": "+7 Stamina"
+            },
+            {
+              "left": "Durability 28 / 30"
+            },
+            {
+              "left": "Requires Level 13"
             }
           ]
         },
@@ -1803,7 +1812,7 @@
           "name": "Stormwind Guard Leggings",
           "icon": 134583,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6084::::::::15:1486::11:::::::|h[Stormwind Guard Leggings]|h|r",
+          "link": "|cnIQ2:|Hitem:6084::::::::17:1486::11:::::::|h[Stormwind Guard Leggings]|h|r",
           "slotId": 7,
           "itemId": 6084,
           "tooltip": [
@@ -1824,158 +1833,188 @@
               "left": "+3 Strength"
             },
             {
-              "left": "Durability 45 / 50"
+              "left": "Durability 41 / 50"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 14,
+          "itemLevel": 18,
           "slot": "Feet",
-          "name": "Veteran Boots",
-          "icon": 132543,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:2979::::::::15:1486:::::::::|h[Veteran Boots]|h|r",
+          "name": "Treads of the Protector Golem",
+          "icon": 132535,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:270229::::::::17:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
           "slotId": 8,
-          "itemId": 2979,
+          "itemId": 270229,
           "tooltip": [
             {
-              "left": "Veteran Boots"
+              "left": "Treads of the Protector Golem"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Feet",
               "right": "Mail"
             },
             {
-              "left": "89 Armor"
+              "left": "122 Armor"
             },
             {
-              "left": "Durability 35 / 35"
+              "left": "+5 Strength"
             },
             {
-              "left": "Requires Level 9"
+              "left": "+50 Armor"
+            },
+            {
+              "left": "Durability 43 / 45"
+            },
+            {
+              "left": "Requires Level 13"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_WRIST",
-          "itemLevel": 10,
+          "itemLevel": 17,
           "slot": "Wrists",
-          "name": "Loose Chain Bracers",
+          "name": "Cryptwalker Bracers",
           "icon": 132602,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:2643::::::::15:1486:::::::::|h[Loose Chain Bracers]|h|r",
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:280095::::::::17:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
           "slotId": 9,
-          "itemId": 2643,
+          "itemId": 280095,
           "tooltip": [
             {
-              "left": "Loose Chain Bracers"
+              "left": "Cryptwalker Bracers"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Wrist",
               "right": "Mail"
             },
             {
-              "left": "42 Armor"
+              "left": "69 Armor"
             },
             {
-              "left": "Durability 17 / 20"
+              "left": "+2 Strength"
             },
             {
-              "left": "Requires Level 5"
+              "left": "+2 Spirit"
+            },
+            {
+              "left": "Durability 23 / 25"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 9,
+          "itemLevel": 15,
           "slot": "Hands",
-          "name": "Warrior's Gloves",
-          "icon": 132962,
-          "quality": 1,
-          "link": "|cnIQ1:|Hitem:2968::::::::15:1486:::::::::|h[Warrior's Gloves]|h|r",
+          "name": "Veteran Gloves",
+          "icon": 132939,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:2980::::::::17:1486::1::1:28:7000:::::|h[Veteran Gloves]|h|r",
           "slotId": 10,
-          "itemId": 2968,
+          "itemId": 2980,
           "tooltip": [
             {
-              "left": "Warrior's Gloves"
+              "left": "Veteran Gloves"
+            },
+            {
+              "left": "Soulbound"
             },
             {
               "left": "Hands",
               "right": "Mail"
             },
             {
-              "left": "59 Armor"
+              "left": "90 Armor"
             },
             {
-              "left": "Durability 14 / 20"
+              "left": "+3 Strength"
             },
             {
-              "left": "Requires Level 4"
+              "left": "Durability 23 / 25"
+            },
+            {
+              "left": "Requires Level 10"
             }
           ]
         },
         {
           "equipLoc": "INVTYPE_CLOAK",
-          "itemLevel": 5,
+          "itemLevel": 17,
           "slot": "Back",
-          "name": "Frayed Cloak",
-          "icon": 133762,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:1376::::::::15:1486:::::::::|h[Frayed Cloak]|h|r",
-          "slotId": 15,
-          "itemId": 1376,
-          "tooltip": [
-            {
-              "left": "Frayed Cloak"
-            },
-            {
-              "left": "Back"
-            },
-            {
-              "left": "5 Armor"
-            }
-          ]
-        },
-        {
-          "equipLoc": "INVTYPE_WEAPON",
-          "itemLevel": 10,
-          "slot": "Main Hand",
-          "name": "Notched Shortsword of Healing",
-          "icon": 135274,
+          "name": "Catacomb Cloak",
+          "icon": 133763,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:727::::::::15:1486:::1:12920::::::|h[Notched Shortsword of Healing]|h|r",
-          "slotId": 16,
-          "itemId": 727,
+          "link": "|cnIQ2:|Hitem:279899::::::::17:1486::11:::::::|h[Catacomb Cloak]|h|r",
+          "slotId": 15,
+          "itemId": 279899,
           "tooltip": [
             {
-              "left": "Notched Shortsword of Healing"
+              "left": "Catacomb Cloak"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "One-Hand",
-              "right": "Sword"
+              "left": "Back"
             },
             {
-              "left": "5 - 10 Damage",
-              "right": "Speed 2.10"
+              "left": "15 Armor"
             },
             {
-              "left": "(3.6 damage per second)"
+              "left": "+2 Stamina"
             },
             {
-              "left": "+1 Intellect"
+              "left": "Equip: +3 Attack Power."
             },
             {
-              "left": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects."
+              "left": "Equip: +4 Attack Power against Humanoids."
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_WEAPONMAINHAND",
+          "itemLevel": 18,
+          "slot": "Main Hand",
+          "name": "Durgen's Crescent Axe",
+          "icon": 132409,
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:270256::::::::17:1486::1::1:28:7000:::::|h[Durgen's Crescent Axe]|h|r",
+          "slotId": 16,
+          "itemId": 270256,
+          "tooltip": [
+            {
+              "left": "Durgen's Crescent Axe"
             },
             {
-              "left": "Durability 30 / 40"
+              "left": "Soulbound"
             },
             {
-              "left": "Requires Level 5"
+              "left": "Main Hand",
+              "right": "Axe"
+            },
+            {
+              "left": "20 - 39 Damage",
+              "right": "Speed 2.40"
+            },
+            {
+              "left": "(12.3 damage per second)"
+            },
+            {
+              "left": "+4 Strength"
+            },
+            {
+              "left": "Durability 63 / 65"
+            },
+            {
+              "left": "Requires Level 13"
             }
           ]
         },
@@ -1986,7 +2025,7 @@
           "name": "Soldier's Shield of Magic",
           "icon": 134956,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6560::::::::15:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
+          "link": "|cnIQ2:|Hitem:6560::::::::17:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
           "slotId": 17,
           "itemId": 6560,
           "tooltip": [
@@ -2182,7 +2221,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 87, and your Holy Shock by up to 150. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 170, your Flash of Light by up to 99, and your Holy Shock by up to 170. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -2210,7 +2249,7 @@
           "nodeId": 105323,
           "name": "Holy Shock",
           "column": 2,
-          "description": "Blasts the target with Holy energy, causing 166 to 177 Holy damage to an enemy, or 303 to 324 healing to an ally.",
+          "description": "Blasts the target with Holy energy, causing 165 to 176 Holy damage to an enemy, or 300 to 321 healing to an ally.",
           "icon": 135972,
           "rank": 0,
           "tab": "Holy"
@@ -2252,7 +2291,7 @@
           "nodeId": 105320,
           "name": "Light's Vigil",
           "column": 2,
-          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 328 to 347. Only one Vigil per Paladin may be active in each party.",
+          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 327 to 346. Only one Vigil per Paladin may be active in each party.",
           "icon": 236256,
           "rank": 0,
           "tab": "Holy"
@@ -2282,7 +2321,7 @@
           "column": 3,
           "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 0%.  Lasts 10 sec or 5 blocks.",
           "icon": 132110,
-          "rank": 0,
+          "rank": 1,
           "tab": "Protection"
         },
         {
@@ -2534,7 +2573,7 @@
           "column": 1,
           "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
           "icon": 135959,
-          "rank": 1,
+          "rank": 2,
           "tab": "Retribution"
         },
         {
@@ -2602,7 +2641,7 @@
           "nodeId": 105696,
           "name": "Seal of Command",
           "column": 3,
-          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 65 to 70 Holy damage, 130 to 139 if the target is stunned or incapacitated.",
+          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 64 to 69 Holy damage, 129 to 138 if the target is stunned or incapacitated.",
           "icon": 132347,
           "rank": 0,
           "tab": "Retribution"
@@ -2904,7 +2943,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 87, and your Holy Shock by up to 150. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 170, your Flash of Light by up to 99, and your Holy Shock by up to 170. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -2932,7 +2971,7 @@
               "nodeId": 105323,
               "name": "Holy Shock",
               "column": 2,
-              "description": "Blasts the target with Holy energy, causing 166 to 177 Holy damage to an enemy, or 303 to 324 healing to an ally.",
+              "description": "Blasts the target with Holy energy, causing 165 to 176 Holy damage to an enemy, or 300 to 321 healing to an ally.",
               "icon": 135972,
               "rank": 0,
               "tab": "Holy"
@@ -2974,7 +3013,7 @@
               "nodeId": 105320,
               "name": "Light's Vigil",
               "column": 2,
-              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 328 to 347. Only one Vigil per Paladin may be active in each party.",
+              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 327 to 346. Only one Vigil per Paladin may be active in each party.",
               "icon": 236256,
               "rank": 0,
               "tab": "Holy"
@@ -2984,7 +3023,7 @@
         {
           "treeId": 1100,
           "groupId": 11541,
-          "points": 0,
+          "points": 1,
           "name": "Protection",
           "nodes": [
             {
@@ -3012,7 +3051,7 @@
               "column": 3,
               "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 0%.  Lasts 10 sec or 5 blocks.",
               "icon": 132110,
-              "rank": 0,
+              "rank": 1,
               "tab": "Protection"
             },
             {
@@ -3230,7 +3269,7 @@
         {
           "treeId": 1100,
           "groupId": 11559,
-          "points": 6,
+          "points": 7,
           "name": "Retribution",
           "nodes": [
             {
@@ -3272,7 +3311,7 @@
               "column": 1,
               "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
               "icon": 135959,
-              "rank": 1,
+              "rank": 2,
               "tab": "Retribution"
             },
             {
@@ -3340,7 +3379,7 @@
               "nodeId": 105696,
               "name": "Seal of Command",
               "column": 3,
-              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 65 to 70 Holy damage, 130 to 139 if the target is stunned or incapacitated.",
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 64 to 69 Holy damage, 129 to 138 if the target is stunned or incapacitated.",
               "icon": 132347,
               "rank": 0,
               "tab": "Retribution"
@@ -3597,6 +3636,11 @@
             "titleSource": "client"
           },
           {
+            "id": 65,
+            "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
             "id": 71,
             "title": "Report to Thomas",
             "titleSource": "client"
@@ -3652,6 +3696,11 @@
             "titleSource": "client"
           },
           {
+            "id": 132,
+            "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
             "id": 151,
             "title": "Poor Old Blanchy",
             "titleSource": "client"
@@ -3665,6 +3714,11 @@
             "id": 239,
             "title": "Westbrook Garrison Needs Help!",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 244,
+            "title": "Encroaching Gnolls",
+            "titleSource": "client"
           },
           {
             "id": 399,
@@ -3887,6 +3941,11 @@
             "titleSource": "client"
           },
           {
+            "id": 95213,
+            "title": "Stolen Blasting Powder",
+            "titleSource": "client"
+          },
+          {
             "id": 95998,
             "title": "The Great Outdoors",
             "titleSource": "QuestieDB"
@@ -3915,6 +3974,46 @@
             "id": 96101,
             "title": "The Great Outdoors",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 96390,
+            "title": "Nip 'Em in the Bud",
+            "titleSource": "client"
+          },
+          {
+            "id": 96391,
+            "title": "Underground Map",
+            "titleSource": "client"
+          },
+          {
+            "id": 96392,
+            "title": "Farsen's Watch",
+            "titleSource": "client"
+          },
+          {
+            "id": 96393,
+            "title": "Old Ironforge Incursion",
+            "titleSource": "client"
+          },
+          {
+            "id": 96394,
+            "title": "The Restless Dead",
+            "titleSource": "client"
+          },
+          {
+            "id": 96395,
+            "title": "An Ancient Grudge",
+            "titleSource": "client"
+          },
+          {
+            "id": 96403,
+            "title": "Important Heirlooms",
+            "titleSource": "client"
+          },
+          {
+            "id": 96408,
+            "title": "A Visitor to Dun Morogh",
+            "titleSource": "client"
           },
           {
             "id": 96604,
@@ -4135,6 +4234,11 @@
             "id": 98289
           },
           {
+            "id": 98423,
+            "title": "The Treaty of Understanding",
+            "titleSource": "client"
+          },
+          {
             "id": 99127,
             "title": "A Net Disaster",
             "titleSource": "QuestieDB"
@@ -4169,6 +4273,100 @@
           }
         ],
         "active": [
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 163,
+            "title": "Raven Hill",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 164,
+            "objectivesStale": true,
+            "title": "Deliveries to Sven",
+            "level": 23,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Deliver the supplies to Sven.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 165,
+            "title": "The Hermit",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 246,
+            "objectivesStale": true,
+            "title": "Assessing the Threat",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 10,
+                "text": "0/10 Redridge Mongrel slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Redridge Poacher slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 98407,
+            "objectivesStale": true,
+            "title": "Show of Force",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Spiked Collar",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
           {
             "isHidden": false,
             "isWeekly": false,
@@ -4268,9 +4466,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "3/8 Goretusk Liver",
+                "text": "5/8 Goretusk Liver",
                 "finished": false,
-                "numFulfilled": 3
+                "numFulfilled": 5
               }
             ]
           },
@@ -4289,9 +4487,9 @@
               {
                 "type": "item",
                 "numRequired": 7,
-                "text": "0/7 Longshore Murloc Gill",
+                "text": "3/7 Longshore Murloc Gill",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 3
               }
             ]
           },
@@ -4317,9 +4515,9 @@
               {
                 "type": "item",
                 "numRequired": 3,
-                "text": "0/3 Murloc Eye",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "3/3 Murloc Eye",
+                "finished": true,
+                "numFulfilled": 3
               },
               {
                 "type": "item",
@@ -4380,9 +4578,9 @@
               {
                 "type": "item",
                 "numRequired": 14,
-                "text": "6/14 Golem Isospring",
+                "text": "7/14 Golem Isospring",
                 "finished": false,
-                "numFulfilled": 6
+                "numFulfilled": 7
               },
               {
                 "type": "item",
@@ -4408,9 +4606,9 @@
               {
                 "type": "item",
                 "numRequired": 15,
-                "text": "13/15 Red Leather Bandana",
-                "finished": false,
-                "numFulfilled": 13
+                "text": "15/15 Red Leather Bandana",
+                "finished": true,
+                "numFulfilled": 15
               }
             ]
           },
@@ -4418,13 +4616,22 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Westfall",
-            "id": 65,
+            "id": 135,
+            "objectivesStale": true,
             "title": "The Defias Brotherhood",
             "level": 18,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take Wiley's Note to Mathias Shaw in Stormwind.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -4458,39 +4665,39 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 12,
+        "activeExpected": 17,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797571242,
-        "completedCapturedAt": 1797571242,
-        "completedNamed": 137,
-        "statsCapturedAt": 1797571242,
+        "activeCapturedAt": 1797579551,
+        "completedCapturedAt": 1797579551,
+        "completedNamed": 150,
+        "statsCapturedAt": 1797579551,
         "talents": "stale",
-        "gearCapturedAt": 1797571242,
+        "gearCapturedAt": 1797579551,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797571242
+        "talentsCapturedAt": 1797579551
       },
       "stats": {
-        "intellect": 30,
-        "blockChance": 4.880000114440918,
-        "mp5OutOfCasting": 51.25500202178955,
-        "agility": 28,
-        "armor": 1013,
-        "spirit": 33,
-        "blockValue": 6,
-        "maxMana": 452,
-        "strength": 39,
+        "intellect": 33,
+        "blockChance": 4.840000152587891,
+        "mp5OutOfCasting": 65.00500202178955,
+        "agility": 32,
+        "armor": 1216,
+        "spirit": 44,
+        "blockValue": 7,
+        "maxMana": 549,
+        "strength": 59,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 243,
-        "dodgeChance": 4.592399597167969,
-        "healingPower": 93,
-        "stamina": 47,
-        "parryChance": 4.880000114440918,
-        "maxHealth": 856,
+        "attackPower": 317,
+        "dodgeChance": 4.978399753570557,
+        "healingPower": 84,
+        "stamina": 63,
+        "parryChance": 4.840000152587891,
+        "maxHealth": 1117,
         "defenseBase": 0
       },
       "client": {
