@@ -12854,7 +12854,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-13T15:38:43+00:00",
+      "updatedAt": "2026-12-18T02:53:05+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_BODY",
@@ -12872,9 +12872,6 @@
             },
             {
               "left": "Shirt"
-            },
-            {
-              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -12901,9 +12898,6 @@
             },
             {
               "left": "Durability 35 / 35"
-            },
-            {
-              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -12930,9 +12924,6 @@
             },
             {
               "left": "Durability 25 / 25"
-            },
-            {
-              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -12959,9 +12950,6 @@
             },
             {
               "left": "Durability 16 / 16"
-            },
-            {
-              "left": "Cannot be disenchanted"
             }
           ]
         },
@@ -12992,9 +12980,6 @@
             },
             {
               "left": "Durability 25 / 25"
-            },
-            {
-              "left": "Cannot be disenchanted"
             }
           ]
         }
@@ -13009,7 +12994,7 @@
           "nodeId": 105815,
           "name": "Wand Specialization",
           "column": 1,
-          "description": "Increases your damage with Wands by 13%.",
+          "description": "Passive",
           "icon": 135463,
           "rank": 0,
           "tab": "Arcane"
@@ -13037,7 +13022,7 @@
           "nodeId": 105802,
           "name": "Arcane Resilience",
           "column": 3,
-          "description": "Increases your Armor by an amount equal to 50% of your Intellect.",
+          "description": "Passive",
           "icon": 135733,
           "rank": 0,
           "tab": "Arcane"
@@ -13051,7 +13036,7 @@
           "nodeId": 105812,
           "name": "Arcane Subtlety",
           "column": 1,
-          "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
+          "description": "Passive",
           "icon": 135894,
           "rank": 0,
           "tab": "Arcane"
@@ -13065,7 +13050,7 @@
           "nodeId": 105811,
           "name": "Magic Absorption",
           "column": 2,
-          "description": "Increases all your resistances by 2 and causes all spells you fully resist to restore 1% of your total mana. Cannot trigger more often than 1 time per sec.",
+          "description": "Passive",
           "icon": 136011,
           "rank": 0,
           "tab": "Arcane"
@@ -13079,7 +13064,7 @@
           "nodeId": 105810,
           "name": "Arcane Concentration",
           "column": 3,
-          "description": "Gives you a 100% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+          "description": "Passive",
           "icon": 136170,
           "rank": 0,
           "tab": "Arcane"
@@ -13107,7 +13092,7 @@
           "nodeId": 105808,
           "name": "Arcane Geometry",
           "column": 1,
-          "description": "Increases the range of your Arcane spells by 6 yards.",
+          "description": "Passive",
           "icon": 6035311,
           "rank": 0,
           "tab": "Arcane"
@@ -13121,7 +13106,7 @@
           "nodeId": 105807,
           "name": "Arcane Impact",
           "column": 2,
-          "description": "Increases the critical strike chance of your Arcane spells by 6%.",
+          "description": "Passive",
           "icon": 136116,
           "rank": 0,
           "tab": "Arcane"
@@ -13149,7 +13134,7 @@
           "nodeId": 105805,
           "name": "Arcane Shielding",
           "column": 1,
-          "description": "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 33% and increases the resistances granted by your Mage Armor spell by 50%.",
+          "description": "Passive",
           "icon": 136153,
           "rank": 0,
           "tab": "Arcane"
@@ -13163,7 +13148,7 @@
           "nodeId": 105804,
           "name": "Improved Counterspell",
           "column": 2,
-          "description": "Your Counterspell also Silences the target for 4 sec.",
+          "description": "Passive",
           "icon": 135856,
           "rank": 0,
           "tab": "Arcane"
@@ -13177,7 +13162,7 @@
           "nodeId": 105803,
           "name": "Arcane Meditation",
           "column": 3,
-          "description": "Allows 50% of your Mana regeneration to continue while casting.",
+          "description": "Passive",
           "icon": 136208,
           "rank": 0,
           "tab": "Arcane"
@@ -13205,7 +13190,7 @@
           "nodeId": 105801,
           "name": "Presence of Mind",
           "column": 2,
-          "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
+          "description": "Instant  3 min cooldown",
           "icon": 136031,
           "rank": 0,
           "tab": "Arcane"
@@ -13219,7 +13204,7 @@
           "nodeId": 105800,
           "name": "Arcane Mind",
           "column": 3,
-          "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
+          "description": "Passive",
           "icon": 136129,
           "rank": 0,
           "tab": "Arcane"
@@ -13233,7 +13218,7 @@
           "nodeId": 105799,
           "name": "Arcane Instability",
           "column": 3,
-          "description": "Increases the damage done by your spells by 1% and your critical strike chance by 1%.",
+          "description": "Passive",
           "icon": 136222,
           "rank": 0,
           "tab": "Arcane"
@@ -13247,7 +13232,7 @@
           "nodeId": 105798,
           "name": "Arcane Power",
           "column": 2,
-          "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
+          "description": "Instant  3 min cooldown",
           "icon": 136048,
           "rank": 0,
           "tab": "Arcane"
@@ -13261,7 +13246,7 @@
           "nodeId": 105796,
           "name": "Incineration",
           "column": 2,
-          "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 6%.",
+          "description": "Passive",
           "icon": 135813,
           "rank": 0,
           "tab": "Fire"
@@ -13289,7 +13274,7 @@
           "nodeId": 105794,
           "name": "Ignite",
           "column": 1,
-          "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
+          "description": "Passive",
           "icon": 135818,
           "rank": 0,
           "tab": "Fire"
@@ -13303,7 +13288,7 @@
           "nodeId": 105793,
           "name": "Flame Throwing",
           "column": 2,
-          "description": "Increases the range of your Fire spells by 6 yards.",
+          "description": "Passive",
           "icon": 135815,
           "rank": 0,
           "tab": "Fire"
@@ -13317,7 +13302,7 @@
           "nodeId": 105792,
           "name": "Impact",
           "column": 3,
-          "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+          "description": "Passive",
           "icon": 135821,
           "rank": 0,
           "tab": "Fire"
@@ -13331,7 +13316,7 @@
           "nodeId": 105789,
           "name": "Burning Soul",
           "column": 1,
-          "description": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
+          "description": "Passive",
           "icon": 135805,
           "rank": 0,
           "tab": "Fire"
@@ -13345,7 +13330,7 @@
           "nodeId": 105791,
           "name": "Improved Flamestrike",
           "column": 2,
-          "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
+          "description": "Passive",
           "icon": 135826,
           "rank": 0,
           "tab": "Fire"
@@ -13359,7 +13344,7 @@
           "nodeId": 105790,
           "name": "Pyroblast",
           "column": 3,
-          "description": "Hurls an immense fiery boulder that causes 175 to 205 Fire damage and an additional 92 Fire damage over 12 sec.",
+          "description": "125 Mana  35 yd range\n5.2 sec cast",
           "icon": 135808,
           "rank": 0,
           "tab": "Fire"
@@ -13387,7 +13372,7 @@
           "nodeId": 105788,
           "name": "Improved Scorch",
           "column": 1,
-          "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+          "description": "Passive",
           "icon": 135827,
           "rank": 0,
           "tab": "Fire"
@@ -13401,7 +13386,7 @@
           "nodeId": 105787,
           "name": "Improved Fire Ward",
           "column": 2,
-          "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
+          "description": "Passive",
           "icon": 135806,
           "rank": 0,
           "tab": "Fire"
@@ -13429,7 +13414,7 @@
           "nodeId": 105785,
           "name": "Master of Elements",
           "column": 4,
-          "description": "Your Fire and Frost critical strikes will refund 10% of their base mana cost.",
+          "description": "Passive",
           "icon": 135820,
           "rank": 0,
           "tab": "Fire"
@@ -13443,7 +13428,7 @@
           "nodeId": 105784,
           "name": "Critical Mass",
           "column": 2,
-          "description": "Increases the critical strike chance of your Fire spells by 2%.",
+          "description": "Passive",
           "icon": 136115,
           "rank": 0,
           "tab": "Fire"
@@ -13485,7 +13470,7 @@
           "nodeId": 105781,
           "name": "Combustion",
           "column": 2,
-          "description": "When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by 10%.  This effect lasts until you have caused 3 non-periodic critical strikes with Fire spells.",
+          "description": "Instant  3 min cooldown",
           "icon": 135824,
           "rank": 0,
           "tab": "Fire"
@@ -13541,7 +13526,7 @@
           "nodeId": 105777,
           "name": "Ice Shards",
           "column": 1,
-          "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
+          "description": "Passive",
           "icon": 135855,
           "rank": 0,
           "tab": "Frost"
@@ -13569,7 +13554,7 @@
           "nodeId": 105775,
           "name": "Improved Frost Nova",
           "column": 3,
-          "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
+          "description": "Passive",
           "icon": 135840,
           "rank": 0,
           "tab": "Frost"
@@ -13583,7 +13568,7 @@
           "nodeId": 105776,
           "name": "Permafrost",
           "column": 4,
-          "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
+          "description": "Passive",
           "icon": 135864,
           "rank": 0,
           "tab": "Frost"
@@ -13597,7 +13582,7 @@
           "nodeId": 105772,
           "name": "Frost Channeling",
           "column": 1,
-          "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
+          "description": "Passive",
           "icon": 135860,
           "rank": 0,
           "tab": "Frost"
@@ -13611,7 +13596,7 @@
           "nodeId": 105771,
           "name": "Improved Blizzard",
           "column": 2,
-          "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
+          "description": "Passive",
           "icon": 135857,
           "rank": 0,
           "tab": "Frost"
@@ -13667,7 +13652,7 @@
           "nodeId": 105768,
           "name": "Shatter",
           "column": 4,
-          "description": "Increases the critical strike chance of all your spells against Frozen targets by 1%.",
+          "description": "Passive",
           "icon": 135849,
           "rank": 0,
           "tab": "Frost"
@@ -13681,7 +13666,7 @@
           "nodeId": 105765,
           "name": "Improved Cone of Cold",
           "column": 1,
-          "description": "Increases the damage dealt by your Cone of Cold spell by 15%.",
+          "description": "Passive",
           "icon": 135852,
           "rank": 0,
           "tab": "Frost"
@@ -13695,7 +13680,7 @@
           "nodeId": 105766,
           "name": "Cold Snap",
           "column": 2,
-          "description": "Finishes the remaining cooldown on all your other Frost spells.",
+          "description": "Instant  10 min cooldown",
           "icon": 135865,
           "rank": 0,
           "tab": "Frost"
@@ -13709,7 +13694,7 @@
           "nodeId": 105764,
           "name": "Fingers of Frost",
           "column": 3,
-          "description": "Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells cast as if the target were Frozen. Lasts 15 sec.",
+          "description": "Passive",
           "icon": 236227,
           "rank": 0,
           "tab": "Frost"
@@ -13759,7 +13744,7 @@
               "nodeId": 105815,
               "name": "Wand Specialization",
               "column": 1,
-              "description": "Increases your damage with Wands by 13%.",
+              "description": "Passive",
               "icon": 135463,
               "rank": 0,
               "tab": "Arcane"
@@ -13787,7 +13772,7 @@
               "nodeId": 105802,
               "name": "Arcane Resilience",
               "column": 3,
-              "description": "Increases your Armor by an amount equal to 50% of your Intellect.",
+              "description": "Passive",
               "icon": 135733,
               "rank": 0,
               "tab": "Arcane"
@@ -13801,7 +13786,7 @@
               "nodeId": 105812,
               "name": "Arcane Subtlety",
               "column": 1,
-              "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
+              "description": "Passive",
               "icon": 135894,
               "rank": 0,
               "tab": "Arcane"
@@ -13815,7 +13800,7 @@
               "nodeId": 105811,
               "name": "Magic Absorption",
               "column": 2,
-              "description": "Increases all your resistances by 2 and causes all spells you fully resist to restore 1% of your total mana. Cannot trigger more often than 1 time per sec.",
+              "description": "Passive",
               "icon": 136011,
               "rank": 0,
               "tab": "Arcane"
@@ -13829,7 +13814,7 @@
               "nodeId": 105810,
               "name": "Arcane Concentration",
               "column": 3,
-              "description": "Gives you a 100% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+              "description": "Passive",
               "icon": 136170,
               "rank": 0,
               "tab": "Arcane"
@@ -13857,7 +13842,7 @@
               "nodeId": 105808,
               "name": "Arcane Geometry",
               "column": 1,
-              "description": "Increases the range of your Arcane spells by 6 yards.",
+              "description": "Passive",
               "icon": 6035311,
               "rank": 0,
               "tab": "Arcane"
@@ -13871,7 +13856,7 @@
               "nodeId": 105807,
               "name": "Arcane Impact",
               "column": 2,
-              "description": "Increases the critical strike chance of your Arcane spells by 6%.",
+              "description": "Passive",
               "icon": 136116,
               "rank": 0,
               "tab": "Arcane"
@@ -13899,7 +13884,7 @@
               "nodeId": 105805,
               "name": "Arcane Shielding",
               "column": 1,
-              "description": "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 33% and increases the resistances granted by your Mage Armor spell by 50%.",
+              "description": "Passive",
               "icon": 136153,
               "rank": 0,
               "tab": "Arcane"
@@ -13913,7 +13898,7 @@
               "nodeId": 105804,
               "name": "Improved Counterspell",
               "column": 2,
-              "description": "Your Counterspell also Silences the target for 4 sec.",
+              "description": "Passive",
               "icon": 135856,
               "rank": 0,
               "tab": "Arcane"
@@ -13927,7 +13912,7 @@
               "nodeId": 105803,
               "name": "Arcane Meditation",
               "column": 3,
-              "description": "Allows 50% of your Mana regeneration to continue while casting.",
+              "description": "Passive",
               "icon": 136208,
               "rank": 0,
               "tab": "Arcane"
@@ -13955,7 +13940,7 @@
               "nodeId": 105801,
               "name": "Presence of Mind",
               "column": 2,
-              "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
+              "description": "Instant  3 min cooldown",
               "icon": 136031,
               "rank": 0,
               "tab": "Arcane"
@@ -13969,7 +13954,7 @@
               "nodeId": 105800,
               "name": "Arcane Mind",
               "column": 3,
-              "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
+              "description": "Passive",
               "icon": 136129,
               "rank": 0,
               "tab": "Arcane"
@@ -13983,7 +13968,7 @@
               "nodeId": 105799,
               "name": "Arcane Instability",
               "column": 3,
-              "description": "Increases the damage done by your spells by 1% and your critical strike chance by 1%.",
+              "description": "Passive",
               "icon": 136222,
               "rank": 0,
               "tab": "Arcane"
@@ -13997,7 +13982,7 @@
               "nodeId": 105798,
               "name": "Arcane Power",
               "column": 2,
-              "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
+              "description": "Instant  3 min cooldown",
               "icon": 136048,
               "rank": 0,
               "tab": "Arcane"
@@ -14019,7 +14004,7 @@
               "nodeId": 105796,
               "name": "Incineration",
               "column": 2,
-              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 6%.",
+              "description": "Passive",
               "icon": 135813,
               "rank": 0,
               "tab": "Fire"
@@ -14047,7 +14032,7 @@
               "nodeId": 105794,
               "name": "Ignite",
               "column": 1,
-              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
+              "description": "Passive",
               "icon": 135818,
               "rank": 0,
               "tab": "Fire"
@@ -14061,7 +14046,7 @@
               "nodeId": 105793,
               "name": "Flame Throwing",
               "column": 2,
-              "description": "Increases the range of your Fire spells by 6 yards.",
+              "description": "Passive",
               "icon": 135815,
               "rank": 0,
               "tab": "Fire"
@@ -14075,7 +14060,7 @@
               "nodeId": 105792,
               "name": "Impact",
               "column": 3,
-              "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+              "description": "Passive",
               "icon": 135821,
               "rank": 0,
               "tab": "Fire"
@@ -14089,7 +14074,7 @@
               "nodeId": 105789,
               "name": "Burning Soul",
               "column": 1,
-              "description": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
+              "description": "Passive",
               "icon": 135805,
               "rank": 0,
               "tab": "Fire"
@@ -14103,7 +14088,7 @@
               "nodeId": 105791,
               "name": "Improved Flamestrike",
               "column": 2,
-              "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
+              "description": "Passive",
               "icon": 135826,
               "rank": 0,
               "tab": "Fire"
@@ -14117,7 +14102,7 @@
               "nodeId": 105790,
               "name": "Pyroblast",
               "column": 3,
-              "description": "Hurls an immense fiery boulder that causes 175 to 205 Fire damage and an additional 92 Fire damage over 12 sec.",
+              "description": "125 Mana  35 yd range\n5.2 sec cast",
               "icon": 135808,
               "rank": 0,
               "tab": "Fire"
@@ -14145,7 +14130,7 @@
               "nodeId": 105788,
               "name": "Improved Scorch",
               "column": 1,
-              "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "description": "Passive",
               "icon": 135827,
               "rank": 0,
               "tab": "Fire"
@@ -14159,7 +14144,7 @@
               "nodeId": 105787,
               "name": "Improved Fire Ward",
               "column": 2,
-              "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
+              "description": "Passive",
               "icon": 135806,
               "rank": 0,
               "tab": "Fire"
@@ -14187,7 +14172,7 @@
               "nodeId": 105785,
               "name": "Master of Elements",
               "column": 4,
-              "description": "Your Fire and Frost critical strikes will refund 10% of their base mana cost.",
+              "description": "Passive",
               "icon": 135820,
               "rank": 0,
               "tab": "Fire"
@@ -14201,7 +14186,7 @@
               "nodeId": 105784,
               "name": "Critical Mass",
               "column": 2,
-              "description": "Increases the critical strike chance of your Fire spells by 2%.",
+              "description": "Passive",
               "icon": 136115,
               "rank": 0,
               "tab": "Fire"
@@ -14243,7 +14228,7 @@
               "nodeId": 105781,
               "name": "Combustion",
               "column": 2,
-              "description": "When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by 10%.  This effect lasts until you have caused 3 non-periodic critical strikes with Fire spells.",
+              "description": "Instant  3 min cooldown",
               "icon": 135824,
               "rank": 0,
               "tab": "Fire"
@@ -14307,7 +14292,7 @@
               "nodeId": 105777,
               "name": "Ice Shards",
               "column": 1,
-              "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
+              "description": "Passive",
               "icon": 135855,
               "rank": 0,
               "tab": "Frost"
@@ -14335,7 +14320,7 @@
               "nodeId": 105775,
               "name": "Improved Frost Nova",
               "column": 3,
-              "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
+              "description": "Passive",
               "icon": 135840,
               "rank": 0,
               "tab": "Frost"
@@ -14349,7 +14334,7 @@
               "nodeId": 105776,
               "name": "Permafrost",
               "column": 4,
-              "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
+              "description": "Passive",
               "icon": 135864,
               "rank": 0,
               "tab": "Frost"
@@ -14363,7 +14348,7 @@
               "nodeId": 105772,
               "name": "Frost Channeling",
               "column": 1,
-              "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
+              "description": "Passive",
               "icon": 135860,
               "rank": 0,
               "tab": "Frost"
@@ -14377,7 +14362,7 @@
               "nodeId": 105771,
               "name": "Improved Blizzard",
               "column": 2,
-              "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
+              "description": "Passive",
               "icon": 135857,
               "rank": 0,
               "tab": "Frost"
@@ -14433,7 +14418,7 @@
               "nodeId": 105768,
               "name": "Shatter",
               "column": 4,
-              "description": "Increases the critical strike chance of all your spells against Frozen targets by 1%.",
+              "description": "Passive",
               "icon": 135849,
               "rank": 0,
               "tab": "Frost"
@@ -14447,7 +14432,7 @@
               "nodeId": 105765,
               "name": "Improved Cone of Cold",
               "column": 1,
-              "description": "Increases the damage dealt by your Cone of Cold spell by 15%.",
+              "description": "Passive",
               "icon": 135852,
               "rank": 0,
               "tab": "Frost"
@@ -14461,7 +14446,7 @@
               "nodeId": 105766,
               "name": "Cold Snap",
               "column": 2,
-              "description": "Finishes the remaining cooldown on all your other Frost spells.",
+              "description": "Instant  10 min cooldown",
               "icon": 135865,
               "rank": 0,
               "tab": "Frost"
@@ -14475,7 +14460,7 @@
               "nodeId": 105764,
               "name": "Fingers of Frost",
               "column": 3,
-              "description": "Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells cast as if the target were Frozen. Lasts 15 sec.",
+              "description": "Passive",
               "icon": 236227,
               "rank": 0,
               "tab": "Frost"
@@ -14560,18 +14545,18 @@
         "activeExpected": 1,
         "stats": "stale",
         "equippedCount": 5,
-        "activeCapturedAt": 1797176296,
-        "completedCapturedAt": 1797176296,
+        "activeCapturedAt": 1797562378,
+        "completedCapturedAt": 1797562378,
         "completedNamed": 2,
-        "statsCapturedAt": 1797176296,
+        "statsCapturedAt": 1797562378,
         "talents": "stale",
-        "gearCapturedAt": 1797176296,
+        "gearCapturedAt": 1797562378,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797176296
+        "talentsCapturedAt": 1797562378
       },
       "stats": {
         "intellect": 22,
@@ -14594,7 +14579,7 @@
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71346",
+        "clientBuild": "71542",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
