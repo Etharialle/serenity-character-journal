@@ -1713,7 +1713,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 14,
+      "level": 15,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-14T23:06:18+00:00",
+      "updatedAt": "2026-12-18T03:56:28+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1824,7 +1824,7 @@
               "left": "+3 Strength"
             },
             {
-              "left": "Durability 46 / 50"
+              "left": "Durability 45 / 50"
             }
           ]
         },
@@ -1850,7 +1850,7 @@
               "left": "62 Armor"
             },
             {
-              "left": "Durability 20 / 30"
+              "left": "Durability 19 / 30"
             },
             {
               "left": "Requires Level 4"
@@ -1879,7 +1879,7 @@
               "left": "42 Armor"
             },
             {
-              "left": "Durability 18 / 20"
+              "left": "Durability 17 / 20"
             },
             {
               "left": "Requires Level 5"
@@ -2168,7 +2168,7 @@
           "nodeId": 110873,
           "name": "Infusion of Light",
           "column": 2,
-          "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+          "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec.",
           "icon": 236254,
           "rank": 0,
           "tab": "Holy"
@@ -2182,7 +2182,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 43, and your Holy Shock by up to 86. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 87, and your Holy Shock by up to 150. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -2210,7 +2210,7 @@
           "nodeId": 105323,
           "name": "Holy Shock",
           "column": 2,
-          "description": "Blasts the target with Holy energy, causing 166 to 177 Holy damage to an enemy, or 171 to 182 healing to an ally.",
+          "description": "Blasts the target with Holy energy, causing 166 to 177 Holy damage to an enemy, or 303 to 324 healing to an ally.",
           "icon": 135972,
           "rank": 0,
           "tab": "Holy"
@@ -2890,7 +2890,7 @@
               "nodeId": 110873,
               "name": "Infusion of Light",
               "column": 2,
-              "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+              "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec.",
               "icon": 236254,
               "rank": 0,
               "tab": "Holy"
@@ -2904,7 +2904,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 43, and your Holy Shock by up to 86. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 150, your Flash of Light by up to 87, and your Holy Shock by up to 150. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -2932,7 +2932,7 @@
               "nodeId": 105323,
               "name": "Holy Shock",
               "column": 2,
-              "description": "Blasts the target with Holy energy, causing 166 to 177 Holy damage to an enemy, or 171 to 182 healing to an ally.",
+              "description": "Blasts the target with Holy energy, causing 166 to 177 Holy damage to an enemy, or 303 to 324 healing to an ally.",
               "icon": 135972,
               "rank": 0,
               "tab": "Holy"
@@ -3485,6 +3485,11 @@
             "id": 7,
             "title": "Kobold Camp Cleanup",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 9,
+            "title": "The Killing Fields",
+            "titleSource": "client"
           },
           {
             "id": 11,
@@ -4175,9 +4180,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "2/8 Goretusk Liver",
+                "text": "3/8 Goretusk Liver",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 3
               }
             ]
           },
@@ -4245,9 +4250,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "6/15 Defias Trapper slain",
-                "finished": false,
-                "numFulfilled": 6
+                "text": "15/15 Defias Trapper slain",
+                "finished": true,
+                "numFulfilled": 15
               },
               {
                 "type": "monster",
@@ -4364,30 +4369,9 @@
               {
                 "type": "item",
                 "numRequired": 15,
-                "text": "9/15 Red Leather Bandana",
+                "text": "13/15 Red Leather Bandana",
                 "finished": false,
-                "numFulfilled": 9
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 9,
-            "objectivesStale": true,
-            "title": "The Killing Fields",
-            "level": 15,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "20/20 Harvest Watcher slain",
-                "finished": true,
-                "numFulfilled": 20
+                "numFulfilled": 13
               }
             ]
           },
@@ -4407,44 +4391,44 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 11,
+        "activeExpected": 10,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797289574,
-        "completedCapturedAt": 1797289574,
-        "completedNamed": 131,
-        "statsCapturedAt": 1797289574,
+        "activeCapturedAt": 1797566184,
+        "completedCapturedAt": 1797566184,
+        "completedNamed": 132,
+        "statsCapturedAt": 1797566184,
         "talents": "stale",
-        "gearCapturedAt": 1797289574,
+        "gearCapturedAt": 1797566184,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797289574
+        "talentsCapturedAt": 1797566184
       },
       "stats": {
         "intellect": 33,
-        "blockChance": 4.840000152587891,
-        "mp5OutOfCasting": 55.00500202178955,
+        "blockChance": 4.880000114440918,
+        "mp5OutOfCasting": 45.00500202178955,
         "agility": 31,
         "armor": 1045,
         "spirit": 36,
         "blockValue": 7,
         "maxMana": 497,
         "strength": 42,
-        "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 274,
-        "dodgeChance": 4.9822998046875,
+        "mp5WhileCasting": 0.005000000237487257,
+        "attackPower": 249,
+        "dodgeChance": 5.022299766540527,
         "healingPower": 93,
         "stamina": 50,
-        "parryChance": 4.840000152587891,
-        "maxHealth": 901,
+        "parryChance": 4.880000114440918,
+        "maxHealth": 601,
         "defenseBase": 0
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71427",
+        "clientBuild": "71542",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
