@@ -14609,7 +14609,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-13T22:11:15+00:00",
+      "updatedAt": "2026-12-18T02:56:30+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -14639,7 +14639,7 @@
               "left": "+3 Stamina"
             },
             {
-              "left": "Durability 30 / 70"
+              "left": "Durability 29 / 70"
             }
           ]
         },
@@ -15155,7 +15155,7 @@
           "nodeId": 105949,
           "name": "Spearing Strike",
           "column": 1,
-          "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+          "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
           "icon": 135124,
           "rank": 0,
           "tab": "Arms"
@@ -15267,7 +15267,7 @@
           "nodeId": 105941,
           "name": "Mortal Strike",
           "column": 2,
-          "description": "A vicious strike that deals weapon damage plus 76 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+          "description": "A vicious strike that deals 150% weapon damage plus 114 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
           "icon": 132355,
           "rank": 0,
           "tab": "Arms"
@@ -15379,7 +15379,7 @@
           "nodeId": 105931,
           "name": "Enrage",
           "column": 4,
-          "description": "Gives you a 30% chance to deal 0% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+          "description": "Gives you a 30% chance to deal 0% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
           "icon": 136224,
           "rank": 0,
           "tab": "Fury"
@@ -15555,7 +15555,7 @@
         {
           "spellId": 12962,
           "tier": 1,
-          "maxRank": 5,
+          "maxRank": 3,
           "posX": 10280,
           "posY": 2130,
           "nodeId": 113570,
@@ -15905,7 +15905,7 @@
               "nodeId": 105949,
               "name": "Spearing Strike",
               "column": 1,
-              "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+              "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
               "icon": 135124,
               "rank": 0,
               "tab": "Arms"
@@ -16017,7 +16017,7 @@
               "nodeId": 105941,
               "name": "Mortal Strike",
               "column": 2,
-              "description": "A vicious strike that deals weapon damage plus 76 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+              "description": "A vicious strike that deals 150% weapon damage plus 114 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
               "icon": 132355,
               "rank": 0,
               "tab": "Arms"
@@ -16137,7 +16137,7 @@
               "nodeId": 105931,
               "name": "Enrage",
               "column": 4,
-              "description": "Gives you a 30% chance to deal 0% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "description": "Gives you a 30% chance to deal 0% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
               "icon": 136224,
               "rank": 0,
               "tab": "Fury"
@@ -16321,7 +16321,7 @@
             {
               "spellId": 12962,
               "tier": 1,
-              "maxRank": 5,
+              "maxRank": 3,
               "posX": 10280,
               "posY": 2130,
               "nodeId": 113570,
@@ -17513,9 +17513,9 @@
               {
                 "type": "item",
                 "numRequired": 7,
-                "text": "4/7 Plainstrider Beak",
+                "text": "5/7 Plainstrider Beak",
                 "finished": false,
-                "numFulfilled": 4
+                "numFulfilled": 5
               }
             ]
           },
@@ -17534,9 +17534,9 @@
               {
                 "type": "item",
                 "numRequired": 12,
-                "text": "1/12 Raptor Head",
+                "text": "2/12 Raptor Head",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 2
               }
             ]
           },
@@ -17719,6 +17719,18 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Barrens",
+            "id": 6541,
+            "title": "Report to Kadrak",
+            "level": 19,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Barrens",
             "id": 899,
             "objectivesStale": true,
             "title": "Consumed by Hatred",
@@ -17887,28 +17899,28 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 23,
+        "activeExpected": 24,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1797199865,
-        "completedCapturedAt": 1797199865,
+        "activeCapturedAt": 1797562589,
+        "completedCapturedAt": 1797562589,
         "completedNamed": 153,
-        "statsCapturedAt": 1797199865,
+        "statsCapturedAt": 1797562589,
         "talents": "stale",
-        "gearCapturedAt": 1797199865,
+        "gearCapturedAt": 1797562589,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797199865
+        "talentsCapturedAt": 1797562589
       },
       "stats": {
-        "attackPower": 181,
+        "attackPower": 159,
         "mp5WhileCasting": 0,
         "blockValue": 7,
         "dodgeChance": 5.789799690246582,
-        "blockChance": 10.19999980926514,
+        "blockChance": 85.19999694824219,
         "spirit": 30,
         "strength": 64,
         "intellect": 23,
@@ -17923,7 +17935,7 @@
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71346",
+        "clientBuild": "71542",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
