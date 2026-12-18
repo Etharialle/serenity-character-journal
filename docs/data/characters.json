@@ -4474,7 +4474,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-16T06:59:38+00:00",
+      "updatedAt": "2026-12-18T02:52:37+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_HEAD",
@@ -5881,7 +5881,7 @@
           "nodeId": 104724,
           "name": "Riptide",
           "column": 2,
-          "description": "Heals a friendly target for 1,118 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
+          "description": "Heals a friendly target for 1,223 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
           "icon": 252995,
           "rank": 1,
           "tab": "Restoration"
@@ -6605,7 +6605,7 @@
               "nodeId": 104724,
               "name": "Riptide",
               "column": 2,
-              "description": "Heals a friendly target for 1,118 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
+              "description": "Heals a friendly target for 1,223 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
               "icon": 252995,
               "rank": 1,
               "tab": "Restoration"
@@ -9434,33 +9434,6 @@
             "titleSource": "client"
           },
           {
-            "id": 83973
-          },
-          {
-            "id": 83976
-          },
-          {
-            "id": 83977
-          },
-          {
-            "id": 83978
-          },
-          {
-            "id": 83979
-          },
-          {
-            "id": 83980
-          },
-          {
-            "id": 83981
-          },
-          {
-            "id": 83982
-          },
-          {
-            "id": 83983
-          },
-          {
             "id": 84395,
             "title": "Undead Potatoes",
             "titleSource": "client"
@@ -12116,6 +12089,27 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Blackrock Spire",
+            "id": 4867,
+            "objectivesStale": true,
+            "title": "Urok Doomhowl",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Warosh's Mojo",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Booty Bay",
             "id": 96088,
             "objectivesStale": true,
@@ -12187,6 +12181,27 @@
                 "text": "2/10 Fractured Elemental Shard",
                 "finished": false,
                 "numFulfilled": 2
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Darkspear Islands",
+            "id": 98893,
+            "objectivesStale": true,
+            "title": "Conflict at Darkspear Islands",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 3,
+                "text": "0/3 Darkspear Islands Mark of Honor",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -12483,153 +12498,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Scholomance",
-            "id": 5529,
-            "objectivesStale": true,
-            "title": "Plagued Hatchlings",
-            "level": 58,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 20,
-                "text": "16/20 Plagued Hatchling slain",
-                "finished": false,
-                "numFulfilled": 16
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Scholomance",
-            "id": 5341,
-            "objectivesStale": true,
-            "title": "Barov Family Fortune",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Deed to Brill",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Deed to Caer Darrow",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Deed to Southshore",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 The Deed to Tarren Mill",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stratholme",
-            "id": 5243,
-            "objectivesStale": true,
-            "title": "Houses of the Holy",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "4/5 Stratholme Holy Water",
-                "finished": false,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stratholme",
-            "id": 5212,
-            "objectivesStale": true,
-            "title": "The Flesh Does Not Lie",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 20,
-                "text": "20/20 Plagued Flesh Sample",
-                "finished": true,
-                "numFulfilled": 20
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Blackrock Spire",
-            "id": 4867,
-            "objectivesStale": true,
-            "title": "Urok Doomhowl",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Warosh's Mojo",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Darkspear Islands",
-            "id": 98893,
-            "objectivesStale": true,
-            "title": "Conflict at Darkspear Islands",
-            "level": 60,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 3,
-                "text": "0/3 Darkspear Islands Mark of Honor",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Felwood",
             "id": 5159,
             "objectivesStale": true,
@@ -12745,6 +12613,111 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Scholomance",
+            "id": 5529,
+            "objectivesStale": true,
+            "title": "Plagued Hatchlings",
+            "level": 58,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 20,
+                "text": "16/20 Plagued Hatchling slain",
+                "finished": false,
+                "numFulfilled": 16
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Scholomance",
+            "id": 5341,
+            "objectivesStale": true,
+            "title": "Barov Family Fortune",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 The Deed to Brill",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 The Deed to Caer Darrow",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 The Deed to Southshore",
+                "finished": true,
+                "numFulfilled": 1
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "1/1 The Deed to Tarren Mill",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5243,
+            "objectivesStale": true,
+            "title": "Houses of the Holy",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "4/5 Stratholme Holy Water",
+                "finished": false,
+                "numFulfilled": 4
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stratholme",
+            "id": 5212,
+            "objectivesStale": true,
+            "title": "The Flesh Does Not Lie",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 20,
+                "text": "20/20 Plagued Flesh Sample",
+                "finished": true,
+                "numFulfilled": 20
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Timbermaw Hold",
             "id": 8464,
             "objectivesStale": true,
@@ -12817,41 +12790,41 @@
         "activeExpected": 38,
         "stats": "stale",
         "equippedCount": 18,
-        "activeCapturedAt": 1797404371,
-        "completedCapturedAt": 1797404371,
+        "activeCapturedAt": 1797562350,
+        "completedCapturedAt": 1797562350,
         "completedNamed": 1049,
-        "statsCapturedAt": 1797404371,
+        "statsCapturedAt": 1797562350,
         "talents": "stale",
-        "gearCapturedAt": 1797404371,
+        "gearCapturedAt": 1797562350,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797404371
+        "talentsCapturedAt": 1797562350
       },
       "stats": {
         "intellect": 206,
         "blockChance": 4.840000152587891,
-        "mp5OutOfCasting": 133.754997253418,
+        "mp5OutOfCasting": 143.754997253418,
         "agility": 55,
         "armor": 2806,
         "spirit": 140,
         "blockValue": 37,
         "maxMana": 4330,
         "strength": 84,
-        "mp5WhileCasting": 74.38000202178955,
-        "attackPower": 268,
+        "mp5WhileCasting": 84.37999725341797,
+        "attackPower": 408,
         "dodgeChance": 8.334000587463379,
-        "healingPower": 402,
+        "healingPower": 482,
         "stamina": 177,
         "parryChance": 0,
-        "maxHealth": 3655,
+        "maxHealth": 3955,
         "defenseBase": 0
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71427",
+        "clientBuild": "71542",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
