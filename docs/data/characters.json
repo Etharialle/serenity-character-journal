@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-18T03:56:28+00:00",
+      "updatedAt": "2026-12-18T05:21:02+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1769,17 +1769,17 @@
         },
         {
           "equipLoc": "INVTYPE_WAIST",
-          "itemLevel": 5,
+          "itemLevel": 14,
           "slot": "Waist",
-          "name": "Latched Belt",
-          "icon": 132495,
+          "name": "Belt of the People's Militia",
+          "icon": 132493,
           "quality": 1,
-          "link": "|cnIQ1:|Hitem:2690::::::::15:1486::11:::::::|h[Latched Belt]|h|r",
+          "link": "|cnIQ1:|Hitem:1154::::::::15:1486::11:::::::|h[Belt of the People's Militia]|h|r",
           "slotId": 6,
-          "itemId": 2690,
+          "itemId": 1154,
           "tooltip": [
             {
-              "left": "Latched Belt"
+              "left": "Belt of the People's Militia"
             },
             {
               "left": "Soulbound"
@@ -1789,10 +1789,10 @@
               "right": "Mail"
             },
             {
-              "left": "38 Armor"
+              "left": "73 Armor"
             },
             {
-              "left": "Durability 6 / 18"
+              "left": "Durability 20 / 20"
             }
           ]
         },
@@ -1830,30 +1830,30 @@
         },
         {
           "equipLoc": "INVTYPE_FEET",
-          "itemLevel": 9,
+          "itemLevel": 14,
           "slot": "Feet",
-          "name": "Loose Chain Boots",
-          "icon": 132535,
-          "quality": 0,
-          "link": "|cnIQ0:|Hitem:2642::::::::15:1486:::::::::|h[Loose Chain Boots]|h|r",
+          "name": "Veteran Boots",
+          "icon": 132543,
+          "quality": 1,
+          "link": "|cnIQ1:|Hitem:2979::::::::15:1486:::::::::|h[Veteran Boots]|h|r",
           "slotId": 8,
-          "itemId": 2642,
+          "itemId": 2979,
           "tooltip": [
             {
-              "left": "Loose Chain Boots"
+              "left": "Veteran Boots"
             },
             {
               "left": "Feet",
               "right": "Mail"
             },
             {
-              "left": "62 Armor"
+              "left": "89 Armor"
             },
             {
-              "left": "Durability 19 / 30"
+              "left": "Durability 35 / 35"
             },
             {
-              "left": "Requires Level 4"
+              "left": "Requires Level 9"
             }
           ]
         },
@@ -3497,6 +3497,11 @@
             "titleSource": "client"
           },
           {
+            "id": 12,
+            "title": "The People's Militia",
+            "titleSource": "client"
+          },
+          {
             "id": 15,
             "title": "Investigate Echo Ridge",
             "titleSource": "QuestieDB"
@@ -3609,6 +3614,11 @@
           {
             "id": 88,
             "title": "Princess Must Die!",
+            "titleSource": "client"
+          },
+          {
+            "id": 102,
+            "title": "Patrolling Westfall",
             "titleSource": "client"
           },
           {
@@ -3777,6 +3787,16 @@
             "titleSource": "client"
           },
           {
+            "id": 7022,
+            "title": "Greatfather Winter is Here!",
+            "titleSource": "QuestieDB"
+          },
+          {
+            "id": 7023,
+            "title": "Greatfather Winter is Here!",
+            "titleSource": "client"
+          },
+          {
             "id": 91723,
             "title": "Delicate Instruments",
             "titleSource": "client"
@@ -3860,6 +3880,11 @@
             "id": 92124,
             "title": "Book Inventory",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 92742,
+            "title": "Testing the Wells",
+            "titleSource": "client"
           },
           {
             "id": 95998,
@@ -4168,6 +4193,69 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "The Deadmines",
+            "id": 168,
+            "objectivesStale": true,
+            "title": "Collecting Memories",
+            "level": 18,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 4,
+                "text": "0/4 Miners' Union Card",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Deadmines",
+            "id": 167,
+            "objectivesStale": true,
+            "title": "Oh Brother...",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Thistlenettle's Badge",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Deadmines",
+            "id": 2040,
+            "objectivesStale": true,
+            "title": "Underground Assault",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Gnoam Sprecklesprocket",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Westfall",
             "id": 22,
             "objectivesStale": true,
@@ -4204,62 +4292,6 @@
                 "text": "0/7 Longshore Murloc Gill",
                 "finished": false,
                 "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 92742,
-            "objectivesStale": true,
-            "title": "Testing the Wells",
-            "level": 12,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Jansen Stead Water Sample",
-                "finished": true,
-                "numFulfilled": 1
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Molsen Farm Water Sample",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 12,
-            "objectivesStale": true,
-            "title": "The People's Militia",
-            "level": 12,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Defias Trapper slain",
-                "finished": true,
-                "numFulfilled": 15
-              },
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "15/15 Defias Smuggler slain",
-                "finished": true,
-                "numFulfilled": 15
               }
             ]
           },
@@ -4309,20 +4341,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Westfall",
-            "id": 102,
+            "id": 13,
             "objectivesStale": true,
-            "title": "Patrolling Westfall",
+            "title": "The People's Militia",
             "level": 14,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Gnoll Paw",
-                "finished": true,
-                "numFulfilled": 8
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Defias Pillager slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Defias Looter slain",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -4386,44 +4425,72 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Seasonal",
+            "id": 7025,
+            "objectivesStale": true,
+            "title": "Treats for Greatfather Winter",
+            "level": 60,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Gingerbread Cookie",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Ice Cold Milk",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           }
         ],
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 10,
+        "activeExpected": 12,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797566184,
-        "completedCapturedAt": 1797566184,
-        "completedNamed": 132,
-        "statsCapturedAt": 1797566184,
+        "activeCapturedAt": 1797571242,
+        "completedCapturedAt": 1797571242,
+        "completedNamed": 137,
+        "statsCapturedAt": 1797571242,
         "talents": "stale",
-        "gearCapturedAt": 1797566184,
+        "gearCapturedAt": 1797571242,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797566184
+        "talentsCapturedAt": 1797571242
       },
       "stats": {
-        "intellect": 33,
+        "intellect": 30,
         "blockChance": 4.880000114440918,
-        "mp5OutOfCasting": 45.00500202178955,
-        "agility": 31,
-        "armor": 1045,
-        "spirit": 36,
-        "blockValue": 7,
-        "maxMana": 497,
-        "strength": 42,
-        "mp5WhileCasting": 0.005000000237487257,
-        "attackPower": 249,
-        "dodgeChance": 5.022299766540527,
+        "mp5OutOfCasting": 51.25500202178955,
+        "agility": 28,
+        "armor": 1013,
+        "spirit": 33,
+        "blockValue": 6,
+        "maxMana": 452,
+        "strength": 39,
+        "mp5WhileCasting": 10.00499963760376,
+        "attackPower": 243,
+        "dodgeChance": 4.592399597167969,
         "healingPower": 93,
-        "stamina": 50,
+        "stamina": 47,
         "parryChance": 4.880000114440918,
-        "maxHealth": 601,
+        "maxHealth": 856,
         "defenseBase": 0
       },
       "client": {
