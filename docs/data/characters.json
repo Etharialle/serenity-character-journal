@@ -1713,7 +1713,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 17,
+      "level": 18,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-19T00:36:40+00:00",
+      "updatedAt": "2026-12-19T20:00:57+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1763,7 +1763,7 @@
               "left": "+3 Spirit"
             },
             {
-              "left": "Durability 67 / 75"
+              "left": "Durability 66 / 75"
             },
             {
               "left": "Requires Level 10"
@@ -1798,7 +1798,7 @@
               "left": "+7 Stamina"
             },
             {
-              "left": "Durability 28 / 30"
+              "left": "Durability 27 / 30"
             },
             {
               "left": "Requires Level 13"
@@ -2011,7 +2011,7 @@
               "left": "+4 Strength"
             },
             {
-              "left": "Durability 58 / 65"
+              "left": "Durability 57 / 65"
             },
             {
               "left": "Requires Level 13"
@@ -3716,6 +3716,11 @@
             "titleSource": "client"
           },
           {
+            "id": 141,
+            "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
             "id": 151,
             "title": "Poor Old Blanchy",
             "titleSource": "client"
@@ -4496,16 +4501,16 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Defias Pillager slain",
+                "text": "6/15 Defias Pillager slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 6
               },
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Defias Looter slain",
+                "text": "2/15 Defias Looter slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               }
             ]
           },
@@ -4524,16 +4529,16 @@
               {
                 "type": "monster",
                 "numRequired": 4,
-                "text": "0/4 Kobold Digger slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "4/4 Kobold Digger slain",
+                "finished": true,
+                "numFulfilled": 4
               },
               {
                 "type": "monster",
                 "numRequired": 6,
-                "text": "0/6 Riverpaw Miner slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "6/6 Riverpaw Miner slain",
+                "finished": true,
+                "numFulfilled": 6
               }
             ]
           },
@@ -4541,7 +4546,7 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Westfall",
-            "id": 141,
+            "id": 142,
             "objectivesStale": true,
             "title": "The Defias Brotherhood",
             "level": 18,
@@ -4550,9 +4555,9 @@
             "complete": false,
             "objectives": [
               {
-                "type": "log",
+                "type": "item",
                 "numRequired": 1,
-                "text": "Take Shaw's report to Gryan Stoutmantle in Westfall.",
+                "text": "1/1 A Mysterious Message",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -4592,9 +4597,9 @@
               {
                 "type": "item",
                 "numRequired": 1,
-                "text": "0/1 Ice Cold Milk",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "1/1 Ice Cold Milk",
+                "finished": true,
+                "numFulfilled": 1
               }
             ]
           }
@@ -4605,36 +4610,36 @@
         "activeExpected": 14,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797640571,
-        "completedCapturedAt": 1797640571,
-        "completedNamed": 156,
-        "statsCapturedAt": 1797640571,
+        "activeCapturedAt": 1797710411,
+        "completedCapturedAt": 1797710411,
+        "completedNamed": 157,
+        "statsCapturedAt": 1797710411,
         "talents": "stale",
-        "gearCapturedAt": 1797640571,
+        "gearCapturedAt": 1797710411,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797640571
+        "talentsCapturedAt": 1797710411
       },
       "stats": {
-        "intellect": 34,
-        "blockChance": 4.760000228881836,
-        "mp5OutOfCasting": 66.25500202178955,
-        "agility": 33,
-        "armor": 1218,
-        "spirit": 45,
+        "intellect": 36,
+        "blockChance": 4.840000152587891,
+        "mp5OutOfCasting": 68.75500202178955,
+        "agility": 35,
+        "armor": 1276,
+        "spirit": 47,
         "blockValue": 8,
-        "maxMana": 584,
-        "strength": 60,
+        "maxMana": 614,
+        "strength": 62,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 157,
-        "dodgeChance": 4.759900093078613,
+        "attackPower": 186,
+        "dodgeChance": 5.100499629974365,
         "healingPower": 4,
-        "stamina": 54,
-        "parryChance": 4.760000228881836,
-        "maxHealth": 994,
+        "stamina": 56,
+        "parryChance": 4.840000152587891,
+        "maxHealth": 1024,
         "defenseBase": 0
       },
       "client": {
