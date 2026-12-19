@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-19T20:00:57+00:00",
+      "updatedAt": "2026-12-19T21:05:52+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1763,7 +1763,7 @@
               "left": "+3 Spirit"
             },
             {
-              "left": "Durability 66 / 75"
+              "left": "Durability 65 / 75"
             },
             {
               "left": "Requires Level 10"
@@ -1833,7 +1833,7 @@
               "left": "+3 Strength"
             },
             {
-              "left": "Durability 37 / 50"
+              "left": "Durability 36 / 50"
             }
           ]
         },
@@ -1906,7 +1906,7 @@
               "left": "+2 Spirit"
             },
             {
-              "left": "Durability 19 / 25"
+              "left": "Durability 17 / 25"
             }
           ]
         },
@@ -2011,7 +2011,7 @@
               "left": "+4 Strength"
             },
             {
-              "left": "Durability 57 / 65"
+              "left": "Durability 54 / 65"
             },
             {
               "left": "Requires Level 13"
@@ -3541,6 +3541,11 @@
             "titleSource": "client"
           },
           {
+            "id": 13,
+            "title": "The People's Militia",
+            "titleSource": "client"
+          },
+          {
             "id": 15,
             "title": "Investigate Echo Ridge",
             "titleSource": "QuestieDB"
@@ -3717,6 +3722,11 @@
           },
           {
             "id": 141,
+            "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
+            "id": 142,
             "title": "The Defias Brotherhood",
             "titleSource": "client"
           },
@@ -3968,6 +3978,11 @@
           {
             "id": 92744,
             "title": "Murloc Gills",
+            "titleSource": "client"
+          },
+          {
+            "id": 92745,
+            "title": "The State of the Mines",
             "titleSource": "client"
           },
           {
@@ -4490,10 +4505,31 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Westfall",
-            "id": 13,
+            "id": 92747,
+            "objectivesStale": true,
+            "title": "Moonbrook Espionage",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "3/8 Suspicious Industrial Supplies",
+                "finished": false,
+                "numFulfilled": 3
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 14,
             "objectivesStale": true,
             "title": "The People's Militia",
-            "level": 14,
+            "level": 17,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -4501,16 +4537,23 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "6/15 Defias Pillager slain",
+                "text": "0/15 Defias Highwayman slain",
                 "finished": false,
-                "numFulfilled": 6
+                "numFulfilled": 0
               },
               {
                 "type": "monster",
-                "numRequired": 15,
-                "text": "2/15 Defias Looter slain",
+                "numRequired": 5,
+                "text": "0/5 Defias Pathstalker slain",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 5,
+                "text": "0/5 Defias Knuckleduster slain",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -4518,35 +4561,7 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Westfall",
-            "id": 92745,
-            "objectivesStale": true,
-            "title": "The State of the Mines",
-            "level": 14,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 4,
-                "text": "4/4 Kobold Digger slain",
-                "finished": true,
-                "numFulfilled": 4
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "6/6 Riverpaw Miner slain",
-                "finished": true,
-                "numFulfilled": 6
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 142,
+            "id": 155,
             "objectivesStale": true,
             "title": "The Defias Brotherhood",
             "level": 18,
@@ -4555,11 +4570,11 @@
             "complete": false,
             "objectives": [
               {
-                "type": "item",
+                "type": "event",
                 "numRequired": 1,
-                "text": "1/1 A Mysterious Message",
-                "finished": true,
-                "numFulfilled": 1
+                "text": "Escort The Defias Traitor to discover where VanCleef is hiding",
+                "finished": false,
+                "numFulfilled": 0
               }
             ]
           },
@@ -4610,22 +4625,22 @@
         "activeExpected": 14,
         "stats": "stale",
         "equippedCount": 9,
-        "activeCapturedAt": 1797710411,
-        "completedCapturedAt": 1797710411,
-        "completedNamed": 157,
-        "statsCapturedAt": 1797710411,
+        "activeCapturedAt": 1797714351,
+        "completedCapturedAt": 1797714351,
+        "completedNamed": 160,
+        "statsCapturedAt": 1797714351,
         "talents": "stale",
-        "gearCapturedAt": 1797710411,
+        "gearCapturedAt": 1797714351,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797710411
+        "talentsCapturedAt": 1797714351
       },
       "stats": {
         "intellect": 36,
-        "blockChance": 4.840000152587891,
+        "blockChance": 4.880000114440918,
         "mp5OutOfCasting": 68.75500202178955,
         "agility": 35,
         "armor": 1276,
@@ -4635,10 +4650,10 @@
         "strength": 62,
         "mp5WhileCasting": 10.00499963760376,
         "attackPower": 186,
-        "dodgeChance": 5.100499629974365,
+        "dodgeChance": 5.140499591827393,
         "healingPower": 4,
         "stamina": 56,
-        "parryChance": 4.840000152587891,
+        "parryChance": 4.880000114440918,
         "maxHealth": 1024,
         "defenseBase": 0
       },
