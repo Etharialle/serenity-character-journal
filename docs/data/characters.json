@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-19T21:05:52+00:00",
+      "updatedAt": "2026-12-20T15:57:28+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1906,7 +1906,7 @@
               "left": "+2 Spirit"
             },
             {
-              "left": "Durability 17 / 25"
+              "left": "Durability 16 / 25"
             }
           ]
         },
@@ -1980,79 +1980,38 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_WEAPONMAINHAND",
+          "equipLoc": "INVTYPE_2HWEAPON",
           "itemLevel": 18,
           "slot": "Main Hand",
-          "name": "Durgen's Crescent Axe",
-          "icon": 132409,
+          "name": "Ironforge Greathammer",
+          "icon": 133058,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270256::::::::18:1486::1::1:28:7000:::::|h[Durgen's Crescent Axe]|h|r",
+          "link": "|cnIQ3:|Hitem:279895::::::::18:1486::11:::::::|h[Ironforge Greathammer]|h|r",
           "slotId": 16,
-          "itemId": 270256,
+          "itemId": 279895,
           "tooltip": [
             {
-              "left": "Durgen's Crescent Axe"
+              "left": "Ironforge Greathammer"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Main Hand",
-              "right": "Axe"
+              "left": "Two-Hand",
+              "right": "Mace"
             },
             {
-              "left": "20 - 39 Damage",
-              "right": "Speed 2.40"
+              "left": "39 - 60 Damage",
+              "right": "Speed 3.10"
             },
             {
-              "left": "(12.3 damage per second)"
+              "left": "(16.0 damage per second)"
             },
             {
-              "left": "+4 Strength"
+              "left": "Chance on hit: Blasts a target for 42 Fire damage."
             },
             {
-              "left": "Durability 54 / 65"
-            },
-            {
-              "left": "Requires Level 13"
-            }
-          ]
-        },
-        {
-          "equipLoc": "INVTYPE_SHIELD",
-          "itemLevel": 17,
-          "slot": "Off Hand",
-          "name": "Soldier's Shield of Magic",
-          "icon": 134956,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:6560::::::::18:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
-          "slotId": 17,
-          "itemId": 6560,
-          "tooltip": [
-            {
-              "left": "Soldier's Shield of Magic"
-            },
-            {
-              "left": "Soulbound"
-            },
-            {
-              "left": "Off Hand",
-              "right": "Shield"
-            },
-            {
-              "left": "361 Armor"
-            },
-            {
-              "left": "6 Block"
-            },
-            {
-              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 4."
-            },
-            {
-              "left": "Durability 53 / 60"
-            },
-            {
-              "left": "Requires Level 12"
+              "left": "Durability 68 / 70"
             }
           ]
         }
@@ -2249,7 +2208,7 @@
           "nodeId": 105323,
           "name": "Holy Shock",
           "column": 2,
-          "description": "Blasts the target with Holy energy, causing 130 to 141 Holy damage to an enemy, or 265 to 286 healing to an ally.",
+          "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
           "icon": 135972,
           "rank": 0,
           "tab": "Holy"
@@ -2291,7 +2250,7 @@
           "nodeId": 105320,
           "name": "Light's Vigil",
           "column": 2,
-          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 334. Only one Vigil per Paladin may be active in each party.",
+          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 333. Only one Vigil per Paladin may be active in each party.",
           "icon": 236256,
           "rank": 0,
           "tab": "Holy"
@@ -2641,7 +2600,7 @@
           "nodeId": 105696,
           "name": "Seal of Command",
           "column": 3,
-          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 47 to 52 Holy damage, 94 to 103 if the target is stunned or incapacitated.",
+          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 46 to 51 Holy damage, 93 to 101 if the target is stunned or incapacitated.",
           "icon": 132347,
           "rank": 0,
           "tab": "Retribution"
@@ -2971,7 +2930,7 @@
               "nodeId": 105323,
               "name": "Holy Shock",
               "column": 2,
-              "description": "Blasts the target with Holy energy, causing 130 to 141 Holy damage to an enemy, or 265 to 286 healing to an ally.",
+              "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
               "icon": 135972,
               "rank": 0,
               "tab": "Holy"
@@ -3013,7 +2972,7 @@
               "nodeId": 105320,
               "name": "Light's Vigil",
               "column": 2,
-              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 334. Only one Vigil per Paladin may be active in each party.",
+              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 333. Only one Vigil per Paladin may be active in each party.",
               "icon": 236256,
               "rank": 0,
               "tab": "Holy"
@@ -3379,7 +3338,7 @@
               "nodeId": 105696,
               "name": "Seal of Command",
               "column": 3,
-              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 47 to 52 Holy damage, 94 to 103 if the target is stunned or incapacitated.",
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 46 to 51 Holy damage, 93 to 101 if the target is stunned or incapacitated.",
               "icon": 132347,
               "rank": 0,
               "tab": "Retribution"
@@ -4516,9 +4475,9 @@
               {
                 "type": "item",
                 "numRequired": 8,
-                "text": "3/8 Suspicious Industrial Supplies",
-                "finished": false,
-                "numFulfilled": 3
+                "text": "8/8 Suspicious Industrial Supplies",
+                "finished": true,
+                "numFulfilled": 8
               }
             ]
           },
@@ -4537,9 +4496,9 @@
               {
                 "type": "monster",
                 "numRequired": 15,
-                "text": "0/15 Defias Highwayman slain",
+                "text": "8/15 Defias Highwayman slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 8
               },
               {
                 "type": "monster",
@@ -4551,9 +4510,9 @@
               {
                 "type": "monster",
                 "numRequired": 5,
-                "text": "0/5 Defias Knuckleduster slain",
+                "text": "2/5 Defias Knuckleduster slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               }
             ]
           },
@@ -4624,34 +4583,34 @@
       "coverage": {
         "activeExpected": 14,
         "stats": "stale",
-        "equippedCount": 9,
-        "activeCapturedAt": 1797714351,
-        "completedCapturedAt": 1797714351,
+        "equippedCount": 8,
+        "activeCapturedAt": 1797782239,
+        "completedCapturedAt": 1797782239,
         "completedNamed": 160,
-        "statsCapturedAt": 1797714351,
+        "statsCapturedAt": 1797782239,
         "talents": "stale",
-        "gearCapturedAt": 1797714351,
+        "gearCapturedAt": 1797782239,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797714351
+        "talentsCapturedAt": 1797782239
       },
       "stats": {
         "intellect": 36,
         "blockChance": 4.880000114440918,
         "mp5OutOfCasting": 68.75500202178955,
         "agility": 35,
-        "armor": 1276,
+        "armor": 1075,
         "spirit": 47,
-        "blockValue": 8,
+        "blockValue": 1,
         "maxMana": 614,
-        "strength": 62,
+        "strength": 58,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 186,
+        "attackPower": 153,
         "dodgeChance": 5.140499591827393,
-        "healingPower": 4,
+        "healingPower": 0,
         "stamina": 56,
         "parryChance": 4.880000114440918,
         "maxHealth": 1024,
