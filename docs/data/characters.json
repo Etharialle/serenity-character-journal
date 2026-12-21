@@ -1713,7 +1713,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 19,
+      "level": 20,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-21T07:18:53+00:00",
+      "updatedAt": "2026-12-21T16:30:37+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1836,7 +1836,7 @@
               "left": "+5 Stamina"
             },
             {
-              "left": "Durability 74 / 75"
+              "left": "Durability 73 / 75"
             }
           ]
         },
@@ -2048,7 +2048,7 @@
               "left": "Enchanted: Fiery Weapon"
             },
             {
-              "left": "Durability 75 / 75"
+              "left": "Durability 74 / 75"
             },
             {
               "left": "Requires Level 19"
@@ -3753,6 +3753,16 @@
             "titleSource": "client"
           },
           {
+            "id": 125,
+            "title": "The Lost Tools",
+            "titleSource": "client"
+          },
+          {
+            "id": 129,
+            "title": "A Free Lunch",
+            "titleSource": "client"
+          },
+          {
             "id": 132,
             "title": "The Defias Brotherhood",
             "titleSource": "client"
@@ -3835,6 +3845,11 @@
           {
             "id": 344,
             "title": "Brother Paxton",
+            "titleSource": "client"
+          },
+          {
+            "id": 345,
+            "title": "Ink Supplies",
             "titleSource": "client"
           },
           {
@@ -3936,6 +3951,11 @@
             "id": 3681,
             "title": "Tome of Divinity",
             "titleSource": "QuestieDB"
+          },
+          {
+            "id": 3741,
+            "title": "Hilary's Necklace",
+            "titleSource": "client"
           },
           {
             "id": 3903,
@@ -4541,6 +4561,81 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Redridge Mountains",
+            "id": 120,
+            "objectivesStale": true,
+            "title": "Messenger to Stormwind",
+            "level": 14,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Magistrate Solomon has given you a report which must be delivered to General Marcus Jonathan in Stormwind.  The judge wants you to return to him as soon as the delivery has been made.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 116,
+            "objectivesStale": true,
+            "title": "Dry Times",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Keg of Thunderbrew",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Cask of Merlot",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Bottle of Moonshine",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Skin of Sweet Rum",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 130,
+            "title": "Visit the Herbalist",
+            "level": 15,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
             "id": 246,
             "objectivesStale": true,
             "title": "Assessing the Threat",
@@ -4552,9 +4647,9 @@
               {
                 "type": "monster",
                 "numRequired": 10,
-                "text": "0/10 Redridge Mongrel slain",
+                "text": "6/10 Redridge Mongrel slain",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 6
               },
               {
                 "type": "monster",
@@ -4580,7 +4675,308 @@
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Spiked Collar",
+                "text": "3/5 Spiked Collar",
+                "finished": false,
+                "numFulfilled": 3
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 92,
+            "objectivesStale": true,
+            "title": "Redridge Goulash",
+            "level": 18,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Great Goretusk Snout",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Tough Condor Meat",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Crisp Spider Meat",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 118,
+            "objectivesStale": true,
+            "title": "The Price of Shoes",
+            "level": 18,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take Verner's Note to Smith Argus in Goldshire.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 150,
+            "objectivesStale": true,
+            "title": "Murloc Poachers",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Murloc Fin",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 89,
+            "objectivesStale": true,
+            "title": "The Everstill Bridge",
+            "level": 20,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Iron Pike",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "1/5 Iron Rivet",
+                "finished": false,
+                "numFulfilled": 1
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 98387,
+            "objectivesStale": true,
+            "title": "Blackrock Blockade",
+            "level": 21,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 8,
+                "text": "0/8 Stolen Weapon",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Blackrock Supplies",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 20,
+            "objectivesStale": true,
+            "title": "Blackrock Menace",
+            "level": 21,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Battleworn Axe",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 127,
+            "objectivesStale": true,
+            "title": "Selling Fish",
+            "level": 21,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Spotted Sunfish",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 91,
+            "objectivesStale": true,
+            "title": "Solomon's Law",
+            "level": 23,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Shadowhide Pendant",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 34,
+            "objectivesStale": true,
+            "title": "An Unwelcome Guest",
+            "level": 24,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Bellygrub's Tusk",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 128,
+            "objectivesStale": true,
+            "title": "Blackrock Bounty",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 15,
+                "text": "0/15 Blackrock Champion slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 95999,
+            "objectivesStale": true,
+            "title": "WANTED: Incinerator Gar'im",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Broken Staff of Incinerator Gar'im",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 169,
+            "objectivesStale": true,
+            "title": "WANTED: Gath'Ilzogg",
+            "level": 26,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head of Gath'Ilzogg",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 180,
+            "objectivesStale": true,
+            "title": "WANTED: Lieutenant Fangore",
+            "level": 26,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Fangore's Paw",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -4623,13 +5019,22 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Stormwind City",
-            "id": 345,
-            "title": "Ink Supplies",
+            "id": 347,
+            "objectivesStale": true,
+            "title": "Rethban Ore",
             "level": 24,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Rethban Ore",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -4687,25 +5092,25 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 12,
+        "activeExpected": 28,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1797837501,
-        "completedCapturedAt": 1797837501,
-        "completedNamed": 184,
-        "statsCapturedAt": 1797837501,
+        "activeCapturedAt": 1797870613,
+        "completedCapturedAt": 1797870613,
+        "completedNamed": 188,
+        "statsCapturedAt": 1797870613,
         "talents": "stale",
-        "gearCapturedAt": 1797837501,
+        "gearCapturedAt": 1797870613,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797837501
+        "talentsCapturedAt": 1797870613
       },
       "stats": {
         "intellect": 39,
-        "blockChance": 4.840000152587891,
+        "blockChance": 4.880000114440918,
         "mp5OutOfCasting": 66.25500202178955,
         "agility": 35,
         "armor": 1237,
@@ -4714,11 +5119,11 @@
         "maxMana": 717,
         "strength": 74,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 343,
-        "dodgeChance": 5.841499328613281,
+        "attackPower": 368,
+        "dodgeChance": 5.881499290466309,
         "healingPower": 84,
         "stamina": 60,
-        "parryChance": 4.840000152587891,
+        "parryChance": 4.880000114440918,
         "maxHealth": 1111,
         "defenseBase": 0
       },
