@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-21T16:30:37+00:00",
+      "updatedAt": "2026-12-21T19:30:53+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1739,7 +1739,7 @@
           "name": "Raider's Chestpiece of the Gorilla",
           "icon": 132629,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:9783::::::::20:1486::1:1:12723:1:28:5240:::::|h[Raider's Chestpiece of the Gorilla]|h|r",
+          "link": "|cnIQ2:|Hitem:9783::::::::21:1486::1:1:12723:1:28:5240:::::|h[Raider's Chestpiece of the Gorilla]|h|r",
           "slotId": 5,
           "itemId": 9783,
           "tooltip": [
@@ -1763,7 +1763,7 @@
               "left": "+4 Intellect"
             },
             {
-              "left": "Durability 78 / 80"
+              "left": "Durability 77 / 80"
             },
             {
               "left": "Requires Level 15"
@@ -1777,7 +1777,7 @@
           "name": "Kindlegem Girdle",
           "icon": 132509,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270230::::::::20:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
+          "link": "|cnIQ3:|Hitem:270230::::::::21:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
           "slotId": 6,
           "itemId": 270230,
           "tooltip": [
@@ -1812,7 +1812,7 @@
           "name": "Chausses of Westfall",
           "icon": 134583,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6087::::::::20:1486::11:::::::|h[Chausses of Westfall]|h|r",
+          "link": "|cnIQ3:|Hitem:6087::::::::21:1486::11:::::::|h[Chausses of Westfall]|h|r",
           "slotId": 7,
           "itemId": 6087,
           "tooltip": [
@@ -1847,7 +1847,7 @@
           "name": "Treads of the Protector Golem",
           "icon": 132535,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270229::::::::20:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
+          "link": "|cnIQ3:|Hitem:270229::::::::21:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
           "slotId": 8,
           "itemId": 270229,
           "tooltip": [
@@ -1885,7 +1885,7 @@
           "name": "Cryptwalker Bracers",
           "icon": 132602,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:280095::::::::20:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
+          "link": "|cnIQ2:|Hitem:280095::::::::21:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
           "slotId": 9,
           "itemId": 280095,
           "tooltip": [
@@ -1920,7 +1920,7 @@
           "name": "Polar Gauntlets",
           "icon": 132938,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:7606::::::::20:1486::11:::::::|h[Polar Gauntlets]|h|r",
+          "link": "|cnIQ2:|Hitem:7606::::::::21:1486::11:::::::|h[Polar Gauntlets]|h|r",
           "slotId": 10,
           "itemId": 7606,
           "tooltip": [
@@ -1955,7 +1955,7 @@
           "name": "Lead Band of Eluding",
           "icon": 133343,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:11981::::::::20:1486::1:1:12739:1:28:5240:::::|h[Lead Band of Eluding]|h|r",
+          "link": "|cnIQ2:|Hitem:11981::::::::21:1486::1:1:12739:1:28:5240:::::|h[Lead Band of Eluding]|h|r",
           "slotId": 11,
           "itemId": 11981,
           "tooltip": [
@@ -1986,7 +1986,7 @@
           "name": "Catacomb Cloak",
           "icon": 133763,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:279899::::::::20:1486::11:::::::|h[Catacomb Cloak]|h|r",
+          "link": "|cnIQ2:|Hitem:279899::::::::21:1486::11:::::::|h[Catacomb Cloak]|h|r",
           "slotId": 15,
           "itemId": 279899,
           "tooltip": [
@@ -2020,7 +2020,7 @@
           "name": "Cruel Barb",
           "icon": 135325,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:5191:803:::::::20:1486::1::1:28:5240:::::|h[Cruel Barb]|h|r",
+          "link": "|cnIQ3:|Hitem:5191:803:::::::21:1486::1::1:28:5240:::::|h[Cruel Barb]|h|r",
           "slotId": 16,
           "itemId": 5191,
           "tooltip": [
@@ -2048,7 +2048,7 @@
               "left": "Enchanted: Fiery Weapon"
             },
             {
-              "left": "Durability 74 / 75"
+              "left": "Durability 73 / 75"
             },
             {
               "left": "Requires Level 19"
@@ -2062,7 +2062,7 @@
           "name": "Soldier's Shield of Magic",
           "icon": 134956,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6560::::::::20:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
+          "link": "|cnIQ2:|Hitem:6560::::::::21:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
           "slotId": 17,
           "itemId": 6560,
           "tooltip": [
@@ -2086,7 +2086,7 @@
               "left": "Equip: Increases damage and healing done by magical spells and effects by up to 4."
             },
             {
-              "left": "Durability 48 / 60"
+              "left": "Durability 47 / 60"
             },
             {
               "left": "Requires Level 12"
@@ -2258,7 +2258,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 200, your Flash of Light by up to 116, and your Holy Shock by up to 200. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 210, your Flash of Light by up to 122, and your Holy Shock by up to 210. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -2678,7 +2678,7 @@
           "nodeId": 105696,
           "name": "Seal of Command",
           "column": 3,
-          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 64 to 69 Holy damage, 129 to 138 if the target is stunned or incapacitated.",
+          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 67 to 72 Holy damage, 134 to 143 if the target is stunned or incapacitated.",
           "icon": 132347,
           "rank": 0,
           "tab": "Retribution"
@@ -2694,7 +2694,7 @@
           "column": 4,
           "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
           "icon": 135937,
-          "rank": 0,
+          "rank": 1,
           "tab": "Retribution"
         },
         {
@@ -2980,7 +2980,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 200, your Flash of Light by up to 116, and your Holy Shock by up to 200. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 210, your Flash of Light by up to 122, and your Holy Shock by up to 210. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -3306,7 +3306,7 @@
         {
           "treeId": 1100,
           "groupId": 11559,
-          "points": 10,
+          "points": 11,
           "name": "Retribution",
           "nodes": [
             {
@@ -3416,7 +3416,7 @@
               "nodeId": 105696,
               "name": "Seal of Command",
               "column": 3,
-              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 64 to 69 Holy damage, 129 to 138 if the target is stunned or incapacitated.",
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 67 to 72 Holy damage, 134 to 143 if the target is stunned or incapacitated.",
               "icon": 132347,
               "rank": 0,
               "tab": "Retribution"
@@ -3432,7 +3432,7 @@
               "column": 4,
               "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
               "icon": 135937,
-              "rank": 0,
+              "rank": 1,
               "tab": "Retribution"
             },
             {
@@ -3838,6 +3838,11 @@
             "titleSource": "client"
           },
           {
+            "id": 246,
+            "title": "Assessing the Threat",
+            "titleSource": "client"
+          },
+          {
             "id": 343,
             "title": "Speaking of Fortitude",
             "titleSource": "client"
@@ -3899,6 +3904,11 @@
           },
           {
             "id": 1651,
+            "title": "The Tome of Valor",
+            "titleSource": "client"
+          },
+          {
+            "id": 1652,
             "title": "The Tome of Valor",
             "titleSource": "client"
           },
@@ -4461,6 +4471,11 @@
             "id": 98289
           },
           {
+            "id": 98407,
+            "title": "Show of Force",
+            "titleSource": "client"
+          },
+          {
             "id": 98423,
             "title": "The Treaty of Understanding",
             "titleSource": "client"
@@ -4631,55 +4646,6 @@
             "isDaily": false,
             "complete": false,
             "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Redridge Mountains",
-            "id": 246,
-            "objectivesStale": true,
-            "title": "Assessing the Threat",
-            "level": 17,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 10,
-                "text": "6/10 Redridge Mongrel slain",
-                "finished": false,
-                "numFulfilled": 6
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "0/6 Redridge Poacher slain",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Redridge Mountains",
-            "id": 98407,
-            "objectivesStale": true,
-            "title": "Show of Force",
-            "level": 17,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 5,
-                "text": "3/5 Spiked Collar",
-                "finished": false,
-                "numFulfilled": 3
-              }
-            ]
           },
           {
             "isHidden": false,
@@ -5052,9 +5018,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Paladin",
-            "id": 1652,
-            "title": "The Tome of Valor",
-            "level": 25,
+            "id": 1653,
+            "title": "The Test of Righteousness",
+            "level": 21,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -5092,39 +5058,39 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 28,
+        "activeExpected": 26,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1797870613,
-        "completedCapturedAt": 1797870613,
-        "completedNamed": 188,
-        "statsCapturedAt": 1797870613,
+        "activeCapturedAt": 1797881446,
+        "completedCapturedAt": 1797881446,
+        "completedNamed": 191,
+        "statsCapturedAt": 1797881446,
         "talents": "stale",
-        "gearCapturedAt": 1797870613,
+        "gearCapturedAt": 1797881446,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797870613
+        "talentsCapturedAt": 1797881446
       },
       "stats": {
-        "intellect": 39,
-        "blockChance": 4.880000114440918,
-        "mp5OutOfCasting": 66.25500202178955,
-        "agility": 35,
-        "armor": 1237,
-        "spirit": 45,
+        "intellect": 40,
+        "blockChance": 4.720000267028809,
+        "mp5OutOfCasting": 68.75500202178955,
+        "agility": 36,
+        "armor": 1239,
+        "spirit": 47,
         "blockValue": 8,
-        "maxMana": 717,
-        "strength": 74,
+        "maxMana": 755,
+        "strength": 75,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 368,
-        "dodgeChance": 5.881499290466309,
+        "attackPower": 373,
+        "dodgeChance": 5.718399524688721,
         "healingPower": 84,
-        "stamina": 60,
-        "parryChance": 4.880000114440918,
-        "maxHealth": 1111,
+        "stamina": 61,
+        "parryChance": 4.720000267028809,
+        "maxHealth": 1141,
         "defenseBase": 0
       },
       "client": {
