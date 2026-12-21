@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-20T15:57:28+00:00",
+      "updatedAt": "2026-12-21T03:59:48+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
@@ -1798,7 +1798,7 @@
               "left": "+7 Stamina"
             },
             {
-              "left": "Durability 27 / 30"
+              "left": "Durability 26 / 30"
             },
             {
               "left": "Requires Level 13"
@@ -1980,38 +1980,79 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_2HWEAPON",
+          "equipLoc": "INVTYPE_WEAPONMAINHAND",
           "itemLevel": 18,
           "slot": "Main Hand",
-          "name": "Ironforge Greathammer",
-          "icon": 133058,
+          "name": "Durgen's Crescent Axe",
+          "icon": 132409,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:279895::::::::18:1486::11:::::::|h[Ironforge Greathammer]|h|r",
+          "link": "|cnIQ3:|Hitem:270256::::::::18:1486::1::1:28:7000:::::|h[Durgen's Crescent Axe]|h|r",
           "slotId": 16,
-          "itemId": 279895,
+          "itemId": 270256,
           "tooltip": [
             {
-              "left": "Ironforge Greathammer"
+              "left": "Durgen's Crescent Axe"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Two-Hand",
-              "right": "Mace"
+              "left": "Main Hand",
+              "right": "Axe"
             },
             {
-              "left": "39 - 60 Damage",
-              "right": "Speed 3.10"
+              "left": "20 - 39 Damage",
+              "right": "Speed 2.40"
             },
             {
-              "left": "(16.0 damage per second)"
+              "left": "(12.3 damage per second)"
             },
             {
-              "left": "Chance on hit: Blasts a target for 42 Fire damage."
+              "left": "+4 Strength"
             },
             {
-              "left": "Durability 68 / 70"
+              "left": "Durability 54 / 65"
+            },
+            {
+              "left": "Requires Level 13"
+            }
+          ]
+        },
+        {
+          "equipLoc": "INVTYPE_SHIELD",
+          "itemLevel": 17,
+          "slot": "Off Hand",
+          "name": "Soldier's Shield of Magic",
+          "icon": 134956,
+          "quality": 2,
+          "link": "|cnIQ2:|Hitem:6560::::::::18:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
+          "slotId": 17,
+          "itemId": 6560,
+          "tooltip": [
+            {
+              "left": "Soldier's Shield of Magic"
+            },
+            {
+              "left": "Soulbound"
+            },
+            {
+              "left": "Off Hand",
+              "right": "Shield"
+            },
+            {
+              "left": "361 Armor"
+            },
+            {
+              "left": "6 Block"
+            },
+            {
+              "left": "Equip: Increases damage and healing done by magical spells and effects by up to 4."
+            },
+            {
+              "left": "Durability 52 / 60"
+            },
+            {
+              "left": "Requires Level 12"
             }
           ]
         }
@@ -2208,7 +2249,7 @@
           "nodeId": 105323,
           "name": "Holy Shock",
           "column": 2,
-          "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
+          "description": "Blasts the target with Holy energy, causing 165 to 176 Holy damage to an enemy, or 300 to 321 healing to an ally.",
           "icon": 135972,
           "rank": 0,
           "tab": "Holy"
@@ -2250,7 +2291,7 @@
           "nodeId": 105320,
           "name": "Light's Vigil",
           "column": 2,
-          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 333. Only one Vigil per Paladin may be active in each party.",
+          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 327 to 346. Only one Vigil per Paladin may be active in each party.",
           "icon": 236256,
           "rank": 0,
           "tab": "Holy"
@@ -2446,7 +2487,7 @@
           "nodeId": 105628,
           "name": "Holy Shield",
           "column": 2,
-          "description": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+          "description": "Increases chance to block by 30% for 10 sec, and deals 67 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
           "icon": 135880,
           "rank": 0,
           "tab": "Protection"
@@ -2600,7 +2641,7 @@
           "nodeId": 105696,
           "name": "Seal of Command",
           "column": 3,
-          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 46 to 51 Holy damage, 93 to 101 if the target is stunned or incapacitated.",
+          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 64 to 69 Holy damage, 129 to 138 if the target is stunned or incapacitated.",
           "icon": 132347,
           "rank": 0,
           "tab": "Retribution"
@@ -2930,7 +2971,7 @@
               "nodeId": 105323,
               "name": "Holy Shock",
               "column": 2,
-              "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
+              "description": "Blasts the target with Holy energy, causing 165 to 176 Holy damage to an enemy, or 300 to 321 healing to an ally.",
               "icon": 135972,
               "rank": 0,
               "tab": "Holy"
@@ -2972,7 +3013,7 @@
               "nodeId": 105320,
               "name": "Light's Vigil",
               "column": 2,
-              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 315 to 333. Only one Vigil per Paladin may be active in each party.",
+              "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 327 to 346. Only one Vigil per Paladin may be active in each party.",
               "icon": 236256,
               "rank": 0,
               "tab": "Holy"
@@ -3176,7 +3217,7 @@
               "nodeId": 105628,
               "name": "Holy Shield",
               "column": 2,
-              "description": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+              "description": "Increases chance to block by 30% for 10 sec, and deals 67 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
               "icon": 135880,
               "rank": 0,
               "tab": "Protection"
@@ -3338,7 +3379,7 @@
               "nodeId": 105696,
               "name": "Seal of Command",
               "column": 3,
-              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 46 to 51 Holy damage, 93 to 101 if the target is stunned or incapacitated.",
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 64 to 69 Holy damage, 129 to 138 if the target is stunned or incapacitated.",
               "icon": 132347,
               "rank": 0,
               "tab": "Retribution"
@@ -3501,6 +3542,11 @@
           },
           {
             "id": 13,
+            "title": "The People's Militia",
+            "titleSource": "client"
+          },
+          {
+            "id": 14,
             "title": "The People's Militia",
             "titleSource": "client"
           },
@@ -3697,6 +3743,16 @@
           {
             "id": 153,
             "title": "Red Leather Bandanas",
+            "titleSource": "client"
+          },
+          {
+            "id": 155,
+            "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
+            "id": 164,
+            "title": "Deliveries to Sven",
             "titleSource": "client"
           },
           {
@@ -3942,6 +3998,16 @@
           {
             "id": 92745,
             "title": "The State of the Mines",
+            "titleSource": "client"
+          },
+          {
+            "id": 92747,
+            "title": "Moonbrook Espionage",
+            "titleSource": "client"
+          },
+          {
+            "id": 92748,
+            "title": "Explosive Consultation",
             "titleSource": "client"
           },
           {
@@ -4285,10 +4351,43 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Duskwood",
-            "id": 163,
-            "title": "Raven Hill",
-            "level": 20,
+            "zone": "Westfall",
+            "id": 92749,
+            "objectivesStale": true,
+            "title": "A Dynamite Plan",
+            "level": 16,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Rough Dynamite",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 92750,
+            "title": "Detonation at a Distance",
+            "level": 16,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Westfall",
+            "id": 79008,
+            "title": "... and that note you found",
+            "level": 22,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -4298,22 +4397,13 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Duskwood",
-            "id": 164,
-            "objectivesStale": true,
-            "title": "Deliveries to Sven",
-            "level": 23,
+            "id": 163,
+            "title": "Raven Hill",
+            "level": 20,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Deliver the supplies to Sven.",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -4401,6 +4491,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "The Deadmines",
+            "id": 214,
+            "objectivesStale": true,
+            "title": "Red Silk Bandanas",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Red Silk Bandana",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Deadmines",
             "id": 168,
             "objectivesStale": true,
             "title": "Collecting Memories",
@@ -4463,91 +4574,23 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Westfall",
-            "id": 92747,
+            "zone": "The Deadmines",
+            "id": 166,
             "objectivesStale": true,
-            "title": "Moonbrook Espionage",
-            "level": 15,
+            "title": "The Defias Brotherhood",
+            "level": 22,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
                 "type": "item",
-                "numRequired": 8,
-                "text": "8/8 Suspicious Industrial Supplies",
-                "finished": true,
-                "numFulfilled": 8
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 14,
-            "objectivesStale": true,
-            "title": "The People's Militia",
-            "level": 17,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 15,
-                "text": "8/15 Defias Highwayman slain",
-                "finished": false,
-                "numFulfilled": 8
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "0/5 Defias Pathstalker slain",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "monster",
-                "numRequired": 5,
-                "text": "2/5 Defias Knuckleduster slain",
-                "finished": false,
-                "numFulfilled": 2
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 155,
-            "objectivesStale": true,
-            "title": "The Defias Brotherhood",
-            "level": 18,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "event",
                 "numRequired": 1,
-                "text": "Escort The Defias Traitor to discover where VanCleef is hiding",
+                "text": "0/1 Head of VanCleef",
                 "finished": false,
                 "numFulfilled": 0
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Westfall",
-            "id": 79008,
-            "title": "... and that note you found",
-            "level": 22,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -4583,36 +4626,36 @@
       "coverage": {
         "activeExpected": 14,
         "stats": "stale",
-        "equippedCount": 8,
-        "activeCapturedAt": 1797782239,
-        "completedCapturedAt": 1797782239,
-        "completedNamed": 160,
-        "statsCapturedAt": 1797782239,
+        "equippedCount": 9,
+        "activeCapturedAt": 1797825575,
+        "completedCapturedAt": 1797825575,
+        "completedNamed": 165,
+        "statsCapturedAt": 1797825575,
         "talents": "stale",
-        "gearCapturedAt": 1797782239,
+        "gearCapturedAt": 1797825575,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797782239
+        "talentsCapturedAt": 1797825575
       },
       "stats": {
         "intellect": 36,
-        "blockChance": 4.880000114440918,
+        "blockChance": 4.920000076293945,
         "mp5OutOfCasting": 68.75500202178955,
         "agility": 35,
-        "armor": 1075,
+        "armor": 1276,
         "spirit": 47,
-        "blockValue": 1,
+        "blockValue": 8,
         "maxMana": 614,
-        "strength": 58,
+        "strength": 62,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 153,
-        "dodgeChance": 5.140499591827393,
-        "healingPower": 0,
+        "attackPower": 326,
+        "dodgeChance": 5.180500030517578,
+        "healingPower": 84,
         "stamina": 56,
-        "parryChance": 4.880000114440918,
+        "parryChance": 4.920000076293945,
         "maxHealth": 1024,
         "defenseBase": 0
       },
