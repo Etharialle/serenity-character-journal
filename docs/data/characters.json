@@ -1713,7 +1713,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 18,
+      "level": 19,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -1730,21 +1730,21 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-21T06:05:46+00:00",
+      "updatedAt": "2026-12-21T07:18:53+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_CHEST",
-          "itemLevel": 15,
+          "itemLevel": 20,
           "slot": "Chest",
-          "name": "Cadet Vest of the Whale",
-          "icon": 132627,
+          "name": "Raider's Chestpiece of the Gorilla",
+          "icon": 132629,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:9765::::::::19:1486::1:1:12719:1:28:7000:::::|h[Cadet Vest of the Whale]|h|r",
+          "link": "|cnIQ2:|Hitem:9783::::::::20:1486::1:1:12723:1:28:5240:::::|h[Raider's Chestpiece of the Gorilla]|h|r",
           "slotId": 5,
-          "itemId": 9765,
+          "itemId": 9783,
           "tooltip": [
             {
-              "left": "Cadet Vest of the Whale"
+              "left": "Raider's Chestpiece of the Gorilla"
             },
             {
               "left": "Soulbound"
@@ -1754,19 +1754,19 @@
               "right": "Mail"
             },
             {
-              "left": "144 Armor"
+              "left": "168 Armor"
             },
             {
-              "left": "+3 Stamina"
+              "left": "+4 Strength"
             },
             {
-              "left": "+3 Spirit"
+              "left": "+4 Intellect"
             },
             {
-              "left": "Durability 51 / 75"
+              "left": "Durability 78 / 80"
             },
             {
-              "left": "Requires Level 10"
+              "left": "Requires Level 15"
             }
           ]
         },
@@ -1777,7 +1777,7 @@
           "name": "Kindlegem Girdle",
           "icon": 132509,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270230::::::::19:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
+          "link": "|cnIQ3:|Hitem:270230::::::::20:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
           "slotId": 6,
           "itemId": 270230,
           "tooltip": [
@@ -1798,7 +1798,7 @@
               "left": "+7 Stamina"
             },
             {
-              "left": "Durability 21 / 30"
+              "left": "Durability 20 / 30"
             },
             {
               "left": "Requires Level 13"
@@ -1807,17 +1807,17 @@
         },
         {
           "equipLoc": "INVTYPE_LEGS",
-          "itemLevel": 13,
+          "itemLevel": 24,
           "slot": "Legs",
-          "name": "Stormwind Guard Leggings",
+          "name": "Chausses of Westfall",
           "icon": 134583,
-          "quality": 2,
-          "link": "|cnIQ2:|Hitem:6084::::::::19:1486::11:::::::|h[Stormwind Guard Leggings]|h|r",
+          "quality": 3,
+          "link": "|cnIQ3:|Hitem:6087::::::::20:1486::11:::::::|h[Chausses of Westfall]|h|r",
           "slotId": 7,
-          "itemId": 6084,
+          "itemId": 6087,
           "tooltip": [
             {
-              "left": "Stormwind Guard Leggings"
+              "left": "Chausses of Westfall"
             },
             {
               "left": "Soulbound"
@@ -1827,13 +1827,16 @@
               "right": "Mail"
             },
             {
-              "left": "113 Armor"
+              "left": "173 Armor"
             },
             {
-              "left": "+3 Strength"
+              "left": "+11 Strength"
             },
             {
-              "left": "Durability 25 / 50"
+              "left": "+5 Stamina"
+            },
+            {
+              "left": "Durability 74 / 75"
             }
           ]
         },
@@ -1844,7 +1847,7 @@
           "name": "Treads of the Protector Golem",
           "icon": 132535,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270229::::::::19:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
+          "link": "|cnIQ3:|Hitem:270229::::::::20:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
           "slotId": 8,
           "itemId": 270229,
           "tooltip": [
@@ -1882,7 +1885,7 @@
           "name": "Cryptwalker Bracers",
           "icon": 132602,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:280095::::::::19:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
+          "link": "|cnIQ2:|Hitem:280095::::::::20:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
           "slotId": 9,
           "itemId": 280095,
           "tooltip": [
@@ -1912,17 +1915,17 @@
         },
         {
           "equipLoc": "INVTYPE_HAND",
-          "itemLevel": 15,
+          "itemLevel": 22,
           "slot": "Hands",
-          "name": "Veteran Gloves",
-          "icon": 132939,
+          "name": "Polar Gauntlets",
+          "icon": 132938,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:2980::::::::19:1486::1::1:28:7000:::::|h[Veteran Gloves]|h|r",
+          "link": "|cnIQ2:|Hitem:7606::::::::20:1486::11:::::::|h[Polar Gauntlets]|h|r",
           "slotId": 10,
-          "itemId": 2980,
+          "itemId": 7606,
           "tooltip": [
             {
-              "left": "Veteran Gloves"
+              "left": "Polar Gauntlets"
             },
             {
               "left": "Soulbound"
@@ -1932,16 +1935,16 @@
               "right": "Mail"
             },
             {
-              "left": "90 Armor"
+              "left": "109 Armor"
             },
             {
-              "left": "+3 Strength"
+              "left": "+4 Strength"
             },
             {
-              "left": "Durability 18 / 25"
+              "left": "+2 Spirit"
             },
             {
-              "left": "Requires Level 10"
+              "left": "Durability 30 / 30"
             }
           ]
         },
@@ -1952,7 +1955,7 @@
           "name": "Lead Band of Eluding",
           "icon": 133343,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:11981::::::::19:1486::1:1:12739:1:28:5240:::::|h[Lead Band of Eluding]|h|r",
+          "link": "|cnIQ2:|Hitem:11981::::::::20:1486::1:1:12739:1:28:5240:::::|h[Lead Band of Eluding]|h|r",
           "slotId": 11,
           "itemId": 11981,
           "tooltip": [
@@ -1983,7 +1986,7 @@
           "name": "Catacomb Cloak",
           "icon": 133763,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:279899::::::::19:1486::11:::::::|h[Catacomb Cloak]|h|r",
+          "link": "|cnIQ2:|Hitem:279899::::::::20:1486::11:::::::|h[Catacomb Cloak]|h|r",
           "slotId": 15,
           "itemId": 279899,
           "tooltip": [
@@ -2011,41 +2014,44 @@
           ]
         },
         {
-          "equipLoc": "INVTYPE_WEAPONMAINHAND",
-          "itemLevel": 18,
+          "equipLoc": "INVTYPE_WEAPON",
+          "itemLevel": 24,
           "slot": "Main Hand",
-          "name": "Durgen's Crescent Axe",
-          "icon": 132409,
+          "name": "Cruel Barb",
+          "icon": 135325,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270256::::::::19:1486::1::1:28:7000:::::|h[Durgen's Crescent Axe]|h|r",
+          "link": "|cnIQ3:|Hitem:5191:803:::::::20:1486::1::1:28:5240:::::|h[Cruel Barb]|h|r",
           "slotId": 16,
-          "itemId": 270256,
+          "itemId": 5191,
           "tooltip": [
             {
-              "left": "Durgen's Crescent Axe"
+              "left": "Cruel Barb"
             },
             {
               "left": "Soulbound"
             },
             {
-              "left": "Main Hand",
-              "right": "Axe"
+              "left": "One-Hand",
+              "right": "Sword"
             },
             {
-              "left": "20 - 39 Damage",
-              "right": "Speed 2.40"
+              "left": "30 - 57 Damage",
+              "right": "Speed 2.80"
             },
             {
-              "left": "(12.3 damage per second)"
+              "left": "(15.5 damage per second)"
             },
             {
-              "left": "+4 Strength"
+              "left": "Equip: +12 Attack Power."
             },
             {
-              "left": "Durability 46 / 65"
+              "left": "Enchanted: Fiery Weapon"
             },
             {
-              "left": "Requires Level 13"
+              "left": "Durability 75 / 75"
+            },
+            {
+              "left": "Requires Level 19"
             }
           ]
         },
@@ -2056,7 +2062,7 @@
           "name": "Soldier's Shield of Magic",
           "icon": 134956,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:6560::::::::19:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
+          "link": "|cnIQ2:|Hitem:6560::::::::20:1486:::1:12734::::::|h[Soldier's Shield of Magic]|h|r",
           "slotId": 17,
           "itemId": 6560,
           "tooltip": [
@@ -2252,7 +2258,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 190, your Flash of Light by up to 110, and your Holy Shock by up to 190. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 200, your Flash of Light by up to 116, and your Holy Shock by up to 200. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -2618,7 +2624,7 @@
           "column": 2,
           "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
           "icon": 135957,
-          "rank": 2,
+          "rank": 3,
           "tab": "Retribution"
         },
         {
@@ -2974,7 +2980,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 190, your Flash of Light by up to 110, and your Holy Shock by up to 190. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 200, your Flash of Light by up to 116, and your Holy Shock by up to 200. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -3300,7 +3306,7 @@
         {
           "treeId": 1100,
           "groupId": 11559,
-          "points": 9,
+          "points": 10,
           "name": "Retribution",
           "nodes": [
             {
@@ -3356,7 +3362,7 @@
               "column": 2,
               "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
               "icon": 135957,
-              "rank": 2,
+              "rank": 3,
               "tab": "Retribution"
             },
             {
@@ -3787,8 +3793,28 @@
             "titleSource": "client"
           },
           {
+            "id": 166,
+            "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
+            "id": 167,
+            "title": "Oh Brother...",
+            "titleSource": "client"
+          },
+          {
+            "id": 168,
+            "title": "Collecting Memories",
+            "titleSource": "client"
+          },
+          {
             "id": 176,
             "title": "WANTED: \"Hogger\"",
+            "titleSource": "client"
+          },
+          {
+            "id": 214,
+            "title": "Red Silk Bandanas",
             "titleSource": "client"
           },
           {
@@ -3799,6 +3825,21 @@
           {
             "id": 244,
             "title": "Encroaching Gnolls",
+            "titleSource": "client"
+          },
+          {
+            "id": 343,
+            "title": "Speaking of Fortitude",
+            "titleSource": "client"
+          },
+          {
+            "id": 344,
+            "title": "Brother Paxton",
+            "titleSource": "client"
+          },
+          {
+            "id": 373,
+            "title": "The Unsent Letter",
             "titleSource": "client"
           },
           {
@@ -3832,6 +3873,21 @@
             "titleSource": "client"
           },
           {
+            "id": 1649,
+            "title": "The Tome of Valor",
+            "titleSource": "client"
+          },
+          {
+            "id": 1650,
+            "title": "The Tome of Valor",
+            "titleSource": "client"
+          },
+          {
+            "id": 1651,
+            "title": "The Tome of Valor",
+            "titleSource": "client"
+          },
+          {
             "id": 1780,
             "title": "The Tome of Divinity",
             "titleSource": "client"
@@ -3854,6 +3910,11 @@
           {
             "id": 1788,
             "title": "The Tome of Divinity",
+            "titleSource": "client"
+          },
+          {
+            "id": 2040,
+            "title": "Underground Assault",
             "titleSource": "client"
           },
           {
@@ -3929,6 +3990,16 @@
           {
             "id": 7023,
             "title": "Greatfather Winter is Here!",
+            "titleSource": "client"
+          },
+          {
+            "id": 79092,
+            "title": "Archmage Theocritus' Research Journal",
+            "titleSource": "client"
+          },
+          {
+            "id": 79093,
+            "title": "Rumi of Gnomeregan: The Collected Works",
             "titleSource": "client"
           },
           {
@@ -4436,6 +4507,39 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Gnomeregan",
+            "id": 2923,
+            "title": "Tinkmaster Overspark",
+            "level": 26,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Gnomeregan",
+            "id": 2928,
+            "objectivesStale": true,
+            "title": "Gyrodrillmatic Excavationators",
+            "level": 30,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 24,
+                "text": "0/24 Robo-mechanical Guts",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Redridge Mountains",
             "id": 246,
             "objectivesStale": true,
@@ -4506,107 +4610,26 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "The Deadmines",
-            "id": 214,
-            "objectivesStale": true,
-            "title": "Red Silk Bandanas",
-            "level": 17,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 10,
-                "text": "10/10 Red Silk Bandana",
-                "finished": true,
-                "numFulfilled": 10
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Deadmines",
-            "id": 168,
-            "objectivesStale": true,
-            "title": "Collecting Memories",
-            "level": 18,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 4,
-                "text": "4/4 Miners' Union Card",
-                "finished": true,
-                "numFulfilled": 4
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Deadmines",
-            "id": 167,
-            "objectivesStale": true,
-            "title": "Oh Brother...",
-            "level": 20,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Thistlenettle's Badge",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Deadmines",
-            "id": 2040,
-            "objectivesStale": true,
-            "title": "Underground Assault",
-            "level": 20,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Gnoam Sprecklesprocket",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "The Deadmines",
-            "id": 166,
-            "objectivesStale": true,
-            "title": "The Defias Brotherhood",
+            "zone": "Stormwind City",
+            "id": 389,
+            "title": "Bazil Thredd",
             "level": 22,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "1/1 Head of VanCleef",
-                "finished": true,
-                "numFulfilled": 1
-              }
-            ]
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Stormwind City",
+            "id": 345,
+            "title": "Ink Supplies",
+            "level": 24,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
           },
           {
             "isHidden": false,
@@ -4615,6 +4638,18 @@
             "id": 79008,
             "title": "... and that note you found",
             "level": 22,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Paladin",
+            "id": 1652,
+            "title": "The Tome of Valor",
+            "level": 25,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -4655,36 +4690,36 @@
         "activeExpected": 12,
         "stats": "stale",
         "equippedCount": 10,
-        "activeCapturedAt": 1797833123,
-        "completedCapturedAt": 1797833123,
-        "completedNamed": 171,
-        "statsCapturedAt": 1797833123,
+        "activeCapturedAt": 1797837501,
+        "completedCapturedAt": 1797837501,
+        "completedNamed": 184,
+        "statsCapturedAt": 1797837501,
         "talents": "stale",
-        "gearCapturedAt": 1797833123,
+        "gearCapturedAt": 1797837501,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797833123
+        "talentsCapturedAt": 1797837501
       },
       "stats": {
-        "intellect": 43,
-        "blockChance": 5,
-        "mp5OutOfCasting": 58.75500202178955,
-        "agility": 36,
-        "armor": 1278,
-        "spirit": 47,
+        "intellect": 39,
+        "blockChance": 4.840000152587891,
+        "mp5OutOfCasting": 66.25500202178955,
+        "agility": 35,
+        "armor": 1237,
+        "spirit": 45,
         "blockValue": 8,
-        "maxMana": 755,
-        "strength": 63,
-        "mp5WhileCasting": 0.005000000237487257,
-        "attackPower": 331,
-        "dodgeChance": 6.390799522399902,
+        "maxMana": 717,
+        "strength": 74,
+        "mp5WhileCasting": 10.00499963760376,
+        "attackPower": 343,
+        "dodgeChance": 5.841499328613281,
         "healingPower": 84,
-        "stamina": 57,
-        "parryChance": 5,
-        "maxHealth": 752,
+        "stamina": 60,
+        "parryChance": 4.840000152587891,
+        "maxHealth": 1111,
         "defenseBase": 0
       },
       "client": {
