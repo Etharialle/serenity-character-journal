@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-21T21:46:36+00:00",
+      "updatedAt": "2026-12-22T06:15:01+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -1739,7 +1739,7 @@
           "name": "Laced Mail Shoulderpads",
           "icon": 135038,
           "quality": 0,
-          "link": "|cnIQ0:|Hitem:1744::::::::21:1486:::::::::|h[Laced Mail Shoulderpads]|h|r",
+          "link": "|cnIQ0:|Hitem:1744::::::::22:1486:::::::::|h[Laced Mail Shoulderpads]|h|r",
           "slotId": 3,
           "itemId": 1744,
           "tooltip": [
@@ -1754,7 +1754,7 @@
               "left": "113 Armor"
             },
             {
-              "left": "Durability 45 / 50"
+              "left": "Durability 40 / 50"
             },
             {
               "left": "Requires Level 15"
@@ -1768,7 +1768,7 @@
           "name": "Raider's Chestpiece of the Gorilla",
           "icon": 132629,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:9783::::::::21:1486::1:1:12723:1:28:5240:::::|h[Raider's Chestpiece of the Gorilla]|h|r",
+          "link": "|cnIQ2:|Hitem:9783::::::::22:1486::1:1:12723:1:28:5240:::::|h[Raider's Chestpiece of the Gorilla]|h|r",
           "slotId": 5,
           "itemId": 9783,
           "tooltip": [
@@ -1792,7 +1792,7 @@
               "left": "+4 Intellect"
             },
             {
-              "left": "Durability 70 / 80"
+              "left": "Durability 64 / 80"
             },
             {
               "left": "Requires Level 15"
@@ -1806,7 +1806,7 @@
           "name": "Kindlegem Girdle",
           "icon": 132509,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270230::::::::21:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
+          "link": "|cnIQ3:|Hitem:270230::::::::22:1486::1::1:28:7000:::::|h[Kindlegem Girdle]|h|r",
           "slotId": 6,
           "itemId": 270230,
           "tooltip": [
@@ -1827,7 +1827,7 @@
               "left": "+7 Stamina"
             },
             {
-              "left": "Durability 14 / 30"
+              "left": "Durability 13 / 30"
             },
             {
               "left": "Requires Level 13"
@@ -1841,7 +1841,7 @@
           "name": "Chausses of Westfall",
           "icon": 134583,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:6087:8481:::::::21:1486::11:::::::|h[Chausses of Westfall]|h|r",
+          "link": "|cnIQ3:|Hitem:6087:8481:::::::22:1486::11:::::::|h[Chausses of Westfall]|h|r",
           "slotId": 7,
           "itemId": 6087,
           "tooltip": [
@@ -1868,7 +1868,7 @@
               "left": "Enchanted: Stamina +2 and Armor +16"
             },
             {
-              "left": "Durability 67 / 75"
+              "left": "Durability 65 / 75"
             }
           ]
         },
@@ -1879,7 +1879,7 @@
           "name": "Treads of the Protector Golem",
           "icon": 132535,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:270229:8481:::::::21:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
+          "link": "|cnIQ3:|Hitem:270229:8481:::::::22:1486::1::1:28:7000:::::|h[Treads of the Protector Golem]|h|r",
           "slotId": 8,
           "itemId": 270229,
           "tooltip": [
@@ -1906,7 +1906,7 @@
               "left": "Enchanted: Stamina +2 and Armor +16"
             },
             {
-              "left": "Durability 33 / 45"
+              "left": "Durability 31 / 45"
             },
             {
               "left": "Requires Level 13"
@@ -1920,7 +1920,7 @@
           "name": "Cryptwalker Bracers",
           "icon": 132602,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:280095::::::::21:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
+          "link": "|cnIQ2:|Hitem:280095::::::::22:1486::11:::::::|h[Cryptwalker Bracers]|h|r",
           "slotId": 9,
           "itemId": 280095,
           "tooltip": [
@@ -1944,7 +1944,7 @@
               "left": "+2 Spirit"
             },
             {
-              "left": "Durability 11 / 25"
+              "left": "Durability 10 / 25"
             }
           ]
         },
@@ -1955,7 +1955,7 @@
           "name": "Polar Gauntlets",
           "icon": 132938,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:7606::::::::21:1486::11:::::::|h[Polar Gauntlets]|h|r",
+          "link": "|cnIQ2:|Hitem:7606::::::::22:1486::11:::::::|h[Polar Gauntlets]|h|r",
           "slotId": 10,
           "itemId": 7606,
           "tooltip": [
@@ -1979,7 +1979,7 @@
               "left": "+2 Spirit"
             },
             {
-              "left": "Durability 27 / 30"
+              "left": "Durability 26 / 30"
             }
           ]
         },
@@ -1990,7 +1990,7 @@
           "name": "Lead Band of Eluding",
           "icon": 133343,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:11981::::::::21:1486::1:1:12739:1:28:5240:::::|h[Lead Band of Eluding]|h|r",
+          "link": "|cnIQ2:|Hitem:11981::::::::22:1486::1:1:12739:1:28:5240:::::|h[Lead Band of Eluding]|h|r",
           "slotId": 11,
           "itemId": 11981,
           "tooltip": [
@@ -2021,7 +2021,7 @@
           "name": "Catacomb Cloak",
           "icon": 133763,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:279899::::::::21:1486::11:::::::|h[Catacomb Cloak]|h|r",
+          "link": "|cnIQ2:|Hitem:279899::::::::22:1486::11:::::::|h[Catacomb Cloak]|h|r",
           "slotId": 15,
           "itemId": 279899,
           "tooltip": [
@@ -2055,7 +2055,7 @@
           "name": "Cruel Barb",
           "icon": 135325,
           "quality": 3,
-          "link": "|cnIQ3:|Hitem:5191:803:::::::21:1486::1::1:28:5240:::::|h[Cruel Barb]|h|r",
+          "link": "|cnIQ3:|Hitem:5191:803:::::::22:1486::1::1:28:5240:::::|h[Cruel Barb]|h|r",
           "slotId": 16,
           "itemId": 5191,
           "tooltip": [
@@ -2083,7 +2083,7 @@
               "left": "Enchanted: Fiery Weapon"
             },
             {
-              "left": "Durability 70 / 75"
+              "left": "Durability 66 / 75"
             },
             {
               "left": "Requires Level 19"
@@ -2097,7 +2097,7 @@
           "name": "Bastion of Stormwind",
           "icon": 134952,
           "quality": 2,
-          "link": "|cnIQ2:|Hitem:9607::::::::21:1486::11:::::::|h[Bastion of Stormwind]|h|r",
+          "link": "|cnIQ2:|Hitem:9607::::::::22:1486::11:::::::|h[Bastion of Stormwind]|h|r",
           "slotId": 17,
           "itemId": 9607,
           "tooltip": [
@@ -2121,7 +2121,7 @@
               "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Durability 74 / 75"
+              "left": "Durability 73 / 75"
             },
             {
               "left": "Classes: Paladin"
@@ -2293,7 +2293,7 @@
           "nodeId": 105330,
           "name": "Oath of Light",
           "column": 3,
-          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 210, your Flash of Light by up to 122, and your Holy Shock by up to 210. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 220, your Flash of Light by up to 128, and your Holy Shock by up to 220. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "icon": 135909,
           "rank": 0,
           "tab": "Holy"
@@ -2713,7 +2713,7 @@
           "nodeId": 105696,
           "name": "Seal of Command",
           "column": 3,
-          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 66 to 71 Holy damage, 132 to 141 if the target is stunned or incapacitated.",
+          "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 69 to 74 Holy damage, 138 to 147 if the target is stunned or incapacitated.",
           "icon": 132347,
           "rank": 0,
           "tab": "Retribution"
@@ -2729,7 +2729,7 @@
           "column": 4,
           "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
           "icon": 135937,
-          "rank": 1,
+          "rank": 2,
           "tab": "Retribution"
         },
         {
@@ -3015,7 +3015,7 @@
               "nodeId": 105330,
               "name": "Oath of Light",
               "column": 3,
-              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 210, your Flash of Light by up to 122, and your Holy Shock by up to 210. Only one Oath of Light may be sworn by the Paladin at any one time.",
+              "description": "Swear an Oath to protect target ally for 1 |4hour:hrs;, increasing the healing of your Holy Light on them by up to 220, your Flash of Light by up to 128, and your Holy Shock by up to 220. Only one Oath of Light may be sworn by the Paladin at any one time.",
               "icon": 135909,
               "rank": 0,
               "tab": "Holy"
@@ -3341,7 +3341,7 @@
         {
           "treeId": 1100,
           "groupId": 11559,
-          "points": 11,
+          "points": 12,
           "name": "Retribution",
           "nodes": [
             {
@@ -3451,7 +3451,7 @@
               "nodeId": 105696,
               "name": "Seal of Command",
               "column": 3,
-              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 66 to 71 Holy damage, 132 to 141 if the target is stunned or incapacitated.",
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 69 to 74 Holy damage, 138 to 147 if the target is stunned or incapacitated.",
               "icon": 132347,
               "rank": 0,
               "tab": "Retribution"
@@ -3467,7 +3467,7 @@
               "column": 4,
               "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
               "icon": 135937,
-              "rank": 1,
+              "rank": 2,
               "tab": "Retribution"
             },
             {
@@ -3648,6 +3648,11 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 34,
+            "title": "An Unwelcome Guest",
+            "titleSource": "client"
+          },
+          {
             "id": 35,
             "title": "Further Concerns",
             "titleSource": "client"
@@ -3753,6 +3758,11 @@
             "titleSource": "client"
           },
           {
+            "id": 89,
+            "title": "The Everstill Bridge",
+            "titleSource": "client"
+          },
+          {
             "id": 102,
             "title": "Patrolling Westfall",
             "titleSource": "client"
@@ -3788,6 +3798,36 @@
             "titleSource": "client"
           },
           {
+            "id": 116,
+            "title": "Dry Times",
+            "titleSource": "client"
+          },
+          {
+            "id": 118,
+            "title": "The Price of Shoes",
+            "titleSource": "client"
+          },
+          {
+            "id": 119,
+            "title": "Return to Verner",
+            "titleSource": "client"
+          },
+          {
+            "id": 120,
+            "title": "Messenger to Stormwind",
+            "titleSource": "client"
+          },
+          {
+            "id": 121,
+            "title": "Messenger to Stormwind",
+            "titleSource": "client"
+          },
+          {
+            "id": 124,
+            "title": "A Baying of Gnolls",
+            "titleSource": "client"
+          },
+          {
             "id": 125,
             "title": "The Lost Tools",
             "titleSource": "client"
@@ -3795,6 +3835,16 @@
           {
             "id": 129,
             "title": "A Free Lunch",
+            "titleSource": "client"
+          },
+          {
+            "id": 130,
+            "title": "Visit the Herbalist",
+            "titleSource": "client"
+          },
+          {
+            "id": 131,
+            "title": "Delivering Daffodils",
             "titleSource": "client"
           },
           {
@@ -3895,6 +3945,11 @@
           {
             "id": 373,
             "title": "The Unsent Letter",
+            "titleSource": "client"
+          },
+          {
+            "id": 389,
+            "title": "Bazil Thredd",
             "titleSource": "client"
           },
           {
@@ -4393,6 +4448,16 @@
             "titleSource": "QuestieDB"
           },
           {
+            "id": 97220,
+            "title": "Philmor's Favor",
+            "titleSource": "client"
+          },
+          {
+            "id": 97222,
+            "title": "Gatehouse Goods",
+            "titleSource": "client"
+          },
+          {
             "id": 97903,
             "title": "Camping 101: First Aid",
             "titleSource": "QuestieDB"
@@ -4563,6 +4628,18 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Darkshore",
+            "id": 97894,
+            "title": "Business in Auberdine",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Duskwood",
             "id": 163,
             "title": "Raven Hill",
@@ -4642,9 +4719,9 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Redridge Mountains",
-            "id": 120,
+            "id": 143,
             "objectivesStale": true,
-            "title": "Messenger to Stormwind",
+            "title": "Messenger to Westfall",
             "level": 14,
             "isFailed": false,
             "isDaily": false,
@@ -4653,65 +4730,11 @@
               {
                 "type": "log",
                 "numRequired": 1,
-                "text": "Magistrate Solomon has given you a report which must be delivered to General Marcus Jonathan in Stormwind.  The judge wants you to return to him as soon as the delivery has been made.",
+                "text": "Magistrate Solomon wants you to take his written plea to Gryan Stoutmantle in Westfall.",
                 "finished": true,
                 "numFulfilled": 1
               }
             ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Redridge Mountains",
-            "id": 116,
-            "objectivesStale": true,
-            "title": "Dry Times",
-            "level": 15,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Keg of Thunderbrew",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Cask of Merlot",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Bottle of Moonshine",
-                "finished": false,
-                "numFulfilled": 0
-              },
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Skin of Sweet Rum",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Redridge Mountains",
-            "id": 130,
-            "title": "Visit the Herbalist",
-            "level": 15,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
           },
           {
             "isHidden": false,
@@ -4728,16 +4751,16 @@
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Great Goretusk Snout",
+                "text": "3/5 Great Goretusk Snout",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 3
               },
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Tough Condor Meat",
+                "text": "2/5 Tough Condor Meat",
                 "finished": false,
-                "numFulfilled": 0
+                "numFulfilled": 2
               },
               {
                 "type": "item",
@@ -4752,20 +4775,20 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Redridge Mountains",
-            "id": 118,
+            "id": 122,
             "objectivesStale": true,
-            "title": "The Price of Shoes",
+            "title": "Underbelly Scales",
             "level": 18,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "log",
-                "numRequired": 1,
-                "text": "Take Verner's Note to Smith Argus in Goldshire.",
-                "finished": true,
-                "numFulfilled": 1
+                "type": "item",
+                "numRequired": 6,
+                "text": "2/6 Underbelly Whelp Scale",
+                "finished": false,
+                "numFulfilled": 2
               }
             ]
           },
@@ -4794,27 +4817,27 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Redridge Mountains",
-            "id": 89,
+            "id": 98386,
             "objectivesStale": true,
-            "title": "The Everstill Bridge",
-            "level": 20,
+            "title": "Alther's Mill",
+            "level": 21,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
             "objectives": [
               {
-                "type": "item",
-                "numRequired": 5,
-                "text": "0/5 Iron Pike",
+                "type": "monster",
+                "numRequired": 12,
+                "text": "0/12 Greater Tarantula slain",
                 "finished": false,
                 "numFulfilled": 0
               },
               {
-                "type": "item",
-                "numRequired": 5,
-                "text": "1/5 Iron Rivet",
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Tarantula Egg destroyed",
                 "finished": false,
-                "numFulfilled": 1
+                "numFulfilled": 0
               }
             ]
           },
@@ -4913,27 +4936,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Redridge Mountains",
-            "id": 34,
-            "objectivesStale": true,
-            "title": "An Unwelcome Guest",
-            "level": 24,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "item",
-                "numRequired": 1,
-                "text": "0/1 Bellygrub's Tusk",
-                "finished": false,
-                "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Redridge Mountains",
             "id": 128,
             "objectivesStale": true,
             "title": "Blackrock Bounty",
@@ -4946,6 +4948,27 @@
                 "type": "monster",
                 "numRequired": 15,
                 "text": "0/15 Blackrock Champion slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Redridge Mountains",
+            "id": 126,
+            "objectivesStale": true,
+            "title": "Howling in the Hills",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Yowler's Paw",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -5039,18 +5062,6 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Stormwind City",
-            "id": 389,
-            "title": "Bazil Thredd",
-            "level": 22,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Stormwind City",
             "id": 347,
             "objectivesStale": true,
             "title": "Rethban Ore",
@@ -5062,7 +5073,28 @@
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Rethban Ore",
+                "text": "5/5 Rethban Ore",
+                "finished": true,
+                "numFulfilled": 5
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Stockade",
+            "id": 386,
+            "objectivesStale": true,
+            "title": "What Comes Around...",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head of Targorr",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -5071,14 +5103,23 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Darkshore",
-            "id": 97894,
-            "title": "Business in Auberdine",
-            "level": 17,
+            "zone": "The Stockade",
+            "id": 391,
+            "objectivesStale": true,
+            "title": "The Stockade Riots",
+            "level": 29,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Head of Bazil Thredd",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -5166,40 +5207,40 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 28,
+        "activeExpected": 27,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1797889582,
-        "completedCapturedAt": 1797889582,
-        "completedNamed": 193,
-        "statsCapturedAt": 1797889582,
+        "activeCapturedAt": 1797920081,
+        "completedCapturedAt": 1797920081,
+        "completedNamed": 206,
+        "statsCapturedAt": 1797920081,
         "talents": "stale",
-        "gearCapturedAt": 1797889582,
+        "gearCapturedAt": 1797920081,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797889582
+        "talentsCapturedAt": 1797920081
       },
       "stats": {
-        "intellect": 53,
-        "blockChance": 5.079999923706055,
-        "mp5OutOfCasting": 74.38000202178955,
-        "agility": 41,
-        "armor": 1670,
-        "spirit": 53,
+        "intellect": 55,
+        "blockChance": 4.960000038146973,
+        "mp5OutOfCasting": 75.00500202178955,
+        "agility": 47,
+        "armor": 1682,
+        "spirit": 54,
         "blockValue": 12,
-        "maxMana": 950,
-        "strength": 81,
+        "maxMana": 1004,
+        "strength": 83,
         "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 380,
-        "dodgeChance": 6.675399303436279,
+        "attackPower": 367,
+        "dodgeChance": 7.271799564361572,
         "healingPower": 80,
-        "stamina": 71,
-        "parryChance": 5.079999923706055,
-        "maxHealth": 1291,
-        "defenseBase": 312
+        "stamina": 77,
+        "parryChance": 4.960000038146973,
+        "maxHealth": 1397,
+        "defenseBase": 318
       },
       "client": {
         "addonVersion": "1.0.9",
