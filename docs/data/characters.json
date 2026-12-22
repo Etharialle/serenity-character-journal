@@ -1713,7 +1713,7 @@
       "name": "Etharialle",
       "faction": "Alliance",
       "sex": 3,
-      "level": 21,
+      "level": 22,
       "raceToken": "Human",
       "realm": "Cloudcast",
       "className": "Paladin",
@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-22T06:15:01+00:00",
+      "updatedAt": "2026-12-22T17:28:44+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -1754,7 +1754,7 @@
               "left": "113 Armor"
             },
             {
-              "left": "Durability 40 / 50"
+              "left": "Durability 39 / 50"
             },
             {
               "left": "Requires Level 15"
@@ -1792,7 +1792,7 @@
               "left": "+4 Intellect"
             },
             {
-              "left": "Durability 64 / 80"
+              "left": "Durability 61 / 80"
             },
             {
               "left": "Requires Level 15"
@@ -1827,7 +1827,7 @@
               "left": "+7 Stamina"
             },
             {
-              "left": "Durability 13 / 30"
+              "left": "Durability 12 / 30"
             },
             {
               "left": "Requires Level 13"
@@ -1868,7 +1868,7 @@
               "left": "Enchanted: Stamina +2 and Armor +16"
             },
             {
-              "left": "Durability 65 / 75"
+              "left": "Durability 64 / 75"
             }
           ]
         },
@@ -1906,7 +1906,7 @@
               "left": "Enchanted: Stamina +2 and Armor +16"
             },
             {
-              "left": "Durability 31 / 45"
+              "left": "Durability 29 / 45"
             },
             {
               "left": "Requires Level 13"
@@ -1979,7 +1979,7 @@
               "left": "+2 Spirit"
             },
             {
-              "left": "Durability 26 / 30"
+              "left": "Durability 25 / 30"
             }
           ]
         },
@@ -2083,7 +2083,7 @@
               "left": "Enchanted: Fiery Weapon"
             },
             {
-              "left": "Durability 66 / 75"
+              "left": "Durability 65 / 75"
             },
             {
               "left": "Requires Level 19"
@@ -2121,7 +2121,7 @@
               "left": "Equip: Increased Defense +3."
             },
             {
-              "left": "Durability 73 / 75"
+              "left": "Durability 71 / 75"
             },
             {
               "left": "Classes: Paladin"
@@ -4628,18 +4628,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Darkshore",
-            "id": 97894,
-            "title": "Business in Auberdine",
-            "level": 17,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "Duskwood",
             "id": 163,
             "title": "Raven Hill",
@@ -4758,16 +4746,16 @@
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "2/5 Tough Condor Meat",
+                "text": "4/5 Tough Condor Meat",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 4
               },
               {
                 "type": "item",
                 "numRequired": 5,
-                "text": "0/5 Crisp Spider Meat",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "5/5 Crisp Spider Meat",
+                "finished": true,
+                "numFulfilled": 5
               }
             ]
           },
@@ -4786,9 +4774,9 @@
               {
                 "type": "item",
                 "numRequired": 6,
-                "text": "2/6 Underbelly Whelp Scale",
+                "text": "4/6 Underbelly Whelp Scale",
                 "finished": false,
-                "numFulfilled": 2
+                "numFulfilled": 4
               }
             ]
           },
@@ -4828,16 +4816,16 @@
               {
                 "type": "monster",
                 "numRequired": 12,
-                "text": "0/12 Greater Tarantula slain",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "12/12 Greater Tarantula slain",
+                "finished": true,
+                "numFulfilled": 12
               },
               {
                 "type": "monster",
                 "numRequired": 6,
-                "text": "0/6 Tarantula Egg destroyed",
-                "finished": false,
-                "numFulfilled": 0
+                "text": "6/6 Tarantula Egg destroyed",
+                "finished": true,
+                "numFulfilled": 6
               }
             ]
           },
@@ -5082,6 +5070,18 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Darkshore",
+            "id": 97894,
+            "title": "Business in Auberdine",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "The Stockade",
             "id": 386,
             "objectivesStale": true,
@@ -5210,22 +5210,22 @@
         "activeExpected": 27,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1797920081,
-        "completedCapturedAt": 1797920081,
+        "activeCapturedAt": 1797960523,
+        "completedCapturedAt": 1797960523,
         "completedNamed": 206,
-        "statsCapturedAt": 1797920081,
+        "statsCapturedAt": 1797960523,
         "talents": "stale",
-        "gearCapturedAt": 1797920081,
+        "gearCapturedAt": 1797960523,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797920081
+        "talentsCapturedAt": 1797960523
       },
       "stats": {
         "intellect": 55,
-        "blockChance": 4.960000038146973,
+        "blockChance": 5,
         "mp5OutOfCasting": 75.00500202178955,
         "agility": 47,
         "armor": 1682,
@@ -5235,12 +5235,12 @@
         "strength": 83,
         "mp5WhileCasting": 10.00499963760376,
         "attackPower": 367,
-        "dodgeChance": 7.271799564361572,
+        "dodgeChance": 7.3117995262146,
         "healingPower": 80,
         "stamina": 77,
-        "parryChance": 4.960000038146973,
+        "parryChance": 5,
         "maxHealth": 1397,
-        "defenseBase": 318
+        "defenseBase": 321
       },
       "client": {
         "addonVersion": "1.0.9",
