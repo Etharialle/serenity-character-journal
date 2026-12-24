@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-22T17:28:44+00:00",
+      "updatedAt": "2026-12-24T05:17:51+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -3738,6 +3738,11 @@
             "titleSource": "client"
           },
           {
+            "id": 66,
+            "title": "The Legend of Stalvan",
+            "titleSource": "client"
+          },
+          {
             "id": 71,
             "title": "Report to Thomas",
             "titleSource": "client"
@@ -3865,6 +3870,21 @@
           {
             "id": 142,
             "title": "The Defias Brotherhood",
+            "titleSource": "client"
+          },
+          {
+            "id": 143,
+            "title": "Messenger to Westfall",
+            "titleSource": "client"
+          },
+          {
+            "id": 144,
+            "title": "Messenger to Westfall",
+            "titleSource": "client"
+          },
+          {
+            "id": 145,
+            "title": "Messenger to Darkshire",
             "titleSource": "client"
           },
           {
@@ -4581,6 +4601,11 @@
             "id": 98289
           },
           {
+            "id": 98386,
+            "title": "Alther's Mill",
+            "titleSource": "client"
+          },
+          {
             "id": 98407,
             "title": "Show of Force",
             "titleSource": "client"
@@ -4628,6 +4653,18 @@
           {
             "isHidden": false,
             "isWeekly": false,
+            "zone": "Darkshore",
+            "id": 97894,
+            "title": "Business in Auberdine",
+            "level": 17,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
             "zone": "Duskwood",
             "id": 163,
             "title": "Raven Hill",
@@ -4641,9 +4678,126 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Duskwood",
+            "id": 96139,
+            "objectivesStale": true,
+            "title": "The Valor Family",
+            "level": 23,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Raven Hill Tome",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 56,
+            "objectivesStale": true,
+            "title": "The Night Watch",
+            "level": 24,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "monster",
+                "numRequired": 8,
+                "text": "0/8 Skeletal Warrior slain",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "monster",
+                "numRequired": 6,
+                "text": "0/6 Skeletal Mage slain",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 174,
+            "objectivesStale": true,
+            "title": "Look to the Stars",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Bronze Tube",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
             "id": 165,
             "title": "The Hermit",
             "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": []
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 101,
+            "objectivesStale": true,
+            "title": "The Totem of Infliction",
+            "level": 25,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Ghoul Fang",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 5,
+                "text": "0/5 Vial of Spider Venom",
+                "finished": false,
+                "numFulfilled": 0
+              },
+              {
+                "type": "item",
+                "numRequired": 10,
+                "text": "0/10 Skeleton Finger",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "Duskwood",
+            "id": 67,
+            "title": "The Legend of Stalvan",
+            "level": 28,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -4707,10 +4861,10 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Redridge Mountains",
-            "id": 143,
+            "id": 146,
             "objectivesStale": true,
-            "title": "Messenger to Westfall",
-            "level": 14,
+            "title": "Messenger to Darkshire",
+            "level": 18,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
@@ -4718,7 +4872,7 @@
               {
                 "type": "log",
                 "numRequired": 1,
-                "text": "Magistrate Solomon wants you to take his written plea to Gryan Stoutmantle in Westfall.",
+                "text": "Return to Magistrate Solomon with Lord Ebonlocke's letter of response.",
                 "finished": true,
                 "numFulfilled": 1
               }
@@ -4798,34 +4952,6 @@
                 "text": "0/8 Murloc Fin",
                 "finished": false,
                 "numFulfilled": 0
-              }
-            ]
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
-            "zone": "Redridge Mountains",
-            "id": 98386,
-            "objectivesStale": true,
-            "title": "Alther's Mill",
-            "level": 21,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": [
-              {
-                "type": "monster",
-                "numRequired": 12,
-                "text": "12/12 Greater Tarantula slain",
-                "finished": true,
-                "numFulfilled": 12
-              },
-              {
-                "type": "monster",
-                "numRequired": 6,
-                "text": "6/6 Tarantula Egg destroyed",
-                "finished": true,
-                "numFulfilled": 6
               }
             ]
           },
@@ -5070,18 +5196,6 @@
           {
             "isHidden": false,
             "isWeekly": false,
-            "zone": "Darkshore",
-            "id": 97894,
-            "title": "Business in Auberdine",
-            "level": 17,
-            "isFailed": false,
-            "isDaily": false,
-            "complete": false,
-            "objectives": []
-          },
-          {
-            "isHidden": false,
-            "isWeekly": false,
             "zone": "The Stockade",
             "id": 386,
             "objectivesStale": true,
@@ -5095,6 +5209,27 @@
                 "type": "item",
                 "numRequired": 1,
                 "text": "0/1 Head of Targorr",
+                "finished": false,
+                "numFulfilled": 0
+              }
+            ]
+          },
+          {
+            "isHidden": false,
+            "isWeekly": false,
+            "zone": "The Stockade",
+            "id": 377,
+            "objectivesStale": true,
+            "title": "Crime and Punishment",
+            "level": 26,
+            "isFailed": false,
+            "isDaily": false,
+            "complete": false,
+            "objectives": [
+              {
+                "type": "item",
+                "numRequired": 1,
+                "text": "0/1 Hand of Dextren Ward",
                 "finished": false,
                 "numFulfilled": 0
               }
@@ -5207,44 +5342,44 @@
         "completedAvailable": true
       },
       "coverage": {
-        "activeExpected": 27,
+        "activeExpected": 32,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1797960523,
-        "completedCapturedAt": 1797960523,
-        "completedNamed": 206,
-        "statsCapturedAt": 1797960523,
+        "activeCapturedAt": 1798089416,
+        "completedCapturedAt": 1798089416,
+        "completedNamed": 211,
+        "statsCapturedAt": 1798089416,
         "talents": "stale",
-        "gearCapturedAt": 1797960523,
+        "gearCapturedAt": 1798089416,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1797960523
+        "talentsCapturedAt": 1798089416
       },
       "stats": {
-        "intellect": 55,
+        "intellect": 38,
         "blockChance": 5,
-        "mp5OutOfCasting": 75.00500202178955,
-        "agility": 47,
-        "armor": 1682,
-        "spirit": 54,
-        "blockValue": 12,
-        "maxMana": 1004,
-        "strength": 83,
-        "mp5WhileCasting": 10.00499963760376,
-        "attackPower": 367,
-        "dodgeChance": 7.3117995262146,
+        "mp5OutOfCasting": 68.13000202178955,
+        "agility": 33,
+        "armor": 1512,
+        "spirit": 59,
+        "blockValue": 11,
+        "maxMana": 749,
+        "strength": 71,
+        "mp5WhileCasting": 0.005000000237487257,
+        "attackPower": 343,
+        "dodgeChance": 5.640199661254883,
         "healingPower": 80,
-        "stamina": 77,
+        "stamina": 71,
         "parryChance": 5,
-        "maxHealth": 1397,
+        "maxHealth": 1007,
         "defenseBase": 321
       },
       "client": {
         "addonVersion": "1.0.9",
-        "clientBuild": "71542",
+        "clientBuild": "71619",
         "interfaceVersion": 16001,
         "locale": "enUS",
         "clientVersion": "1.60.1",
