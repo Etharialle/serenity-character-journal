@@ -1730,7 +1730,7 @@
         "6893": 0,
         "7146": 0
       },
-      "updatedAt": "2026-12-24T05:17:51+00:00",
+      "updatedAt": "2026-12-26T17:21:22+00:00",
       "gear": [
         {
           "equipLoc": "INVTYPE_SHOULDER",
@@ -1827,7 +1827,7 @@
               "left": "+7 Stamina"
             },
             {
-              "left": "Durability 12 / 30"
+              "left": "Durability 11 / 30"
             },
             {
               "left": "Requires Level 13"
@@ -1944,7 +1944,7 @@
               "left": "+2 Spirit"
             },
             {
-              "left": "Durability 10 / 25"
+              "left": "Durability 9 / 25"
             }
           ]
         },
@@ -3743,6 +3743,11 @@
             "titleSource": "client"
           },
           {
+            "id": 67,
+            "title": "The Legend of Stalvan",
+            "titleSource": "client"
+          },
+          {
             "id": 71,
             "title": "Report to Thomas",
             "titleSource": "client"
@@ -4795,13 +4800,22 @@
             "isHidden": false,
             "isWeekly": false,
             "zone": "Duskwood",
-            "id": 67,
+            "id": 68,
+            "objectivesStale": true,
             "title": "The Legend of Stalvan",
             "level": 28,
             "isFailed": false,
             "isDaily": false,
             "complete": false,
-            "objectives": []
+            "objectives": [
+              {
+                "type": "log",
+                "numRequired": 1,
+                "text": "Take the Dusty Unsent Letter to Clerk Daltry.",
+                "finished": true,
+                "numFulfilled": 1
+              }
+            ]
           },
           {
             "isHidden": false,
@@ -5345,36 +5359,36 @@
         "activeExpected": 32,
         "stats": "stale",
         "equippedCount": 11,
-        "activeCapturedAt": 1798089416,
-        "completedCapturedAt": 1798089416,
-        "completedNamed": 211,
-        "statsCapturedAt": 1798089416,
+        "activeCapturedAt": 1798305665,
+        "completedCapturedAt": 1798305665,
+        "completedNamed": 212,
+        "statsCapturedAt": 1798305665,
         "talents": "stale",
-        "gearCapturedAt": 1798089416,
+        "gearCapturedAt": 1798305665,
         "talentSource": "C_Traits",
         "completedSource": "C_QuestLog.GetAllCompletedQuestIDs",
         "gear": "stale",
         "completedQuests": "stale",
         "activeQuests": "stale",
-        "talentsCapturedAt": 1798089416
+        "talentsCapturedAt": 1798305665
       },
       "stats": {
-        "intellect": 38,
+        "intellect": 36,
         "blockChance": 5,
         "mp5OutOfCasting": 68.13000202178955,
-        "agility": 33,
-        "armor": 1512,
+        "agility": 30,
+        "armor": 1506,
         "spirit": 59,
         "blockValue": 11,
-        "maxMana": 749,
-        "strength": 71,
+        "maxMana": 719,
+        "strength": 72,
         "mp5WhileCasting": 0.005000000237487257,
-        "attackPower": 343,
-        "dodgeChance": 5.640199661254883,
+        "attackPower": 345,
+        "dodgeChance": 5.281999588012695,
         "healingPower": 80,
-        "stamina": 71,
+        "stamina": 72,
         "parryChance": 5,
-        "maxHealth": 1007,
+        "maxHealth": 1022,
         "defenseBase": 321
       },
       "client": {
